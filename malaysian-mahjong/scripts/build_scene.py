@@ -1,38 +1,123 @@
-"""Build the Malaysian 3-player mahjong tabletop scene (84 tiles) in Blender.
+"""Build the Malaysian Mahjong tabletop scene (84 tiles + 4 chips + 2 dice).
 
-Run:  Blender --background --factory-startup --python scripts/build_scene.py
-All dimensions in this file are millimetres unless noted; converted to metres on creation.
+Run: Blender --background --factory-startup --python scripts/build_scene.py
+
+Low-poly but realistic: faceted rounded-rectangle tiles, 20-sided chips and a
+chamfered mat, dressed with compact PBR textures (one 2048 px face atlas, two
+tiling fabric colour + normal sets) and a soft studio rig. All dimensions in
+this file are millimetres unless noted; geometry is stored in metres.
+
+Collections:
+  Mahjong (exported)  Table, Tiles_FaceUp, Tiles_FaceDown, Chips, Dice
+  Studio              backdrop, lights, cameras (never exported)
 """
-import bpy
-import bmesh
 import math
 import os
 import random
-from mathutils import Vector, Matrix
+
+import bmesh
+import bpy
+from mathutils import Matrix, Vector
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MM = 0.001
 R = math.radians
 rnd = random.Random(11)
 
+# ----------------------------------------------------------------------------- dimensions
+TILE_W, TILE_D, TILE_H = 23.0, 33.0, 15.0
+PURPLE_H = 3.8
+TILE_R = 4.2
+SEG_TILE = 2            # outline segments per tile corner -> 12-sided rounded rectangle
+
+CHIP_R, CHIP_T, CHIP_SEG = 15.0, 4.6, 20
+
+DIE_SIZE, DIE_BEVEL, PIP_R, PIP_H, PIP_SPACING = 14.0, 2.4, 1.35, 0.34, 3.1
+
+MAT_W, MAT_D, MAT_R = 824.0, 1056.0, 72.0
+BORDER = 56.0
+FELT_W, FELT_D, FELT_R = MAT_W - 2 * BORDER, MAT_D - 2 * BORDER, 24.0
+RAIL_TOP, SLAB_BOTTOM = 2.4, -30.0
+SEG_TABLE = 5           # outline segments per table corner -> 24-sided rounded rectangle
+FELT_REPEAT, BLUE_REPEAT = 96.0, 32.0
+
+ATLAS, GRID, CELL = 2048, 4, 512
+ART_W, ART_H = 360, 512
+FACE_ORDER = [
+    "autumn", "mouse", "fei", "flower4",
+    "green_dragon", "cat", "summer", "orchid2",
+    "plum1", "winter", "circles_2", "gongzai",
+    "circles_5", "circles_6", "circles_9",
+]
+FACE_CELLS = {name: (i % GRID, i // GRID) for i, name in enumerate(FACE_ORDER)}
+
 # ----------------------------------------------------------------------------- helpers
 def srgb_to_lin(c):
     c = c / 255.0
     return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
 
+
 def col(r, g, b):
     return (srgb_to_lin(r), srgb_to_lin(g), srgb_to_lin(b), 1.0)
+
 
 def new_coll(name, parent):
     c = bpy.data.collections.new(name)
     parent.children.link(c)
     return c
 
+
 def set_active(ob):
     for o in list(bpy.context.selected_objects):
         o.select_set(False)
     ob.select_set(True)
     bpy.context.view_layer.objects.active = ob
+
+
+def rounded_rect(w, d, r, seg):
+    """CCW outline of a rounded rectangle centred on the origin (mm)."""
+    r = max(0.2, min(r, w / 2 - 0.01, d / 2 - 0.01))
+    pts = []
+    corners = (
+        (w / 2 - r, d / 2 - r, 0.0),
+        (-w / 2 + r, d / 2 - r, 90.0),
+        (-w / 2 + r, -d / 2 + r, 180.0),
+        (w / 2 - r, -d / 2 + r, 270.0),
+    )
+    for cx, cy, a0 in corners:
+        for i in range(seg + 1):
+            a = math.radians(a0 + 90.0 * i / seg)
+            pts.append((cx + r * math.cos(a), cy + r * math.sin(a)))
+    return pts
+
+
+def loft_mesh(name, rings, band_mats, bottom_mat, top_mat, mats, smooth_bands=True):
+    """Loft a stack of CCW outlines (pts in mm, z in mm) into a closed solid."""
+    n = len(rings[0][0])
+    verts = [(x * MM, y * MM, z * MM) for pts, z in rings for (x, y) in pts]
+    faces, fmats = [], []
+    for i in range(len(rings) - 1):
+        a, b = i * n, (i + 1) * n
+        for j in range(n):
+            j2 = (j + 1) % n
+            faces.append((a + j, a + j2, b + j2, b + j))
+            fmats.append(band_mats[i])
+    faces.append(tuple(range(n - 1, -1, -1)))
+    fmats.append(bottom_mat)
+    top = (len(rings) - 1) * n
+    faces.append(tuple(range(top, top + n)))
+    fmats.append(top_mat)
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    for m in mats:
+        me.materials.append(m)
+    band_faces = (len(rings) - 1) * n
+    for p, mi in zip(me.polygons, fmats):
+        p.material_index = mi
+        p.use_smooth = smooth_bands and p.index < band_faces
+    me.update()
+    return me
+
 
 # ----------------------------------------------------------------------------- reset
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -42,199 +127,150 @@ scene.unit_settings.system = "METRIC"
 scene.unit_settings.scale_length = 1.0
 
 root = scene.collection
-C_TABLE = new_coll("Table", root)
-C_UP = new_coll("Tiles_FaceUp", root)
-C_DOWN = new_coll("Tiles_FaceDown", root)
-C_CHIPS = new_coll("Chips", root)
-C_DICE = new_coll("Dice", root)
+C_MAHJONG = new_coll("Mahjong", root)
+C_TABLE = new_coll("Table", C_MAHJONG)
+C_UP = new_coll("Tiles_FaceUp", C_MAHJONG)
+C_DOWN = new_coll("Tiles_FaceDown", C_MAHJONG)
+C_CHIPS = new_coll("Chips", C_MAHJONG)
+C_DICE = new_coll("Dice", C_MAHJONG)
 C_STUDIO = new_coll("Studio", root)
 
+
 # ----------------------------------------------------------------------------- materials
-def principled(name, base, rough=0.5, coat=0.0, coat_rough=0.05, sheen=0.0, sheen_rough=0.5,
-               metallic=0.0, ior=1.5):
+def principled(name, base, rough=0.5, coat=0.0, coat_rough=0.06, sheen=0.0, sheen_rough=0.55,
+               metallic=0.0, specular=None):
     mat = bpy.data.materials.new(name)
     mat.use_nodes = True
-    nt = mat.node_tree
-    b = next(n for n in nt.nodes if n.type == "BSDF_PRINCIPLED")
+    b = next(n for n in mat.node_tree.nodes if n.type == "BSDF_PRINCIPLED")
     b.inputs["Base Color"].default_value = base
     b.inputs["Roughness"].default_value = rough
     b.inputs["Metallic"].default_value = metallic
-    b.inputs["IOR"].default_value = ior
     if "Coat Weight" in b.inputs:
         b.inputs["Coat Weight"].default_value = coat
         b.inputs["Coat Roughness"].default_value = coat_rough
-    if "Sheen Weight" in b.inputs:
+    if sheen > 0.0 and "Sheen Weight" in b.inputs:
         b.inputs["Sheen Weight"].default_value = sheen
         b.inputs["Sheen Roughness"].default_value = sheen_rough
+    if specular is not None and "Specular IOR Level" in b.inputs:
+        b.inputs["Specular IOR Level"].default_value = specular
+    # Every mesh here is a closed solid, so single-sided keeps the web export clean.
+    mat.use_backface_culling = True
     return mat, b
+
 
 def load_image(path, non_color=False):
     img = bpy.data.images.load(path, check_existing=True)
     img.colorspace_settings.name = "Non-Color" if non_color else "sRGB"
     return img
 
-def fabric_material(name, color_path, normal_path, rough, sheen, normal_strength):
-    mat, b = principled(name, (0.2, 0.4, 0.2, 1), rough=rough, sheen=sheen, sheen_rough=0.45)
+
+def image_node(nt, path, non_color=False, loc=(-500, 250)):
+    node = nt.nodes.new("ShaderNodeTexImage")
+    node.image = load_image(path, non_color)
+    node.location = loc
+    return node
+
+
+def fabric_material(name, color_path, normal_path, rough, normal_strength):
+    # No sheen layer: glTF's KHR_materials_sheen would add a full-white velvet rim
+    # in three.js that washes the cloth out (the Blender sheen weight is not exported).
+    mat, b = principled(name, (0.2, 0.4, 0.2, 1), rough=rough, specular=0.35)
     nt = mat.node_tree
-    tex = nt.nodes.new("ShaderNodeTexImage")
-    tex.image = load_image(color_path)
-    tex.location = (-500, 250)
+    tex = image_node(nt, color_path, loc=(-520, 260))
     nt.links.new(tex.outputs["Color"], b.inputs["Base Color"])
-    if normal_path:
-        nimg = nt.nodes.new("ShaderNodeTexImage")
-        nimg.image = load_image(normal_path, non_color=True)
-        nimg.location = (-700, -150)
-        nm = nt.nodes.new("ShaderNodeNormalMap")
-        nm.inputs["Strength"].default_value = normal_strength
-        nm.location = (-350, -150)
-        nt.links.new(nimg.outputs["Color"], nm.inputs["Color"])
-        nt.links.new(nm.outputs["Normal"], b.inputs["Normal"])
+    ntex = image_node(nt, normal_path, non_color=True, loc=(-720, -140))
+    nmap = nt.nodes.new("ShaderNodeNormalMap")
+    nmap.inputs["Strength"].default_value = normal_strength
+    nmap.location = (-360, -140)
+    nt.links.new(ntex.outputs["Color"], nmap.inputs["Color"])
+    nt.links.new(nmap.outputs["Normal"], b.inputs["Normal"])
     return mat
 
-MAT_WHITE, _ = principled("Tile_WhiteBody", col(242, 239, 228), rough=0.22, coat=0.25, coat_rough=0.07)
-MAT_FACE_SLOT, _ = principled("Tile_FaceSlot", col(247, 244, 235), rough=0.30, coat=0.06, coat_rough=0.08)
-MAT_PURPLE, _ = principled("Tile_PurpleBack", col(146, 34, 112), rough=0.18, coat=0.34, coat_rough=0.06)
-MAT_CHIP, _ = principled("Chip_Lavender", col(168, 118, 214), rough=0.30, coat=0.22, coat_rough=0.08)
-MAT_PIP, _ = principled("Dice_Pip", col(26, 32, 50), rough=0.30, coat=0.2)
-MAT_BACKDROP, _ = principled("Studio_Backdrop", col(9, 10, 14), rough=1.0)
-MAT_FELT = fabric_material("Table_GreenFelt", f"{ROOT}/assets/tex/felt_color.png",
-                           f"{ROOT}/assets/tex/felt_normal.png", rough=0.92, sheen=0.06, normal_strength=0.85)
-MAT_BLUE = fabric_material("Table_BlueBorder", f"{ROOT}/assets/tex/blue_color.png",
-                           f"{ROOT}/assets/tex/blue_normal.png", rough=0.68, sheen=0.08, normal_strength=0.5)
 
-def face_material(key):
-    name = f"Face_{key}"
-    if name in bpy.data.materials:
-        return bpy.data.materials[name]
-    mat, b = principled(name, col(247, 244, 235), rough=0.34, coat=0.0, coat_rough=0.08)
-    if "Specular IOR Level" in b.inputs:
-        b.inputs["Specular IOR Level"].default_value = 0.22
+def face_material(path):
+    mat, b = principled("Tile_FaceAtlas", col(244, 240, 228), rough=0.50, coat=0.0, specular=0.28)
     nt = mat.node_tree
-    tex = nt.nodes.new("ShaderNodeTexImage")
-    tex.image = load_image(f"{ROOT}/assets/faces/face_{key}.png")
-    tex.interpolation = "Cubic"
-    tex.location = (-350, 250)
+    tex = image_node(nt, path, loc=(-360, 220))
     nt.links.new(tex.outputs["Color"], b.inputs["Base Color"])
     return mat
 
-# ----------------------------------------------------------------------------- mesh helpers
-def beveled_box_mesh(name, sx, sy, sz, bevel, segs, z_center=0.0, profile=0.5):
-    """Box with all edges bevelled. Dimensions/bevel in mm; z_center in mm. Mesh stored in metres."""
-    bm = bmesh.new()
-    bmesh.ops.create_cube(bm, size=1.0)
-    for v in bm.verts:
-        v.co.x *= sx * MM
-        v.co.y *= sy * MM
-        v.co.z = v.co.z * sz * MM + z_center * MM
-    bmesh.ops.bevel(bm, geom=list(bm.edges), offset=bevel * MM, segments=segs, profile=profile,
-                    affect="EDGES", clamp_overlap=True)
-    me = bpy.data.meshes.new(name)
-    bm.to_mesh(me)
-    bm.free()
+
+TEX = f"{ROOT}/assets/tex"
+MAT_IVORY, _ = principled("Tile_Ivory", col(241, 237, 224), rough=0.24, coat=0.32, coat_rough=0.07)
+MAT_PURPLE, _ = principled("Tile_PurpleBack", col(148, 35, 107), rough=0.22, coat=0.34, coat_rough=0.07)
+MAT_FACE = face_material(f"{TEX}/faces_atlas.png")
+MAT_CHIP, _ = principled("Chip_Lavender", col(176, 119, 222), rough=0.34, coat=0.22, coat_rough=0.09)
+MAT_PIP, _ = principled("Dice_Pip", col(26, 30, 44), rough=0.34, coat=0.2)
+MAT_BACKDROP, _ = principled("Studio_Backdrop", col(21, 23, 29), rough=1.0, specular=0.1)
+MAT_FELT = fabric_material("Table_GreenFelt", f"{TEX}/felt_color.jpg", f"{TEX}/felt_normal.jpg",
+                           rough=0.92, normal_strength=0.7)
+MAT_BLUE = fabric_material("Table_BlueBorder", f"{TEX}/blue_color.jpg", f"{TEX}/blue_normal.jpg",
+                           rough=0.82, normal_strength=0.55)
+
+
+# ----------------------------------------------------------------------------- tile meshes
+IVORY_I, PURPLE_I, FACE_I = 0, 1, 2
+
+
+def build_tile_mesh(name, face_key=None):
+    profile = [
+        (0.0, 1.05),               # purple bottom chamfer (hidden when face-up)
+        (0.55, 0.0),
+        (PURPLE_H, 0.0),           # purple / ivory seam
+        (TILE_H - 1.0, 0.0),
+        (TILE_H - 0.38, 0.40),     # rounded top shoulder, two low-poly steps
+        (TILE_H, 1.05),
+    ]
+    rings = [(rounded_rect(TILE_W - 2 * ins, TILE_D - 2 * ins, TILE_R - ins, SEG_TILE), z)
+             for z, ins in profile]
+    bands = [PURPLE_I, PURPLE_I, IVORY_I, IVORY_I, IVORY_I]
+    if face_key is None:
+        me = loft_mesh(name, rings, bands, PURPLE_I, IVORY_I, [MAT_IVORY, MAT_PURPLE])
+    else:
+        me = loft_mesh(name, rings, bands, PURPLE_I, FACE_I, [MAT_IVORY, MAT_PURPLE, MAT_FACE])
+        uvl = me.uv_layers.new(name="UVMap")
+        col_i, row_i = FACE_CELLS[face_key]
+        pad = (CELL - ART_W) // 2
+        u0 = (col_i * CELL + pad) / ATLAS
+        u1 = (col_i * CELL + pad + ART_W) / ATLAS
+        v1 = 1.0 - row_i / GRID
+        v0 = 1.0 - (row_i + 1) / GRID
+        top_inset = profile[-1][1]
+        hx, hy = (TILE_W - 2 * top_inset) / 2, (TILE_D - 2 * top_inset) / 2
+        top_poly = me.polygons[-1]
+        assert len(top_poly.vertices) == len(rings[0][0])
+        for li in top_poly.loop_indices:
+            co = me.vertices[me.loops[li].vertex_index].co
+            x, y = co.x / MM, co.y / MM
+            uvl.data[li].uv = (u0 + (x + hx) / (2 * hx) * (u1 - u0), v0 + (y + hy) / (2 * hy) * (v1 - v0))
     return me
 
-WN_MOD_COUNT = 0
 
-def smooth_weighted(ob, weight=70):
-    me = ob.data
-    for p in me.polygons:
-        p.use_smooth = True
-    mod = ob.modifiers.new("WeightedNormals", "WEIGHTED_NORMAL")
-    try:
-        mod.weight = weight
-        mod.mode = "FACE_AREA"
-        mod.keep_sharp = False
-    except Exception as e:
-        print("WN prop:", e)
-    set_active(ob)
-    bpy.ops.object.modifier_apply(modifier=mod.name)
+TILE_MESHES = {"down": build_tile_mesh("TileMesh_Down", None)}
+for _key in FACE_ORDER:
+    TILE_MESHES[_key] = build_tile_mesh(f"TileMesh_{_key}", _key)
 
-# ----------------------------------------------------------------------------- tile template
-TILE_W, TILE_D, TILE_H = 23.0, 33.0, 15.0
-BACK_H = 3.9
-BODY_H = 11.3
-BODY_Z0 = 3.7            # body spans 3.7 .. 15.0 ; back spans 0 .. 3.9 (0.2 overlap)
-BEV_BACK = 1.45
-BEV_BODY = 1.9
+TILE_RECORDS = []   # (name, face, x, y, yaw_deg, down, zextra)
 
-def build_tile_template():
-    tmp = new_coll("_tmp", root)
-    # body
-    bme = beveled_box_mesh("TileBodyMesh", TILE_W, TILE_D, BODY_H, BEV_BODY, 4, z_center=BODY_Z0 + BODY_H / 2)
-    body = bpy.data.objects.new("TileBodyTmp", bme)
-    tmp.objects.link(body)
-    bme.materials.append(MAT_WHITE)
-    bme.materials.append(MAT_FACE_SLOT)
-    zmax = max(v.co.z for v in bme.vertices)
-    top_polys = [p for p in bme.polygons if all(bme.vertices[vi].co.z > zmax - 1e-7 for vi in p.vertices)]
-    # choose the largest such polygon as the flat top
-    top_polys.sort(key=lambda p: p.area, reverse=True)
-    top = top_polys[0]
-    top.material_index = 1
-    # planar UV across the flat top
-    uv = bme.uv_layers.new(name="UVMap")
-    xs = [bme.vertices[vi].co.x for vi in top.vertices]
-    ys = [bme.vertices[vi].co.y for vi in top.vertices]
-    x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys)
-    for li in top.loop_indices:
-        co = bme.vertices[bme.loops[li].vertex_index].co
-        uv.data[li].uv = ((co.x - x0) / (x1 - x0), (co.y - y0) / (y1 - y0))
-    smooth_weighted(body)
-
-    # purple back
-    kme = beveled_box_mesh("TileBackMesh", TILE_W, TILE_D, BACK_H, BEV_BACK, 3, z_center=BACK_H / 2)
-    back = bpy.data.objects.new("TileBackTmp", kme)
-    tmp.objects.link(back)
-    kme.materials.append(MAT_PURPLE)
-    smooth_weighted(back)
-
-    set_active(body)
-    back.select_set(True)
-    bpy.ops.object.join()
-    tpl = body
-    tpl.name = "TileTemplate"
-    tpl.data.name = "TileTemplateMesh"
-    # material slot order: [white body, face, purple back]
-    print("Template slots:", [m.name if m else None for m in tpl.data.materials])
-    return tpl
-
-tpl = build_tile_template()
-TILE_MESH = tpl.data
-TILE_MESH.use_fake_user = True
-
-# sanity: slot indices
-slot_names = [m.name for m in TILE_MESH.materials]
-IDX_WHITE = slot_names.index("Tile_WhiteBody")
-IDX_PURPLE = slot_names.index("Tile_PurpleBack")
-IDX_FACE = slot_names.index("Tile_FaceSlot")
-# verify the flat top face really uses the face slot
-top_faces = [p for p in TILE_MESH.polygons if p.material_index == IDX_FACE]
-assert len(top_faces) == 1, len(top_faces)
-print("Slot indices:", IDX_WHITE, IDX_FACE, IDX_PURPLE)
-
-Z0 = 1.2  # felt top above blue slab
-
-TILE_RECORDS = []   # (name, face, x, y, yaw, down, zextra, coll)
 
 def add_tile(name, face, x, y, yaw, down, coll, zextra=0.0):
-    me = TILE_MESH.copy()
-    me.name = f"{name}_mesh"
-    me.materials[IDX_WHITE] = MAT_WHITE
-    me.materials[IDX_PURPLE] = MAT_PURPLE
-    me.materials[IDX_FACE] = face_material(face) if face else MAT_WHITE
+    me = TILE_MESHES["down" if face is None else face]
     ob = bpy.data.objects.new(name, me)
     coll.objects.link(ob)
     if down:
-        # flipped 180 deg about X: local geometry hangs down to -TILE_H, so lift by the tile height
+        # Flipped 180 deg about X puts the purple back on top and hangs the tile
+        # down to -TILE_H, so the origin is lifted by one tile height per level.
         ob.rotation_euler = (math.pi, 0.0, R(yaw))
-        ob.location = (x * MM, y * MM, (Z0 + TILE_H + zextra) * MM)
+        ob.location = (x * MM, y * MM, (TILE_H + zextra) * MM)
     else:
         ob.rotation_euler = (0.0, 0.0, R(yaw))
-        ob.location = (x * MM, y * MM, (Z0 + zextra) * MM)
-    TILE_RECORDS.append(ob)
+        ob.location = (x * MM, y * MM, zextra * MM)
+    TILE_RECORDS.append((name, face, x, y, yaw, down, zextra))
     return ob
 
+
 # ----------------------------------------------------------------------------- face-up rows
+# Table-centred coordinates (mm): the mat spans x +/-412, y +/-528; felt x +/-356, y +/-472.
 UP_BACK = ["autumn", "mouse", "fei", "flower4", "green_dragon", "green_dragon", "green_dragon",
            "cat", "summer", "orchid2", "fei", "plum1", "winter"]
 UP_FRONT = ["circles_2", "circles_2", "gongzai", "circles_5", "circles_5", "circles_5",
@@ -242,131 +278,121 @@ UP_FRONT = ["circles_2", "circles_2", "gongzai", "circles_5", "circles_5", "circ
 YAW_BACK = [-1.2, -0.6, 0.6, 1.4, 0.2, -0.4, 0.6, 0.8, 1.0, 1.2, 1.0, 1.8, -2.2]
 YAW_FRONT = [0.6, 0.2, -0.6, 0.0, 0.4, 0.9, 0.6, -0.2, 0.4, 1.4, 0.8]
 PITCH = 23.7
-ROW_BACK_Y = -195.0
-ROW_BACK_X = -12.0
-ROW_FRONT_Y = ROW_BACK_Y - 34.0
-ROW_FRONT_X = -8.0
+ROW_BACK_Y, ROW_BACK_X = -215.0, -45.5
+ROW_FRONT_Y, ROW_FRONT_X = ROW_BACK_Y - 38.0, ROW_BACK_X + 4.0
 for i, face in enumerate(UP_BACK):
     x = ROW_BACK_X + (i - 6) * PITCH
-    add_tile(f"Tile_Up_BackRow_{i+1:02d}_{face}", face, x, ROW_BACK_Y + rnd.uniform(-0.25, 0.25),
+    add_tile(f"Tile_Up_BackRow_{i + 1:02d}_{face}", face, x, ROW_BACK_Y + rnd.uniform(-0.25, 0.25),
              YAW_BACK[i] + rnd.uniform(-0.25, 0.25), False, C_UP)
 for i, face in enumerate(UP_FRONT):
     x = ROW_FRONT_X + (i - 5) * PITCH
-    add_tile(f"Tile_Up_FrontRow_{i+1:02d}_{face}", face, x, ROW_FRONT_Y + rnd.uniform(-0.25, 0.25),
+    add_tile(f"Tile_Up_FrontRow_{i + 1:02d}_{face}", face, x, ROW_FRONT_Y + rnd.uniform(-0.25, 0.25),
              YAW_FRONT[i] + rnd.uniform(-0.25, 0.25), False, C_UP)
 
 # ----------------------------------------------------------------------------- face-down tiles
+# Positions follow the reference photograph, shifted so the whole layout sits
+# centred on the 824 x 1056 mm mat.
 down_idx = 0
+
 
 def add_down(label, x, y, yaw, zextra=0.0):
     global down_idx
     down_idx += 1
     return add_tile(f"Tile_Down_{down_idx:02d}_{label}", None, x, y, yaw, True, C_DOWN, zextra)
 
-# Left long column (10 tiles, near -> far); leans slightly to the right going away
-th = R(-6.4)
+
+# Left long column (10 tiles, near -> far), leaning slightly right going away.
+TH_LONG = R(-6.4)
 for k in range(10):
-    x = -188.0 + k * 33.7 * math.sin(-th) + rnd.uniform(-0.4, 0.4)
-    y = -35.0 + k * 33.7 * math.cos(th) + rnd.uniform(-0.5, 0.5)
+    x = -221.5 + k * 33.7 * math.sin(-TH_LONG) + rnd.uniform(-0.4, 0.4)
+    y = -55.0 + k * 33.7 * math.cos(TH_LONG) + rnd.uniform(-0.5, 0.5)
     add_down("LeftLong", x, y, -6.4 + rnd.uniform(-1.2, 1.2))
 
-# Left short column (5 tiles, near -> far)
-th = R(-3.0)
+# Left short column (5 tiles, near -> far).
+TH_SHORT = R(-3.0)
 for k in range(5):
-    x = -124.0 + k * 33.7 * math.sin(-th) + rnd.uniform(-0.4, 0.4)
-    y = -55.0 + k * 33.7 * math.cos(th) + rnd.uniform(-0.5, 0.5)
+    x = -157.5 + k * 33.7 * math.sin(-TH_SHORT) + rnd.uniform(-0.4, 0.4)
+    y = -75.0 + k * 33.7 * math.cos(TH_SHORT) + rnd.uniform(-0.5, 0.5)
     add_down("LeftShort", x, y, -3.0 + rnd.uniform(-1.5, 1.5))
 
-# Middle scatter (9 tiles)
-SCATTER = [(-63, -9, -33), (-43, -40, -10), (-31, -82, -6), (-4, 19, 22), (6, -44, -12),
-           (60, 19, 10), (56, -17, -6), (40, -76, 4), (90, -45, 10)]
+# Middle scatter (9 tiles).
+SCATTER = [(-96.5, -29, -33), (-76.5, -60, -10), (-64.5, -102, -6), (-37.5, -1, 22), (-27.5, -64, -12),
+           (26.5, -1, 10), (22.5, -37, -6), (6.5, -96, 4), (56.5, -65, 10)]
 for x, y, yaw in SCATTER:
     add_down("Scatter", x + rnd.uniform(-0.8, 0.8), y + rnd.uniform(-0.8, 0.8), yaw + rnd.uniform(-1, 1))
 
-# Far cluster (4 tiles)
-for x, y, yaw in [(33, 357, -18), (56.5, 350, -22), (39, 272, 8), (48, 204, 2)]:
+# Far cluster (4 tiles).
+for x, y, yaw in [(-0.5, 337, -18), (23.0, 330, -22), (5.5, 252, 8), (14.5, 184, 2)]:
     add_down("FarCluster", x + rnd.uniform(-0.6, 0.6), y + rnd.uniform(-0.6, 0.6), yaw + rnd.uniform(-1, 1))
 
-# Right wall: 8 stacks (near -> far) + 1 corner stack, each 2 tiles high
-WALL_DIR = 12.4  # degrees, leans slightly left going away
-th = R(WALL_DIR)
+# Right wall: 8 two-high stacks (near -> far) + 1 corner stack turned the other way.
+WALL_DIR = 12.4
+TH_WALL = R(WALL_DIR)
 for k in range(8):
-    x = 180.0 - k * 33.6 * math.sin(th)
-    y = 55.0 + k * 33.6 * math.cos(th)
+    x = 146.5 - k * 33.6 * math.sin(TH_WALL)
+    y = 35.0 + k * 33.6 * math.cos(TH_WALL)
     j = rnd.uniform(-0.35, 0.35)
     add_down("Wall", x + rnd.uniform(-0.3, 0.3), y + rnd.uniform(-0.3, 0.3), WALL_DIR + j, 0.0)
     add_down("Wall", x + rnd.uniform(-0.3, 0.3), y + rnd.uniform(-0.3, 0.3), WALL_DIR + j + rnd.uniform(-0.6, 0.6), 15.15)
-# corner stack at far end, rotated the other way
-cx, cy, cyaw = 180.0 - 8 * 33.6 * math.sin(th) - 14.5, 55.0 + 8 * 33.6 * math.cos(th) + 8.5, -26.0
-add_down("WallCorner", cx, cy, cyaw, 0.0)
-add_down("WallCorner", cx + 0.5, cy - 0.3, cyaw + 1.5, 15.15)
+cx = 146.5 - 8 * 33.6 * math.sin(TH_WALL) - 14.5
+cy = 35.0 + 8 * 33.6 * math.cos(TH_WALL) + 8.5
+add_down("WallCorner", cx, cy, -26.0, 0.0)
+add_down("WallCorner", cx + 0.5, cy - 0.3, -24.5, 15.15)
 
-# Top-right hand row (11 in line + 1 side tile) + 2 frame-edge tiles = 14
-F_DX, F_DY = -3.5, 32.5      # per-tile step; row is 339 mm long and leans slightly left going away
-F_ANGLE = 6.14               # yaw = atan2(-F_DX, F_DY)
+# Top-right hand row: 11 in line + 1 side tile, plus the 2 frame-edge tiles
+# seen at the far right of the photo.
+F_DX, F_DY = -3.5, 32.5
+F_ANGLE = math.degrees(math.atan2(-F_DX, F_DY))
 for k in range(11):
-    x = 210.0 + k * F_DX + rnd.uniform(-0.4, 0.4)
-    y = 120.0 + k * F_DY + rnd.uniform(-0.4, 0.4)
-    add_down("RightHandRow", x, y, F_ANGLE + rnd.uniform(-1.2, 1.2))
-# side tile sitting to the right of the row at about tile 5.4
-kx, ky = 5.4, 5.4
-bx = 210.0 + kx * F_DX
-by = 120.0 + ky * F_DY
-L = math.hypot(F_DX, F_DY)
-add_down("RightHandSide", bx + 27.0 * (F_DY / L), by + 27.0 * (-F_DX / L), F_ANGLE - 9.0)
-# frame-edge tiles (partly cut by the right edge of the photo-like camera)
-add_down("RightEdge", 255.0, 432.0, 34.0)
-add_down("RightEdge", 225.0, 40.0, -38.0)
+    x = 176.5 + k * F_DX + rnd.uniform(-0.4, 0.4)
+    y = 100.0 + k * F_DY + rnd.uniform(-0.4, 0.4)
+    add_down("HandRow", x, y, F_ANGLE + rnd.uniform(-1.2, 1.2))
+L_STEP = math.hypot(F_DX, F_DY)
+bx, by = 176.5 + 5.4 * F_DX, 100.0 + 5.4 * F_DY
+add_down("HandSide", bx + 27.0 * (F_DY / L_STEP), by + 27.0 * (-F_DX / L_STEP), F_ANGLE - 9.0)
+add_down("EdgeTile", 221.5, 412.0, 34.0)
+add_down("EdgeTile", 191.5, 20.0, -38.0)
 
 print("Tile count:", len(TILE_RECORDS), "face-up:", len(UP_BACK) + len(UP_FRONT), "face-down:", down_idx)
 assert len(TILE_RECORDS) == 84, len(TILE_RECORDS)
 
 # ----------------------------------------------------------------------------- chips
-def make_chip_mesh(name, radius=15.0, thick=4.6, bevel=1.25):
-    bm = bmesh.new()
-    r = radius * MM
-    t = thick * MM
-    try:
-        bmesh.ops.create_cone(bm, cap_ends=True, cap_tris=False, segments=72, radius1=r, radius2=r, depth=t)
-    except TypeError:
-        bmesh.ops.create_cone(bm, cap_ends=True, cap_tris=False, segments=72, diameter1=r, diameter2=r, depth=t)
-    rim = [e for e in bm.edges
-           if abs(abs(e.verts[0].co.z) - t / 2) < 1e-7 and abs(abs(e.verts[1].co.z) - t / 2) < 1e-7]
-    bmesh.ops.bevel(bm, geom=rim, offset=bevel * MM, segments=4, profile=0.5, affect="EDGES", clamp_overlap=True)
-    me = bpy.data.meshes.new(name)
-    bm.to_mesh(me)
-    bm.free()
-    me.materials.append(MAT_CHIP)
-    return me
+def build_chip_mesh(name):
+    def circle(radius):
+        return [(radius * math.cos(2 * math.pi * i / CHIP_SEG), radius * math.sin(2 * math.pi * i / CHIP_SEG))
+                for i in range(CHIP_SEG)]
 
-CHIP_R, CHIP_T = 15.0, 4.6
-CHIP_MESH = make_chip_mesh("ChipMesh", CHIP_R, CHIP_T, 1.3)
-tmp_chip = bpy.data.objects.new("ChipTmp", CHIP_MESH)
-C_CHIPS.objects.link(tmp_chip)
-smooth_weighted(tmp_chip, 60)
-C_CHIPS.objects.unlink(tmp_chip)
-bpy.data.objects.remove(tmp_chip)
+    rings = [
+        (circle(CHIP_R - 0.95), 0.0),
+        (circle(CHIP_R), 0.6),
+        (circle(CHIP_R), CHIP_T - 0.6),
+        (circle(CHIP_R - 0.95), CHIP_T),
+    ]
+    return loft_mesh(name, rings, [0, 0, 0], 0, 0, [MAT_CHIP])
 
-CHIPS = [("Chip_1", 16.0, -356.0, 10), ("Chip_2", -2.0, -383.0, 40),
-         ("Chip_3", -20.0, -410.0, -15), ("Chip_4", 58.0, -384.0, 25)]
+
+CHIP_MESH = build_chip_mesh("ChipMesh")
+CHIPS = [("Chip_1", 16.0 - 33.5, -356.0 - 20.0, 10), ("Chip_2", -2.0 - 33.5, -383.0 - 20.0, 40),
+         ("Chip_3", -20.0 - 33.5, -410.0 - 20.0, -15), ("Chip_4", 58.0 - 33.5, -384.0 - 20.0, 25)]
 for name, x, y, yaw in CHIPS:
     ob = bpy.data.objects.new(name, CHIP_MESH)
     C_CHIPS.objects.link(ob)
-    ob.location = (x * MM, y * MM, (Z0 + CHIP_T / 2) * MM)
-    ob.rotation_euler = (0, 0, R(yaw))
+    ob.location = (x * MM, y * MM, 0.0)
+    ob.rotation_euler = (0.0, 0.0, R(yaw))
+
 
 # ----------------------------------------------------------------------------- dice
-def make_dice_mesh(name, size=14.0, bev=2.3, pip_r=1.34, pip_h=0.34, spacing=3.1):
-    s = size * MM
+def build_dice_mesh(name):
+    s = DIE_SIZE * MM
     bm = bmesh.new()
     bmesh.ops.create_cube(bm, size=1.0)
     for v in bm.verts:
         v.co = v.co * s
-    bmesh.ops.bevel(bm, geom=list(bm.edges), offset=bev * MM, segments=5, profile=0.55,
-                    affect="EDGES", clamp_overlap=True)
+    result = bmesh.ops.bevel(bm, geom=list(bm.edges), offset=DIE_BEVEL * MM, segments=2, profile=0.5,
+                             affect="EDGES", clamp_overlap=True)
     for f in bm.faces:
         f.material_index = 0
-    D = spacing * MM
+    spacing = PIP_SPACING * MM
     layouts = {
         1: [(0, 0)],
         2: [(-1, -1), (1, 1)],
@@ -376,102 +402,126 @@ def make_dice_mesh(name, size=14.0, bev=2.3, pip_r=1.34, pip_h=0.34, spacing=3.1
         6: [(-1, -1), (-1, 0), (-1, 1), (1, -1), (1, 0), (1, 1)],
     }
     X, Y, Z = Vector((1, 0, 0)), Vector((0, 1, 0)), Vector((0, 0, 1))
-    faces = [(Z, X, Y, 3), (-Z, X, -Y, 4), (-Y, X, Z, 5), (Y, X, Z, 2), (X, Y, Z, 6), (-X, Y, Z, 1)]
-    for n, t1, t2, val in faces:
-        n = n.normalized(); t1 = t1.normalized(); t2 = t2.normalized()
+    pip_faces = [(Z, X, Y, 3), (-Z, X, -Y, 4), (-Y, X, Z, 5), (Y, X, Z, 2), (X, Y, Z, 6), (-X, Y, Z, 1)]
+    for n, t1, t2, value in pip_faces:
+        n, t1, t2 = n.normalized(), t1.normalized(), t2.normalized()
         basis = Matrix(((t1.x, t2.x, n.x, 0), (t1.y, t2.y, n.y, 0), (t1.z, t2.z, n.z, 0), (0, 0, 0, 1)))
-        for u, v in layouts[val]:
-            center = t1 * (u * D) + t2 * (v * D) + n * (s / 2 - 0.09 * MM + pip_h * MM / 2)
-            M = Matrix.Translation(center) @ basis
+        for u, v in layouts[value]:
+            center = t1 * (u * spacing) + t2 * (v * spacing) + n * (s / 2 - 0.10 * MM + PIP_H * MM / 2)
+            m = Matrix.Translation(center) @ basis
             before = set(bm.faces)
-            try:
-                bmesh.ops.create_cone(bm, cap_ends=True, cap_tris=False, segments=20,
-                                      radius1=pip_r * MM, radius2=pip_r * MM, depth=pip_h * MM, matrix=M)
-            except TypeError:
-                bmesh.ops.create_cone(bm, cap_ends=True, cap_tris=False, segments=20,
-                                      diameter1=pip_r * MM, diameter2=pip_r * MM, depth=pip_h * MM, matrix=M)
+            bmesh.ops.create_cone(bm, cap_ends=True, cap_tris=False, segments=8,
+                                  radius1=PIP_R * MM, radius2=PIP_R * MM, depth=PIP_H * MM, matrix=m)
             for f in bm.faces:
                 if f not in before:
                     f.material_index = 1
+    for f in bm.faces:
+        f.smooth = True
     me = bpy.data.meshes.new(name)
     bm.to_mesh(me)
     bm.free()
-    me.materials.append(MAT_WHITE)
+    me.materials.append(MAT_IVORY)
     me.materials.append(MAT_PIP)
+    # Keep the flat pip caps and cube face centres crisp.
+    for p in me.polygons:
+        if len(p.vertices) > 4:
+            p.use_smooth = False
+    me.update()
     return me
 
-DICE_MESH = make_dice_mesh("DiceMesh")
-tmp_die = bpy.data.objects.new("DiceTmp", DICE_MESH)
-C_DICE.objects.link(tmp_die)
-smooth_weighted(tmp_die, 70)
-C_DICE.objects.unlink(tmp_die)
-bpy.data.objects.remove(tmp_die)
 
-DICE = [("Die_1", -161.5, 382.0, 13.0, (0.0, 0.0, 24.0)),
-        ("Die_2", -147.0, 380.5, 13.0, (math.radians(90.0), 0.0, -18.0))]
-for name, x, y, sz, rot in DICE:
+DICE_MESH = build_dice_mesh("DiceMesh")
+DICE = [("Die_1", -195.0, 362.0, (0.0, 0.0, R(24.0))),
+        ("Die_2", -180.5, 360.5, (R(-90.0), 0.0, R(-18.0)))]
+for name, x, y, rot in DICE:
     ob = bpy.data.objects.new(name, DICE_MESH)
     C_DICE.objects.link(ob)
-    ob.location = (x * MM, y * MM, (Z0 + sz / 2 + 0.15) * MM)
+    ob.location = (x * MM, y * MM, (DIE_SIZE / 2 + 0.002) * MM)
     ob.rotation_euler = rot
 
+
 # ----------------------------------------------------------------------------- table
-def triplanar_uv(me, scale_mm, only_top_z=False):
-    uv = me.uv_layers.active or me.uv_layers.new(name="UVMap")
+def build_table_blue():
+    seg = SEG_TABLE
+    W, D, R0 = MAT_W, MAT_D, MAT_R
+    FW, FD, FR = FELT_W, FELT_D, FELT_R
+
+    def rr(w, d, r):
+        return rounded_rect(w, d, max(r, 0.6), seg)
+
+    rings = [
+        (rr(W - 10, D - 10, R0 - 5), SLAB_BOTTOM),
+        (rr(W - 2.6, D - 2.6, R0 - 1.3), SLAB_BOTTOM + 1.5),
+        (rr(W, D, R0), SLAB_BOTTOM + 6.0),
+        (rr(W, D, R0), RAIL_TOP - 4.6),
+        (rr(W - 2.0, D - 2.0, R0 - 1.0), RAIL_TOP - 1.4),
+        (rr(W - 4.8, D - 4.8, R0 - 2.4), RAIL_TOP),
+        (rr(FW + 3.0, FD + 3.0, FR + 1.5), RAIL_TOP),
+        (rr(FW + 0.9, FD + 0.9, FR + 0.45), RAIL_TOP - 1.4),
+        (rr(FW + 0.9, FD + 0.9, FR + 0.45), -2.0),
+    ]
+    nb = len(rings) - 1
+    me = loft_mesh("Table_BlueBorder_mesh", rings, [0] * nb, 0, 0, [MAT_BLUE])
+    n = len(rings[0][0])
+    side = rings[2][0]
+    s_acc = [0.0]
+    for j in range(n):
+        x0, y0 = side[j]
+        x1, y1 = side[(j + 1) % n]
+        s_acc.append(s_acc[-1] + math.hypot(x1 - x0, y1 - y0))
+    uvl = me.uv_layers.new(name="UVMap")
     for p in me.polygons:
-        n = p.normal
+        planar = abs(p.normal.z) > 0.55
         for li in p.loop_indices:
             co = me.vertices[me.loops[li].vertex_index].co
             x, y, z = co.x / MM, co.y / MM, co.z / MM
-            if abs(n.z) >= max(abs(n.x), abs(n.y)) or only_top_z:
-                uv.data[li].uv = (x / scale_mm, y / scale_mm)
-            elif abs(n.x) >= abs(n.y):
-                uv.data[li].uv = (y / scale_mm, z / scale_mm)
+            if planar:
+                uvl.data[li].uv = (x / BLUE_REPEAT, y / BLUE_REPEAT)
             else:
-                uv.data[li].uv = (x / scale_mm, z / scale_mm)
+                j = me.loops[li].vertex_index % n
+                uvl.data[li].uv = (s_acc[j] / BLUE_REPEAT, z / BLUE_REPEAT)
+    return me
 
-MAT_MAP = {"blue": MAT_BLUE, "felt": MAT_FELT}
-TABLE_MS = 0.0  # mesh top is at z=0
 
-# blue padded base 1120 x 1120 x 36, top at z=0, centred at y=+20
-blue_me = beveled_box_mesh("Table_BlueBase_mesh", 1120, 1120, 36, 26, 5, z_center=-18.0)
-blue_me.materials.append(MAT_BLUE)
-triplanar_uv(blue_me, 150.0)
-blue = bpy.data.objects.new("Table_BlueBorder", blue_me)
+def build_table_felt():
+    seg = SEG_TABLE
+    FW, FD, FR = FELT_W + 0.8, FELT_D + 0.8, FELT_R + 0.4
+    rings = [
+        (rounded_rect(FW - 8, FD - 8, FR - 4, seg), -1.8),
+        (rounded_rect(FW, FD, FR, seg), -0.6),
+        (rounded_rect(FW, FD, FR, seg), 0.0),
+    ]
+    me = loft_mesh("Table_GreenFelt_mesh", rings, [0, 0], 0, 0, [MAT_FELT])
+    uvl = me.uv_layers.new(name="UVMap")
+    for p in me.polygons:
+        for li in p.loop_indices:
+            co = me.vertices[me.loops[li].vertex_index].co
+            uvl.data[li].uv = ((co.x / MM) / FELT_REPEAT, (co.y / MM) / FELT_REPEAT)
+    return me
+
+
+blue = bpy.data.objects.new("Table_BlueBorder", build_table_blue())
 C_TABLE.objects.link(blue)
-blue.location = (0.0, 30.0 * MM, 0.0)
-
-# green felt inset 960 x 960 x 4.5, top at z=+1.2, centred at y=+30
-felt_me = beveled_box_mesh("Table_Felt_mesh", 960, 960, 4.5, 4.0, 3, z_center=-2.25 + 1.2)
-felt_me.materials.append(MAT_FELT)
-uvl = felt_me.uv_layers.new(name="UVMap")
-fm = felt_me
-for p in fm.polygons:
-    for li in p.loop_indices:
-        vi = fm.loops[li].vertex_index
-        x = fm.vertices[vi].co.x / MM
-        y = fm.vertices[vi].co.y / MM
-        uvl.data[li].uv = (x / 230.0, y / 230.0)
-felt = bpy.data.objects.new("Table_GreenFelt", felt_me)
+felt = bpy.data.objects.new("Table_GreenFelt", build_table_felt())
 C_TABLE.objects.link(felt)
-felt.location = (0.0, 40.0 * MM, 0.0)
 
-# shadow-catching dark backdrop
+# Studio backdrop (render only).
 bd_me = bpy.data.meshes.new("BackdropMesh")
-S = 4.0
+S = 6.0
 bd_me.from_pydata([(-S, -S, 0), (S, -S, 0), (S, S, 0), (-S, S, 0)], [], [(0, 1, 2, 3)])
 bd_me.materials.append(MAT_BACKDROP)
 bd = bpy.data.objects.new("Studio_Backdrop", bd_me)
 C_STUDIO.objects.link(bd)
-bd.location = (0, 0, -36.0 * MM)
+bd.location = (0.0, 0.0, SLAB_BOTTOM * MM)
 
 # ----------------------------------------------------------------------------- world, lights, cameras
 world = bpy.data.worlds.new("StudioWorld")
 world.use_nodes = True
 bg = next(n for n in world.node_tree.nodes if n.type == "BACKGROUND")
-bg.inputs[0].default_value = (0.018, 0.020, 0.026, 1.0)
-bg.inputs[1].default_value = 0.18
+bg.inputs[0].default_value = (0.16, 0.19, 0.27, 1.0)
+bg.inputs[1].default_value = 0.14
 scene.world = world
+
 
 def add_area(name, loc_mm, target_mm, size_mm, power, color=(1, 1, 1), size2_mm=None):
     ld = bpy.data.lights.new(name, "AREA")
@@ -487,26 +537,28 @@ def add_area(name, loc_mm, target_mm, size_mm, power, color=(1, 1, 1), size2_mm=
     ob = bpy.data.objects.new(name, ld)
     C_STUDIO.objects.link(ob)
     ob.location = Vector(loc_mm) * MM
-    d = Vector(target_mm) * MM - ob.location
-    ob.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
+    direction = Vector(target_mm) * MM - ob.location
+    ob.rotation_euler = direction.to_track_quat("-Z", "Y").to_euler()
     return ob
 
-add_area("Light_Key", (-330, -230, 980), (0, 0, 0), 1300, 46.0, (1.0, 0.965, 0.91), size2_mm=950)
-add_area("Light_FrontFill", (40, -900, 520), (0, -160, 0), 1100, 8.0, (0.93, 0.96, 1.0), size2_mm=620)
-add_area("Light_RightFill", (720, -180, 760), (0, -20, 0), 950, 10.0, (0.95, 0.97, 1.0))
-add_area("Light_BackFill", (120, 700, 820), (0, 120, 0), 900, 14.0, (1.0, 0.98, 0.95))
+
+add_area("Light_Key", (-600, -860, 1120), (0, -20, 0), 1050, 38.0, (1.0, 0.95, 0.88), size2_mm=720)
+add_area("Light_Fill", (860, -500, 700), (0, -40, 0), 900, 3.5, (0.78, 0.87, 1.0), size2_mm=700)
+add_area("Light_Rim", (260, 900, 820), (0, 120, 0), 760, 22.0, (1.0, 0.96, 0.90), size2_mm=220)
 
 CAMERAS = {}
-def add_camera(name, loc_mm, target_mm, lens, res, ortho_scale=None, straight_down=False):
+
+
+def add_camera(name, loc_mm, target_mm, lens, res, exposure=0.0, ortho_scale=None, straight_down=False):
     cd = bpy.data.cameras.new(name)
     ob = bpy.data.objects.new(name, cd)
     C_STUDIO.objects.link(ob)
     ob.location = Vector(loc_mm) * MM
     if straight_down:
-        ob.rotation_euler = (0, 0, 0)
+        ob.rotation_euler = (0.0, 0.0, 0.0)
     else:
-        d = Vector(target_mm) * MM - ob.location
-        ob.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
+        direction = Vector(target_mm) * MM - ob.location
+        ob.rotation_euler = direction.to_track_quat("-Z", "Y").to_euler()
     cd.sensor_fit = "VERTICAL"
     cd.sensor_height = 24.0
     cd.lens = lens
@@ -516,59 +568,58 @@ def add_camera(name, loc_mm, target_mm, lens, res, ortho_scale=None, straight_do
         cd.type = "ORTHO"
         cd.ortho_scale = ortho_scale
     ob["res_x"], ob["res_y"] = res
+    ob["exposure"] = exposure
     CAMERAS[name] = ob
     return ob
 
-add_camera("Cam_Photo", (4, -1490, 630), (2, -75, 0), 70.2, (1200, 1600))
-add_camera("Cam_ThreeQuarter", (760, -1130, 880), (5, 40, 0), 46.0, (1600, 1200))
-add_camera("Cam_TopDown", (0, 30, 1900), (0, 30.01, 0), 50.0, (1400, 1400), ortho_scale=1.22, straight_down=True)
-add_camera("Cam_Closeup", (-105, -640, 330), (-15, -260, 0), 34.0, (1600, 1100))
-add_camera("Cam_Chips", (70, -735, 235), (0, -322, 4), 39.0, (1500, 1000))
-scene.camera = CAMERAS["Cam_Photo"]
 
-# ----------------------------------------------------------------------------- remove template helper collection
-for o in list(bpy.data.objects):
-    if o.name == "TileTemplate":
-        bpy.data.objects.remove(o, do_unlink=True)
-bpy.data.collections.remove(bpy.data.collections["_tmp"])
+add_camera("Cam_Hero", (1406.6, -1196.7, 1030.0), (40, -50, 0), 57.0, (1600, 1000), exposure=0.62)
+add_camera("Cam_Photo", (-22, -1500, 660), (-16, -55, 0), 62.0, (1200, 1600), exposure=0.55)
+add_camera("Cam_Closeup", (-66, -690, 300), (-22, -250, 0), 36.0, (1600, 1100), exposure=0.50)
+add_camera("Cam_Chips", (40, -790, 250), (-8, -318, 4), 42.0, (1500, 1000), exposure=0.50)
+add_camera("Cam_TopDown", (0, 0, 2000), (0, 0.01, 0), 50.0, (1200, 1500), exposure=0.50,
+           ortho_scale=1.17, straight_down=True)
+scene.camera = CAMERAS["Cam_Hero"]
 
-# ----------------------------------------------------------------------------- save + export
+# ----------------------------------------------------------------------------- render defaults
+scene.render.engine = "CYCLES"
+scene.cycles.device = "CPU"
+scene.cycles.samples = 128
+scene.cycles.use_adaptive_sampling = True
+scene.cycles.adaptive_threshold = 0.02
+scene.cycles.use_denoising = True
+try:
+    scene.cycles.denoiser = "OPENIMAGEDENOISE"
+except Exception as exc:  # pragma: no cover
+    print("denoiser:", exc)
+scene.cycles.max_bounces = 8
+scene.cycles.diffuse_bounces = 3
+scene.cycles.glossy_bounces = 4
+scene.cycles.transmission_bounces = 2
+scene.cycles.caustics_reflective = False
+scene.cycles.caustics_refractive = False
+scene.view_settings.view_transform = "AgX"
+try:
+    scene.view_settings.look = "AgX - Punchy"
+except TypeError as exc:
+    print("view look fallback:", exc)
+scene.view_settings.gamma = 1.0
+scene.render.image_settings.file_format = "PNG"
+scene.render.image_settings.color_mode = "RGB"
+scene.render.film_transparent = False
+scene.render.use_persistent_data = True
+scene.render.resolution_x, scene.render.resolution_y = 1600, 1000
+scene.render.resolution_percentage = 100
+
+# ----------------------------------------------------------------------------- save
 bpy.context.view_layer.update()
 try:
     bpy.ops.file.pack_all()
-except Exception as e:
-    print("pack failed:", repr(e))
-blend_path = f"{ROOT}/scene.blend"
+except Exception as exc:
+    print("pack failed:", repr(exc))
+blend_path = os.path.join(ROOT, "scene.blend")
 bpy.ops.wm.save_as_mainfile(filepath=blend_path)
 print("Saved", blend_path)
-
-# select exportable objects
-for o in list(bpy.context.selected_objects):
-    o.select_set(False)
-export_objs = [o for o in bpy.data.objects if o.type == "MESH" and o.name != "Studio_Backdrop"]
-for o in export_objs:
-    o.select_set(True)
-bpy.context.view_layer.objects.active = export_objs[0]
-
-glb_path = f"{ROOT}/model.glb"
-try:
-    bpy.ops.export_scene.gltf(filepath=glb_path, export_format="GLB", use_selection=True,
-                              export_apply=True, export_yup=True, export_animations=False)
-    print("Exported", glb_path, os.path.getsize(glb_path) if os.path.exists(glb_path) else "missing")
-except Exception as e:
-    print("GLB export failed:", repr(e))
-
-os.makedirs(f"{ROOT}/exports", exist_ok=True)
-usdz_path = f"{ROOT}/exports/malaysian-mahjong.usdz"
-try:
-    try:
-        bpy.ops.wm.usd_export(filepath=usdz_path, selected_objects_only=True, export_animation=False,
-                              export_materials=True, export_textures=True, overwrite_textures=True,
-                              generate_preview_surface=True, export_lights=False, export_cameras=False)
-    except TypeError:
-        bpy.ops.wm.usd_export(filepath=usdz_path, selected_objects_only=True)
-    print("Exported", usdz_path, os.path.getsize(usdz_path) if os.path.exists(usdz_path) else "missing")
-except Exception as e:
-    print("USDZ export failed:", repr(e))
-
+print("Objects:", len([o for o in C_MAHJONG.all_objects if o.type == "MESH"]), "meshes in Mahjong;",
+      "data meshes:", len(bpy.data.meshes))
 print("BUILD DONE")
