@@ -10,7 +10,7 @@ import { absoluteUrl } from "#/lib/site";
 
 const title = "Model Room — small worlds, built from scratch";
 const description =
-  "A working collection of 3D scenes: a dragon’s hoard, a table of mahjong tiles, three very different Santas, a low-poly coffee break, and a glowing desk lamp. Open any model and spin it around in your browser.";
+  "A working collection of 3D scenes: a dragon’s hoard, a table of mahjong tiles, three very different Santas, a low-poly coffee break, a glowing desk lamp, and a crimson pawn on a marble chessboard. Open any model and spin it around in your browser.";
 
 export const Route = createFileRoute("/")({
   component: Home,
@@ -64,8 +64,9 @@ function Home() {
             <p className="hero__lede">
               A working collection of 3D scenes: a jewel-green dragon guarding its hoard, a mahjong
               table frozen mid-game, three very different illuminated Santas, a low-poly ceramic mug
-              resting on an oak coaster, and a brushed-graphite task lamp glowing under its conical
-              shade. Every one starts as code and ends as something you can walk around.
+              resting on an oak coaster, a brushed-graphite task lamp glowing under its conical
+              shade, and a glossy red pawn holding a marble chessboard under studio lights. Every
+              one starts as code and ends as something you can walk around.
             </p>
             <a className="jump-link" href="#collection">
               <span>Browse the rooms</span>

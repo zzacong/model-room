@@ -1,11 +1,12 @@
 # 3D Blender projects
 
-Seven procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Eight procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
 | Project | Model room | Web export | Notes |
 | --- | --- | --- | --- |
+| [chess-pawn](chess-pawn) | `/models/chess-pawn` | `model.glb` · 2.7 MB | Glossy red pawn on a 4×4 marble board, studio render |
 | [coffee-mug](coffee-mug) | `/models/coffee-mug` | `model.glb` · 62 KB | Low-poly mug on an oak coaster |
 | [desk-lamp](desk-lamp) | `/models/desk-lamp` | `model.glb` · 1.5 MB | Minimalist hinged desk lamp, emissive bulb |
 | [dragon-dungeon](dragon-dungeon) | `/models/dragon-dungeon` | `model.glb` · 1.7 MB | Low-poly dungeon diorama |

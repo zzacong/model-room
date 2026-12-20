@@ -1,0 +1,23 @@
+{
+  "order": 8,
+  "title": "Crimson Gambit",
+  "description": "A glossy crimson chess pawn holding its ground on a 4×4 black-and-white marble board — a procedural studio product shot with a lacquer-red lathe silhouette, veined stone squares and a slate cyclorama.",
+  "tags": [
+    "Studio product",
+    "Procedural",
+    "Chess"
+  ],
+  "shape": "wide",
+  "accent": "#D6242B",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 0.9,
+    "bloom": 0,
+    "environmentIntensity": 0.54,
+    "heroDirection": [
+      0.52,
+      0.4,
+      0.76
+    ]
+  }
+}
