@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Nine procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Eight procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -10,10 +10,9 @@ Nine procedurally built 3D scenes, each in its own top-level folder and each vie
 | [coffee-mug](coffee-mug) | `/models/coffee-mug` | `model.glb` · 62 KB | Low-poly mug on an oak coaster |
 | [desk-lamp](desk-lamp) | `/models/desk-lamp` | `model.glb` · 1.5 MB | Minimalist hinged desk lamp, emissive bulb |
 | [dragon-dungeon](dragon-dungeon) | `/models/dragon-dungeon` | `model.glb` · 1.7 MB | Low-poly dungeon diorama |
-| [illuminated-santa-headless-1](illuminated-santa-headless-1) | `/models/illuminated-santa-headless-1` | `model.glb` · 10.3 MB | Tinsel Santa, Cycles renders |
-| [illuminated-santa-headless-2](illuminated-santa-headless-2) | `/models/illuminated-santa-headless-2` | `model.glb` · 27.8 MB | Luminous Santa |
-| [illuminated-santa-mcp](illuminated-santa-mcp) | `/models/illuminated-santa-mcp` | `model.glb` · 9.5 MB | Illuminated Santa hero prop |
+| [illuminated-santa](illuminated-santa) | `/models/illuminated-santa` | `model.glb` · 9.5 MB | Illuminated Santa hero prop |
 | [malaysian-mahjong](malaysian-mahjong) | `/models/malaysian-mahjong` | `model.glb` · 10.9 MB | Tabletop still life + USDZ |
+| [rubber-duck](rubber-duck) | `/models/rubber-duck` | `model.glb` · 1.0 MB | Classic yellow rubber duck floating in a shallow refractive pool |
 | [wooden-bookshelf](wooden-bookshelf) | `/models/wooden-bookshelf` | `model.glb` · 3.1 MB | Walnut bookshelf with 70 books and a potted succulent, studio render |
 
 ## Shared project layout

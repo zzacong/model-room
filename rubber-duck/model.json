@@ -1,0 +1,23 @@
+{
+  "order": 10,
+  "title": "Bath Time",
+  "description": "A classic yellow rubber duck bobbing in a shallow ceramic pool — a subdivided, boolean-free body with a softly raised tail, glossy black eyes and a flat orange bill, floating thirty percent below the clear refractive water.",
+  "tags": [
+    "Toy",
+    "Procedural",
+    "Studio"
+  ],
+  "shape": "wide",
+  "accent": "#FFD21E",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 0.92,
+    "bloom": 0,
+    "environmentIntensity": 0.58,
+    "heroDirection": [
+      0.62,
+      0.36,
+      1
+    ]
+  }
+}
