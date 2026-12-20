@@ -48,7 +48,7 @@ BLENDER="/Applications/Blender.app/Contents/MacOS/Blender"
 ## Layout
 
 ```text
-illuminated-santa-mcp/
+illuminated-santa/
 ├── model.json · model.glb · thumbnail.webp
 ├── scene.blend
 ├── README.md
