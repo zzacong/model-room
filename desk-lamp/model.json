@@ -1,0 +1,23 @@
+{
+  "order": 7,
+  "title": "Afterglow",
+  "description": "A minimalist task lamp in brushed graphite — a weighted disc base, a slim hinged stem and a conical shade pitched 35° downward, with a warm bulb glowing inside its satin-brass reflector.",
+  "tags": [
+    "Minimalist",
+    "Industrial design"
+  ],
+  "shape": "wide",
+  "accent": "#F0A455",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 0.95,
+    "bloom": 0.55,
+    "bloomThreshold": 0.8,
+    "environmentIntensity": 0.75,
+    "heroDirection": [
+      0.71,
+      0.46,
+      1
+    ]
+  }
+}
