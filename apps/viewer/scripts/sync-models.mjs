@@ -18,7 +18,7 @@ const PUBLIC_MODELS = path.join(PUBLIC_DIR, "models");
 const STAGING_MODELS = path.join(PUBLIC_DIR, ".models-staging");
 const GENERATED_CATALOG = path.join(APP_DIR, "src", "generated", "catalog.ts");
 
-const SHAPES = new Set(["wide", "tall", "panorama"]);
+const SHAPES = new Set(["wide", "tall"]);
 const VIEWS = new Set(["hero", "front", "side", "top"]);
 const VIEWER_KEYS = new Set([
   "defaultView",
@@ -28,8 +28,6 @@ const VIEWER_KEYS = new Set([
   "environmentIntensity",
   "heroDirection",
   "hideNodes",
-  "frameNodes",
-  "frameScale",
 ]);
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const HEX = /^#[0-9a-f]{6}$/i;
@@ -64,7 +62,7 @@ function validateManifest(slug, raw) {
     fail(where, "tags must be a non-empty array");
   }
   const tags = raw.tags.map((tag, index) => assertString(`${where} tags[${index}]`, tag));
-  if (!SHAPES.has(raw.shape)) fail(where, `shape must be "wide", "tall" or "panorama"`);
+  if (!SHAPES.has(raw.shape)) fail(where, `shape must be "wide" or "tall"`);
   if (typeof raw.accent !== "string" || !HEX.test(raw.accent)) {
     fail(where, "accent must be a six-digit hex colour");
   }
@@ -117,17 +115,13 @@ function validateManifest(slug, raw) {
     }
     cleanViewer.heroDirection = [...viewer.heroDirection];
   }
-  for (const key of ["hideNodes", "frameNodes"]) {
-    if (viewer[key] === undefined) continue;
-    if (!Array.isArray(viewer[key])) {
-      fail(`${where} viewer.${key}`, "must be an array of node-name prefixes");
+  if (viewer.hideNodes !== undefined) {
+    if (!Array.isArray(viewer.hideNodes)) {
+      fail(`${where} viewer.hideNodes`, "must be an array of node-name prefixes");
     }
-    cleanViewer[key] = viewer[key].map((prefix, index) =>
-      assertString(`${where} viewer.${key}[${index}]`, prefix),
+    cleanViewer.hideNodes = viewer.hideNodes.map((prefix, index) =>
+      assertString(`${where} viewer.hideNodes[${index}]`, prefix),
     );
-  }
-  if (viewer.frameScale !== undefined) {
-    cleanViewer.frameScale = assertFinite(`${where} viewer.frameScale`, viewer.frameScale, 0.5, 2);
   }
 
   return {

@@ -3,8 +3,6 @@ import { formatCount } from "#/lib/format";
 import { RoomMark } from "./RoomMark";
 
 export function SiteFooter() {
-  const tidePublished = models.some((model) => model.slug === "tide-and-palms");
-
   return (
     <footer className="site-footer">
       <a className="site-footer__top" href="#top" aria-label="Back to the top">
@@ -25,11 +23,7 @@ export function SiteFooter() {
           {formatCount(models.length, "scene")} from a growing 3D sketchbook. Each one is built
           procedurally in Blender and shown live in the browser from a single glTF file.
         </p>
-        <p className="site-footer__bench">
-          {tidePublished
-            ? "More studies are on the bench."
-            : "On the bench: Tide & Palms, a hidden beach bar still waiting for its web export."}
-        </p>
+        <p className="site-footer__bench">More studies are on the bench.</p>
       </div>
     </footer>
   );

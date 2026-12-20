@@ -36,7 +36,7 @@ A top-level project is published when its root contains:
 <slug>/
 ├── model.json        # title, description, tags, shape, accent, viewer overrides
 ├── model.glb         # canonical binary glTF
-└── thumbnail.webp    # card image (16:10 wide, 4:5 tall, 16:9 panorama)
+└── thumbnail.webp    # card image (16:10 for "wide", 4:5 for "tall")
 ```
 
 Run `pnpm sync` (also runs before `dev` and `build`). It validates every manifest and file first, then stages both assets and swaps them into `public/models/` with content hashes before regenerating `src/generated/catalog.ts`. A validation error never leaves the previous published asset set half-deleted. Duplicate exports and old viewer builds inside a project are never scanned.
@@ -58,15 +58,13 @@ Minimal `model.json`:
     "bloomThreshold": 0.82,
     "environmentIntensity": 0.72,
     "heroDirection": [0.68, 0.34, 1],
-    "hideNodes": ["Building_", "Arcade_"],
-    "frameNodes": ["Palapa_", "Palm_03"],
-    "frameScale": 0.86
+    "hideNodes": ["Building_", "Arcade_"]
   }
 }
 ```
 
-- `shape`: `wide` (16:10, 6 columns), `tall` (4:5, 4 columns) or `panorama` (16:9, full width).
-- `viewer`: optional. `hideNodes` hides nodes whose names start with any listed prefix; `frameNodes` limits the camera-fit bounds to matching nodes while leaving everything else visible; `frameScale` tightens or loosens the fit; `heroDirection` sets the default camera direction; `bloom: 0` uses direct renderer tone mapping.
+- `shape`: `wide` (16:10, 6 columns) or `tall` (4:5, 4 columns).
+- `viewer`: optional. `hideNodes` hides nodes whose names start with any listed prefix; `heroDirection` sets the default camera direction; `bloom: 0` uses direct renderer tone mapping.
 - `glb_base` extras exported by Blender are read automatically as linear base colours, so tinted cloth is not washed out by glTF's omitted `baseColorFactor`.
 
 ## Layout

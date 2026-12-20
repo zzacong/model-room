@@ -1,4 +1,4 @@
-export type ModelShape = "wide" | "tall" | "panorama";
+export type ModelShape = "wide" | "tall";
 
 export type CameraView = "hero" | "front" | "side" | "top";
 
@@ -10,8 +10,6 @@ export interface ViewerSettings {
   environmentIntensity?: number;
   heroDirection?: readonly [number, number, number];
   hideNodes?: readonly string[];
-  frameNodes?: readonly string[];
-  frameScale?: number;
 }
 
 export interface ModelEntry {

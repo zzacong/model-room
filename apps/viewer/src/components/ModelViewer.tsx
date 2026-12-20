@@ -430,10 +430,9 @@ function disposeModel(root: THREE.Object3D) {
   for (const geometry of geometries) geometry.dispose();
 }
 
-function computeVisibleBounds(root: THREE.Object3D, framePrefixes: readonly string[]) {
+function computeVisibleBounds(root: THREE.Object3D) {
   root.updateWorldMatrix(true, true);
   const box = new THREE.Box3();
-  const focusBox = new THREE.Box3();
   const meshBox = new THREE.Box3();
 
   const visit = (object: THREE.Object3D) => {
@@ -443,20 +442,12 @@ function computeVisibleBounds(root: THREE.Object3D, framePrefixes: readonly stri
       if (object.geometry.boundingBox) {
         meshBox.copy(object.geometry.boundingBox).applyMatrix4(object.matrixWorld);
         box.union(meshBox);
-        if (
-          framePrefixes.length > 0 &&
-          object.name &&
-          framePrefixes.some((prefix) => object.name.startsWith(prefix))
-        ) {
-          focusBox.union(meshBox);
-        }
       }
     }
     for (const child of object.children) visit(child);
   };
 
   visit(root);
-  if (!focusBox.isEmpty()) box.copy(focusBox);
   if (box.isEmpty()) box.set(new THREE.Vector3(-1, -1, -1), new THREE.Vector3(1, 1, 1));
 
   const center = box.getCenter(new THREE.Vector3());
@@ -498,7 +489,6 @@ function SceneContents({
   const width = size.width;
   const height = size.height;
   const hideNodesKey = (model.viewer.hideNodes ?? []).join("|");
-  const frameNodesKey = (model.viewer.frameNodes ?? []).join("|");
 
   useEffect(() => {
     const root = gltf.scene;
@@ -516,7 +506,6 @@ function SceneContents({
   const { scene: displayScene, bounds } = useMemo(() => {
     const root = gltf.scene;
     const hidePrefixes = hideNodesKey ? hideNodesKey.split("|") : [];
-    const framePrefixes = frameNodesKey ? frameNodesKey.split("|") : [];
     root.traverse((object) => {
       if (object.name && hidePrefixes.some((prefix) => object.name.startsWith(prefix))) {
         object.visible = false;
@@ -541,8 +530,8 @@ function SceneContents({
         }
       }
     });
-    return { scene: root, bounds: computeVisibleBounds(root, framePrefixes) };
-  }, [frameNodesKey, gltf.scene, hideNodesKey]);
+    return { scene: root, bounds: computeVisibleBounds(root) };
+  }, [gltf.scene, hideNodesKey]);
 
   const lastAspect = useRef<number | null>(null);
   const hasFramed = useRef(false);
@@ -590,7 +579,7 @@ function SceneContents({
       const lateralY = Math.abs(relative.dot(up)) / tanVertical;
       distance = Math.max(distance, relative.dot(towardCamera) + Math.max(lateralX, lateralY));
     }
-    distance = Math.max(distance * 1.08, bounds.radius * 0.6) * (model.viewer.frameScale ?? 1);
+    distance = Math.max(distance * 1.08, bounds.radius * 0.6);
 
     goalRef.current = {
       position: bounds.center.clone().addScaledVector(direction, distance),
@@ -598,17 +587,7 @@ function SceneContents({
       snap,
     };
     hasFramed.current = true;
-  }, [
-    bounds,
-    camera,
-    height,
-    model.viewer.frameScale,
-    model.viewer.heroDirection,
-    reducedMotion,
-    resetKey,
-    view,
-    width,
-  ]);
+  }, [bounds, camera, height, model.viewer.heroDirection, reducedMotion, resetKey, view, width]);
 
   useFrame((_, delta) => {
     const goal = goalRef.current;

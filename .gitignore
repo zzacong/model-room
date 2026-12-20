@@ -7,8 +7,3 @@
 # Blender autosaves
 *.blend1
 *.blend2
-
-# Tide & Palms rebuildable heavy assets: fetch_assets.py downloads the CC0
-# library and rebuild_scene.py regenerates scene.blend (~830 MB together).
-tide-and-palms/assets/
-tide-and-palms/scene.blend
