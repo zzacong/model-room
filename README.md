@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Nine procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Ten procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -15,6 +15,7 @@ Nine procedurally built 3D scenes, each in its own top-level folder and each vie
 | [rubber-duck](rubber-duck) | `/models/rubber-duck` | `model.glb` · 1.0 MB | Classic yellow rubber duck floating in a shallow refractive pool |
 | [animated-windmill](animated-windmill) | `/models/animated-windmill` | `model.glb` · 8.1 MB | Rustic stone windmill with four lattice sails, looping hub animation |
 | [wooden-bookshelf](wooden-bookshelf) | `/models/wooden-bookshelf` | `model.glb` · 3.1 MB | Walnut bookshelf with 70 books and a potted succulent, studio render |
+| [node-forest](node-forest) | `/models/node-forest` | `model.glb` · 8.7 MB | Geometry Nodes low-poly forest diorama: 262 trees on 20×20 m noise hills, 3 m winding dirt path, exposed Density and Seed inputs |
 
 ## Shared project layout
 
