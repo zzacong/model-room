@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Twelve procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Thirteen procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -18,6 +18,7 @@ Twelve procedurally built 3D scenes, each in its own top-level folder and each v
 | [node-forest](node-forest) | `/models/node-forest` | `model.glb` · 8.7 MB | Geometry Nodes low-poly forest diorama: 262 trees on 20×20 m noise hills, 3 m winding dirt path, exposed Density and Seed inputs |
 | [mechanical-keyboard](mechanical-keyboard) | `/models/mechanical-keyboard` | `model.glb` · 1.9 MB | Compact 60% mechanical keyboard: 61 sculpted cream and graphite keycaps, orange Esc, recessed plate and USB-C |
 | [floating-island](floating-island) | `/models/floating-island` | `model.glb` · 707 KB | Stylized low-poly floating island: pastel cottage, three pines, winding path, fence, pond and waterfall, five satellite rocks |
+| [vintage-camera](vintage-camera) | `/models/vintage-camera` | `model.glb` · 3.1 MB | Vintage 35mm rangefinder camera: brushed silver body, pebbled leather wrap, knurled lens rings and blue-coated glass, studio render |
 
 ## Shared project layout
 
