@@ -1,0 +1,23 @@
+{
+  "order": 1,
+  "title": "The Emerald Warden",
+  "description": "A jewel-green dragon guards its hoard in a torch-lit dungeon, built from stone, firelight and a few thousand careful polygons.",
+  "tags": [
+    "Low-poly diorama",
+    "Fantasy"
+  ],
+  "shape": "wide",
+  "accent": "#8A7CFF",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.0,
+    "bloom": 0.35,
+    "bloomThreshold": 0.82,
+    "environmentIntensity": 0.72,
+    "heroDirection": [
+      0.68,
+      0.34,
+      1
+    ]
+  }
+}

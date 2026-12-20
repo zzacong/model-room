@@ -1,0 +1,22 @@
+{
+  "order": 2,
+  "title": "Malaysian Mahjong",
+  "description": "An 84-tile three-player mahjong hand rebuilt from a single photograph, down to the herringbone felt and the dragon on every tile.",
+  "tags": [
+    "Tabletop",
+    "Still life"
+  ],
+  "shape": "wide",
+  "accent": "#365DFF",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 0.56,
+    "bloom": 0,
+    "environmentIntensity": 0.36,
+    "heroDirection": [
+      0.48,
+      0.68,
+      1
+    ]
+  }
+}

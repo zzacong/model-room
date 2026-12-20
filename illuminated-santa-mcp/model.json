@@ -1,0 +1,23 @@
+{
+  "order": 5,
+  "title": "Illuminated Santa",
+  "description": "A procedural study of the night-street Santa, from the steel armature inside to the plywood riser below.",
+  "tags": [
+    "Christmas",
+    "Procedural"
+  ],
+  "shape": "tall",
+  "accent": "#5FD1C9",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 0.95,
+    "bloom": 0.4,
+    "bloomThreshold": 0.88,
+    "environmentIntensity": 0.5,
+    "heroDirection": [
+      0.68,
+      0.24,
+      1
+    ]
+  }
+}

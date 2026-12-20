@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "ignorePatterns": [
+    "dist/**",
+    ".output/**",
+    ".tanstack/**",
+    "node_modules/**",
+    "public/models/**",
+    "src/generated/**",
+    "src/routeTree.gen.ts"
+  ]
+}

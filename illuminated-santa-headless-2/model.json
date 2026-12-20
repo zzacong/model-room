@@ -1,0 +1,29 @@
+{
+  "order": 4,
+  "title": "Luminous Santa",
+  "description": "A second pass at the illuminated photo-op: a denser figure with a softer street glow and a closer, friendlier face.",
+  "tags": [
+    "Christmas",
+    "Character"
+  ],
+  "shape": "tall",
+  "accent": "#FFC857",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 0.86,
+    "bloom": 0.3,
+    "bloomThreshold": 0.9,
+    "environmentIntensity": 0.5,
+    "heroDirection": [
+      0.68,
+      0.24,
+      1
+    ],
+    "hideNodes": [
+      "Column_",
+      "Portico_",
+      "Street_",
+      "Streetlamp_"
+    ]
+  }
+}
