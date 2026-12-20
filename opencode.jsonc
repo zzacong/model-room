@@ -9,7 +9,7 @@
           "/opt/homebrew/bin/uvx",
           "mcp-for-blender",
         ],
-        "disabled": false,
+        "disabled": true,
       },
     },
   },
