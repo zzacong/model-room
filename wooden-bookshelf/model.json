@@ -1,0 +1,23 @@
+{
+  "order": 9,
+  "title": "Margin Notes",
+  "description": "A tall walnut bookshelf in warm studio light: four evenly spaced shelves against a solid oak back, seventy cloth-, leather- and paper-bound books standing, leaning and stacked in three, and a terracotta succulent on the top shelf.",
+  "tags": [
+    "Furniture",
+    "Procedural",
+    "Bookshelf"
+  ],
+  "shape": "tall",
+  "accent": "#D08A4C",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 0.72,
+    "bloom": 0,
+    "environmentIntensity": 0.62,
+    "heroDirection": [
+      0.44,
+      0.19,
+      1
+    ]
+  }
+}

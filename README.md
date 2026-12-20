@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Eight procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Nine procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -14,6 +14,7 @@ Eight procedurally built 3D scenes, each in its own top-level folder and each vi
 | [illuminated-santa-headless-2](illuminated-santa-headless-2) | `/models/illuminated-santa-headless-2` | `model.glb` · 27.8 MB | Luminous Santa |
 | [illuminated-santa-mcp](illuminated-santa-mcp) | `/models/illuminated-santa-mcp` | `model.glb` · 9.5 MB | Illuminated Santa hero prop |
 | [malaysian-mahjong](malaysian-mahjong) | `/models/malaysian-mahjong` | `model.glb` · 10.9 MB | Tabletop still life + USDZ |
+| [wooden-bookshelf](wooden-bookshelf) | `/models/wooden-bookshelf` | `model.glb` · 3.1 MB | Walnut bookshelf with 70 books and a potted succulent, studio render |
 
 ## Shared project layout
 
