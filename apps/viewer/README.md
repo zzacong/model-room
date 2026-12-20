@@ -92,6 +92,7 @@ apps/viewer/
 ## Viewer behaviour
 
 - Orbit, zoom and pan with mouse or touch; soft shadows are not used, models sit on a neutral studio environment.
+- glTF animation clips play on loop as soon as a model loads; `prefers-reduced-motion` holds the opening pose.
 - The stage gradient is drawn inside WebGL so the canvas is fully opaque. A transparent canvas clips mipmap bloom's outer falloff on macOS Chromium when the display profile isn't sRGB, which looks like a hard glow outline; `ViewerLoading` keeps the CSS `.viewer-stage-bg` fallback.
 - Camera presets: Hero (`1`), Front (`2`), Side (`3`), Top (`4`). `R` resets, `F` toggles fullscreen. Auto-rotate is off by default and disabled under `prefers-reduced-motion`.
 - Loading progress comes from `useProgress` and exposes a labelled progress bar plus a stable live status. Frames are fitted from the visible meshes' corners so elongated models fill the stage; later browser-bar or pane resizes keep the user's orbit and target.

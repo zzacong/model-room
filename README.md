@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Eight procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Nine procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -13,6 +13,7 @@ Eight procedurally built 3D scenes, each in its own top-level folder and each vi
 | [illuminated-santa](illuminated-santa) | `/models/illuminated-santa` | `model.glb` · 9.5 MB | Illuminated Santa hero prop |
 | [malaysian-mahjong](malaysian-mahjong) | `/models/malaysian-mahjong` | `model.glb` · 10.9 MB | Tabletop still life + USDZ |
 | [rubber-duck](rubber-duck) | `/models/rubber-duck` | `model.glb` · 1.0 MB | Classic yellow rubber duck floating in a shallow refractive pool |
+| [animated-windmill](animated-windmill) | `/models/animated-windmill` | `model.glb` · 8.1 MB | Rustic stone windmill with four lattice sails, looping hub animation |
 | [wooden-bookshelf](wooden-bookshelf) | `/models/wooden-bookshelf` | `model.glb` · 3.1 MB | Walnut bookshelf with 70 books and a potted succulent, studio render |
 
 ## Shared project layout

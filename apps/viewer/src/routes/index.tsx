@@ -10,7 +10,7 @@ import { absoluteUrl } from "#/lib/site";
 
 const title = "Model Room — small worlds, built from scratch";
 const description =
-  "A working collection of 3D scenes: a dragon’s hoard, a table of mahjong tiles, a life-size illuminated Santa, a low-poly coffee break, a glowing desk lamp, a crimson pawn on a marble chessboard, a walnut bookshelf full of colour, and a yellow rubber duck bobbing in a shallow refractive pool. Open any model and spin it around in your browser.";
+  "A working collection of 3D scenes: a dragon’s hoard, a table of mahjong tiles, a life-size illuminated Santa, a low-poly coffee break, a glowing desk lamp, a crimson pawn on a marble chessboard, a walnut bookshelf full of colour, a rustic stone windmill whose lattice sails turn in a four-second loop, and a yellow rubber duck bobbing in a shallow refractive pool. Open any model and spin it around in your browser.";
 
 export const Route = createFileRoute("/")({
   component: Home,
@@ -66,9 +66,10 @@ function Home() {
               table frozen mid-game, a life-size illuminated Santa photo-op, a low-poly ceramic mug
               resting on an oak coaster, a brushed-graphite task lamp glowing under its conical
               shade, a glossy red pawn holding a marble chessboard under studio lights, a warm
-              walnut bookshelf lined with colourful books and a potted succulent, and a classic
-              yellow rubber duck floating in a shallow refractive pool. Every one starts as code and
-              ends as something you can walk around.
+              walnut bookshelf lined with colourful books and a potted succulent, a rustic stone
+              windmill with cream lattice sails turning in a four-second loop, and a classic yellow
+              rubber duck floating in a shallow refractive pool. Every one starts as code and ends
+              as something you can walk around.
             </p>
             <a className="jump-link" href="#collection">
               <span>Browse the rooms</span>

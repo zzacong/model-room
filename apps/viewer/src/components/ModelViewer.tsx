@@ -10,7 +10,7 @@ import {
   useState,
 } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { OrbitControls, useGLTF, useProgress } from "@react-three/drei";
+import { OrbitControls, useAnimations, useGLTF, useProgress } from "@react-three/drei";
 import { Bloom, EffectComposer, ToneMapping } from "@react-three/postprocessing";
 import { Link } from "@tanstack/react-router";
 import {
@@ -480,6 +480,7 @@ function SceneContents({
   onReady: () => void;
 }) {
   const gltf = useGLTF(model.assetUrl);
+  const { actions, mixer } = useAnimations(gltf.animations, gltf.scene);
   const camera = useThree((state) => state.camera);
   const controlsRef = useRef<ComponentRef<typeof OrbitControls>>(null);
   const goalRef = useRef<{ position: THREE.Vector3; target: THREE.Vector3; snap: boolean } | null>(
@@ -497,6 +498,19 @@ function SceneContents({
       useGLTF.clear(model.assetUrl);
     };
   }, [gltf.scene, model.assetUrl]);
+
+  const hasAnimation = gltf.animations.length > 0;
+
+  useEffect(() => {
+    if (!hasAnimation) return;
+    for (const action of Object.values(actions)) action?.play();
+  }, [actions, hasAnimation]);
+
+  useEffect(() => {
+    // Clips loop from their own keyframes; reduced motion holds the opening pose.
+    mixer.timeScale = reducedMotion ? 0 : 1;
+    if (reducedMotion) mixer.setTime(0);
+  }, [mixer, reducedMotion]);
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => onReady());

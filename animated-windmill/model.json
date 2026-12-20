@@ -1,0 +1,24 @@
+{
+  "order": 11,
+  "title": "Windrose Mill",
+  "description": "A rustic stone windmill on a cobbled plinth — a tapered tower of hand-laid limestone courses under a cedar-shingle cone, an arched oak door with wrought-iron hinges, two amber-lit windows, and four cream lattice sails whose hub turns one full revolution every four seconds in a seamless 240-frame loop.",
+  "tags": [
+    "Procedural",
+    "Architecture",
+    "Animated"
+  ],
+  "shape": "wide",
+  "accent": "#D9A05B",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.08,
+    "bloom": 0.26,
+    "bloomThreshold": 0.9,
+    "environmentIntensity": 0.95,
+    "heroDirection": [
+      0.48,
+      0.09,
+      1
+    ]
+  }
+}
