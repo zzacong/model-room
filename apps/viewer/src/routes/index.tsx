@@ -10,7 +10,7 @@ import { absoluteUrl } from "#/lib/site";
 
 const title = "Model Room — small worlds, built from scratch";
 const description =
-  "A working collection of 3D scenes: a dragon’s hoard, a table of mahjong tiles, a life-size illuminated Santa, a low-poly coffee break, a glowing desk lamp, a crimson pawn on a marble chessboard, a walnut bookshelf full of colour, a Geometry Nodes low-poly forest crossed by a winding dirt trail, a rustic stone windmill whose lattice sails turn in a four-second loop, and a yellow rubber duck bobbing in a shallow refractive pool. Open any model and spin it around in your browser.";
+  "A working collection of 3D scenes: a dragon’s hoard, a table of mahjong tiles, a life-size illuminated Santa, a low-poly coffee break, a glowing desk lamp, a crimson pawn on a marble chessboard, a walnut bookshelf full of colour, a Geometry Nodes low-poly forest crossed by a winding dirt trail, a rustic stone windmill whose lattice sails turn in a four-second loop, a yellow rubber duck bobbing in a shallow refractive pool, and a compact 60% mechanical keyboard in cream, graphite and orange. Open any model and spin it around in your browser.";
 
 export const Route = createFileRoute("/")({
   component: Home,
@@ -68,9 +68,10 @@ function Home() {
               shade, a glossy red pawn holding a marble chessboard under studio lights, a warm
               walnut bookshelf lined with colourful books and a potted succulent, a Geometry Nodes
               low-poly forest where hundreds of pines and autumn trees frame a winding dirt trail, a
-              rustic stone windmill with cream lattice sails turning in a four-second loop, and a
-              classic yellow rubber duck floating in a shallow refractive pool. Every one starts as
-              code and ends as something you can walk around.
+              rustic stone windmill with cream lattice sails turning in a four-second loop, a
+              classic yellow rubber duck floating in a shallow refractive pool, and a compact 60%
+              mechanical keyboard whose cream and graphite keycaps gather around a single orange
+              Escape key. Every one starts as code and ends as something you can walk around.
             </p>
             <a className="jump-link" href="#collection">
               <span>Browse the rooms</span>

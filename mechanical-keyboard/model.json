@@ -1,0 +1,23 @@
+{
+  "order": 13,
+  "title": "Keycap Sixty",
+  "description": "A compact 60% mechanical keyboard in anodised dark-grey aluminium — sixty-one individually modelled keycaps in warm cream and graphite with scooped, bevelled tops and centred legends, a contrasting orange Escape key, a recessed mounting plate over charcoal switches, four rubber feet underneath and a recessed USB-C port on the rear.",
+  "tags": [
+    "Hardware",
+    "Procedural",
+    "Mechanical keyboard"
+  ],
+  "shape": "wide",
+  "accent": "#EC6A2A",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.0,
+    "bloom": 0,
+    "environmentIntensity": 0.8,
+    "heroDirection": [
+      -0.38,
+      0.66,
+      1
+    ]
+  }
+}

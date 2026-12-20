@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Ten procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Eleven procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -16,6 +16,7 @@ Ten procedurally built 3D scenes, each in its own top-level folder and each view
 | [animated-windmill](animated-windmill) | `/models/animated-windmill` | `model.glb` · 8.1 MB | Rustic stone windmill with four lattice sails, looping hub animation |
 | [wooden-bookshelf](wooden-bookshelf) | `/models/wooden-bookshelf` | `model.glb` · 3.1 MB | Walnut bookshelf with 70 books and a potted succulent, studio render |
 | [node-forest](node-forest) | `/models/node-forest` | `model.glb` · 8.7 MB | Geometry Nodes low-poly forest diorama: 262 trees on 20×20 m noise hills, 3 m winding dirt path, exposed Density and Seed inputs |
+| [mechanical-keyboard](mechanical-keyboard) | `/models/mechanical-keyboard` | `model.glb` · 1.9 MB | Compact 60% mechanical keyboard: 61 sculpted cream and graphite keycaps, orange Esc, recessed plate and USB-C |
 
 ## Shared project layout
 
