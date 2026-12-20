@@ -1,11 +1,12 @@
 # 3D Blender projects
 
-Five procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Six procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
 | Project | Model room | Web export | Notes |
 | --- | --- | --- | --- |
+| [coffee-mug](coffee-mug) | `/models/coffee-mug` | `model.glb` · 62 KB | Low-poly mug on an oak coaster |
 | [dragon-dungeon](dragon-dungeon) | `/models/dragon-dungeon` | `model.glb` · 1.7 MB | Low-poly dungeon diorama |
 | [illuminated-santa-headless-1](illuminated-santa-headless-1) | `/models/illuminated-santa-headless-1` | `model.glb` · 10.3 MB | Tinsel Santa, Cycles renders |
 | [illuminated-santa-headless-2](illuminated-santa-headless-2) | `/models/illuminated-santa-headless-2` | `model.glb` · 27.8 MB | Luminous Santa |

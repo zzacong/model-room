@@ -1,0 +1,22 @@
+{
+  "order": 6,
+  "title": "Coffee Break",
+  "description": "A stylized low-poly ceramic mug of dark coffee resting on a warm oak coaster — ten centimetres of calm, built from a handful of polygons.",
+  "tags": [
+    "Low-poly",
+    "Still life"
+  ],
+  "shape": "wide",
+  "accent": "#D49A5F",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 0.9,
+    "bloom": 0,
+    "environmentIntensity": 0.8,
+    "heroDirection": [
+      0.55,
+      0.72,
+      1
+    ]
+  }
+}
