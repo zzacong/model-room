@@ -41,15 +41,18 @@ RAIL_TOP, SLAB_BOTTOM = 2.4, -30.0
 SEG_TABLE = 5           # outline segments per table corner -> 24-sided rounded rectangle
 FELT_REPEAT, BLUE_REPEAT = 96.0, 32.0
 
-ATLAS, GRID, CELL = 2048, 4, 512
-ART_W, ART_H = 360, 512
+ATLAS, GRID, CELL = 2304, 6, 384
+ART_W, ART_H = 270, 384
 FACE_ORDER = [
-    "autumn", "mouse", "fei", "flower4",
-    "green_dragon", "cat", "summer", "orchid2",
-    "plum1", "winter", "circles_2", "gongzai",
-    "circles_5", "circles_6", "circles_9",
+    "autumn", "mouse", "fei", "flower4", "green_dragon", "cat",
+    "summer", "orchid2", "plum1", "winter", "circles_2", "gongzai",
+    "circles_5", "circles_6", "circles_9", "circles_1", "circles_3", "circles_4",
+    "circles_7", "circles_8", "east_wind", "south_wind", "west_wind", "north_wind",
+    "red_dragon", "white_dragon", "spring", "characters_4", "characters_5", "characters_6",
+    "characters_7", "ink_a", "ink_b", "ink_c", "ink_d",
 ]
 FACE_CELLS = {name: (i % GRID, i // GRID) for i, name in enumerate(FACE_ORDER)}
+assert len(FACE_ORDER) == 35 and len(FACE_CELLS) == 35
 
 # ----------------------------------------------------------------------------- helpers
 def srgb_to_lin(c):
@@ -199,7 +202,7 @@ TEX = f"{ROOT}/assets/tex"
 MAT_IVORY, _ = principled("Tile_Ivory", col(241, 237, 224), rough=0.24, coat=0.32, coat_rough=0.07)
 MAT_PURPLE, _ = principled("Tile_PurpleBack", col(148, 35, 107), rough=0.22, coat=0.34, coat_rough=0.07)
 MAT_FACE = face_material(f"{TEX}/faces_atlas.png")
-MAT_CHIP, _ = principled("Chip_Lavender", col(176, 119, 222), rough=0.34, coat=0.22, coat_rough=0.09)
+MAT_CHIP, _ = principled("Chip_Lavender", col(170, 106, 224), rough=0.36, coat=0.18, coat_rough=0.09)
 MAT_PIP, _ = principled("Dice_Pip", col(26, 30, 44), rough=0.34, coat=0.2)
 MAT_BACKDROP, _ = principled("Studio_Backdrop", col(21, 23, 29), rough=1.0, specular=0.1)
 MAT_FELT = fabric_material("Table_GreenFelt", f"{TEX}/felt_color.jpg", f"{TEX}/felt_normal.jpg",
@@ -269,8 +272,28 @@ def add_tile(name, face, x, y, yaw, down, coll, zextra=0.0):
     return ob
 
 
-# ----------------------------------------------------------------------------- face-up rows
-# Table-centred coordinates (mm): the mat spans x +/-412, y +/-528; felt x +/-356, y +/-472.
+# ----------------------------------------------------------------------------- tile layout
+# Photo-rectified layout in table-centred millimetres (+X right, +Y away from the
+# player's seat).  Yaw is the rotation about +Z from the upright pose where the
+# printed top of the face points +Y.  All 80 tiles visible in reference.jpg are
+# placed: 62 face-up and 18 face-down (the two-high wall and the cropped stack).
+FACE_UP_GROUPS = []
+FACE_DOWN_GROUPS = []
+
+
+def add_up(group, idx, face, x, y, yaw):
+    ob = add_tile(f"Tile_Up_{group}_{idx:02d}_{face}", face, x, y, yaw, False, C_UP)
+    FACE_UP_GROUPS.append((group, idx, face, x, y, yaw))
+    return ob
+
+
+def add_down(group, idx, x, y, yaw, zextra=0.0):
+    ob = add_tile(f"Tile_Down_{group}_{idx:02d}", None, x, y, yaw, True, C_DOWN, zextra)
+    FACE_DOWN_GROUPS.append((group, idx, x, y, yaw, zextra))
+    return ob
+
+
+# --- Two face-up rows in front of the player ---------------------------------
 UP_BACK = ["autumn", "mouse", "fei", "flower4", "green_dragon", "green_dragon", "green_dragon",
            "cat", "summer", "orchid2", "fei", "plum1", "winter"]
 UP_FRONT = ["circles_2", "circles_2", "gongzai", "circles_5", "circles_5", "circles_5",
@@ -278,83 +301,108 @@ UP_FRONT = ["circles_2", "circles_2", "gongzai", "circles_5", "circles_5", "circ
 YAW_BACK = [-1.2, -0.6, 0.6, 1.4, 0.2, -0.4, 0.6, 0.8, 1.0, 1.2, 1.0, 1.8, -2.2]
 YAW_FRONT = [0.6, 0.2, -0.6, 0.0, 0.4, 0.9, 0.6, -0.2, 0.4, 1.4, 0.8]
 PITCH = 23.7
-ROW_BACK_Y, ROW_BACK_X = -215.0, -45.5
-ROW_FRONT_Y, ROW_FRONT_X = ROW_BACK_Y - 38.0, ROW_BACK_X + 4.0
+ROW_BACK_Y, ROW_BACK_X = -215.0, -187.7
+ROW_FRONT_Y, ROW_FRONT_X = ROW_BACK_Y - 38.0, ROW_BACK_X + 23.7
 for i, face in enumerate(UP_BACK):
-    x = ROW_BACK_X + (i - 6) * PITCH
-    add_tile(f"Tile_Up_BackRow_{i + 1:02d}_{face}", face, x, ROW_BACK_Y + rnd.uniform(-0.25, 0.25),
-             YAW_BACK[i] + rnd.uniform(-0.25, 0.25), False, C_UP)
+    add_up("BackRow", i + 1, face, ROW_BACK_X + i * PITCH, ROW_BACK_Y + rnd.uniform(-0.25, 0.25),
+           YAW_BACK[i] + rnd.uniform(-0.25, 0.25))
 for i, face in enumerate(UP_FRONT):
-    x = ROW_FRONT_X + (i - 5) * PITCH
-    add_tile(f"Tile_Up_FrontRow_{i + 1:02d}_{face}", face, x, ROW_FRONT_Y + rnd.uniform(-0.25, 0.25),
-             YAW_FRONT[i] + rnd.uniform(-0.25, 0.25), False, C_UP)
+    add_up("FrontRow", i + 1, face, ROW_FRONT_X + i * PITCH, ROW_FRONT_Y + rnd.uniform(-0.25, 0.25),
+           YAW_FRONT[i] + rnd.uniform(-0.25, 0.25))
 
-# ----------------------------------------------------------------------------- face-down tiles
-# Positions follow the reference photograph, shifted so the whole layout sits
-# centred on the 824 x 1056 mm mat.
-down_idx = 0
+# --- Left long column: 10 face-up tiles turned 90 deg clockwise --------------
+# Near (partly cropped by the photo's left edge) to far.
+LEFT_LONG = ["circles_8", "circles_6", "circles_7", "ink_a", "ink_b",
+             "ink_c", "ink_d", "circles_3", "circles_3", "circles_3"]
+LONG_HEAD = R(2.2)
+LONG_X, LONG_Y, COL_PITCH = -237.1, 38.3, 23.9
+for k, face in enumerate(LEFT_LONG):
+    x = LONG_X + k * COL_PITCH * math.sin(LONG_HEAD) + rnd.uniform(-0.3, 0.3)
+    y = LONG_Y + k * COL_PITCH * math.cos(LONG_HEAD) + rnd.uniform(-0.3, 0.3)
+    add_up("LeftLong", k + 1, face, x, y, -90.0 + rnd.uniform(-1.6, 1.6))
 
+# --- Left short column: 5 face-up tiles turned 90 deg counter-clockwise -----
+# The spring tile (4th) is turned the opposite way, upside-down to its neighbours.
+LEFT_SHORT = ["circles_9", "circles_8", "circles_7", "spring", "summer"]
+SHORT_HEAD = R(-2.0)
+SHORT_X, SHORT_Y = -180.8, 26.2
+for k, face in enumerate(LEFT_SHORT):
+    x = SHORT_X + k * COL_PITCH * math.sin(SHORT_HEAD) + rnd.uniform(-0.3, 0.3)
+    y = SHORT_Y + k * COL_PITCH * math.cos(SHORT_HEAD) + rnd.uniform(-0.3, 0.3)
+    yaw = (-90.0 if face == "spring" else 90.0) + rnd.uniform(-1.6, 1.6)
+    add_up("LeftShort", k + 1, face, x, y, yaw)
 
-def add_down(label, x, y, yaw, zextra=0.0):
-    global down_idx
-    down_idx += 1
-    return add_tile(f"Tile_Down_{down_idx:02d}_{label}", None, x, y, yaw, True, C_DOWN, zextra)
+# --- Centre scatter: nine loose face-up discards -----------------------------
+SCATTER = [
+    ("north_wind", -99.2, 14.9, 48.0),
+    ("circles_4", -75.6, -38.1, -6.0),
+    ("circles_4", -66.4, -101.3, 4.0),
+    ("red_dragon", -50.0, 33.2, 42.0),
+    ("green_dragon", -31.8, -56.5, -65.0),
+    ("red_dragon", -3.6, 27.2, -90.0),
+    ("west_wind", 0.7, -27.3, 180.0),
+    ("circles_4", -3.0, -108.5, -82.0),
+    ("circles_8", 34.0, -55.6, -4.0),
+]
+for idx, (face, x, y, yaw) in enumerate(SCATTER, 1):
+    add_up("Scatter", idx, face, x + rnd.uniform(-0.3, 0.3), y + rnd.uniform(-0.3, 0.3),
+           yaw + rnd.uniform(-1.0, 1.0))
 
+# --- Far cluster: four face-up tiles at the dealer's side --------------------
+FAR = [
+    ("east_wind", -36.0, 305.0, -10.0),
+    ("south_wind", -18.0, 311.0, -8.0),
+    ("circles_3", -29.3, 231.3, -8.0),
+    ("fei", -16.9, 166.0, 82.0),
+]
+for idx, (face, x, y, yaw) in enumerate(FAR, 1):
+    add_up("FarCluster", idx, face, x + rnd.uniform(-0.3, 0.3), y + rnd.uniform(-0.3, 0.3),
+           yaw + rnd.uniform(-1.0, 1.0))
 
-# Left long column (10 tiles, near -> far), leaning slightly right going away.
-TH_LONG = R(-6.4)
-for k in range(10):
-    x = -221.5 + k * 33.7 * math.sin(-TH_LONG) + rnd.uniform(-0.4, 0.4)
-    y = -55.0 + k * 33.7 * math.cos(TH_LONG) + rnd.uniform(-0.5, 0.5)
-    add_down("LeftLong", x, y, -6.4 + rnd.uniform(-1.2, 1.2))
+# --- Top-right hand row: eight face-up tiles along the right edge ------------
+# Nearest is plum 1, then three circles-1, then four characters tiles.
+HAND_ROW = ["plum1", "circles_1", "circles_1", "circles_1",
+            "characters_4", "characters_5", "characters_6", "characters_7"]
+HAND_HEAD = R(-16.4)
+HAND_X, HAND_Y = 131.8, 154.2
+for k, face in enumerate(HAND_ROW):
+    x = HAND_X + k * COL_PITCH * math.sin(HAND_HEAD) + rnd.uniform(-0.3, 0.3)
+    y = HAND_Y + k * COL_PITCH * math.cos(HAND_HEAD) + rnd.uniform(-0.3, 0.3)
+    yaw = (90.0 + 16.4) + rnd.uniform(-1.8, 1.8)
+    add_up("HandRow", k + 1, face, x, y, yaw)
+# The tile lying beside the row under the player's fingers.
+add_up("HandSide", 1, "gongzai", 137.4, 244.0, 118.0 + rnd.uniform(-2.0, 2.0))
 
-# Left short column (5 tiles, near -> far).
-TH_SHORT = R(-3.0)
-for k in range(5):
-    x = -157.5 + k * 33.7 * math.sin(-TH_SHORT) + rnd.uniform(-0.4, 0.4)
-    y = -75.0 + k * 33.7 * math.cos(TH_SHORT) + rnd.uniform(-0.5, 0.5)
-    add_down("LeftShort", x, y, -3.0 + rnd.uniform(-1.5, 1.5))
+# --- Right-edge tiles cropped by the photo frame -----------------------------
+# Nothing but the purple backs of the 2-high stack and a corner of ivory are
+# visible, so the hidden face is supplied as a valid white dragon.
+for lvl in range(2):
+    add_down("RightStack", lvl + 1, 160.0, 206.0, 25.0 + rnd.uniform(-1.0, 1.0), 15.15 * lvl)
+add_up("RightEdge", 1, "white_dragon", 155.0, 3.0, 24.0)
 
-# Middle scatter (9 tiles).
-SCATTER = [(-96.5, -29, -33), (-76.5, -60, -10), (-64.5, -102, -6), (-37.5, -1, 22), (-27.5, -64, -12),
-           (26.5, -1, 10), (22.5, -37, -6), (6.5, -96, 4), (56.5, -65, 10)]
-for x, y, yaw in SCATTER:
-    add_down("Scatter", x + rnd.uniform(-0.8, 0.8), y + rnd.uniform(-0.8, 0.8), yaw + rnd.uniform(-1, 1))
-
-# Far cluster (4 tiles).
-for x, y, yaw in [(-0.5, 337, -18), (23.0, 330, -22), (5.5, 252, 8), (14.5, 184, 2)]:
-    add_down("FarCluster", x + rnd.uniform(-0.6, 0.6), y + rnd.uniform(-0.6, 0.6), yaw + rnd.uniform(-1, 1))
-
-# Right wall: 8 two-high stacks (near -> far) + 1 corner stack turned the other way.
-WALL_DIR = 12.4
+# --- Face-down wall: 7 two-high columns plus the turned corner column --------
+WALL_DIR = 15.5
 TH_WALL = R(WALL_DIR)
-for k in range(8):
-    x = 146.5 - k * 33.6 * math.sin(TH_WALL)
-    y = 35.0 + k * 33.6 * math.cos(TH_WALL)
-    j = rnd.uniform(-0.35, 0.35)
-    add_down("Wall", x + rnd.uniform(-0.3, 0.3), y + rnd.uniform(-0.3, 0.3), WALL_DIR + j, 0.0)
-    add_down("Wall", x + rnd.uniform(-0.3, 0.3), y + rnd.uniform(-0.3, 0.3), WALL_DIR + j + rnd.uniform(-0.6, 0.6), 15.15)
-cx = 146.5 - 8 * 33.6 * math.sin(TH_WALL) - 14.5
-cy = 35.0 + 8 * 33.6 * math.cos(TH_WALL) + 8.5
-add_down("WallCorner", cx, cy, -26.0, 0.0)
-add_down("WallCorner", cx + 0.5, cy - 0.3, -24.5, 15.15)
+WALL_NEAR_X, WALL_NEAR_Y = 118.5, 37.0
+WALL_COLS = 7
+for k in range(WALL_COLS):
+    x = WALL_NEAR_X - k * COL_PITCH * math.sin(TH_WALL)
+    y = WALL_NEAR_Y + k * COL_PITCH * math.cos(TH_WALL)
+    for lvl in range(2):
+        add_down("Wall", k * 2 + lvl + 1, x + rnd.uniform(-0.3, 0.3), y + rnd.uniform(-0.3, 0.3),
+                 WALL_DIR + 90.0 + rnd.uniform(-0.8, 0.8), 15.15 * lvl)
+# Corner column: sits beyond the far end of the run, flush with the near edge
+# of the wall and turned 90 degrees.
+CORNER_X = (WALL_NEAR_X - WALL_COLS * COL_PITCH * math.sin(TH_WALL) - 28.45 * math.sin(TH_WALL)
+            - 6.5 * math.cos(TH_WALL))
+CORNER_Y = (WALL_NEAR_Y + WALL_COLS * COL_PITCH * math.cos(TH_WALL) + 28.45 * math.cos(TH_WALL)
+            - 6.5 * math.sin(TH_WALL))
+for lvl in range(2):
+    add_down("WallCorner", lvl + 1, CORNER_X + rnd.uniform(-0.3, 0.3), CORNER_Y + rnd.uniform(-0.3, 0.3),
+             WALL_DIR + rnd.uniform(-0.8, 0.8), 15.15 * lvl)
 
-# Top-right hand row: 11 in line + 1 side tile, plus the 2 frame-edge tiles
-# seen at the far right of the photo.
-F_DX, F_DY = -3.5, 32.5
-F_ANGLE = math.degrees(math.atan2(-F_DX, F_DY))
-for k in range(11):
-    x = 176.5 + k * F_DX + rnd.uniform(-0.4, 0.4)
-    y = 100.0 + k * F_DY + rnd.uniform(-0.4, 0.4)
-    add_down("HandRow", x, y, F_ANGLE + rnd.uniform(-1.2, 1.2))
-L_STEP = math.hypot(F_DX, F_DY)
-bx, by = 176.5 + 5.4 * F_DX, 100.0 + 5.4 * F_DY
-add_down("HandSide", bx + 27.0 * (F_DY / L_STEP), by + 27.0 * (-F_DX / L_STEP), F_ANGLE - 9.0)
-add_down("EdgeTile", 221.5, 412.0, 34.0)
-add_down("EdgeTile", 191.5, 20.0, -38.0)
-
-print("Tile count:", len(TILE_RECORDS), "face-up:", len(UP_BACK) + len(UP_FRONT), "face-down:", down_idx)
-assert len(TILE_RECORDS) == 84, len(TILE_RECORDS)
+print("Tile count:", len(TILE_RECORDS), "face-up:", len(FACE_UP_GROUPS), "face-down:", len(FACE_DOWN_GROUPS))
+assert len(TILE_RECORDS) == 80, len(TILE_RECORDS)
 
 # ----------------------------------------------------------------------------- chips
 def build_chip_mesh(name):
@@ -372,8 +420,8 @@ def build_chip_mesh(name):
 
 
 CHIP_MESH = build_chip_mesh("ChipMesh")
-CHIPS = [("Chip_1", 16.0 - 33.5, -356.0 - 20.0, 10), ("Chip_2", -2.0 - 33.5, -383.0 - 20.0, 40),
-         ("Chip_3", -20.0 - 33.5, -410.0 - 20.0, -15), ("Chip_4", 58.0 - 33.5, -384.0 - 20.0, 25)]
+CHIPS = [("Chip_1", -12.0, -385.0, 10), ("Chip_2", -28.0, -410.0, 40),
+         ("Chip_3", -45.0, -436.0, -15), ("Chip_4", 26.0, -408.0, 25)]
 for name, x, y, yaw in CHIPS:
     ob = bpy.data.objects.new(name, CHIP_MESH)
     C_CHIPS.objects.link(ob)
@@ -431,8 +479,8 @@ def build_dice_mesh(name):
 
 
 DICE_MESH = build_dice_mesh("DiceMesh")
-DICE = [("Die_1", -195.0, 362.0, (0.0, 0.0, R(24.0))),
-        ("Die_2", -180.5, 360.5, (R(-90.0), 0.0, R(-18.0)))]
+DICE = [("Die_1", -228.0, 374.0, (0.0, 0.0, R(24.0))),
+        ("Die_2", -213.5, 376.0, (R(-90.0), 0.0, R(-18.0)))]
 for name, x, y, rot in DICE:
     ob = bpy.data.objects.new(name, DICE_MESH)
     C_DICE.objects.link(ob)
@@ -574,7 +622,7 @@ def add_camera(name, loc_mm, target_mm, lens, res, exposure=0.0, ortho_scale=Non
 
 
 add_camera("Cam_Hero", (1406.6, -1196.7, 1030.0), (40, -50, 0), 57.0, (1600, 1000), exposure=0.62)
-add_camera("Cam_Photo", (-22, -1500, 660), (-16, -55, 0), 62.0, (1200, 1600), exposure=0.55)
+add_camera("Cam_Photo", (32.8, -1416.0, 571.2), (-40.1, -118.3, 0), 67.7, (1200, 1600), exposure=0.55)
 add_camera("Cam_Closeup", (-66, -690, 300), (-22, -250, 0), 36.0, (1600, 1100), exposure=0.50)
 add_camera("Cam_Chips", (40, -790, 250), (-8, -318, 4), 42.0, (1500, 1000), exposure=0.50)
 add_camera("Cam_TopDown", (0, 0, 2000), (0, 0.01, 0), 50.0, (1200, 1500), exposure=0.50,
