@@ -29,8 +29,3 @@ The `blender` MCP server drives a live GUI Blender through its add-on on `127.0.
 4. **Keep the add-on loaded.** Inside the live MCP session, never call `bpy.ops.wm.read_factory_settings(...)` or `bpy.ops.wm.read_homefile(...)`: resetting the file unloads the MCP add-on and kills its listener mid-script. Clear the scene by deleting objects, collections and orphaned datablocks manually; `clear_scene()` in `illuminated-santa-mcp/scripts/santa_lib.py` is the pattern.
 5. **Answer a dropped call before retrying.** A Blender MCP call that errors or loses its response may already have succeeded — a save or render can land before the transport drops. Check the file on disk (mtime, size, or a short read-only headless open) before re-running anything expensive or destructive.
 6. **Stalled-call recovery.** On "Not connected to Blender", check `lsof -nP -iTCP:9876 -sTCP:LISTEN`. If nothing is listening, restart the GUI session from the last saved file with `open -na /Applications/Blender.app --args <saved.blend>`, then confirm with one tiny call. If a call hangs without returning, do not sit on it: recover the session or continue the work from the shell with headless Blender. Retry a dropped-connection call once or twice before changing approach.
-
-## Git
-
-- Use Conventional Commits and keep commits focused. Never push unless explicitly asked.
-- Installed and generated files stay ignored: `apps/viewer/node_modules`, `dist`, `public/models` and `src/generated`. Commit source, manifests, scripts, renders and project docs.
