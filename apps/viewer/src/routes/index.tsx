@@ -10,7 +10,7 @@ import { absoluteUrl } from "#/lib/site";
 
 const title = "Model Room — small worlds, built from scratch";
 const description =
-  "A working collection of 3D scenes: a dragon’s hoard, a table of mahjong tiles, a life-size illuminated Santa, a low-poly coffee break, a glowing desk lamp, a crimson pawn on a marble chessboard, a walnut bookshelf full of colour, a Geometry Nodes low-poly forest crossed by a winding dirt trail, a rustic stone windmill whose lattice sails turn in a four-second loop, a yellow rubber duck bobbing in a shallow refractive pool, a compact 60% mechanical keyboard in cream, graphite and orange, a pastel low-poly floating island whose pond spills over the rim as a waterfall into mist, and a vintage 35mm rangefinder camera in brushed silver and pebbled black leather with a ridged, blue-coated lens. Open any model and spin it around in your browser.";
+  "A working collection of procedural 3D scenes, built from code and ready to spin around in your browser.";
 
 export const Route = createFileRoute("/")({
   component: Home,
@@ -62,20 +62,8 @@ function Home() {
           </h1>
           <div className="hero__foot">
             <p className="hero__lede">
-              A working collection of 3D scenes: a jewel-green dragon guarding its hoard, a mahjong
-              table frozen mid-game, a life-size illuminated Santa photo-op, a low-poly ceramic mug
-              resting on an oak coaster, a brushed-graphite task lamp glowing under its conical
-              shade, a glossy red pawn holding a marble chessboard under studio lights, a warm
-              walnut bookshelf lined with colourful books and a potted succulent, a Geometry Nodes
-              low-poly forest where hundreds of pines and autumn trees frame a winding dirt trail, a
-              rustic stone windmill with cream lattice sails turning in a four-second loop, a
-              classic yellow rubber duck floating in a shallow refractive pool, a compact 60%
-              mechanical keyboard whose cream and graphite keycaps gather around a single orange
-              Escape key, a pastel low-poly floating island where a storybook cottage, three pines,
-              a winding stepping-stone path and a pond-fed waterfall hover above faceted mist, and a
-              vintage 35mm rangefinder camera in brushed silver and pebbled black leather with a
-              ridged lens and a blue-coated convex front element. Every one starts as code and ends
-              as something you can walk around.
+              A working collection of procedural 3D scenes, from a dragon’s hoard to a vintage
+              rangefinder. Every one starts as code and ends as something you can walk around.
             </p>
             <a className="jump-link" href="#collection">
               <span>Browse the rooms</span>
