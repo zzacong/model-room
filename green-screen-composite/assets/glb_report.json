@@ -1,0 +1,431 @@
+{
+  "file": "model.glb",
+  "bytes": 576504,
+  "megabytes": 0.55,
+  "glb": {
+    "magic": "glTF",
+    "version": 2,
+    "declared_length": 576504,
+    "generator": "Khronos glTF Blender I/O v5.3.43",
+    "extensionsUsed": [
+      "KHR_materials_clearcoat",
+      "KHR_materials_emissive_strength",
+      "KHR_materials_specular"
+    ]
+  },
+  "counts": {
+    "nodes": 22,
+    "meshes": 20,
+    "mesh_nodes": 20,
+    "unique_triangles": 17556,
+    "instanced_triangles": 17556,
+    "gltf_vertices": 9721,
+    "materials": 10,
+    "textures": 1,
+    "images": 1,
+    "animations": 1,
+    "primitives": 20
+  },
+  "mesh_local_accessor_bounds_gltf_yup_m": {
+    "min": [
+      -3.28,
+      -0.9718,
+      -2.28
+    ],
+    "max": [
+      3.28,
+      2.686,
+      2.28
+    ],
+    "size": [
+      6.56,
+      3.6578,
+      4.56
+    ]
+  },
+  "node_names": [
+    "Ex_Cyclorama",
+    "Ex_Mon_Accent",
+    "Ex_Mon_Base",
+    "Ex_Mon_Body",
+    "Ex_Mon_Neck",
+    "Ex_Mon_Pod",
+    "Ex_Mon_Screen",
+    "Ex_Mon_Tally",
+    "Ex_Monitor_Rig",
+    "Ex_Pedestal",
+    "Ex_Pedestal_Light",
+    "Ex_Pedestal_Ring",
+    "Ex_Softbox_Base",
+    "Ex_Softbox_Face",
+    "Ex_Softbox_Head",
+    "Ex_Softbox_Pole",
+    "Ex_Softbox_Rig",
+    "Ex_Suzanne",
+    "Stage_Deck",
+    "Stage_Inlay_1",
+    "Stage_Inlay_2",
+    "Stage_Plinth"
+  ],
+  "materials": [
+    {
+      "name": "Ex_Cyclorama_Green",
+      "emissiveFactor": [
+        0,
+        1,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "emissiveTexture": false,
+      "emissiveStrength": 1.0
+    },
+    {
+      "name": "Stage_Accent_Amber",
+      "emissiveFactor": [
+        1,
+        0.1946178376674652,
+        0.027320891618728638
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "emissiveTexture": false,
+      "emissiveStrength": 2.200000047683716
+    },
+    {
+      "name": "Stage_Monitor_Graphite",
+      "emissiveFactor": null,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "emissiveTexture": false,
+      "emissiveStrength": 1.0
+    },
+    {
+      "name": "Stage_Satin_Alloy",
+      "emissiveFactor": null,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "emissiveTexture": false,
+      "emissiveStrength": 1.0
+    },
+    {
+      "name": "Ex_Screen_Program_Frame24",
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "emissiveTexture": true,
+      "emissiveStrength": 1.0
+    },
+    {
+      "name": "Stage_Pedestal_Navy",
+      "emissiveFactor": null,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "emissiveTexture": false,
+      "emissiveStrength": 1.0
+    },
+    {
+      "name": "Stage_Softbox_Warm",
+      "emissiveFactor": [
+        1,
+        0.7681511640548706,
+        0.5647115111351013
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "emissiveTexture": false,
+      "emissiveStrength": 3
+    },
+    {
+      "name": "Ex_Suzanne_Coral_Satin",
+      "emissiveFactor": null,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "emissiveTexture": false,
+      "emissiveStrength": 1.0
+    },
+    {
+      "name": "Stage_Deck_Graphite",
+      "emissiveFactor": null,
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "emissiveTexture": false,
+      "emissiveStrength": 1.0
+    },
+    {
+      "name": "Stage_Plinth_Orange",
+      "emissiveFactor": [
+        0.3499999940395355,
+        0.051459543275670594,
+        0.008815400524813777
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "emissiveTexture": false,
+      "emissiveStrength": 1.0
+    }
+  ],
+  "suzanne": {
+    "tris": 15744,
+    "verts": 9721,
+    "scale": [
+      0.6200000047683716,
+      0.6200000047683716,
+      0.6200000047683716
+    ],
+    "translation": [
+      -0.7200000286102295,
+      1.3600000143051147,
+      -0.05000000074505806
+    ],
+    "rotation_keys": 48,
+    "t0": 0.0,
+    "t_end": 1.9583333730697632,
+    "yaw_span_deg": 352.5,
+    "yaw_first_deg": -38.0,
+    "step_deg_min": 7.5,
+    "step_deg_max": 7.5,
+    "q0": [
+      0.0,
+      -0.325568,
+      -0.0,
+      0.945519
+    ],
+    "q_last": [
+      0.0,
+      -0.386711,
+      -0.0,
+      0.922201
+    ]
+  },
+  "animations": [
+    {
+      "name": "GreenScreen_48f",
+      "channels": 3,
+      "samplers": [
+        {
+          "path": "translation",
+          "node": "Ex_Suzanne",
+          "keys": 48,
+          "interpolation": "LINEAR"
+        },
+        {
+          "path": "rotation",
+          "node": "Ex_Suzanne",
+          "keys": 48,
+          "interpolation": "LINEAR"
+        },
+        {
+          "path": "scale",
+          "node": "Ex_Suzanne",
+          "keys": 48,
+          "interpolation": "LINEAR"
+        }
+      ]
+    }
+  ],
+  "screen_image_bytes": 159122,
+  "checks": [
+    {
+      "label": "GLB header: magic glTF, version 2, declared length == file size",
+      "ok": true,
+      "detail": "magic=glTF version=2 length=576504 bytes=576504"
+    },
+    {
+      "label": "single-digit MB budget (< 8 MB)",
+      "ok": true,
+      "detail": "576504 bytes = 0.55 MB"
+    },
+    {
+      "label": "JSON + BIN chunks present",
+      "ok": true,
+      "detail": "json_type=0x4e4f534a bin_type=0x004e4942"
+    },
+    {
+      "label": "node Ex_Suzanne present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "node Ex_Cyclorama present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "node Ex_Monitor_Rig present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "node Ex_Mon_Screen present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "node Ex_Mon_Body present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "node Stage_Deck present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "node Stage_Plinth present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "node Ex_Pedestal present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "node Ex_Softbox_Rig present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "node Ex_Softbox_Face present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "no studio camera / light / shot-scene nodes leaked into the GLB",
+      "ok": true,
+      "detail": "found=[]"
+    },
+    {
+      "label": "node set equals the Exhibit collection (22 nodes)",
+      "ok": true,
+      "detail": "nodes=22 exhibit=22 extra=[]"
+    },
+    {
+      "label": "no cameras or KHR_lights_punctual",
+      "ok": true,
+      "detail": "extensionsUsed=['KHR_materials_clearcoat', 'KHR_materials_emissive_strength', 'KHR_materials_specular']"
+    },
+    {
+      "label": "no skins",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "mesh nodes <= Exhibit objects",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "Ex_Suzanne is a subdivided real monkey mesh (> 5000 tris)",
+      "ok": true,
+      "detail": "15744 tris, 8153 glTF verts"
+    },
+    {
+      "label": "exactly one animation clip",
+      "ok": true,
+      "detail": "clips=['GreenScreen_48f']"
+    },
+    {
+      "label": "clip channels: translation + rotation + scale on Ex_Suzanne only",
+      "ok": true,
+      "detail": "channels=[('Ex_Suzanne', 'translation'), ('Ex_Suzanne', 'rotation'), ('Ex_Suzanne', 'scale')]"
+    },
+    {
+      "label": "clip name is GreenScreen_48f",
+      "ok": true,
+      "detail": "name='GreenScreen_48f'"
+    },
+    {
+      "label": "one rotation channel targeting Ex_Suzanne",
+      "ok": true,
+      "detail": "channels=3 rotation-on-suzanne=1"
+    },
+    {
+      "label": "rotation sampler is LINEAR",
+      "ok": true,
+      "detail": "LINEAR"
+    },
+    {
+      "label": "48 rotation keys",
+      "ok": true,
+      "detail": "keys=48"
+    },
+    {
+      "label": "t0 = 0.0 s, t_end = 47/24 s = 1.958333 s",
+      "ok": true,
+      "detail": "t0=0.000000 t_end=1.958333 duration=1.958333 s"
+    },
+    {
+      "label": "uniform 1/24 s key spacing",
+      "ok": true,
+      "detail": "min=0.041667 max=0.041667"
+    },
+    {
+      "label": "rotation actually changes: yaw span = 47 x 7.5 deg = 352.5 deg (one full turn over 48-frame loop)",
+      "ok": true,
+      "detail": "yaw span=352.5000 deg, first=-38.000 last(unwrapped)=314.500"
+    },
+    {
+      "label": "every key advances yaw by +7.5 deg (linear, no jitter)",
+      "ok": true,
+      "detail": "min step=7.5000 max step=7.5000 deg"
+    },
+    {
+      "label": "first and last quaternion differ (a full-turn quaternion only differs by sin(delta/4) ~ 0.061 in y)",
+      "ok": true,
+      "detail": "q0=[0.0, -0.32557, -0.0, 0.94552] q_last=[0.0, -0.38671, -0.0, 0.9222]"
+    },
+    {
+      "label": "pure yaw rotation (|qx|,|qz| < 1e-4)",
+      "ok": true,
+      "detail": "max |qx|,|qz|=0.00e+00"
+    },
+    {
+      "label": "Ex_Cyclorama_Green emissiveFactor == (0, 1, 0), strength 1.0",
+      "ok": true,
+      "detail": "emissiveFactor=[0, 1, 0] strength=1.0"
+    },
+    {
+      "label": "program monitor: TEXCOORD_0 + emissiveTexture material",
+      "ok": true,
+      "detail": "material=Ex_Screen_Program_Frame24 attrs=['POSITION', 'NORMAL', 'TEXCOORD_0']"
+    },
+    {
+      "label": "program monitor material emissiveFactor == (1,1,1)",
+      "ok": true,
+      "detail": "emissiveFactor=[1, 1, 1]"
+    },
+    {
+      "label": "exactly one embedded image (program monitor frame 24 JPEG)",
+      "ok": true,
+      "detail": "images=[('program_frame_24', 'image/jpeg')] textures=1"
+    },
+    {
+      "label": "image is embedded via bufferView as JPEG",
+      "ok": true,
+      "detail": "mime=image/jpeg bytes=159122"
+    },
+    {
+      "label": "texture[0] samples image[0]",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "emissive materials present (cyclorama, program screen, softbox, amber accents, plinth)",
+      "ok": true,
+      "detail": "['Ex_Cyclorama_Green', 'Stage_Accent_Amber', 'Ex_Screen_Program_Frame24', 'Stage_Softbox_Warm', 'Stage_Plinth_Orange']"
+    },
+    {
+      "label": "mesh count and budget",
+      "ok": true,
+      "detail": "meshes=20 unique_tris=17556 instanced_tris=17556 glTF_verts=9721"
+    }
+  ],
+  "checks_passed": 39,
+  "checks_total": 39
+}

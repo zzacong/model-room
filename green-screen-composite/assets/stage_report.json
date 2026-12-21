@@ -1,0 +1,306 @@
+{
+  "scene": "Scene_Exhibit",
+  "collections": {
+    "Exhibit": 22,
+    "Studio": 5
+  },
+  "clip_name": "GreenScreen_48f",
+  "clip_export_frames": [
+    1,
+    48
+  ],
+  "fps": 24,
+  "suzanne": {
+    "base_mesh": "bpy.ops.mesh.primitive_monkey_add(size=2.0) + Catmull-Clark subsurf level 2 applied",
+    "object": "Ex_Suzanne",
+    "verts": 7958,
+    "faces": 7872,
+    "scale": 0.62,
+    "location_blender": [
+      -0.72,
+      0.05,
+      1.36
+    ],
+    "yaw_start_deg": -38.0,
+    "yaw_per_frame_deg": 7.5
+  },
+  "cyclorama": {
+    "half_width_m": 2.75,
+    "wall_y_m": 1.77,
+    "top_z_m": 2.686,
+    "profile_points": 21,
+    "quads": 20
+  },
+  "softbox_rig_yaw_deg": 120.388,
+  "monitor_rig": {
+    "location_blender": [
+      1.36,
+      -0.64,
+      0.06
+    ],
+    "yaw_deg": -26.0,
+    "tilt_deg": -6.0,
+    "screen_size_m": [
+      1.76,
+      0.99
+    ],
+    "texture": "assets/program_frame_24.jpg (1280x720 JPEG from renders/composite_frame_24.png)"
+  },
+  "objects": [
+    {
+      "name": "Stage_Plinth",
+      "type": "MESH",
+      "parent": null,
+      "tris": 188,
+      "verts": 96,
+      "materials": [
+        "Stage_Plinth_Orange"
+      ]
+    },
+    {
+      "name": "Stage_Deck",
+      "type": "MESH",
+      "parent": null,
+      "tris": 188,
+      "verts": 96,
+      "materials": [
+        "Stage_Deck_Graphite"
+      ]
+    },
+    {
+      "name": "Stage_Inlay_1",
+      "type": "MESH",
+      "parent": null,
+      "tris": 44,
+      "verts": 24,
+      "materials": [
+        "Stage_Satin_Alloy"
+      ]
+    },
+    {
+      "name": "Stage_Inlay_2",
+      "type": "MESH",
+      "parent": null,
+      "tris": 44,
+      "verts": 24,
+      "materials": [
+        "Stage_Satin_Alloy"
+      ]
+    },
+    {
+      "name": "Ex_Cyclorama",
+      "type": "MESH",
+      "parent": null,
+      "tris": 40,
+      "verts": 42,
+      "materials": [
+        "Ex_Cyclorama_Green"
+      ]
+    },
+    {
+      "name": "Ex_Pedestal",
+      "type": "MESH",
+      "parent": null,
+      "tris": 140,
+      "verts": 72,
+      "materials": [
+        "Stage_Pedestal_Navy"
+      ]
+    },
+    {
+      "name": "Ex_Pedestal_Ring",
+      "type": "MESH",
+      "parent": null,
+      "tris": 140,
+      "verts": 72,
+      "materials": [
+        "Stage_Satin_Alloy"
+      ]
+    },
+    {
+      "name": "Ex_Pedestal_Light",
+      "type": "MESH",
+      "parent": null,
+      "tris": 140,
+      "verts": 72,
+      "materials": [
+        "Ex_Cyclorama_Green"
+      ]
+    },
+    {
+      "name": "Ex_Suzanne",
+      "type": "MESH",
+      "parent": null,
+      "tris": 15744,
+      "verts": 7958,
+      "materials": [
+        "Ex_Suzanne_Coral_Satin"
+      ]
+    },
+    {
+      "name": "Ex_Monitor_Rig",
+      "type": "EMPTY",
+      "parent": null
+    },
+    {
+      "name": "Ex_Mon_Base",
+      "type": "MESH",
+      "parent": "Ex_Monitor_Rig",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "Stage_Monitor_Graphite"
+      ]
+    },
+    {
+      "name": "Ex_Mon_Neck",
+      "type": "MESH",
+      "parent": "Ex_Monitor_Rig",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "Stage_Satin_Alloy"
+      ]
+    },
+    {
+      "name": "Ex_Mon_Body",
+      "type": "MESH",
+      "parent": "Ex_Monitor_Rig",
+      "tris": 188,
+      "verts": 96,
+      "materials": [
+        "Stage_Monitor_Graphite"
+      ]
+    },
+    {
+      "name": "Ex_Mon_Pod",
+      "type": "MESH",
+      "parent": "Ex_Monitor_Rig",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "Stage_Monitor_Graphite"
+      ]
+    },
+    {
+      "name": "Ex_Mon_Screen",
+      "type": "MESH",
+      "parent": "Ex_Monitor_Rig",
+      "tris": 2,
+      "verts": 4,
+      "materials": [
+        "Ex_Screen_Program_Frame24"
+      ]
+    },
+    {
+      "name": "Ex_Mon_Accent",
+      "type": "MESH",
+      "parent": "Ex_Monitor_Rig",
+      "tris": 44,
+      "verts": 24,
+      "materials": [
+        "Stage_Accent_Amber"
+      ]
+    },
+    {
+      "name": "Ex_Mon_Tally",
+      "type": "MESH",
+      "parent": "Ex_Monitor_Rig",
+      "tris": 44,
+      "verts": 24,
+      "materials": [
+        "Stage_Accent_Amber"
+      ]
+    },
+    {
+      "name": "Ex_Softbox_Rig",
+      "type": "EMPTY",
+      "parent": null
+    },
+    {
+      "name": "Ex_Softbox_Base",
+      "type": "MESH",
+      "parent": "Ex_Softbox_Rig",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "Stage_Monitor_Graphite"
+      ]
+    },
+    {
+      "name": "Ex_Softbox_Pole",
+      "type": "MESH",
+      "parent": "Ex_Softbox_Rig",
+      "tris": 68,
+      "verts": 36,
+      "materials": [
+        "Stage_Satin_Alloy"
+      ]
+    },
+    {
+      "name": "Ex_Softbox_Head",
+      "type": "MESH",
+      "parent": "Ex_Softbox_Rig",
+      "tris": 108,
+      "verts": 56,
+      "materials": [
+        "Stage_Monitor_Graphite"
+      ]
+    },
+    {
+      "name": "Ex_Softbox_Face",
+      "type": "MESH",
+      "parent": "Ex_Softbox_Rig",
+      "tris": 2,
+      "verts": 4,
+      "materials": [
+        "Stage_Softbox_Warm"
+      ]
+    }
+  ],
+  "totals": {
+    "objects": 22,
+    "mesh_triangles": 17556,
+    "mesh_vertices": 8924
+  },
+  "bounds_blender_min": [
+    -3.28,
+    -2.28,
+    -0.12
+  ],
+  "bounds_blender_max": [
+    3.28,
+    2.28,
+    2.686
+  ],
+  "hero_cam_blender": {
+    "pos": [
+      -0.55,
+      -8.3,
+      3.55
+    ],
+    "target": [
+      0.08,
+      0.08,
+      1.02
+    ],
+    "lens_mm": 52.0
+  },
+  "hero_direction_gltf": [
+    -0.0718,
+    0.2883,
+    0.9549
+  ],
+  "materials": [
+    "Ex_Cyclorama_Green",
+    "Ex_Screen_Program_Frame24",
+    "Ex_Suzanne_Coral_Satin",
+    "Stage_Accent_Amber",
+    "Stage_Deck_Graphite",
+    "Stage_Monitor_Graphite",
+    "Stage_Pedestal_Navy",
+    "Stage_Plinth_Orange",
+    "Stage_Satin_Alloy",
+    "Stage_Softbox_Warm"
+  ]
+}

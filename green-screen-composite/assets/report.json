@@ -1,0 +1,1616 @@
+{
+  "project": "green-screen-composite",
+  "title": "Key Stage",
+  "audit": {
+    "script": "scripts/check_scene.py",
+    "blender": "5.3.1",
+    "blend_file": "scene.blend",
+    "render_reproduction_run": true,
+    "passed": 76,
+    "total": 76,
+    "failed": 0,
+    "exit_code": 0,
+    "seconds": 25.03
+  },
+  "headline": {
+    "output_frame_range": "1\u201348 (48 frames @ 24 fps = 2.0 s, 1920\u00d71080)",
+    "compositor_nodes": [
+      {
+        "name": "RL_FG_Plate",
+        "bl_idname": "CompositorNodeRLayers",
+        "type": "R_LAYERS",
+        "role": "Foreground plate source (Scene_FG render; Image + Object Index)"
+      },
+      {
+        "name": "RL_BG_Plate",
+        "bl_idname": "CompositorNodeRLayers",
+        "type": "R_LAYERS",
+        "role": "Background plate source (Scene_BG render)"
+      },
+      {
+        "name": "Key_Green",
+        "bl_idname": "CompositorNodeKeying",
+        "type": "KEYING",
+        "role": "Key out pure green (0,1,0); its Matte output feeds the holdout"
+      },
+      {
+        "name": "ID_Mask_Suzanne",
+        "bl_idname": "CompositorNodeIDMask",
+        "type": "ID_MASK",
+        "role": "Object-index matte isolating Suzanne (index 7); core/holdout + glow mask"
+      },
+      {
+        "name": "Matte_Holdout",
+        "bl_idname": "ShaderNodeMath",
+        "type": "MATH",
+        "role": "Math MAXIMUM: max(Keying.Matte, ID mask) = final keyed alpha, no holes in highlights"
+      },
+      {
+        "name": "Despill",
+        "bl_idname": "CompositorNodeColorSpill",
+        "type": "COLOR_SPILL",
+        "role": "Dedicated despill of the raw FG plate (Color Spill, G limited to average of R/B)"
+      },
+      {
+        "name": "Grade_FG",
+        "bl_idname": "CompositorNodeColorBalance",
+        "type": "COLORBALANCE",
+        "role": "Colour-balance grade of the despilled foreground"
+      },
+      {
+        "name": "Set_Alpha_Keyed",
+        "bl_idname": "CompositorNodeSetAlpha",
+        "type": "SETALPHA",
+        "role": "Set Alpha (Replace Alpha): puts the held-out key matte onto the graded RGB"
+      },
+      {
+        "name": "Alpha_Over_Comp",
+        "bl_idname": "CompositorNodeAlphaOver",
+        "type": "ALPHAOVER",
+        "role": "Places the keyed foreground (straight RGBA) over the BG plate"
+      },
+      {
+        "name": "Dilate_Outer",
+        "bl_idname": "CompositorNodeDilateErode",
+        "type": "DILATEERODE",
+        "role": "Grow the mask to build the outer halo band"
+      },
+      {
+        "name": "Band_Outer",
+        "bl_idname": "ShaderNodeMath",
+        "type": "MATH",
+        "role": "Outer band = dilated mask - mask"
+      },
+      {
+        "name": "Blur_Outer",
+        "bl_idname": "CompositorNodeBlur",
+        "type": "BLUR",
+        "role": "Gaussian soften of the outer band"
+      },
+      {
+        "name": "Gain_Outer",
+        "bl_idname": "ShaderNodeMath",
+        "type": "MATH",
+        "role": "Outer halo gain (subtle)"
+      },
+      {
+        "name": "Rim_Color_Outer",
+        "bl_idname": "CompositorNodeRGB",
+        "type": "RGB",
+        "role": "Cyan rim-glow colour constant"
+      },
+      {
+        "name": "Tint_Outer",
+        "bl_idname": "ShaderNodeMix",
+        "type": "MIX",
+        "role": "Tints the outer band cyan"
+      },
+      {
+        "name": "Erode_Inner",
+        "bl_idname": "CompositorNodeDilateErode",
+        "type": "DILATEERODE",
+        "role": "Shrink the mask to build the inner rim band"
+      },
+      {
+        "name": "Band_Inner",
+        "bl_idname": "ShaderNodeMath",
+        "type": "MATH",
+        "role": "Inner band = mask - eroded mask"
+      },
+      {
+        "name": "Blur_Inner",
+        "bl_idname": "CompositorNodeBlur",
+        "type": "BLUR",
+        "role": "Gaussian soften of the inner rim band"
+      },
+      {
+        "name": "Gain_Inner",
+        "bl_idname": "ShaderNodeMath",
+        "type": "MATH",
+        "role": "Inner rim gain (subtle)"
+      },
+      {
+        "name": "Rim_Color_Inner",
+        "bl_idname": "CompositorNodeRGB",
+        "type": "RGB",
+        "role": "Warm-gold rim-glow colour constant"
+      },
+      {
+        "name": "Tint_Inner",
+        "bl_idname": "ShaderNodeMix",
+        "type": "MIX",
+        "role": "Tints the inner band warm gold"
+      },
+      {
+        "name": "Glow_Sum",
+        "bl_idname": "ShaderNodeMix",
+        "type": "MIX",
+        "role": "Adds outer + inner glow bands"
+      },
+      {
+        "name": "Add_RimGlow",
+        "bl_idname": "ShaderNodeMix",
+        "type": "MIX",
+        "role": "Adds the mask-driven rim glow onto the composite (linear additive)"
+      },
+      {
+        "name": "Grade_Comp",
+        "bl_idname": "CompositorNodeColorBalance",
+        "type": "COLORBALANCE",
+        "role": "Final colour-balance grade of the whole comp"
+      },
+      {
+        "name": "Composite_Out",
+        "bl_idname": "NodeGroupOutput",
+        "type": "GROUP_OUTPUT",
+        "role": "Composite output (Blender 5.3 compositor group output)"
+      },
+      {
+        "name": "Matte_Output",
+        "bl_idname": "CompositorNodeOutputFile",
+        "type": "OUTPUT_FILE",
+        "role": "File Output of Matte_Holdout (unmuted for frame 24 only)"
+      }
+    ],
+    "matte_frame_24_mean_alpha": 0.22018945927136285,
+    "matte_frame_24_mean_alpha_4dp": "0.2202",
+    "matte_frame_24_coverage_pct": 22.018945927136286,
+    "green_excess_frame_24_count": 0,
+    "green_excess_frame_24_proportion": 0.0,
+    "green_excess_frame_24_proportion_pct": 0.0,
+    "green_excess_threshold": 0.3,
+    "green_excess_target_pct": 0.5,
+    "green_excess_target_met": true
+  },
+  "measured": {
+    "output": {
+      "width": 1920,
+      "height": 1080,
+      "pct": 100,
+      "fps": 24,
+      "fps_float": 24.0,
+      "fps_base": 1.0,
+      "frame_start": 1,
+      "frame_end": 48,
+      "frames": 48,
+      "duration_s": 2.0
+    },
+    "suzanne_animation": {
+      "action": "Suzanne_Yaw_360",
+      "yaw_deg_by_frame": {
+        "1": -210.5,
+        "13": -120.5,
+        "24": -38.0,
+        "25": -30.5,
+        "48": 142.0,
+        "49": 149.5
+      },
+      "yaw_frame_1_deg": -210.5,
+      "yaw_frame_24_deg": -38.0,
+      "yaw_frame_49_deg": 149.5,
+      "step_deg": 7.5,
+      "interpolation": "LINEAR",
+      "keys": [
+        [
+          1.0,
+          -3.673918,
+          "LINEAR"
+        ],
+        [
+          49.0,
+          2.609267,
+          "LINEAR"
+        ]
+      ]
+    },
+    "scene_fg": {
+      "samples": 320,
+      "denoise": false,
+      "engine": "CYCLES",
+      "lights": [
+        "FG_Fill",
+        "FG_Key",
+        "FG_Rim_Cyan",
+        "FG_Rim_Warm"
+      ],
+      "camera": "Cam_FG",
+      "lens_mm": 50.0,
+      "suzanne_pass_index": 7,
+      "backdrop_emission": [
+        0.0,
+        1.0,
+        0.0,
+        1.0
+      ]
+    },
+    "scene_bg": {
+      "engine": "CYCLES",
+      "samples": 40,
+      "denoise": true,
+      "camera": "Cam_BG",
+      "lens_mm": 40.0,
+      "dune_vertices": 101437,
+      "mesas": [
+        "Mesa_East_A",
+        "Mesa_East_B",
+        "Mesa_East_C",
+        "Mesa_Far_Centre",
+        "Mesa_Far_East",
+        "Mesa_West_A",
+        "Mesa_West_B",
+        "Mesa_West_C"
+      ],
+      "cam_drift_m": 4.7405,
+      "cam_from": [
+        -0.15,
+        -48.0,
+        3.62
+      ],
+      "cam_to": [
+        0.95,
+        -43.4,
+        3.3
+      ],
+      "sun_lamp": "Sun_BG",
+      "world": "W_BG_DesertSky",
+      "world_no_hdri": true
+    },
+    "compositor": {
+      "group": "Comp_TwoLayer_Key",
+      "node_count": 26,
+      "link_count": 31,
+      "nodes": [
+        {
+          "name": "RL_FG_Plate",
+          "bl_idname": "CompositorNodeRLayers",
+          "type": "R_LAYERS",
+          "label": "Render Layers \u2014 Scene_FG",
+          "mute": false,
+          "role": "Foreground plate source (Scene_FG render; Image + Object Index)",
+          "inputs": 0,
+          "outputs": 3
+        },
+        {
+          "name": "RL_BG_Plate",
+          "bl_idname": "CompositorNodeRLayers",
+          "type": "R_LAYERS",
+          "label": "Render Layers \u2014 Scene_BG",
+          "mute": false,
+          "role": "Background plate source (Scene_BG render)",
+          "inputs": 0,
+          "outputs": 3
+        },
+        {
+          "name": "Key_Green",
+          "bl_idname": "CompositorNodeKeying",
+          "type": "KEYING",
+          "label": "Keying \u2014 pure green (0,1,0)",
+          "mute": false,
+          "role": "Key out pure green (0,1,0); its Matte output feeds the holdout",
+          "inputs": 16,
+          "outputs": 3
+        },
+        {
+          "name": "ID_Mask_Suzanne",
+          "bl_idname": "CompositorNodeIDMask",
+          "type": "ID_MASK",
+          "label": "ID Mask \u2014 Suzanne (index 7)",
+          "mute": false,
+          "role": "Object-index matte isolating Suzanne (index 7); core/holdout + glow mask",
+          "inputs": 3,
+          "outputs": 1
+        },
+        {
+          "name": "Matte_Holdout",
+          "bl_idname": "ShaderNodeMath",
+          "type": "MATH",
+          "label": "Matte \u2014 max(Keying.Matte, ID mask) holdout",
+          "mute": false,
+          "role": "Math MAXIMUM: max(Keying.Matte, ID mask) = final keyed alpha, no holes in highlights",
+          "inputs": 3,
+          "outputs": 1
+        },
+        {
+          "name": "Despill",
+          "bl_idname": "CompositorNodeColorSpill",
+          "type": "COLOR_SPILL",
+          "label": "Despill \u2014 Color Spill (G -> avg(R,B))",
+          "mute": false,
+          "role": "Dedicated despill of the raw FG plate (Color Spill, G limited to average of R/B)",
+          "inputs": 8,
+          "outputs": 1
+        },
+        {
+          "name": "Grade_FG",
+          "bl_idname": "CompositorNodeColorBalance",
+          "type": "COLORBALANCE",
+          "label": "Color Balance \u2014 keyed FG match",
+          "mute": false,
+          "role": "Colour-balance grade of the despilled foreground",
+          "inputs": 19,
+          "outputs": 1
+        },
+        {
+          "name": "Set_Alpha_Keyed",
+          "bl_idname": "CompositorNodeSetAlpha",
+          "type": "SETALPHA",
+          "label": "Set Alpha \u2014 keyed matte onto RGBA",
+          "mute": false,
+          "role": "Set Alpha (Replace Alpha): puts the held-out key matte onto the graded RGB",
+          "inputs": 3,
+          "outputs": 1
+        },
+        {
+          "name": "Alpha_Over_Comp",
+          "bl_idname": "CompositorNodeAlphaOver",
+          "type": "ALPHAOVER",
+          "label": "Alpha Over \u2014 FG over BG",
+          "mute": false,
+          "role": "Places the keyed foreground (straight RGBA) over the BG plate",
+          "inputs": 5,
+          "outputs": 1
+        },
+        {
+          "name": "Dilate_Outer",
+          "bl_idname": "CompositorNodeDilateErode",
+          "type": "DILATEERODE",
+          "label": "Dilate/Erode \u2014 grow mask",
+          "mute": false,
+          "role": "Grow the mask to build the outer halo band",
+          "inputs": 5,
+          "outputs": 1
+        },
+        {
+          "name": "Band_Outer",
+          "bl_idname": "ShaderNodeMath",
+          "type": "MATH",
+          "label": "Band_Outer",
+          "mute": false,
+          "role": "Outer band = dilated mask - mask",
+          "inputs": 3,
+          "outputs": 1
+        },
+        {
+          "name": "Blur_Outer",
+          "bl_idname": "CompositorNodeBlur",
+          "type": "BLUR",
+          "label": "Blur \u2014 soften outer band",
+          "mute": false,
+          "role": "Gaussian soften of the outer band",
+          "inputs": 5,
+          "outputs": 1
+        },
+        {
+          "name": "Gain_Outer",
+          "bl_idname": "ShaderNodeMath",
+          "type": "MATH",
+          "label": "Gain_Outer",
+          "mute": false,
+          "role": "Outer halo gain (subtle)",
+          "inputs": 3,
+          "outputs": 1
+        },
+        {
+          "name": "Rim_Color_Outer",
+          "bl_idname": "CompositorNodeRGB",
+          "type": "RGB",
+          "label": "Rim colour \u2014 cyan halo",
+          "mute": false,
+          "role": "Cyan rim-glow colour constant",
+          "inputs": 0,
+          "outputs": 1
+        },
+        {
+          "name": "Tint_Outer",
+          "bl_idname": "ShaderNodeMix",
+          "type": "MIX",
+          "label": "Tint_Outer",
+          "mute": false,
+          "role": "Tints the outer band cyan",
+          "inputs": 10,
+          "outputs": 4
+        },
+        {
+          "name": "Erode_Inner",
+          "bl_idname": "CompositorNodeDilateErode",
+          "type": "DILATEERODE",
+          "label": "Dilate/Erode \u2014 shrink mask",
+          "mute": false,
+          "role": "Shrink the mask to build the inner rim band",
+          "inputs": 5,
+          "outputs": 1
+        },
+        {
+          "name": "Band_Inner",
+          "bl_idname": "ShaderNodeMath",
+          "type": "MATH",
+          "label": "Band_Inner",
+          "mute": false,
+          "role": "Inner band = mask - eroded mask",
+          "inputs": 3,
+          "outputs": 1
+        },
+        {
+          "name": "Blur_Inner",
+          "bl_idname": "CompositorNodeBlur",
+          "type": "BLUR",
+          "label": "Blur \u2014 soften inner rim",
+          "mute": false,
+          "role": "Gaussian soften of the inner rim band",
+          "inputs": 5,
+          "outputs": 1
+        },
+        {
+          "name": "Gain_Inner",
+          "bl_idname": "ShaderNodeMath",
+          "type": "MATH",
+          "label": "Gain_Inner",
+          "mute": false,
+          "role": "Inner rim gain (subtle)",
+          "inputs": 3,
+          "outputs": 1
+        },
+        {
+          "name": "Rim_Color_Inner",
+          "bl_idname": "CompositorNodeRGB",
+          "type": "RGB",
+          "label": "Rim colour \u2014 warm gold",
+          "mute": false,
+          "role": "Warm-gold rim-glow colour constant",
+          "inputs": 0,
+          "outputs": 1
+        },
+        {
+          "name": "Tint_Inner",
+          "bl_idname": "ShaderNodeMix",
+          "type": "MIX",
+          "label": "Tint_Inner",
+          "mute": false,
+          "role": "Tints the inner band warm gold",
+          "inputs": 10,
+          "outputs": 4
+        },
+        {
+          "name": "Glow_Sum",
+          "bl_idname": "ShaderNodeMix",
+          "type": "MIX",
+          "label": "Glow_Sum",
+          "mute": false,
+          "role": "Adds outer + inner glow bands",
+          "inputs": 10,
+          "outputs": 4
+        },
+        {
+          "name": "Add_RimGlow",
+          "bl_idname": "ShaderNodeMix",
+          "type": "MIX",
+          "label": "Add_RimGlow",
+          "mute": false,
+          "role": "Adds the mask-driven rim glow onto the composite (linear additive)",
+          "inputs": 10,
+          "outputs": 4
+        },
+        {
+          "name": "Grade_Comp",
+          "bl_idname": "CompositorNodeColorBalance",
+          "type": "COLORBALANCE",
+          "label": "Color Balance \u2014 final grade",
+          "mute": false,
+          "role": "Final colour-balance grade of the whole comp",
+          "inputs": 19,
+          "outputs": 1
+        },
+        {
+          "name": "Composite_Out",
+          "bl_idname": "NodeGroupOutput",
+          "type": "GROUP_OUTPUT",
+          "label": "Composite \u2014 group output",
+          "mute": false,
+          "role": "Composite output (Blender 5.3 compositor group output)",
+          "inputs": 2,
+          "outputs": 0
+        },
+        {
+          "name": "Matte_Output",
+          "bl_idname": "CompositorNodeOutputFile",
+          "type": "OUTPUT_FILE",
+          "label": "File Output \u2014 frame-24 matte",
+          "mute": true,
+          "role": "File Output of Matte_Holdout (unmuted for frame 24 only)",
+          "inputs": 2,
+          "outputs": 0
+        }
+      ],
+      "links": [
+        {
+          "from_node": "RL_FG_Plate",
+          "from_socket": "Image",
+          "to_node": "Key_Green",
+          "to_socket": "Image"
+        },
+        {
+          "from_node": "RL_FG_Plate",
+          "from_socket": "Object Index",
+          "to_node": "ID_Mask_Suzanne",
+          "to_socket": "ID value"
+        },
+        {
+          "from_node": "Key_Green",
+          "from_socket": "Matte",
+          "to_node": "Matte_Holdout",
+          "to_socket": "Value"
+        },
+        {
+          "from_node": "ID_Mask_Suzanne",
+          "from_socket": "Alpha",
+          "to_node": "Matte_Holdout",
+          "to_socket": "Value"
+        },
+        {
+          "from_node": "RL_FG_Plate",
+          "from_socket": "Image",
+          "to_node": "Despill",
+          "to_socket": "Image"
+        },
+        {
+          "from_node": "Despill",
+          "from_socket": "Image",
+          "to_node": "Grade_FG",
+          "to_socket": "Image"
+        },
+        {
+          "from_node": "Grade_FG",
+          "from_socket": "Image",
+          "to_node": "Set_Alpha_Keyed",
+          "to_socket": "Image"
+        },
+        {
+          "from_node": "Matte_Holdout",
+          "from_socket": "Value",
+          "to_node": "Set_Alpha_Keyed",
+          "to_socket": "Alpha"
+        },
+        {
+          "from_node": "RL_BG_Plate",
+          "from_socket": "Image",
+          "to_node": "Alpha_Over_Comp",
+          "to_socket": "Background"
+        },
+        {
+          "from_node": "Set_Alpha_Keyed",
+          "from_socket": "Image",
+          "to_node": "Alpha_Over_Comp",
+          "to_socket": "Foreground"
+        },
+        {
+          "from_node": "ID_Mask_Suzanne",
+          "from_socket": "Alpha",
+          "to_node": "Dilate_Outer",
+          "to_socket": "Mask"
+        },
+        {
+          "from_node": "Dilate_Outer",
+          "from_socket": "Mask",
+          "to_node": "Band_Outer",
+          "to_socket": "Value"
+        },
+        {
+          "from_node": "ID_Mask_Suzanne",
+          "from_socket": "Alpha",
+          "to_node": "Band_Outer",
+          "to_socket": "Value"
+        },
+        {
+          "from_node": "Band_Outer",
+          "from_socket": "Value",
+          "to_node": "Blur_Outer",
+          "to_socket": "Image"
+        },
+        {
+          "from_node": "Blur_Outer",
+          "from_socket": "Image",
+          "to_node": "Gain_Outer",
+          "to_socket": "Value"
+        },
+        {
+          "from_node": "Gain_Outer",
+          "from_socket": "Value",
+          "to_node": "Tint_Outer",
+          "to_socket": "A"
+        },
+        {
+          "from_node": "Rim_Color_Outer",
+          "from_socket": "Color",
+          "to_node": "Tint_Outer",
+          "to_socket": "B"
+        },
+        {
+          "from_node": "ID_Mask_Suzanne",
+          "from_socket": "Alpha",
+          "to_node": "Erode_Inner",
+          "to_socket": "Mask"
+        },
+        {
+          "from_node": "ID_Mask_Suzanne",
+          "from_socket": "Alpha",
+          "to_node": "Band_Inner",
+          "to_socket": "Value"
+        },
+        {
+          "from_node": "Erode_Inner",
+          "from_socket": "Mask",
+          "to_node": "Band_Inner",
+          "to_socket": "Value"
+        },
+        {
+          "from_node": "Band_Inner",
+          "from_socket": "Value",
+          "to_node": "Blur_Inner",
+          "to_socket": "Image"
+        },
+        {
+          "from_node": "Blur_Inner",
+          "from_socket": "Image",
+          "to_node": "Gain_Inner",
+          "to_socket": "Value"
+        },
+        {
+          "from_node": "Gain_Inner",
+          "from_socket": "Value",
+          "to_node": "Tint_Inner",
+          "to_socket": "A"
+        },
+        {
+          "from_node": "Rim_Color_Inner",
+          "from_socket": "Color",
+          "to_node": "Tint_Inner",
+          "to_socket": "B"
+        },
+        {
+          "from_node": "Tint_Outer",
+          "from_socket": "Result",
+          "to_node": "Glow_Sum",
+          "to_socket": "A"
+        },
+        {
+          "from_node": "Tint_Inner",
+          "from_socket": "Result",
+          "to_node": "Glow_Sum",
+          "to_socket": "B"
+        },
+        {
+          "from_node": "Alpha_Over_Comp",
+          "from_socket": "Image",
+          "to_node": "Add_RimGlow",
+          "to_socket": "A"
+        },
+        {
+          "from_node": "Glow_Sum",
+          "from_socket": "Result",
+          "to_node": "Add_RimGlow",
+          "to_socket": "B"
+        },
+        {
+          "from_node": "Add_RimGlow",
+          "from_socket": "Result",
+          "to_node": "Grade_Comp",
+          "to_socket": "Image"
+        },
+        {
+          "from_node": "Grade_Comp",
+          "from_socket": "Image",
+          "to_node": "Composite_Out",
+          "to_socket": "Image"
+        },
+        {
+          "from_node": "Matte_Holdout",
+          "from_socket": "Value",
+          "to_node": "Matte_Output",
+          "to_socket": "Matte"
+        }
+      ],
+      "unused_outputs": [
+        "Key_Green.Image"
+      ],
+      "api_notes": "Blender 5.3.1: compositor = scene.compositing_node_group (CompositorNodeTree) with NodeGroupOutput; no CompositorNodeDespill (use CompositorNodeColorSpill) and no CompositorNodeComposite/MixRGB",
+      "keying": {
+        "key_color": [
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "white_level": 0.75,
+        "black_level": 0.0,
+        "edge_search_size": 2,
+        "edge_tolerance": 0.08,
+        "despill_strength": 0.0
+      },
+      "matte": {
+        "holdout": "Math MAXIMUM(Key_Green.Matte, ID_Mask_Suzanne.Alpha)",
+        "set_alpha": "Replace Alpha"
+      },
+      "colorspill": {
+        "factor": 1.0,
+        "spill_channel": "G",
+        "limit_method": "Average",
+        "limit_strength": 1.0
+      },
+      "alpha_over": {
+        "factor": 1.0,
+        "type": "Over",
+        "straight_alpha": true
+      },
+      "id_mask": {
+        "index": 7,
+        "anti_alias": true
+      },
+      "grades": {
+        "Grade_FG": {
+          "lift": [
+            1.02,
+            1.0,
+            1.03
+          ],
+          "gamma": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "gain": [
+            1.06,
+            1.0,
+            0.94
+          ]
+        },
+        "Grade_Comp": {
+          "lift": [
+            0.985,
+            0.995,
+            1.03
+          ],
+          "gamma": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "gain": [
+            1.03,
+            1.0,
+            0.975
+          ]
+        }
+      },
+      "glow": {
+        "outer_dilate_px": 10,
+        "outer_blur_px": 16.0,
+        "outer_gain": 0.13,
+        "outer_color_linear": [
+          0.049707,
+          0.64448,
+          1.0
+        ],
+        "inner_erode_px": -6,
+        "inner_blur_px": 6.0,
+        "inner_gain": 0.15,
+        "inner_color_linear": [
+          1.0,
+          0.514918,
+          0.187821
+        ]
+      }
+    },
+    "file_bytes": {
+      "renders/composite_48f.mp4": 2828022,
+      "renders/composite_frame_24.png": 1557932,
+      "renders/matte_frame_24.png": 17533,
+      "renders/plate_fg_frame_24.png": 717231,
+      "renders/plate_bg_frame_24.png": 955025,
+      "renders/hero.png": 1095870,
+      "renders/breakdown_frame_24.png": 538616,
+      "renders/sequence_sheet.png": 940049,
+      "model.glb": 576504,
+      "scene.blend": 3615018,
+      "thumbnail.webp": 93776,
+      "assets/program_frame_24.jpg": 159122
+    },
+    "fg_plate": {
+      "corners": {
+        "TL": [
+          0,
+          255,
+          0
+        ],
+        "TR": [
+          0,
+          255,
+          0
+        ],
+        "BL": [
+          0,
+          255,
+          0
+        ],
+        "BR": [
+          0,
+          255,
+          0
+        ]
+      },
+      "perimeter_exact_fraction": 1.0,
+      "exact_green_px": 1613974,
+      "exact_green_fraction": 0.7783439429012345,
+      "backdrop_px_beyond_1px_of_matte": 1609838,
+      "backdrop_non_exact_px": 0,
+      "backdrop_exact_fraction": 1.0,
+      "inside_matte_support_px": 459675,
+      "inside_nonexact_px": 459623,
+      "inside_exact_edge_px": 52,
+      "inside_exact_edge_max_matte_8bit": 1,
+      "shape": [
+        1080,
+        1920,
+        3
+      ]
+    },
+    "matte": {
+      "file": "renders/matte_frame_24.png",
+      "encoding": "8-bit greyscale PNG written by Matte_Output (raw matte x 255, save_as_render off); normalised alpha = byte/255; 255 = opaque Suzanne, 0 = keyed-out green",
+      "pixels": 2073600,
+      "mean_alpha": 0.22018945927136285,
+      "coverage_pct": 22.018945927136286,
+      "min": 0.0,
+      "max": 1.0,
+      "full_255_px": 454441,
+      "full_255_fraction": 0.21915557484567902,
+      "opaque_ge254_px": 454501,
+      "opaque_fraction": 0.2191845100308642,
+      "partial_px": 5174,
+      "partial_fraction": 0.0024951774691358026,
+      "zero_px": 1613925,
+      "zero_fraction": 0.7783203125,
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "holes_alpha0_on_nonbg_px": 0,
+      "core_eroded3_px": 422454,
+      "core_opaque_fraction": 1.0,
+      "core_mean_alpha": 1.0,
+      "iou_vs_fg_silhouette_proxy": 0.9624924989378058,
+      "precision_vs_fg_silhouette_proxy": 0.9626126668784019,
+      "zero_alpha_non_exact_px": 3
+    },
+    "frame24": {
+      "file": "renders/composite_frame_24.png",
+      "test": "G > R + 0.3 AND G > B + 0.3 on sRGB-encoded 8-bit values / 255",
+      "threshold": 0.3,
+      "pixels": 2073600,
+      "count": 0,
+      "proportion_fraction": 0.0,
+      "proportion_pct": 0.0,
+      "max_margin": 0.050980392156862786,
+      "max_margin_px": [
+        1,
+        499
+      ],
+      "max_margin_rgb": [
+        229,
+        248,
+        235
+      ],
+      "count_gt_0p2": 0,
+      "mean_rgb": [
+        121.872,
+        118.023,
+        132.183
+      ],
+      "target_pct": 0.5,
+      "target_met": true,
+      "mean_rgb_0_255": [
+        121.872,
+        118.023,
+        132.183
+      ]
+    },
+    "bg_plate": {
+      "shape": [
+        1080,
+        1920,
+        3
+      ],
+      "mean_rgb_0_255": [
+        113.958,
+        131.817,
+        148.813
+      ],
+      "green_excess_px": 0,
+      "max_margin": 0.04313725490196074
+    },
+    "hero": {
+      "shape": [
+        1000,
+        1600,
+        3
+      ],
+      "mean_rgb_0_255": [
+        122.838,
+        117.011,
+        130.429
+      ],
+      "composite_mean_rgb": [
+        121.872,
+        118.023,
+        132.183
+      ],
+      "max_mean_delta": 1.7538900655864325,
+      "green_excess_px": 0
+    },
+    "stills": {
+      "hero.png": "1600 1000 PNG",
+      "breakdown_frame_24.png": "1600 1000 PNG",
+      "sequence_sheet.png": "1600 1000 PNG",
+      "thumbnail.webp": "1600 1000 WEBP"
+    },
+    "mp4": {
+      "file": "renders/composite_48f.mp4",
+      "bytes": 2828022,
+      "codec": "h264",
+      "profile": "High",
+      "pix_fmt": "yuv420p",
+      "width": 1920,
+      "height": 1080,
+      "fps": "24/1",
+      "frames_decoded": 48,
+      "duration_s": 2.0,
+      "bit_rate_kbps": 11306,
+      "size_mb": 2.697,
+      "faststart": true,
+      "color": {
+        "space": "bt709",
+        "primaries": "bt709",
+        "transfer": "bt709",
+        "range": "tv"
+      },
+      "frame24_vs_png": {
+        "mae_0_255": 1.2457,
+        "psnr_db": 40.496,
+        "max_abs_diff": 133,
+        "green_excess_px": 0,
+        "green_excess_pct": 0.0
+      },
+      "motion_mae": {
+        "frame1_vs_24": 15.82,
+        "frame24_vs_48": 16.017,
+        "frame1_vs_48": 8.793
+      }
+    },
+    "glb": {
+      "file": "model.glb",
+      "bytes": 576504,
+      "mb": 0.55,
+      "nodes": 22,
+      "meshes": 20,
+      "triangles": 17556,
+      "materials": 10,
+      "images": 1,
+      "textures": 1,
+      "animations": [
+        {
+          "name": "GreenScreen_48f",
+          "channels": 3
+        }
+      ],
+      "clip_keys": 48,
+      "clip_t_end": 1.958333,
+      "yaw_span_deg": 352.5,
+      "image_bytes": 159122,
+      "export_checks": [
+        39,
+        39
+      ],
+      "export_checks_passed": true
+    },
+    "manifest": {
+      "title": "Key Stage",
+      "description_chars": 236,
+      "tags": [
+        "Compositing",
+        "Green screen",
+        "VFX",
+        "Animated",
+        "Procedural"
+      ],
+      "shape": "wide",
+      "accent": "#FF6B2C",
+      "viewer": {
+        "defaultView": "hero",
+        "exposure": 1.0,
+        "bloom": 0.0,
+        "environmentIntensity": 0.9,
+        "heroDirection": [
+          -0.0718,
+          0.2883,
+          0.9549
+        ]
+      }
+    },
+    "docs": {
+      "readme_bytes": 42263,
+      "missing_quoted_strings": [],
+      "missing_node_names": []
+    },
+    "reproduction": {
+      "render_seconds": 3.76,
+      "device": "GPU",
+      "mae_vs_saved_composite_0_255": 0.0103,
+      "max_diff": 1,
+      "rendered_green_excess_px": 0,
+      "matte_mean_alpha_rerender": 0.22018945927136285,
+      "matte_mae_vs_saved_0_255": 0.0,
+      "glow_halo_zone_px": 121785,
+      "glow_halo_zone_mean_0_255": 7.785,
+      "glow_halo_zone_max_0_255": 62.0,
+      "glow_inner_band_px": 32043,
+      "glow_inner_band_mean_0_255": 31.096,
+      "glow_inner_band_max_0_255": 89.0,
+      "glow_altered_px_gt4_0_255": 89296,
+      "glow_altered_fraction": 0.04306327160493827,
+      "glow_altered_in_halo_zone_fraction": 0.6046407453861316,
+      "glow_altered_far_px": 0,
+      "glow_green_excess_px": 0
+    }
+  },
+  "sections": {
+    "scene": {
+      "passed": 16,
+      "total": 16,
+      "failed_labels": []
+    },
+    "output": {
+      "passed": 5,
+      "total": 5,
+      "failed_labels": []
+    },
+    "compositor": {
+      "passed": 18,
+      "total": 18,
+      "failed_labels": []
+    },
+    "artifacts": {
+      "passed": 2,
+      "total": 2,
+      "failed_labels": []
+    },
+    "matte": {
+      "passed": 5,
+      "total": 5,
+      "failed_labels": []
+    },
+    "fg_plate": {
+      "passed": 4,
+      "total": 4,
+      "failed_labels": []
+    },
+    "frame24": {
+      "passed": 3,
+      "total": 3,
+      "failed_labels": []
+    },
+    "bg_plate": {
+      "passed": 1,
+      "total": 1,
+      "failed_labels": []
+    },
+    "stills": {
+      "passed": 2,
+      "total": 2,
+      "failed_labels": []
+    },
+    "mp4": {
+      "passed": 5,
+      "total": 5,
+      "failed_labels": []
+    },
+    "glb": {
+      "passed": 6,
+      "total": 6,
+      "failed_labels": []
+    },
+    "manifest": {
+      "passed": 3,
+      "total": 3,
+      "failed_labels": []
+    },
+    "docs": {
+      "passed": 2,
+      "total": 2,
+      "failed_labels": []
+    },
+    "reproduce": {
+      "passed": 4,
+      "total": 4,
+      "failed_labels": []
+    }
+  },
+  "checks": [
+    {
+      "section": "scene",
+      "label": "scenes present: Scene_FG, Scene_BG, Scene_Comp, Scene_Exhibit",
+      "ok": true,
+      "detail": "scenes=['Scene_BG', 'Scene_Comp', 'Scene_Exhibit', 'Scene_FG']"
+    },
+    {
+      "section": "scene",
+      "label": "file opens with Scene_Comp active (the compositing scene)",
+      "ok": true,
+      "detail": "Scene_Comp"
+    },
+    {
+      "section": "output",
+      "label": "output scene is 1920 x 1080 @ 100%, square pixels",
+      "ok": true,
+      "detail": "1920 x 1080 @ 100%"
+    },
+    {
+      "section": "output",
+      "label": "output frame rate 24 fps",
+      "ok": true,
+      "detail": "fps=24/1.0"
+    },
+    {
+      "section": "output",
+      "label": "output frame range 1-48 = 48 frames",
+      "ok": true,
+      "detail": "frame_start=1 frame_end=48 frames=48"
+    },
+    {
+      "section": "output",
+      "label": "compositing enabled on Scene_Comp with a real CompositorNodeTree assigned",
+      "ok": true,
+      "detail": "use_compositing=True group=Comp_TwoLayer_Key"
+    },
+    {
+      "section": "output",
+      "label": "Scene_Comp colour management: Standard / None / exposure 0 / gamma 1",
+      "ok": true,
+      "detail": "Standard / None / exp 0.0 / gamma 1.0"
+    },
+    {
+      "section": "scene",
+      "label": "Scene_FG: 1920 x 1080 @ 100%, 24 fps, frames 1-48, Cycles",
+      "ok": true,
+      "detail": "1920x1080 24 fps 1-48 CYCLES"
+    },
+    {
+      "section": "scene",
+      "label": "Scene_FG: Standard view transform, look None, exposure 0",
+      "ok": true,
+      "detail": "Standard / None / 0.0"
+    },
+    {
+      "section": "scene",
+      "label": "Scene_FG contains the real Blender Suzanne mesh (primitive_monkey_add cage: 507 verts, 500 faces) with a level-2 Subdivision Surface modifier",
+      "ok": true,
+      "detail": "verts=507 faces=500 modifiers=[('SUBSURF', 2)]"
+    },
+    {
+      "section": "scene",
+      "label": "Suzanne pass_index = 7 and Scene_FG view layer renders the object-index pass",
+      "ok": true,
+      "detail": "pass_index=7 use_pass_object_index=True"
+    },
+    {
+      "section": "scene",
+      "label": "Suzanne yaw: frame 1 = -210.5 deg, frame 13 = -120.5, frame 24 = -38.0, frame 48 = +142.0, frame 49 = +149.5 (360 deg / 48 frames = 7.5 deg per frame, pitch/roll 0)",
+      "ok": true,
+      "detail": "yaw(1)=-210.500 yaw(13)=-120.500 yaw(24)=-38.000 yaw(48)=142.000 yaw(49)=149.500; pitch/roll=0"
+    },
+    {
+      "section": "scene",
+      "label": "yaw F-curve: one curve, LINEAR keys at frame 1 (-210.5 deg) and frame 49 (+149.5 deg)",
+      "ok": true,
+      "detail": "keys=[(1.0, -3.673918, 'LINEAR'), (49.0, 2.609267, 'LINEAR')] action=Suzanne_Yaw_360"
+    },
+    {
+      "section": "scene",
+      "label": "green backdrop material is pure Emission (0, 1, 0) x 1.0",
+      "ok": true,
+      "detail": "color=[0.0, 1.0, 0.0, 1.0] strength=1.0"
+    },
+    {
+      "section": "scene",
+      "label": "Scene_FG: studio rig (key, fill, cyan rim, warm kicker) and Cam_FG",
+      "ok": true,
+      "detail": "lights=['FG_Fill', 'FG_Key', 'FG_Rim_Cyan', 'FG_Rim_Warm'] camera=Cam_FG"
+    },
+    {
+      "section": "scene",
+      "label": "Scene_FG renders without the denoiser at high sample count (flat emission borders stay byte-exact)",
+      "ok": true,
+      "detail": "samples=320 denoise=False engine=CYCLES"
+    },
+    {
+      "section": "scene",
+      "label": "Scene_BG: 1920 x 1080 @ 100%, 24 fps, frames 1-48, Cycles, Standard view transform",
+      "ok": true,
+      "detail": "1920x1080 24 fps 1-48 CYCLES Standard"
+    },
+    {
+      "section": "scene",
+      "label": "Scene_BG: ground mesh Dune_Field (seeded procedural relief), 8 mesa buttes, Sun_BG lamp and a procedural node world",
+      "ok": true,
+      "detail": "dune_verts=101437 mesas=8 sun=True world=W_BG_DesertSky"
+    },
+    {
+      "section": "scene",
+      "label": "Scene_BG camera Cam_BG drifts over the 48 frames (keyed push-in + pan)",
+      "ok": true,
+      "detail": "cam drift 4.741 m from [-0.15, -48.0, 3.62] to [0.95, -43.4, 3.3]; fcurves=6"
+    },
+    {
+      "section": "scene",
+      "label": "Scene_BG sky is a procedural elevation gradient with sun glow/disc (ColorRamp + math nodes, no HDRI)",
+      "ok": true,
+      "detail": "world nodes=20 ramps=1 math=5 env_texture=False"
+    },
+    {
+      "section": "scene",
+      "label": "Scene_Exhibit holds Exhibit + Studio collections (Studio cameras/lights are never exported)",
+      "ok": true,
+      "detail": "Exhibit=22 Studio=5"
+    },
+    {
+      "section": "compositor",
+      "label": "compositor node group is a CompositorNodeTree with 26 nodes and 31 links",
+      "ok": true,
+      "detail": "group=Comp_TwoLayer_Key nodes=26 links=31"
+    },
+    {
+      "section": "compositor",
+      "label": "all nodes belong to the documented set (names unique, one role each)",
+      "ok": true,
+      "detail": "unexpected=[] missing=[]"
+    },
+    {
+      "section": "compositor",
+      "label": "Blender 5.3.1 API facts: no CompositorNodeDespill / CompositorNodeComposite / CompositorNodeMixRGB types exist; NodeGroupOutput + ColorSpill + ShaderNodeMix are used instead",
+      "ok": true,
+      "detail": "checked bpy.types"
+    },
+    {
+      "section": "compositor",
+      "label": "all 31 compositor wires match the documented chain (FG plate -> Keying + ID holdout + Despill -> Grade_FG -> Set Alpha -> Alpha Over; mask -> two glow bands -> Add -> Grade_Comp -> Output; Matte_Holdout -> File Output)",
+      "ok": true,
+      "detail": "31/31"
+    },
+    {
+      "section": "compositor",
+      "label": "no stray wires: Key_Green.Image is the only unconnected output (the keyer's zeroed plate is deliberately not used; RGB comes from Despill on the raw plate)",
+      "ok": true,
+      "detail": "unexpected links=[]; Key_Green.Image linked=False"
+    },
+    {
+      "section": "compositor",
+      "label": "Key_Green: Keying key colour (0,1,0), White Level 0.75, Black Level 0.0, Edge Search 2, Edge Tolerance 0.08, post blur/dilate/feather 0/0/0, built-in despill off (unused output)",
+      "ok": true,
+      "detail": "key=[0.0, 1.0, 0.0, 1.0] white=0.75 black=0.0 edge=2 tol=0.080 despill=0.0"
+    },
+    {
+      "section": "compositor",
+      "label": "Despill: Color Spill Factor 1.0, Spill Channel G, Limit Method Average (G clamped to mean of R/B), Limit Strength 1.0, on the raw FG plate",
+      "ok": true,
+      "detail": "fac=1.0 spill=G limit=Average/1.0"
+    },
+    {
+      "section": "compositor",
+      "label": "Matte_Holdout: Math MAXIMUM (clamped) of Keying.Matte and the anti-aliased object-index mask -> keyed matte with Suzanne's clipped highlights held opaque",
+      "ok": true,
+      "detail": "op=MAXIMUM clamp=True inputs=(('Key_Green', 'Matte', 'Matte'), ('ID_Mask_Suzanne', 'Alpha', 'Alpha'))"
+    },
+    {
+      "section": "compositor",
+      "label": "Set_Alpha_Keyed: Set Alpha Type 'Replace Alpha', Image <- Grade_FG, Alpha <- Matte_Holdout",
+      "ok": true,
+      "detail": "type=Replace Alpha image<-Grade_FG alpha<-Matte_Holdout"
+    },
+    {
+      "section": "compositor",
+      "label": "Alpha_Over_Comp: Alpha Over Factor 1.0, Type Over, Straight Alpha on (Set Alpha supplies straight RGBA)",
+      "ok": true,
+      "detail": "fac=1.0 type=Over straight_alpha=True"
+    },
+    {
+      "section": "compositor",
+      "label": "ID_Mask_Suzanne: Index 7, Anti-Alias on",
+      "ok": true,
+      "detail": "index=7 aa=True"
+    },
+    {
+      "section": "compositor",
+      "label": "Grade_FG and Grade_Comp: Lift/Gamma/Gain colour balance values match the build (warm FG match + final grade)",
+      "ok": true,
+      "detail": "Grade_FG: lift=[1.02, 1.0, 1.03] gamma=[1.0, 1.0, 1.0] gain=[1.06, 1.0, 0.94]; Grade_Comp: lift=[0.985, 0.995, 1.03] gamma=[1.0, 1.0, 1.0] gain=[1.03, 1.0, 0.975]"
+    },
+    {
+      "section": "compositor",
+      "label": "rim glow: outer dilate +10 px / Gaussian blur 16 px / gain 0.13 cyan; inner erode -6 px / blur 6 px / gain 0.15 warm gold",
+      "ok": true,
+      "detail": "dilate=10 erode=-6 blur=16.0/6.0 gain=0.13/0.15"
+    },
+    {
+      "section": "compositor",
+      "label": "mix nodes: Tint_Outer/Tint_Inner RGBA MULTIPLY, Glow_Sum/Add_RimGlow RGBA ADD, all Factor 1.0",
+      "ok": true,
+      "detail": "{'Tint_Outer': (1.0, 'MULTIPLY'), 'Tint_Inner': (1.0, 'MULTIPLY'), 'Glow_Sum': (1.0, 'ADD'), 'Add_RimGlow': (1.0, 'ADD')}"
+    },
+    {
+      "section": "compositor",
+      "label": "rim colours: outer cyan (linear 0.0509, 0.6445, 1.0) and inner warm gold (1.0, 0.512, 0.174) \u2014 neither can add green excess",
+      "ok": true,
+      "detail": "{'Rim_Color_Outer': [0.049707, 0.64448, 1.0, 1.0], 'Rim_Color_Inner': [1.0, 0.514918, 0.187821, 1.0]}"
+    },
+    {
+      "section": "compositor",
+      "label": "Matte_Output: File Output, 8-bit BW PNG, raw (save_as_render off), muted in the saved file (unmuted by the render script only on frame 24), fed by Matte_Holdout",
+      "ok": true,
+      "detail": "PNG/BW/8 save_as_render=False mute=True src=('Matte_Holdout', 'Value', 'Value')"
+    },
+    {
+      "section": "compositor",
+      "label": "RL_FG_Plate reads Scene_FG / ViewLayer and exposes 'Object Index'; RL_BG_Plate reads Scene_BG / ViewLayer",
+      "ok": true,
+      "detail": "FG=Scene_FG/ViewLayer outputs=['Image', 'Alpha', 'Object Index'] BG=Scene_BG/ViewLayer"
+    },
+    {
+      "section": "compositor",
+      "label": "group interface exposes one colour output 'Image' wired from Composite_Out",
+      "ok": true,
+      "detail": "interface outputs=[('Image', 'NodeSocketColor')]"
+    },
+    {
+      "section": "artifacts",
+      "label": "all rendered deliverables exist in renders/",
+      "ok": true,
+      "detail": "8 files: ['composite_48f.mp4', 'composite_frame_24.png', 'matte_frame_24.png', 'plate_fg_frame_24.png', 'plate_bg_frame_24.png', 'hero.png', 'breakdown_frame_24.png', 'sequence_sheet.png']"
+    },
+    {
+      "section": "artifacts",
+      "label": "PNG formats: composite / FG plate / BG plate 1920x1080 8-bit RGB; matte 1920x1080 8-bit greyscale; hero + extras 1600x1000 8-bit RGB",
+      "ok": true,
+      "detail": "{'composite_frame_24.png': [1920, 1080, 8, 2], 'plate_fg_frame_24.png': [1920, 1080, 8, 2], 'plate_bg_frame_24.png': [1920, 1080, 8, 2], 'matte_frame_24.png': [1920, 1080, 8, 0], 'hero.png': [1600, 1000, 8, 2], 'breakdown_frame_24.png': [1600, 1000, 8, 2], 'sequence_sheet.png': [1600, 1000, 8, 2]}"
+    },
+    {
+      "section": "matte",
+      "label": "matte_frame_24.png is single-channel 8-bit greyscale at 1920x1080",
+      "ok": true,
+      "detail": "shape=(1080, 1920, 1)"
+    },
+    {
+      "section": "matte",
+      "label": "mean alpha of the matte at frame 24 is inside the expected 0.08-0.35 band",
+      "ok": true,
+      "detail": "mean alpha = 0.220189 over 2,073,600 px"
+    },
+    {
+      "section": "matte",
+      "label": "matte spans 0..1 (min 0, max 255), corners 0 (green keyed out), solid opaque interior with anti-aliased edge",
+      "ok": true,
+      "detail": "min=0 max=255 corners=[0, 0, 0, 0] full-255=454441 opaque>=254=454501 partial=5174 zero=1613925"
+    },
+    {
+      "section": "fg_plate",
+      "label": "plate_fg_frame_24.png corners are exactly RGB (0, 255, 0)",
+      "ok": true,
+      "detail": "{'TL': [0, 255, 0], 'TR': [0, 255, 0], 'BL': [0, 255, 0], 'BR': [0, 255, 0]}"
+    },
+    {
+      "section": "fg_plate",
+      "label": "plate_fg_frame_24.png outer 1-px perimeter is 100% exactly (0, 255, 0)",
+      "ok": true,
+      "detail": "6,000/6,000 perimeter pixels exact"
+    },
+    {
+      "section": "fg_plate",
+      "label": "every FG pixel beyond 1 px of the matte support is byte-exact (0, 255, 0) \u2014 the backdrop is pure green everywhere outside Suzanne",
+      "ok": true,
+      "detail": "1,609,838 backdrop pixels, 0 exceptions; exact (0,255,0) total 1,613,974 (77.83% of frame)"
+    },
+    {
+      "section": "fg_plate",
+      "label": "Suzanne is not green: >= 99.9% of pixels inside the matte support differ from (0, 255, 0) (the few exact ones are 1/255 edge rounding)",
+      "ok": true,
+      "detail": "inside matte support: non-exact 459,623 / 459,675, exact edge pixels 52 with max matte 1/255"
+    },
+    {
+      "section": "matte",
+      "label": "matte isolates Suzanne with no keyed-out holes: 0 px of non-green Suzanne at alpha 0, opaque core = 100%, IoU >= 0.95 vs the green-dominance silhouette proxy, <= 100 px residue at 0",
+      "ok": true,
+      "detail": "holes at 0: 0 px; below 0.5: 57 px; core (eroded 3 px, 422,454 px) >= 254: 100.000% (mean 1.00000); IoU(alpha>=0.5 vs FG non-green-dominant)=0.96249 precision=0.96261; matte==0 & non-exact=3 px"
+    },
+    {
+      "section": "matte",
+      "label": "key matte does not leak onto the backdrop: at most 100 exact-green plate pixels carry alpha > 0 and only at 2/255 or less",
+      "ok": true,
+      "detail": "52 exact-green plate pixels inside matte support, max alpha there 1/255"
+    },
+    {
+      "section": "frame24",
+      "label": "composite_frame_24.png is 1920x1080 8-bit RGB (sRGB-encoded values normalised /255 for the test)",
+      "ok": true,
+      "detail": "shape=(1080, 1920, 3)"
+    },
+    {
+      "section": "frame24",
+      "label": "proportion of pixels in final frame 24 with G > R + 0.3 AND G > B + 0.3 is below 0.5%",
+      "ok": true,
+      "detail": "0 / 2,073,600 px = 0.0000% (max margin min(G-R,G-B) = 0.0510 at px [1, 499] rgb [229, 248, 235])"
+    },
+    {
+      "section": "frame24",
+      "label": "green-excess count in final frame 24 is not just small but zero",
+      "ok": true,
+      "detail": "0 px above the 0.30 threshold; pixels above 0.20: 0; frame mean RGB [121.872, 118.023, 132.183]"
+    },
+    {
+      "section": "bg_plate",
+      "label": "plate_bg_frame_24.png is 1920x1080 RGB and has no green-excess pixels either (sky / dunes / mesas stay out of the green test)",
+      "ok": true,
+      "detail": "green-excess px=0 max margin=0.0431 mean rgb=[113.958, 131.817, 148.813]"
+    },
+    {
+      "section": "stills",
+      "label": "hero.png 1600x1000 is the 16:10 crop of final frame 24 (channel means within 4/255 of the composite) and passes the green test",
+      "ok": true,
+      "detail": "max |mean channel delta| vs composite = 1.754/255; hero green-excess px = 0"
+    },
+    {
+      "section": "stills",
+      "label": "thumbnail.webp is a 1600x1000 WEBP card and the extras are 1600x1000 PNGs",
+      "ok": true,
+      "detail": "{'hero.png': '1600 1000 PNG', 'breakdown_frame_24.png': '1600 1000 PNG', 'sequence_sheet.png': '1600 1000 PNG', 'thumbnail.webp': '1600 1000 WEBP'}"
+    },
+    {
+      "section": "mp4",
+      "label": "MP4 is H.264 High, yuv420p, 1920x1080, 24 fps, 48 decoded frames, 2.000 s",
+      "ok": true,
+      "detail": "h264 High yuv420p 1920x1080 24/1 frames=48 duration=2.000 s bitrate=11306 kb/s bytes=2828022"
+    },
+    {
+      "section": "mp4",
+      "label": "MP4 colour tags bt709 (primaries / transfer / matrix) with tv range and faststart (moov before mdat)",
+      "ok": true,
+      "detail": "space=bt709 primaries=bt709 transfer=bt709 range=tv moov@36 mdat@1395"
+    },
+    {
+      "section": "mp4",
+      "label": "MP4 frame 24 matches the saved composite_frame_24.png (H.264 loss only: MAE < 3/255, PSNR > 32 dB)",
+      "ok": true,
+      "detail": "MAE=1.246/255 PSNR=40.50 dB max abs diff=133"
+    },
+    {
+      "section": "mp4",
+      "label": "MP4 frame 24 also passes the green-excess test (< 0.5%)",
+      "ok": true,
+      "detail": "0 px = 0.0000% max margin 0.0784"
+    },
+    {
+      "section": "mp4",
+      "label": "MP4 frames differ over time: Suzanne turns and the BG camera drifts (frame 1 vs 24 and 24 vs 48 mean abs diff > 4/255)",
+      "ok": true,
+      "detail": "MAE(frame1,frame24)=15.82 MAE(frame24,frame48)=16.02 MAE(frame1,frame48)=8.79"
+    },
+    {
+      "section": "glb",
+      "label": "model.glb is a valid glTF 2.0 binary under 8 MB",
+      "ok": true,
+      "detail": "576,504 bytes = 0.550 MB, declared length 576504"
+    },
+    {
+      "section": "glb",
+      "label": "GLB nodes are exactly the 22 Exhibit objects (Ex_Suzanne, Ex_Cyclorama, Ex_Monitor_Rig, Ex_Mon_Screen, Stage_Deck, Ex_Softbox_Rig ...) and no Studio / shot-scene nodes",
+      "ok": true,
+      "detail": "22 nodes, 20 meshes, 17,556 triangles, 10 materials, 1 image, 1 texture, 1 animation"
+    },
+    {
+      "section": "glb",
+      "label": "one clip 'GreenScreen_48f': translation + rotation + scale channels on Ex_Suzanne only",
+      "ok": true,
+      "detail": "channels=[('Ex_Suzanne', 'rotation'), ('Ex_Suzanne', 'scale'), ('Ex_Suzanne', 'translation')]"
+    },
+    {
+      "section": "glb",
+      "label": "48 LINEAR rotation keys, t = 0 .. 1.958333 s, pure yaw spanning 352.5 deg (7.5 deg per key, head really turns)",
+      "ok": true,
+      "detail": "keys=48 t_end=1.958333 s yaw span=352.5000 deg q0=[0.0, -0.32557, -0.0, 0.94552] q_last=[0.0, -0.38671, -0.0, 0.9222]"
+    },
+    {
+      "section": "glb",
+      "label": "GLB materials: Ex_Cyclorama_Green emissive (0,1,0); Ex_Screen_Program_Frame24 has the embedded 1280x720 JPEG emissive texture",
+      "ok": true,
+      "detail": "cyc emissive=[0, 1, 0] screen emissiveTexture={'index': 0} image=image/jpeg 159,122 bytes"
+    },
+    {
+      "section": "glb",
+      "label": "export_glb.py readback report: all structural checks passed and agrees with the saved GLB",
+      "ok": true,
+      "detail": "39/39 export checks, report bytes=576504 file bytes=576504"
+    },
+    {
+      "section": "manifest",
+      "label": "model.json: title, description 200-320 chars",
+      "ok": true,
+      "detail": "title='Key Stage' description_chars=236"
+    },
+    {
+      "section": "manifest",
+      "label": "model.json: shape 'wide', accent hex, 3+ tags",
+      "ok": true,
+      "detail": "shape=wide accent=#FF6B2C tags=['Compositing', 'Green screen', 'VFX', 'Animated', 'Procedural']"
+    },
+    {
+      "section": "manifest",
+      "label": "model.json viewer uses only allowed keys and heroDirection matches the exhibit hero camera (glTF Y-up, unit length)",
+      "ok": true,
+      "detail": "viewer={'defaultView': 'hero', 'exposure': 1.0, 'bloom': 0.0, 'environmentIntensity': 0.9, 'heroDirection': [-0.0718, 0.2883, 0.9549]} exhibit hero dir=[-0.0718, 0.2883, 0.9549]"
+    },
+    {
+      "section": "docs",
+      "label": "README.md quotes the measured mean alpha, green-excess proportion, frame range and lists the compositor nodes with bl_idnames",
+      "ok": true,
+      "detail": "missing strings=[]"
+    },
+    {
+      "section": "docs",
+      "label": "README.md node table names all 26 compositor nodes",
+      "ok": true,
+      "detail": "missing node names=[]"
+    },
+    {
+      "section": "reproduce",
+      "label": "re-rendering Scene_Comp frame 24 in memory from scene.blend reproduces the saved composite_frame_24.png (mean abs diff < 1/255, green-excess px = 0)",
+      "ok": true,
+      "detail": "MAE=0.0103/255 max diff=1 rendered green-excess px=0 (3.8 s, compositor device GPU)"
+    },
+    {
+      "section": "reproduce",
+      "label": "re-rendered keyed matte (Matte_Holdout -> File Output) reproduces renders/matte_frame_24.png (mean alpha within 0.0002, mean abs pixel diff < 0.5/255)",
+      "ok": true,
+      "detail": "mean alpha re-render=0.220189 saved=0.220189 MAE=0.0000/255"
+    },
+    {
+      "section": "reproduce",
+      "label": "Add_RimGlow measurably contributes but stays subtle: halo-zone mean delta 0.3-8/255, halo-zone max delta < 80/255, altered pixels (>4/255) < 5% of the frame, nothing changed >45 px from Suzanne",
+      "ok": true,
+      "detail": "halo zone 121,785 px: mean |delta|=7.785/255 max=62.0/255; altered >4/255: 89,296 px = 4.31% of frame (60.5% of them in halo zone, 0 farther than 45 px); green-excess px with glow = 0"
+    },
+    {
+      "section": "reproduce",
+      "label": "inner rim band (within 8 px inside the silhouette) gets a soft warm additive lift: mean delta 1-32/255, max delta < 96/255, 0 green-excess pixels in the glow render",
+      "ok": true,
+      "detail": "inner band 32,043 px: mean |delta|=31.096/255 max=89.0/255; green-excess px=0"
+    }
+  ]
+}

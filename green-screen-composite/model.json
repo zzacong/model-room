@@ -1,0 +1,24 @@
+{
+  "title": "Key Stage",
+  "description": "Two Blender scenes and one compositor: coral Suzanne turns a full 360 degrees over 48 frames before a pure-green emission backdrop, is keyed, despilled and graded, then placed over a procedural desert sunset with an index-mask rim glow.",
+  "tags": [
+    "Compositing",
+    "Green screen",
+    "VFX",
+    "Animated",
+    "Procedural"
+  ],
+  "shape": "wide",
+  "accent": "#FF6B2C",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.0,
+    "bloom": 0.0,
+    "environmentIntensity": 0.9,
+    "heroDirection": [
+      -0.0718,
+      0.2883,
+      0.9549
+    ]
+  }
+}

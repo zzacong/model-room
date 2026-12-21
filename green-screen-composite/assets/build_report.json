@@ -1,0 +1,814 @@
+{
+  "blender_version": "5.3.1",
+  "preview": false,
+  "shot": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frame_start": 1,
+    "frame_end": 48,
+    "frames": 48,
+    "measured_frame": 24
+  },
+  "output": {
+    "mp4": "renders/composite_48f.mp4",
+    "frame_24": "renders/composite_frame_24.png",
+    "matte_24": "renders/matte_frame_24.png",
+    "fg_plate_24": "renders/plate_fg_frame_24.png",
+    "bg_plate_24": "renders/plate_bg_frame_24.png"
+  },
+  "scenes": {
+    "Scene_FG": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "samples": 320,
+      "denoise": false,
+      "camera": "Cam_FG",
+      "lens_mm": 50.0,
+      "view_transform": "Standard",
+      "look": "None",
+      "backdrop": "Emission (0,1,0) x 1.0",
+      "suzanne_pass_index": 7,
+      "yaw_start_frame_1_deg": -210.5,
+      "yaw_frame_24_deg": -38.0,
+      "yaw_per_frame_deg": 7.5,
+      "lights": [
+        {
+          "name": "FG_Key",
+          "loc": [
+            -4.2,
+            -3.3,
+            3.5
+          ],
+          "power_w": 540.0,
+          "color": "#FFD0A6",
+          "size": [
+            2.6,
+            2.6
+          ]
+        },
+        {
+          "name": "FG_Fill",
+          "loc": [
+            4.0,
+            -3.8,
+            0.4
+          ],
+          "power_w": 115.0,
+          "color": "#9CC8FF",
+          "size": [
+            3.4,
+            3.4
+          ]
+        },
+        {
+          "name": "FG_Rim_Cyan",
+          "loc": [
+            2.75,
+            2.6,
+            2.2
+          ],
+          "power_w": 800.0,
+          "color": "#46D6FF",
+          "size": [
+            1.3,
+            1.8
+          ]
+        },
+        {
+          "name": "FG_Rim_Warm",
+          "loc": [
+            -3.0,
+            2.2,
+            1.4
+          ],
+          "power_w": 400.0,
+          "color": "#FFB25E",
+          "size": [
+            1.2,
+            1.6
+          ]
+        }
+      ]
+    },
+    "Scene_BG": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "samples": 40,
+      "denoise": true,
+      "camera": "Cam_BG",
+      "lens_mm": 40.0,
+      "view_transform": "Standard",
+      "sun_dir": [
+        -0.511415,
+        0.851138,
+        0.118404
+      ],
+      "dunes": {
+        "h_ref_m": 15.390821290912882,
+        "min_z_m": -16.698257835241183,
+        "max_z_m": 3.1472163970330733,
+        "verts": 101437,
+        "quads": 100800,
+        "x_range": [
+          -440.0,
+          440.0
+        ],
+        "y_range": [
+          -90.0,
+          860.0
+        ]
+      },
+      "camera_keys": [
+        {
+          "frame": 1,
+          "loc": [
+            -0.15,
+            -48.0,
+            3.62
+          ],
+          "target": [
+            -0.55,
+            120.0,
+            12.55
+          ]
+        },
+        {
+          "frame": 48,
+          "loc": [
+            0.95,
+            -43.4,
+            3.3
+          ],
+          "target": [
+            0.45,
+            116.0,
+            12.05
+          ]
+        }
+      ]
+    },
+    "Scene_Comp": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "frame_start": 1,
+      "frame_end": 48,
+      "fps": 24,
+      "compositing_node_group": "Comp_TwoLayer_Key",
+      "use_compositing": true,
+      "compositor_device": "GPU",
+      "view_transform": "Standard"
+    }
+  },
+  "compositor_parameters": {
+    "keying": {
+      "pre_blur": 0,
+      "balance": 0.5,
+      "black": 0.0,
+      "white": 0.75,
+      "edge_size": 2,
+      "tolerance": 0.08,
+      "garbage": 0.0,
+      "core": 0.0,
+      "post_blur": 0,
+      "dilate": 0,
+      "feather": 0,
+      "falloff": "Smooth",
+      "despill_strength": 0.0,
+      "despill_balance": 0.5
+    },
+    "colorspill": {
+      "factor": 1.0,
+      "spill_channel": "G",
+      "limit_method": "Average",
+      "limit_strength": 1.0
+    },
+    "grade_fg": {
+      "lift": [
+        1.02,
+        1.0,
+        1.03
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.06,
+        1.0,
+        0.94
+      ]
+    },
+    "matte_holdout": {
+      "op": "MAXIMUM",
+      "inputs": [
+        "Key_Green.Matte",
+        "ID_Mask_Suzanne.Alpha"
+      ]
+    },
+    "set_alpha": {
+      "type": "Replace Alpha"
+    },
+    "alpha_over": {
+      "factor": 1.0,
+      "type": "Over",
+      "straight_alpha": true
+    },
+    "id_mask": {
+      "index": 7,
+      "anti_alias": true
+    },
+    "rim_glow": {
+      "outer_dilate": 10,
+      "outer_blur": 16.0,
+      "outer_gain": 0.13,
+      "outer_color": "#3FD2FF",
+      "inner_erode": 6,
+      "inner_blur": 6.0,
+      "inner_gain": 0.15,
+      "inner_color": "#FFBE78"
+    },
+    "grade_comp": {
+      "lift": [
+        0.985,
+        0.995,
+        1.03
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.03,
+        1.0,
+        0.975
+      ]
+    }
+  },
+  "compositor_nodes": [
+    {
+      "name": "RL_FG_Plate",
+      "label": "Render Layers \u2014 Scene_FG",
+      "bl_idname": "CompositorNodeRLayers",
+      "type": "R_LAYERS",
+      "mute": false
+    },
+    {
+      "name": "RL_BG_Plate",
+      "label": "Render Layers \u2014 Scene_BG",
+      "bl_idname": "CompositorNodeRLayers",
+      "type": "R_LAYERS",
+      "mute": false
+    },
+    {
+      "name": "Key_Green",
+      "label": "Keying \u2014 pure green (0,1,0)",
+      "bl_idname": "CompositorNodeKeying",
+      "type": "KEYING",
+      "mute": false
+    },
+    {
+      "name": "ID_Mask_Suzanne",
+      "label": "ID Mask \u2014 Suzanne (index 7)",
+      "bl_idname": "CompositorNodeIDMask",
+      "type": "ID_MASK",
+      "mute": false
+    },
+    {
+      "name": "Matte_Holdout",
+      "label": "Matte \u2014 max(Keying.Matte, ID mask) holdout",
+      "bl_idname": "ShaderNodeMath",
+      "type": "MATH",
+      "mute": false
+    },
+    {
+      "name": "Despill",
+      "label": "Despill \u2014 Color Spill (G -> avg(R,B))",
+      "bl_idname": "CompositorNodeColorSpill",
+      "type": "COLOR_SPILL",
+      "mute": false
+    },
+    {
+      "name": "Grade_FG",
+      "label": "Color Balance \u2014 keyed FG match",
+      "bl_idname": "CompositorNodeColorBalance",
+      "type": "COLORBALANCE",
+      "mute": false
+    },
+    {
+      "name": "Set_Alpha_Keyed",
+      "label": "Set Alpha \u2014 keyed matte onto RGBA",
+      "bl_idname": "CompositorNodeSetAlpha",
+      "type": "SETALPHA",
+      "mute": false
+    },
+    {
+      "name": "Alpha_Over_Comp",
+      "label": "Alpha Over \u2014 FG over BG",
+      "bl_idname": "CompositorNodeAlphaOver",
+      "type": "ALPHAOVER",
+      "mute": false
+    },
+    {
+      "name": "Dilate_Outer",
+      "label": "Dilate/Erode \u2014 grow mask",
+      "bl_idname": "CompositorNodeDilateErode",
+      "type": "DILATEERODE",
+      "mute": false
+    },
+    {
+      "name": "Band_Outer",
+      "label": "Band_Outer",
+      "bl_idname": "ShaderNodeMath",
+      "type": "MATH",
+      "mute": false
+    },
+    {
+      "name": "Blur_Outer",
+      "label": "Blur \u2014 soften outer band",
+      "bl_idname": "CompositorNodeBlur",
+      "type": "BLUR",
+      "mute": false
+    },
+    {
+      "name": "Gain_Outer",
+      "label": "Gain_Outer",
+      "bl_idname": "ShaderNodeMath",
+      "type": "MATH",
+      "mute": false
+    },
+    {
+      "name": "Rim_Color_Outer",
+      "label": "Rim colour \u2014 cyan halo",
+      "bl_idname": "CompositorNodeRGB",
+      "type": "RGB",
+      "mute": false
+    },
+    {
+      "name": "Tint_Outer",
+      "label": "Tint_Outer",
+      "bl_idname": "ShaderNodeMix",
+      "type": "MIX",
+      "mute": false
+    },
+    {
+      "name": "Erode_Inner",
+      "label": "Dilate/Erode \u2014 shrink mask",
+      "bl_idname": "CompositorNodeDilateErode",
+      "type": "DILATEERODE",
+      "mute": false
+    },
+    {
+      "name": "Band_Inner",
+      "label": "Band_Inner",
+      "bl_idname": "ShaderNodeMath",
+      "type": "MATH",
+      "mute": false
+    },
+    {
+      "name": "Blur_Inner",
+      "label": "Blur \u2014 soften inner rim",
+      "bl_idname": "CompositorNodeBlur",
+      "type": "BLUR",
+      "mute": false
+    },
+    {
+      "name": "Gain_Inner",
+      "label": "Gain_Inner",
+      "bl_idname": "ShaderNodeMath",
+      "type": "MATH",
+      "mute": false
+    },
+    {
+      "name": "Rim_Color_Inner",
+      "label": "Rim colour \u2014 warm gold",
+      "bl_idname": "CompositorNodeRGB",
+      "type": "RGB",
+      "mute": false
+    },
+    {
+      "name": "Tint_Inner",
+      "label": "Tint_Inner",
+      "bl_idname": "ShaderNodeMix",
+      "type": "MIX",
+      "mute": false
+    },
+    {
+      "name": "Glow_Sum",
+      "label": "Glow_Sum",
+      "bl_idname": "ShaderNodeMix",
+      "type": "MIX",
+      "mute": false
+    },
+    {
+      "name": "Add_RimGlow",
+      "label": "Add_RimGlow",
+      "bl_idname": "ShaderNodeMix",
+      "type": "MIX",
+      "mute": false
+    },
+    {
+      "name": "Grade_Comp",
+      "label": "Color Balance \u2014 final grade",
+      "bl_idname": "CompositorNodeColorBalance",
+      "type": "COLORBALANCE",
+      "mute": false
+    },
+    {
+      "name": "Composite_Out",
+      "label": "Composite \u2014 group output",
+      "bl_idname": "NodeGroupOutput",
+      "type": "GROUP_OUTPUT",
+      "mute": false
+    },
+    {
+      "name": "Matte_Output",
+      "label": "File Output \u2014 frame-24 matte",
+      "bl_idname": "CompositorNodeOutputFile",
+      "type": "OUTPUT_FILE",
+      "mute": true
+    }
+  ],
+  "compositor_links": [
+    {
+      "from": [
+        "RL_FG_Plate",
+        "Image",
+        "Image"
+      ],
+      "to": [
+        "Key_Green",
+        "Image",
+        "Image"
+      ]
+    },
+    {
+      "from": [
+        "RL_FG_Plate",
+        "Object Index",
+        "Object Index"
+      ],
+      "to": [
+        "ID_Mask_Suzanne",
+        "ID value",
+        "ID value"
+      ]
+    },
+    {
+      "from": [
+        "Key_Green",
+        "Matte",
+        "Matte"
+      ],
+      "to": [
+        "Matte_Holdout",
+        "Value",
+        "Value"
+      ]
+    },
+    {
+      "from": [
+        "ID_Mask_Suzanne",
+        "Alpha",
+        "Alpha"
+      ],
+      "to": [
+        "Matte_Holdout",
+        "Value",
+        "Value_001"
+      ]
+    },
+    {
+      "from": [
+        "RL_FG_Plate",
+        "Image",
+        "Image"
+      ],
+      "to": [
+        "Despill",
+        "Image",
+        "Image"
+      ]
+    },
+    {
+      "from": [
+        "Despill",
+        "Image",
+        "Image"
+      ],
+      "to": [
+        "Grade_FG",
+        "Image",
+        "Image"
+      ]
+    },
+    {
+      "from": [
+        "Grade_FG",
+        "Image",
+        "Image"
+      ],
+      "to": [
+        "Set_Alpha_Keyed",
+        "Image",
+        "Image"
+      ]
+    },
+    {
+      "from": [
+        "Matte_Holdout",
+        "Value",
+        "Value"
+      ],
+      "to": [
+        "Set_Alpha_Keyed",
+        "Alpha",
+        "Alpha"
+      ]
+    },
+    {
+      "from": [
+        "RL_BG_Plate",
+        "Image",
+        "Image"
+      ],
+      "to": [
+        "Alpha_Over_Comp",
+        "Background",
+        "Background"
+      ]
+    },
+    {
+      "from": [
+        "Set_Alpha_Keyed",
+        "Image",
+        "Image"
+      ],
+      "to": [
+        "Alpha_Over_Comp",
+        "Foreground",
+        "Foreground"
+      ]
+    },
+    {
+      "from": [
+        "ID_Mask_Suzanne",
+        "Alpha",
+        "Alpha"
+      ],
+      "to": [
+        "Dilate_Outer",
+        "Mask",
+        "Mask"
+      ]
+    },
+    {
+      "from": [
+        "Dilate_Outer",
+        "Mask",
+        "Mask"
+      ],
+      "to": [
+        "Band_Outer",
+        "Value",
+        "Value"
+      ]
+    },
+    {
+      "from": [
+        "ID_Mask_Suzanne",
+        "Alpha",
+        "Alpha"
+      ],
+      "to": [
+        "Band_Outer",
+        "Value",
+        "Value_001"
+      ]
+    },
+    {
+      "from": [
+        "Band_Outer",
+        "Value",
+        "Value"
+      ],
+      "to": [
+        "Blur_Outer",
+        "Image",
+        "Image"
+      ]
+    },
+    {
+      "from": [
+        "Blur_Outer",
+        "Image",
+        "Image"
+      ],
+      "to": [
+        "Gain_Outer",
+        "Value",
+        "Value"
+      ]
+    },
+    {
+      "from": [
+        "Gain_Outer",
+        "Value",
+        "Value"
+      ],
+      "to": [
+        "Tint_Outer",
+        "A",
+        "A_Color"
+      ]
+    },
+    {
+      "from": [
+        "Rim_Color_Outer",
+        "Color",
+        "Color"
+      ],
+      "to": [
+        "Tint_Outer",
+        "B",
+        "B_Color"
+      ]
+    },
+    {
+      "from": [
+        "ID_Mask_Suzanne",
+        "Alpha",
+        "Alpha"
+      ],
+      "to": [
+        "Erode_Inner",
+        "Mask",
+        "Mask"
+      ]
+    },
+    {
+      "from": [
+        "ID_Mask_Suzanne",
+        "Alpha",
+        "Alpha"
+      ],
+      "to": [
+        "Band_Inner",
+        "Value",
+        "Value"
+      ]
+    },
+    {
+      "from": [
+        "Erode_Inner",
+        "Mask",
+        "Mask"
+      ],
+      "to": [
+        "Band_Inner",
+        "Value",
+        "Value_001"
+      ]
+    },
+    {
+      "from": [
+        "Band_Inner",
+        "Value",
+        "Value"
+      ],
+      "to": [
+        "Blur_Inner",
+        "Image",
+        "Image"
+      ]
+    },
+    {
+      "from": [
+        "Blur_Inner",
+        "Image",
+        "Image"
+      ],
+      "to": [
+        "Gain_Inner",
+        "Value",
+        "Value"
+      ]
+    },
+    {
+      "from": [
+        "Gain_Inner",
+        "Value",
+        "Value"
+      ],
+      "to": [
+        "Tint_Inner",
+        "A",
+        "A_Color"
+      ]
+    },
+    {
+      "from": [
+        "Rim_Color_Inner",
+        "Color",
+        "Color"
+      ],
+      "to": [
+        "Tint_Inner",
+        "B",
+        "B_Color"
+      ]
+    },
+    {
+      "from": [
+        "Tint_Outer",
+        "Result",
+        "Result_Color"
+      ],
+      "to": [
+        "Glow_Sum",
+        "A",
+        "A_Color"
+      ]
+    },
+    {
+      "from": [
+        "Tint_Inner",
+        "Result",
+        "Result_Color"
+      ],
+      "to": [
+        "Glow_Sum",
+        "B",
+        "B_Color"
+      ]
+    },
+    {
+      "from": [
+        "Alpha_Over_Comp",
+        "Image",
+        "Image"
+      ],
+      "to": [
+        "Add_RimGlow",
+        "A",
+        "A_Color"
+      ]
+    },
+    {
+      "from": [
+        "Glow_Sum",
+        "Result",
+        "Result_Color"
+      ],
+      "to": [
+        "Add_RimGlow",
+        "B",
+        "B_Color"
+      ]
+    },
+    {
+      "from": [
+        "Add_RimGlow",
+        "Result",
+        "Result_Color"
+      ],
+      "to": [
+        "Grade_Comp",
+        "Image",
+        "Image"
+      ]
+    },
+    {
+      "from": [
+        "Grade_Comp",
+        "Image",
+        "Image"
+      ],
+      "to": [
+        "Composite_Out",
+        "Image",
+        "Socket_0"
+      ]
+    },
+    {
+      "from": [
+        "Matte_Holdout",
+        "Value",
+        "Value"
+      ],
+      "to": [
+        "Matte_Output",
+        "Matte",
+        "Item_1"
+      ]
+    }
+  ]
+}
