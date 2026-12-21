@@ -1,0 +1,546 @@
+{
+  "project": "fuzzy-tennis",
+  "audited_with": "Blender 5.3.1",
+  "passed": 54,
+  "failed": 0,
+  "failures": [],
+  "measured": {
+    "core": {
+      "vertices": 28562,
+      "radius_mean_m": 0.03250001636755285,
+      "radius_min_m": 0.032499986841924344,
+      "radius_max_m": 0.032500136982219874,
+      "diameter_m": 0.0650000327351057
+    },
+    "core_mask": {
+      "zero_weight_vertices": 2352,
+      "full_weight_vertices": 25714,
+      "max_weight_in_zero_band": 0.0,
+      "max_weight_error": 0.0021476174331442055,
+      "zero_band_area_pct": 9.22,
+      "full_density_area_pct": 88.34,
+      "seam_band_area_pct": 7.488333333333333
+    },
+    "seam": {
+      "rings": 640,
+      "quads": 7680,
+      "vertices": 8320,
+      "width_arc_mean_m": 0.0030000000068400915,
+      "width_arc_min_m": 0.002999999272695514,
+      "width_arc_max_m": 0.003000001204202176,
+      "width_chord_mean_m": 0.0029989350292637723,
+      "centreline_length_m": 0.3304232971493011,
+      "crown_height_m": 0.0001600017709667001,
+      "centre_angular_offset_max_m": 1.2813049198627353e-09,
+      "uv_layers": [
+        "UVMap"
+      ],
+      "band_area_cm2": 9.912698914479032
+    },
+    "strands": {
+      "count": 32000,
+      "points_per_strand": 6,
+      "length": {
+        "min": 0.0006000133992872431,
+        "max": 0.0011999912757929049,
+        "mean": 0.0008999999286867683,
+        "median": 0.0008999973720251711,
+        "std": 0.0001732051162979849,
+        "p05": 0.0006300123729161548,
+        "p95": 0.0011699898222837547
+      },
+      "length_min_mm": 0.6000133992872431,
+      "length_max_mm": 1.1999912757929048,
+      "length_mean_mm": 0.8999999286867683,
+      "length_median_mm": 0.8999973720251712,
+      "length_std_mm": 0.1732051162979849,
+      "length_histogram_mm_bins": {
+        "edges": [
+          0.6,
+          0.65,
+          0.7,
+          0.75,
+          0.8,
+          0.85,
+          0.9,
+          0.95,
+          1.0,
+          1.05,
+          1.1,
+          1.15,
+          1.2
+        ],
+        "counts": [
+          2667,
+          2667,
+          2666,
+          2667,
+          2666,
+          2667,
+          2666,
+          2668,
+          2666,
+          2667,
+          2667,
+          2666
+        ]
+      },
+      "radius_root_um": [
+        80.00023080967367,
+        116.99703463818878
+      ],
+      "radius_tip_um": [
+        46.400135033763945,
+        67.85828009014949
+      ]
+    },
+    "seam_mask_audit": {
+      "roots_total": 32000,
+      "roots_inside_seam": 0,
+      "pct_roots_inside_seam": 0.0,
+      "roots_in_zero_density_band": 0,
+      "pct_roots_in_zero_density_band": 0.0,
+      "roots_in_fade_band": 423,
+      "pct_roots_in_fade_band": 1.321875,
+      "min_root_arc_distance_m": 0.0019007951534501643,
+      "p05_root_arc_distance_m": 0.0030109010237104315,
+      "median_root_arc_distance_m": 0.0113382203090351,
+      "clearance_min_beyond_seam_edge_m": 0.00040079515345016426,
+      "seam_half_width_m": 0.0015,
+      "mask_zero_half_width_m": 0.00185,
+      "mask_one_half_width_m": 0.00235
+    },
+    "envelope": {
+      "max_radius_any_point_m": 0.03349717108547858,
+      "envelope_diameter_m": 0.06699434217095716,
+      "envelope_diameter_from_tips_m": 0.06699434217095716,
+      "fuzz_height": {
+        "min": 0.0004566781565370215,
+        "max": 0.0009971716097377098,
+        "mean": 0.0008137874990098228,
+        "median": 0.0008255866929090111,
+        "std": 0.000148696084795636,
+        "p05": 0.0005691224487673178,
+        "p95": 0.0009965874113902428
+      },
+      "lowest_hair_z_world_m": 3.962218761444092e-05,
+      "highest_hair_z_world_m": 0.06696994975209236
+    },
+    "direction": {
+      "tilt_at_root_deg": {
+        "min": 0.000818379338798471,
+        "max": 58.959734582340644,
+        "mean": 22.583903995239204,
+        "median": 21.50586002743909,
+        "std": 13.7229189260208,
+        "p05": 2.3122968308562677,
+        "p95": 46.609704572891665
+      },
+      "tilt_of_chord_deg": {
+        "min": 0.0011672906195153842,
+        "max": 39.99928467959722,
+        "mean": 21.246076105017753,
+        "median": 22.779545673565067,
+        "std": 11.259214123127386,
+        "p05": 1.9427747316903716,
+        "p95": 37.643668599612326
+      },
+      "bend_deg": {
+        "min": 0.0028826855168359714,
+        "max": 19.19970030672065,
+        "mean": 9.51433672250441,
+        "median": 9.469917406617027,
+        "std": 5.531706548695026,
+        "p05": 0.9312710294414875,
+        "p95": 18.211084826396586
+      },
+      "azimuth_hist_12bins": [
+        2671,
+        2681,
+        2679,
+        2618,
+        2602,
+        2731,
+        2667,
+        2647,
+        2711,
+        2616,
+        2693,
+        2684
+      ],
+      "near_seam_roots": 84,
+      "near_seam_strands_leaning_away_frac": 0.8690476190476191
+    },
+    "colour": {
+      "mean_root_srgb": [
+        179.36957683031815,
+        219.52723756375423,
+        11.66100613978366
+      ],
+      "mean_tip_srgb": [
+        224.28552385034953,
+        249.01243472533432,
+        51.08806224833421
+      ],
+      "mean_tint_srgb": [
+        205.73736210527593,
+        236.38954190774453,
+        38.59503307538388
+      ],
+      "tint_hue_deg": {
+        "min": 62.44652710836799,
+        "max": 74.0632223645941,
+        "mean": 68.19912081316801,
+        "median": 68.03878153596497,
+        "std": 3.3519795592406876,
+        "p05": 63.489898776747744,
+        "p95": 73.30330920836712
+      },
+      "tint_luminance_std": 0.03892806310943197,
+      "tint_luminance_range": [
+        0.7411312769759578,
+        0.9244172280871831
+      ],
+      "unique_tints_8bit": 2531,
+      "unique_root_8bit": 1299,
+      "unique_tip_8bit": 2849
+    },
+    "glb": {
+      "bytes": 5901144,
+      "magic": "glTF",
+      "version": 2,
+      "declared_length": 5901144,
+      "nodes": [
+        "Ball_Core",
+        "Ball_Fuzz",
+        "Ball_Seam"
+      ],
+      "meshes": {
+        "FeltCoreMesh": 9024,
+        "FuzzRibbonsMesh": 64000,
+        "SeamBandMesh": 15360
+      },
+      "vertices": {
+        "FeltCoreMesh": 4514,
+        "FuzzRibbonsMesh": 128000,
+        "SeamBandMesh": 8333
+      },
+      "attributes": {
+        "FeltCoreMesh": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "FuzzRibbonsMesh": [
+          "COLOR_0",
+          "NORMAL",
+          "POSITION"
+        ],
+        "SeamBandMesh": [
+          "NORMAL",
+          "POSITION",
+          "TEXCOORD_0"
+        ]
+      },
+      "materials": [
+        "Web_Core_OpticFelt",
+        "Web_Fuzz_OpticYellow",
+        "Web_Seam_White"
+      ],
+      "images": 0,
+      "textures": 0,
+      "animations": 0,
+      "cameras": 0,
+      "extensionsUsed": [],
+      "triangles_total": 88384,
+      "vertices_total": 140847,
+      "bounds_min_m": [
+        -0.03338349238038063,
+        -0.03346102312207222,
+        -0.03336457163095474
+      ],
+      "bounds_max_m": [
+        0.03338748589158058,
+        0.03347131609916687,
+        0.03338374197483063
+      ],
+      "bounds_size_m": [
+        0.06677097827196121,
+        0.06693233922123909,
+        0.06674831360578537
+      ],
+      "json_chunk_bytes": 3820
+    }
+  },
+  "checks": [
+    {
+      "label": "TennisBall collection holds core, seam and fuzz",
+      "pass": true,
+      "detail": "['Seam_Band', 'TennisBall_Core', 'TennisBall_Fuzz']"
+    },
+    {
+      "label": "Studio collection is separate",
+      "pass": true,
+      "detail": "9 studio objects (backdrop, lights, cameras)"
+    },
+    {
+      "label": "Fuzz is a real Hair Curves object",
+      "pass": true,
+      "detail": "type=CURVES, data=Curves"
+    },
+    {
+      "label": "Fixed random seed 20260621",
+      "pass": true,
+      "detail": "TennisBall_Fuzz['seed']=20260621, scene seed=20260621"
+    },
+    {
+      "label": "All ball parts share one frame",
+      "pass": true,
+      "detail": "object origins at (0, 0, 33.500 mm)"
+    },
+    {
+      "label": "Ball rests on studio floor z=0",
+      "pass": true,
+      "detail": "centre height 33.50 mm"
+    },
+    {
+      "label": "Felt core sphere diameter 65.0 mm",
+      "pass": true,
+      "detail": "mean diameter 65.0000 mm over 28562 vertices (spread +0.00015 mm)"
+    },
+    {
+      "label": "Density-mask vertex group exists on the core",
+      "pass": true,
+      "detail": "vertex group 'seam_density_mask'"
+    },
+    {
+      "label": "Core vertex weights follow the seam density-mask field",
+      "pass": true,
+      "detail": "max |w - smoothstep(d)| = 0.00215 over 28562 vertices"
+    },
+    {
+      "label": "Zero-weight vertices never reach into the seam + clearance band",
+      "pass": true,
+      "detail": "2352 vertices within 1.85 mm of the seam centre line, max weight 0.00000"
+    },
+    {
+      "label": "Open-felt vertices carry full density",
+      "pass": true,
+      "detail": "min weight beyond 2.35 mm = 1.000000"
+    },
+    {
+      "label": "Seam band is a closed 640 x 12 quad loop",
+      "pass": true,
+      "detail": "640 rings x 13 vertices, 7680 quads"
+    },
+    {
+      "label": "Seam band hugs the spherical surface (within 0.16 mm crown)",
+      "pass": true,
+      "detail": "vertex radius 32.5000 .. 32.6600 mm"
+    },
+    {
+      "label": "Seam width is 3.000 mm across the spherical surface",
+      "pass": true,
+      "detail": "geodesic width 3.0000 mm (min 3.0000, max 3.0000); chord 2.9989 mm"
+    },
+    {
+      "label": "Seam follows the analytic tennis-ball curve on the sphere",
+      "pass": true,
+      "detail": "max centre offset 0.00 um over 640 rings"
+    },
+    {
+      "label": "Seam is one continuous seamless loop (two boundary edges per ring, none non-manifold)",
+      "pass": true,
+      "detail": "1280 boundary edges = 2 x 640 rings, 0 non-manifold edges"
+    },
+    {
+      "label": "Seam faces point outward",
+      "pass": true,
+      "detail": "min n.c = 3.01e-02"
+    },
+    {
+      "label": "Hair curve count >= 20,000",
+      "pass": true,
+      "detail": "32,000 individual hair curves"
+    },
+    {
+      "label": "Every hair curve has the same point count",
+      "pass": true,
+      "detail": "6 points per strand, 192,000 curve points"
+    },
+    {
+      "label": "Hair curves are POLY splines (rendered geometry = audited polyline)",
+      "pass": true,
+      "detail": "curve_type attribute values [1] (POLY=1)"
+    },
+    {
+      "label": "All strand lengths lie within 0.6-1.2 mm",
+      "pass": true,
+      "detail": "min 0.6000 mm, max 1.2000 mm"
+    },
+    {
+      "label": "Strand lengths span the full 0.6-1.2 mm range",
+      "pass": true,
+      "detail": "min 0.6000, max 1.2000, mean 0.9000, median 0.9000, std 0.1732 mm"
+    },
+    {
+      "label": "Lengths are evenly spread (uniform stratified over 12 bins)",
+      "pass": true,
+      "detail": "bin counts 2666..2668 (mean 2667)"
+    },
+    {
+      "label": "Hair radius attribute tapers from root to tip",
+      "pass": true,
+      "detail": "root radius 80.0-117.0 um, tip 46.4-67.9 um"
+    },
+    {
+      "label": "Every hair root sits on the 65.0 mm felt core",
+      "pass": true,
+      "detail": "root radius 32.5000..32.5000 mm"
+    },
+    {
+      "label": "Roots inside the seam mask < 1% of strands",
+      "pass": true,
+      "detail": "0 of 32,000 roots inside the 3 mm seam = 0.0000% (target < 1%)"
+    },
+    {
+      "label": "No root lies in the zero-density band (seam + 0.35 mm clearance)",
+      "pass": true,
+      "detail": "min root arc distance to seam centre line 1.9008 mm = seam edge 1.5000 mm + 0.4008 mm"
+    },
+    {
+      "label": "Root placement follows the smooth mask density (fade band)",
+      "pass": true,
+      "detail": "fade-band roots 1.322% of strands vs mask-weighted expectation 1.373%"
+    },
+    {
+      "label": "Roots are uniformly spread over the open felt (area-proportional caps)",
+      "pass": true,
+      "detail": "|z| > 0.866 caps hold 14.51% of roots vs mask-weighted expectation 14.09%"
+    },
+    {
+      "label": "Overall diameter including fuzz is 67.0 mm",
+      "pass": true,
+      "detail": "2 x max strand-point radius = 66.9943 mm; 2 x max tip radius = 66.9943 mm"
+    },
+    {
+      "label": "Felt core is 65.0 mm and fuzz adds a sub-millimetre beard",
+      "pass": true,
+      "detail": "tip height above skin: min 0.4567 mm, mean 0.8138 mm, max 0.9972 mm"
+    },
+    {
+      "label": "Fuzz forms the ground contact on the studio floor",
+      "pass": true,
+      "detail": "lowest fuzz point world z = 0.0396 mm (floor z=0), felt core bottom at 1.00 mm"
+    },
+    {
+      "label": "Strands are not plain radial spikes: tilt and curl vary",
+      "pass": true,
+      "detail": "root tilt mean 22.6 deg (p95 46.6), chord tilt mean 21.2 deg, curl/bend mean 9.5 deg"
+    },
+    {
+      "label": "Lean directions are spread in azimuth",
+      "pass": true,
+      "detail": "12-bin azimuth counts 2602..2731"
+    },
+    {
+      "label": "Fringe near the seam parts away from the seam edge",
+      "pass": true,
+      "detail": "86.9% of 84 near-edge strands lean away from the seam (cos > 0.3)"
+    },
+    {
+      "label": "Felt colour is fluorescent yellow-green",
+      "pass": true,
+      "detail": "mean tint sRGB (206, 236, 39) = #CEEC27; mean root (179, 220, 12) -> tip (224, 249, 51)"
+    },
+    {
+      "label": "Per-strand colour varies subtly",
+      "pass": true,
+      "detail": "2,531 distinct 8-bit tints, hue std 3.4 deg, luminance std 9.9/255"
+    },
+    {
+      "label": "Strands brighten from root to tip",
+      "pass": true,
+      "detail": "mean sRGB sum root 411 -> tip 524"
+    },
+    {
+      "label": "Hair material uses Principled Hair BSDF + fuzz_color attribute",
+      "pass": true,
+      "detail": "Fuzz_OpticYellow: Principled Hair (Chiang, COLOR) + diffuse + emission, tinted by fuzz_color"
+    },
+    {
+      "label": "Hair BSDF reads the colour attribute directly",
+      "pass": true,
+      "detail": "model=CHIANG, parametrization=COLOR"
+    },
+    {
+      "label": "Seam and core materials assigned",
+      "pass": true,
+      "detail": "Seam_WhiteCloth on Seam_Band, Core_FeltUndercoat on TennisBall_Core"
+    },
+    {
+      "label": "Studio cameras present",
+      "pass": true,
+      "detail": "Cam_Back, Cam_Fuzz, Cam_Hero, Cam_Seam"
+    },
+    {
+      "label": "Four area lights",
+      "pass": true,
+      "detail": "Light_Fill, Light_Key, Light_RimLeft, Light_RimRight"
+    },
+    {
+      "label": "Hero render setup",
+      "pass": true,
+      "detail": "camera Cam_Hero, engine CYCLES, 1600x1000"
+    },
+    {
+      "label": "Stored geometry SHA-256 matches the saved hair data",
+      "pass": true,
+      "detail": "8237f6da6dfbb410... (64 hex chars)"
+    },
+    {
+      "label": "assets/report.json agrees with the independently measured values",
+      "pass": true,
+      "detail": "seed 20260621, sha 8237f6da6dfb..., count 32000"
+    },
+    {
+      "label": "assets/report.json carries the target figures",
+      "pass": true,
+      "detail": "67 mm ball, 0.6-1.2 mm strands, 3 mm seam"
+    },
+    {
+      "label": "model.glb is a valid glTF 2.0 binary",
+      "pass": true,
+      "detail": "5,901,144 bytes, JSON chunk 3,820 bytes"
+    },
+    {
+      "label": "GLB holds core, seam and fuzz meshes only",
+      "pass": true,
+      "detail": "nodes ['Ball_Core', 'Ball_Fuzz', 'Ball_Seam']; materials ['Web_Core_OpticFelt', 'Web_Fuzz_OpticYellow', 'Web_Seam_White']"
+    },
+    {
+      "label": "GLB fuzz is one tapered ribbon (2 triangles) per saved hair strand",
+      "pass": true,
+      "detail": "FuzzRibbonsMesh 64,000 tris / 128,000 verts, attributes ['COLOR_0', 'NORMAL', 'POSITION']"
+    },
+    {
+      "label": "GLB seam keeps its 3 mm band mesh with UVs",
+      "pass": true,
+      "detail": "SeamBandMesh 15,360 tris, attributes ['NORMAL', 'POSITION', 'TEXCOORD_0']"
+    },
+    {
+      "label": "GLB fits the 67 mm ball envelope",
+      "pass": true,
+      "detail": "bounds size [66.771, 66.932, 66.748] mm (Y-up, ball centred on origin)"
+    },
+    {
+      "label": "GLB carries no lights, cameras, animations, textures or extensions",
+      "pass": true,
+      "detail": "5.90 MB, 88,384 triangles, 140,847 vertices"
+    },
+    {
+      "label": "GLB size is web-friendly (< 8 MB)",
+      "pass": true,
+      "detail": "5.63 MiB"
+    }
+  ]
+}

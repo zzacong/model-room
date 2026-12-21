@@ -1,0 +1,143 @@
+{
+  "project": "fuzzy-tennis",
+  "title": "Fluoro Fuzz",
+  "generator": {
+    "script": "scripts/build_tennis_ball.py",
+    "blender": "5.3.1",
+    "seed": 20260621,
+    "prng": "numpy.random.default_rng(PCG64) for strand data; Python math for geometry",
+    "hair_representation": "bpy.types.Curves (Hair Curves object 'TennisBall_Fuzz', POLY type, 6 points per strand)",
+    "geometry_sha256": "8237f6da6dfbb410f1845ec4fe3c440265a43c2137f3ef0ce2be55867d80bce5"
+  },
+  "ball": {
+    "target_overall_diameter_m": 0.067,
+    "felt_core_diameter_m": 0.065,
+    "measured_envelope_diameter_m": 0.06699434078964683,
+    "measured_envelope_diameter_max_tip_m": 0.06699434078964683,
+    "core_radius_m": 0.0325,
+    "envelope_radius_m": 0.0335,
+    "fuzz_height_mean_m": 0.0008137874985003392,
+    "fuzz_height_min_m": 0.0004566776542235598,
+    "fuzz_height_max_m": 0.0009971703948234156,
+    "fuzz_height_p05_p50_p95_p99_m": [
+      0.0005691231021285763,
+      0.0008255870084574145,
+      0.0009965876477046449,
+      0.0009970289193081683
+    ]
+  },
+  "strands": {
+    "count": 32000,
+    "target_count": 32000,
+    "points_per_strand": 6,
+    "curve_type": "POLY",
+    "length_min_m": 0.0006000138013644002,
+    "length_max_m": 0.0011999909356538985,
+    "length_mean_m": 0.0008999999274642469,
+    "length_median_m": 0.0008999970827596223,
+    "length_std_m": 0.00017320512288426465,
+    "length_p05_m": 0.0006300129921760655,
+    "length_p95_m": 0.001169990955096548,
+    "target_length_min_m": 0.0006,
+    "target_length_max_m": 0.0012,
+    "nominal_length_min_m": 0.0006000138013644002,
+    "root_radius_min_m": 8.000023429848519e-05,
+    "root_radius_max_m": 0.00011699703641661504,
+    "tip_radius_min_m": 4.6400135893121405e-05,
+    "tip_radius_max_m": 6.785828112163671e-05,
+    "taper_profile": [
+      1.0,
+      0.95,
+      0.88,
+      0.8,
+      0.7,
+      0.58
+    ],
+    "tilt_max_deg": 40.0,
+    "curl_max_deg": 24.000000000000004,
+    "strands_flattened_to_respect_envelope": 6345,
+    "envelope_clamp_shortening": 0,
+    "candidates_drawn": 40960,
+    "candidate_acceptance": 0.78125
+  },
+  "seam": {
+    "width_m": 0.003,
+    "half_width_arc_m": 0.0015,
+    "crown_height_m": 0.00016,
+    "centre_line_length_m": 0.3304231922600306,
+    "band_surface_area_cm2": 9.912695767800917,
+    "spherical_fraction_pct": 7.468187128102374,
+    "segments_around": 640,
+    "vertices_across": 13,
+    "curve": "(3cos t + cos 3t, 3sin t - sin 3t, 2 sqrt3 sin 2t)/4 on the unit sphere, scaled by the 32.5 mm core radius"
+  },
+  "density_mask": {
+    "vertex_group": "seam_density_mask on TennisBall_Core",
+    "role": "screens every candidate root; roots are accepted with probability = mask(p); 0 inside the seam + clearance band",
+    "zero_half_width_arc_m": 0.00185,
+    "full_half_width_arc_m": 0.00235,
+    "clearance_beyond_seam_edge_m": 0.00035,
+    "fade_width_m": 0.0005,
+    "mask_zero_area_fraction_pct": 9.3,
+    "mask_one_area_fraction_pct": 88.29,
+    "core_vertices": 28562,
+    "core_vertices_zero_weight": 2352,
+    "core_mesh_vertex_count": 28562,
+    "strand_roots_in_zero_mask_band": 0
+  },
+  "seam_mask_audit": {
+    "roots_total": 32000,
+    "roots_inside_seam": 0,
+    "pct_roots_inside_seam": 0.0,
+    "roots_in_zero_density_band": 0,
+    "pct_roots_in_zero_density_band": 0.0,
+    "min_root_arc_distance_m": 0.0019005405735282436,
+    "p10_root_arc_distance_m": 0.0039372110844743255,
+    "median_root_arc_distance_m": 0.01133824762817578,
+    "clearance_min_beyond_seam_edge_m": 0.00040054057352824357
+  },
+  "colour": {
+    "name": "fluorescent optic yellow-green",
+    "palette_srgb": [
+      {
+        "root": "#8FCB06",
+        "tip": "#C6F41C"
+      },
+      {
+        "root": "#A6D80A",
+        "tip": "#DBFF24"
+      },
+      {
+        "root": "#C2E20C",
+        "tip": "#F0FF3C"
+      },
+      {
+        "root": "#D8EC14",
+        "tip": "#FAFF5C"
+      }
+    ],
+    "mean_root_srgb": [
+      179.4,
+      219.5,
+      11.7
+    ],
+    "mean_tip_srgb": [
+      224.3,
+      249.0,
+      51.1
+    ],
+    "mean_strand_srgb": [
+      205.7,
+      236.4,
+      38.6
+    ],
+    "mean_fuzz_color_hex": "#CEEC27"
+  },
+  "timings_s": {
+    "core_mask_s": 0.98,
+    "fuzz_generate_s": 0.26,
+    "fuzz_curves_s": 0.04,
+    "seam_s": 0.01,
+    "total_build_s": 1.3
+  }
+}

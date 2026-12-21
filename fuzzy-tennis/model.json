@@ -1,0 +1,23 @@
+{
+  "title": "Fluoro Fuzz",
+  "description": "A 67 mm fluorescent optic-yellow-green tennis ball built from 32,000 real Blender hair curves, each 0.6-1.2 mm long and grown from a 65 mm felt core with a fixed seed. A continuous 3 mm white cloth seam follows an analytic tennis-ball curve on the sphere while a density mask on the core parts the fuzz cleanly around it, letting strands lean, curl and shift from lime at the root to lemon at the tip. Lit on a deep court-blue studio sweep.",
+  "tags": [
+    "Hair curves",
+    "Procedural",
+    "Sports",
+    "Macro"
+  ],
+  "shape": "wide",
+  "accent": "#C6E82B",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.0,
+    "bloom": 0,
+    "environmentIntensity": 0.9,
+    "heroDirection": [
+      0.27,
+      0.23,
+      0.94
+    ]
+  }
+}

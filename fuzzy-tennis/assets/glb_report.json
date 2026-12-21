@@ -1,0 +1,305 @@
+{
+  "file": "model.glb",
+  "bytes": 5901144,
+  "header": {
+    "magic": "glTF",
+    "version": 2,
+    "declared_length": 5901144
+  },
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.3.43",
+    "version": "2.0"
+  },
+  "extensions_used": [],
+  "extensions_required": [],
+  "counts": {
+    "nodes": 3,
+    "meshes": 3,
+    "materials": 3,
+    "textures": 0,
+    "images": 0,
+    "samplers": 0,
+    "animations": 0,
+    "skins": 0,
+    "cameras": 0
+  },
+  "nodes": [
+    {
+      "name": "Ball_Core",
+      "mesh": 0,
+      "extras": {}
+    },
+    {
+      "name": "Ball_Fuzz",
+      "mesh": 1,
+      "extras": {
+        "source": "TennisBall_Fuzz hair curves baked to outward-facing tapered ribbons (1 quad per strand)",
+        "strand_count": 32000,
+        "source_seed": 20260621,
+        "ribbon_width_root_factor": 1.3,
+        "ribbon_width_tip_factor": 0.62
+      }
+    },
+    {
+      "name": "Ball_Seam",
+      "mesh": 2,
+      "extras": {
+        "source": "Seam_Band mesh copied from scene.blend",
+        "seam_width_m": 0.003
+      }
+    }
+  ],
+  "materials": [
+    {
+      "name": "Web_Core_OpticFelt",
+      "doubleSided": false,
+      "baseColorFactor": [
+        0.33716362714767456,
+        0.5840784311294556,
+        0.004776953253895044,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.9300000071525574,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "has_baseColorTexture": false,
+      "has_normalTexture": false,
+      "has_emissiveTexture": false,
+      "alphaMode": "OPAQUE",
+      "extensions": []
+    },
+    {
+      "name": "Web_Fuzz_OpticYellow",
+      "doubleSided": true,
+      "baseColorFactor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.7799999713897705,
+      "emissiveFactor": [
+        0.09599999928474423,
+        0.11159999836385248,
+        0.011999999910593029
+      ],
+      "has_baseColorTexture": false,
+      "has_normalTexture": false,
+      "has_emissiveTexture": false,
+      "alphaMode": "OPAQUE",
+      "extensions": []
+    },
+    {
+      "name": "Web_Seam_White",
+      "doubleSided": false,
+      "baseColorFactor": [
+        0.838798999786377,
+        0.8148465752601624,
+        0.7304607629776001,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8199999928474426,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "has_baseColorTexture": false,
+      "has_normalTexture": false,
+      "has_emissiveTexture": false,
+      "alphaMode": "OPAQUE",
+      "extensions": []
+    }
+  ],
+  "meshes": [
+    {
+      "name": "FeltCoreMesh",
+      "primitives": [
+        {
+          "name": "FeltCoreMesh",
+          "triangles": 9024,
+          "index_count": 27072,
+          "vertices": 4514,
+          "material": 0,
+          "material_name": "Web_Core_OpticFelt",
+          "mode": 4,
+          "attributes": {
+            "POSITION": {
+              "accessor": 0,
+              "componentType": 5126,
+              "type": "VEC3",
+              "normalized": false,
+              "count": 4514
+            },
+            "NORMAL": {
+              "accessor": 1,
+              "componentType": 5126,
+              "type": "VEC3",
+              "normalized": false,
+              "count": 4514
+            }
+          },
+          "position_min": [
+            -0.032499998807907104,
+            -0.032499998807907104,
+            -0.032499998807907104
+          ],
+          "position_max": [
+            0.032499998807907104,
+            0.032499998807907104,
+            0.032499998807907104
+          ],
+          "index_component_type": 5123
+        }
+      ]
+    },
+    {
+      "name": "FuzzRibbonsMesh",
+      "primitives": [
+        {
+          "name": "FuzzRibbonsMesh",
+          "triangles": 64000,
+          "index_count": 192000,
+          "vertices": 128000,
+          "material": 1,
+          "material_name": "Web_Fuzz_OpticYellow",
+          "mode": 4,
+          "attributes": {
+            "POSITION": {
+              "accessor": 3,
+              "componentType": 5126,
+              "type": "VEC3",
+              "normalized": false,
+              "count": 128000
+            },
+            "NORMAL": {
+              "accessor": 4,
+              "componentType": 5126,
+              "type": "VEC3",
+              "normalized": false,
+              "count": 128000
+            },
+            "COLOR_0": {
+              "accessor": 5,
+              "componentType": 5126,
+              "type": "VEC3",
+              "normalized": false,
+              "count": 128000
+            }
+          },
+          "position_min": [
+            -0.03338349238038063,
+            -0.03346102312207222,
+            -0.03336457163095474
+          ],
+          "position_max": [
+            0.03338748589158058,
+            0.03347131609916687,
+            0.03338374197483063
+          ],
+          "index_component_type": 5125
+        }
+      ]
+    },
+    {
+      "name": "SeamBandMesh",
+      "primitives": [
+        {
+          "name": "SeamBandMesh",
+          "triangles": 15360,
+          "index_count": 46080,
+          "vertices": 8333,
+          "material": 2,
+          "material_name": "Web_Seam_White",
+          "mode": 4,
+          "attributes": {
+            "POSITION": {
+              "accessor": 7,
+              "componentType": 5126,
+              "type": "VEC3",
+              "normalized": false,
+              "count": 8333
+            },
+            "NORMAL": {
+              "accessor": 8,
+              "componentType": 5126,
+              "type": "VEC3",
+              "normalized": false,
+              "count": 8333
+            },
+            "TEXCOORD_0": {
+              "accessor": 9,
+              "componentType": 5126,
+              "type": "VEC2",
+              "normalized": false,
+              "count": 8333
+            }
+          },
+          "position_min": [
+            -0.032660000026226044,
+            -0.02886558696627617,
+            -0.032660000026226044
+          ],
+          "position_max": [
+            0.032660000026226044,
+            0.02886558696627617,
+            0.032660000026226044
+          ],
+          "index_component_type": 5123
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "triangles": 88384,
+    "vertices": 140847,
+    "primitives": 3
+  },
+  "bounds_yup_m": {
+    "min": [
+      -0.033383,
+      -0.033461,
+      -0.033365
+    ],
+    "max": [
+      0.033387,
+      0.033471,
+      0.033384
+    ],
+    "size": [
+      0.066771,
+      0.066932,
+      0.066748
+    ]
+  },
+  "fuzz_color_attribute": {
+    "accessor_type": "VEC3",
+    "componentType": 5126,
+    "normalized": false,
+    "count": 128000,
+    "mean_linear_rgb": [
+      0.6084,
+      0.8315,
+      0.0209
+    ],
+    "min_linear_rgb": [
+      0.2451,
+      0.5327,
+      0.0016
+    ],
+    "max_linear_rgb": [
+      1.0,
+      1.0,
+      0.1156
+    ],
+    "unique_colors_rounded_5dp": 63973
+  },
+  "bin_chunk_bytes": 5897296,
+  "json_chunk_bytes": 3820
+}
