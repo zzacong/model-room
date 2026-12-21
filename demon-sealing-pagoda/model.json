@@ -1,0 +1,25 @@
+{
+  "title": "Demon-Sealing Pagoda",
+  "description": "A seven-storey octagonal pagoda rises 2.4 m on a cracked 2 m stone base: 56 bronze bells sway on upturned eaves, 36 glowing yellow talismans cling to vermilion walls, four iron chains sag from stone posts, and violet demonic light leaks from the fissures.",
+  "tags": [
+    "Low-poly diorama",
+    "Dark fantasy",
+    "Pagoda",
+    "Animated bells",
+    "Night scene"
+  ],
+  "shape": "tall",
+  "accent": "#B36BFF",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.0,
+    "bloom": 0.5,
+    "bloomThreshold": 0.8,
+    "environmentIntensity": 0.9,
+    "heroDirection": [
+      0.8597,
+      0.3746,
+      0.3473
+    ]
+  }
+}

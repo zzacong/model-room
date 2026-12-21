@@ -1,0 +1,2233 @@
+{
+  "file": "model.glb",
+  "bytes": 1764184,
+  "mb": 1.682,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "gltf_version": "2.0",
+  "scene_roots": [
+    "DemonSealingPagoda"
+  ],
+  "nodes": 130,
+  "mesh_nodes": 129,
+  "root_children": 129,
+  "meshes": 129,
+  "primitives": 463,
+  "attributes": [
+    "NORMAL",
+    "POSITION"
+  ],
+  "triangles": 25516,
+  "triangles_blend_evaluated": 25516,
+  "triangle_budget": 40000,
+  "materials": [
+    {
+      "name": "Stone_Core",
+      "baseColorFactor": [
+        0.00304,
+        0.00368,
+        0.0075,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.9399999976158142,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Stone_Base_A",
+      "baseColorFactor": [
+        0.05951,
+        0.08228,
+        0.11444,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8600000143051147,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Stone_SlabSide",
+      "baseColorFactor": [
+        0.01444,
+        0.02029,
+        0.03434,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8999999761581421,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Stone_Base_D",
+      "baseColorFactor": [
+        0.04519,
+        0.06301,
+        0.09531,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8799999952316284,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Stone_Base_C",
+      "baseColorFactor": [
+        0.08438,
+        0.11444,
+        0.15593,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8399999737739563,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Stone_Base_B",
+      "baseColorFactor": [
+        0.03434,
+        0.04971,
+        0.07619,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8799999952316284,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Bell_Dark",
+      "baseColorFactor": [
+        0.07036,
+        0.0331,
+        0.01161,
+        1
+      ],
+      "metallicFactor": 0.6000000238418579,
+      "roughnessFactor": 0.5,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Bell_Bronze",
+      "baseColorFactor": [
+        0.56471,
+        0.25818,
+        0.03689,
+        1
+      ],
+      "metallicFactor": 0.800000011920929,
+      "roughnessFactor": 0.30000001192092896,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Bell_Rim",
+      "baseColorFactor": [
+        0.87137,
+        0.521,
+        0.10702,
+        1
+      ],
+      "metallicFactor": 0.8600000143051147,
+      "roughnessFactor": 0.25999999046325684,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Iron_Dark",
+      "baseColorFactor": [
+        0.03434,
+        0.03955,
+        0.05448,
+        1
+      ],
+      "metallicFactor": 0.6800000071525574,
+      "roughnessFactor": 0.5600000023841858,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Iron_Mid",
+      "baseColorFactor": [
+        0.08022,
+        0.09306,
+        0.12214,
+        1
+      ],
+      "metallicFactor": 0.7400000095367432,
+      "roughnessFactor": 0.47999998927116394,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Crack_Seam_Violet",
+      "baseColorFactor": [
+        0.19807,
+        0.02843,
+        0.7454,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.5,
+      "emissiveFactor": [
+        0.38133,
+        0.07036,
+        1
+      ],
+      "emissiveStrength": 7.4,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Bronze_Dark",
+      "baseColorFactor": [
+        0.20508,
+        0.09084,
+        0.01938,
+        1
+      ],
+      "metallicFactor": 0.7200000286102295,
+      "roughnessFactor": 0.41999998688697815,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Bronze_Gold",
+      "baseColorFactor": [
+        0.57758,
+        0.28744,
+        0.04231,
+        1
+      ],
+      "metallicFactor": 0.8199999928474426,
+      "roughnessFactor": 0.3400000035762787,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Bronze_Bright",
+      "baseColorFactor": [
+        0.87962,
+        0.50888,
+        0.09759,
+        1
+      ],
+      "metallicFactor": 0.8600000143051147,
+      "roughnessFactor": 0.2800000011920929,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Wall_Plaster",
+      "baseColorFactor": [
+        0.32314,
+        0.21953,
+        0.13014,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8600000143051147,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Wall_Plaster_Shade",
+      "baseColorFactor": [
+        0.14996,
+        0.10946,
+        0.0865,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8799999952316284,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Roof_Under",
+      "baseColorFactor": [
+        0.00304,
+        0.00518,
+        0.00913,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8399999737739563,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Wood_Mid",
+      "baseColorFactor": [
+        0.06848,
+        0.02732,
+        0.02416,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.800000011920929,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Wood_Dark",
+      "baseColorFactor": [
+        0.02315,
+        0.01096,
+        0.016,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.800000011920929,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Vermilion_Dark",
+      "baseColorFactor": [
+        0.1912,
+        0.0185,
+        0.0137,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.699999988079071,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Vermilion",
+      "baseColorFactor": [
+        0.45079,
+        0.04231,
+        0.02519,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.6200000047683716,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Vermilion_Hi",
+      "baseColorFactor": [
+        0.65837,
+        0.09306,
+        0.04374,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.5799999833106995,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Shoji_Glow",
+      "baseColorFactor": [
+        0.33245,
+        0.12744,
+        0.0382,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.6000000238418579,
+      "emissiveFactor": [
+        1,
+        0.36625,
+        0.0648
+      ],
+      "emissiveStrength": 1.05,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Roof_Teal",
+      "baseColorFactor": [
+        0.01096,
+        0.07227,
+        0.07227,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.5199999809265137,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Roof_Charcoal",
+      "baseColorFactor": [
+        0.0075,
+        0.01764,
+        0.02843,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.5799999833106995,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Roof_Highlight",
+      "baseColorFactor": [
+        0.02416,
+        0.16827,
+        0.14703,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.47999998927116394,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Roof_Edge",
+      "baseColorFactor": [
+        0.00335,
+        0.007,
+        0.01161,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.699999988079071,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Stone_Post_Dark",
+      "baseColorFactor": [
+        0.04667,
+        0.06125,
+        0.0865,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8799999952316284,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Stone_Post",
+      "baseColorFactor": [
+        0.09759,
+        0.11954,
+        0.15593,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8399999737739563,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Stone_Post_Cap",
+      "baseColorFactor": [
+        0.16203,
+        0.1912,
+        0.2384,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.800000011920929,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Talisman_Paper",
+      "baseColorFactor": [
+        0.90466,
+        0.64448,
+        0.07619,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.800000011920929,
+      "emissiveFactor": [
+        0.72373,
+        0.51558,
+        0.06095
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Talisman_Glyph",
+      "baseColorFactor": [
+        1,
+        0.02732,
+        0.0137,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.550000011920929,
+      "emissiveFactor": [
+        1,
+        0.02732,
+        0.0137
+      ],
+      "emissiveStrength": 7,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Demon_Wisp_Violet",
+      "baseColorFactor": [
+        0.25818,
+        0.04667,
+        0.87137,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.44999998807907104,
+      "emissiveFactor": [
+        0.4452,
+        0.07421,
+        1
+      ],
+      "emissiveStrength": 4.8,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    }
+  ],
+  "material_count": 34,
+  "emissive_materials": [
+    "Crack_Seam_Violet",
+    "Demon_Wisp_Violet",
+    "Shoji_Glow",
+    "Talisman_Glyph",
+    "Talisman_Paper"
+  ],
+  "textures": 0,
+  "images": 0,
+  "animations": [
+    {
+      "name": "Bells_Sway_60f",
+      "duration_s": 2.5,
+      "channel_count": 56,
+      "sample_counts": [
+        61
+      ],
+      "interpolations": [
+        "LINEAR"
+      ],
+      "paths": [
+        "rotation"
+      ],
+      "targets": [
+        "Bell_S1_C01",
+        "Bell_S1_C02",
+        "Bell_S1_C03",
+        "Bell_S1_C04",
+        "Bell_S1_C05",
+        "Bell_S1_C06",
+        "Bell_S1_C07",
+        "Bell_S1_C08",
+        "Bell_S2_C01",
+        "Bell_S2_C02",
+        "Bell_S2_C03",
+        "Bell_S2_C04",
+        "Bell_S2_C05",
+        "Bell_S2_C06",
+        "Bell_S2_C07",
+        "Bell_S2_C08",
+        "Bell_S3_C01",
+        "Bell_S3_C02",
+        "Bell_S3_C03",
+        "Bell_S3_C04",
+        "Bell_S3_C05",
+        "Bell_S3_C06",
+        "Bell_S3_C07",
+        "Bell_S3_C08",
+        "Bell_S4_C01",
+        "Bell_S4_C02",
+        "Bell_S4_C03",
+        "Bell_S4_C04",
+        "Bell_S4_C05",
+        "Bell_S4_C06",
+        "Bell_S4_C07",
+        "Bell_S4_C08",
+        "Bell_S5_C01",
+        "Bell_S5_C02",
+        "Bell_S5_C03",
+        "Bell_S5_C04",
+        "Bell_S5_C05",
+        "Bell_S5_C06",
+        "Bell_S5_C07",
+        "Bell_S5_C08",
+        "Bell_S6_C01",
+        "Bell_S6_C02",
+        "Bell_S6_C03",
+        "Bell_S6_C04",
+        "Bell_S6_C05",
+        "Bell_S6_C06",
+        "Bell_S6_C07",
+        "Bell_S6_C08",
+        "Bell_S7_C01",
+        "Bell_S7_C02",
+        "Bell_S7_C03",
+        "Bell_S7_C04",
+        "Bell_S7_C05",
+        "Bell_S7_C06",
+        "Bell_S7_C07",
+        "Bell_S7_C08"
+      ],
+      "max_first_last_diff": 0.0,
+      "min_quat_component_span": 0.048818,
+      "max_quat_component_span": 0.17041
+    }
+  ],
+  "clip_channels": [
+    {
+      "node": "Bell_S1_C01",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.081468
+    },
+    {
+      "node": "Bell_S1_C02",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.096522
+    },
+    {
+      "node": "Bell_S1_C03",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.110982
+    },
+    {
+      "node": "Bell_S1_C04",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.08857
+    },
+    {
+      "node": "Bell_S1_C05",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.095223
+    },
+    {
+      "node": "Bell_S1_C06",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.142995
+    },
+    {
+      "node": "Bell_S1_C07",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.165291
+    },
+    {
+      "node": "Bell_S1_C08",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.104811
+    },
+    {
+      "node": "Bell_S2_C01",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.099867
+    },
+    {
+      "node": "Bell_S2_C02",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.131644
+    },
+    {
+      "node": "Bell_S2_C03",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.140515
+    },
+    {
+      "node": "Bell_S2_C04",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.096898
+    },
+    {
+      "node": "Bell_S2_C05",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.119628
+    },
+    {
+      "node": "Bell_S2_C06",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.114052
+    },
+    {
+      "node": "Bell_S2_C07",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.095377
+    },
+    {
+      "node": "Bell_S2_C08",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.064742
+    },
+    {
+      "node": "Bell_S3_C01",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.146139
+    },
+    {
+      "node": "Bell_S3_C02",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.124681
+    },
+    {
+      "node": "Bell_S3_C03",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.083057
+    },
+    {
+      "node": "Bell_S3_C04",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.090345
+    },
+    {
+      "node": "Bell_S3_C05",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.097212
+    },
+    {
+      "node": "Bell_S3_C06",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.102841
+    },
+    {
+      "node": "Bell_S3_C07",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.094669
+    },
+    {
+      "node": "Bell_S3_C08",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.132298
+    },
+    {
+      "node": "Bell_S4_C01",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.099136
+    },
+    {
+      "node": "Bell_S4_C02",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.075207
+    },
+    {
+      "node": "Bell_S4_C03",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.07981
+    },
+    {
+      "node": "Bell_S4_C04",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.142108
+    },
+    {
+      "node": "Bell_S4_C05",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.144219
+    },
+    {
+      "node": "Bell_S4_C06",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.113538
+    },
+    {
+      "node": "Bell_S4_C07",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.097915
+    },
+    {
+      "node": "Bell_S4_C08",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.126277
+    },
+    {
+      "node": "Bell_S5_C01",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.11552
+    },
+    {
+      "node": "Bell_S5_C02",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.080986
+    },
+    {
+      "node": "Bell_S5_C03",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.142103
+    },
+    {
+      "node": "Bell_S5_C04",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.160499
+    },
+    {
+      "node": "Bell_S5_C05",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.103979
+    },
+    {
+      "node": "Bell_S5_C06",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.056048
+    },
+    {
+      "node": "Bell_S5_C07",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.093786
+    },
+    {
+      "node": "Bell_S5_C08",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.129313
+    },
+    {
+      "node": "Bell_S6_C01",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.098355
+    },
+    {
+      "node": "Bell_S6_C02",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.07819
+    },
+    {
+      "node": "Bell_S6_C03",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.113479
+    },
+    {
+      "node": "Bell_S6_C04",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.112117
+    },
+    {
+      "node": "Bell_S6_C05",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.078334
+    },
+    {
+      "node": "Bell_S6_C06",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.085753
+    },
+    {
+      "node": "Bell_S6_C07",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.162798
+    },
+    {
+      "node": "Bell_S6_C08",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.17041
+    },
+    {
+      "node": "Bell_S7_C01",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.048818
+    },
+    {
+      "node": "Bell_S7_C02",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.092627
+    },
+    {
+      "node": "Bell_S7_C03",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.151126
+    },
+    {
+      "node": "Bell_S7_C04",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.145682
+    },
+    {
+      "node": "Bell_S7_C05",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.074405
+    },
+    {
+      "node": "Bell_S7_C06",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.117618
+    },
+    {
+      "node": "Bell_S7_C07",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.13961
+    },
+    {
+      "node": "Bell_S7_C08",
+      "path": "rotation",
+      "interpolation": "LINEAR",
+      "keys": 61,
+      "t_min": 0.0,
+      "t_max": 2.5,
+      "first_last_abs_diff": 0.0,
+      "max_quat_component_span": 0.10231
+    }
+  ],
+  "extensionsUsed": [
+    "KHR_materials_emissive_strength"
+  ],
+  "extensionsRequired": [],
+  "alpha_modes": [
+    "OPAQUE"
+  ],
+  "bounds_gltf_y_up_min": [
+    -1.00029,
+    0.0,
+    -1.00014
+  ],
+  "bounds_gltf_y_up_max": [
+    1.00003,
+    2.4,
+    1.00033
+  ],
+  "flat_shading": {
+    "triangles_checked": 25500,
+    "normal_vertex_mismatches": 0,
+    "min_normal_dot": 1.0
+  },
+  "node_triangles": {
+    "Base_Core": 12,
+    "Base_Slab_01": 12,
+    "Base_Slab_02": 12,
+    "Base_Slab_03": 12,
+    "Base_Slab_04": 12,
+    "Base_Slab_05": 12,
+    "Base_Slab_06": 12,
+    "Base_Slab_07": 12,
+    "Base_Slab_08": 12,
+    "Base_Slab_09": 12,
+    "Base_Slab_10": 12,
+    "Base_Slab_11": 12,
+    "Base_Slab_12": 12,
+    "Base_Slab_13": 12,
+    "Base_Slab_14": 12,
+    "Base_Slab_15": 12,
+    "Base_Slab_16": 12,
+    "Bell_S1_C01": 108,
+    "Bell_S1_C02": 108,
+    "Bell_S1_C03": 108,
+    "Bell_S1_C04": 108,
+    "Bell_S1_C05": 108,
+    "Bell_S1_C06": 108,
+    "Bell_S1_C07": 108,
+    "Bell_S1_C08": 108,
+    "Bell_S2_C01": 108,
+    "Bell_S2_C02": 108,
+    "Bell_S2_C03": 108,
+    "Bell_S2_C04": 108,
+    "Bell_S2_C05": 108,
+    "Bell_S2_C06": 108,
+    "Bell_S2_C07": 108,
+    "Bell_S2_C08": 108,
+    "Bell_S3_C01": 108,
+    "Bell_S3_C02": 108,
+    "Bell_S3_C03": 108,
+    "Bell_S3_C04": 108,
+    "Bell_S3_C05": 108,
+    "Bell_S3_C06": 108,
+    "Bell_S3_C07": 108,
+    "Bell_S3_C08": 108,
+    "Bell_S4_C01": 108,
+    "Bell_S4_C02": 108,
+    "Bell_S4_C03": 108,
+    "Bell_S4_C04": 108,
+    "Bell_S4_C05": 108,
+    "Bell_S4_C06": 108,
+    "Bell_S4_C07": 108,
+    "Bell_S4_C08": 108,
+    "Bell_S5_C01": 108,
+    "Bell_S5_C02": 108,
+    "Bell_S5_C03": 108,
+    "Bell_S5_C04": 108,
+    "Bell_S5_C05": 108,
+    "Bell_S5_C06": 108,
+    "Bell_S5_C07": 108,
+    "Bell_S5_C08": 108,
+    "Bell_S6_C01": 108,
+    "Bell_S6_C02": 108,
+    "Bell_S6_C03": 108,
+    "Bell_S6_C04": 108,
+    "Bell_S6_C05": 108,
+    "Bell_S6_C06": 108,
+    "Bell_S6_C07": 108,
+    "Bell_S6_C08": 108,
+    "Bell_S7_C01": 108,
+    "Bell_S7_C02": 108,
+    "Bell_S7_C03": 108,
+    "Bell_S7_C04": 108,
+    "Bell_S7_C05": 108,
+    "Bell_S7_C06": 108,
+    "Bell_S7_C07": 108,
+    "Bell_S7_C08": 108,
+    "ChainAnchors": 432,
+    "Chain_1": 1440,
+    "Chain_2": 1440,
+    "Chain_3": 1440,
+    "Chain_4": 1440,
+    "CrackSeams_Side": 44,
+    "CrackSeams_Top": 28,
+    "Pagoda_Finial": 712,
+    "Pagoda_Storey_01": 880,
+    "Pagoda_Storey_02": 880,
+    "Pagoda_Storey_03": 880,
+    "Pagoda_Storey_04": 880,
+    "Pagoda_Storey_05": 880,
+    "Pagoda_Storey_06": 880,
+    "Pagoda_Storey_07": 880,
+    "Stone_Post_NE": 64,
+    "Stone_Post_NW": 64,
+    "Stone_Post_SE": 64,
+    "Stone_Post_SW": 64,
+    "Talisman_S1_01": 156,
+    "Talisman_S1_02": 156,
+    "Talisman_S1_03": 156,
+    "Talisman_S1_04": 156,
+    "Talisman_S1_05": 156,
+    "Talisman_S1_06": 156,
+    "Talisman_S1_07": 156,
+    "Talisman_S2_08": 156,
+    "Talisman_S2_09": 156,
+    "Talisman_S2_10": 156,
+    "Talisman_S2_11": 156,
+    "Talisman_S2_12": 156,
+    "Talisman_S2_13": 156,
+    "Talisman_S3_14": 156,
+    "Talisman_S3_15": 156,
+    "Talisman_S3_16": 156,
+    "Talisman_S3_17": 156,
+    "Talisman_S3_18": 156,
+    "Talisman_S4_19": 156,
+    "Talisman_S4_20": 156,
+    "Talisman_S4_21": 156,
+    "Talisman_S4_22": 156,
+    "Talisman_S4_23": 156,
+    "Talisman_S5_24": 156,
+    "Talisman_S5_25": 156,
+    "Talisman_S5_26": 156,
+    "Talisman_S5_27": 156,
+    "Talisman_S5_28": 156,
+    "Talisman_S6_29": 156,
+    "Talisman_S6_30": 156,
+    "Talisman_S6_31": 156,
+    "Talisman_S6_32": 156,
+    "Talisman_S7_33": 156,
+    "Talisman_S7_34": 156,
+    "Talisman_S7_35": 156,
+    "Talisman_S7_36": 156,
+    "Violet_Wisps": 256
+  },
+  "node_materials": {
+    "Base_Core": [
+      "Stone_Core"
+    ],
+    "Base_Slab_01": [
+      "Stone_Base_A",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_02": [
+      "Stone_Base_D",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_03": [
+      "Stone_Base_C",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_04": [
+      "Stone_Base_B",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_05": [
+      "Stone_Base_C",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_06": [
+      "Stone_Base_C",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_07": [
+      "Stone_Base_C",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_08": [
+      "Stone_Base_D",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_09": [
+      "Stone_Base_A",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_10": [
+      "Stone_Base_B",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_11": [
+      "Stone_Base_D",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_12": [
+      "Stone_Base_B",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_13": [
+      "Stone_Base_C",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_14": [
+      "Stone_Base_B",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_15": [
+      "Stone_Base_A",
+      "Stone_SlabSide"
+    ],
+    "Base_Slab_16": [
+      "Stone_Base_D",
+      "Stone_SlabSide"
+    ],
+    "Bell_S1_C01": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S1_C02": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S1_C03": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S1_C04": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S1_C05": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S1_C06": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S1_C07": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S1_C08": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S2_C01": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S2_C02": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S2_C03": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S2_C04": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S2_C05": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S2_C06": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S2_C07": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S2_C08": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S3_C01": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S3_C02": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S3_C03": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S3_C04": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S3_C05": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S3_C06": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S3_C07": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S3_C08": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S4_C01": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S4_C02": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S4_C03": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S4_C04": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S4_C05": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S4_C06": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S4_C07": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S4_C08": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S5_C01": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S5_C02": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S5_C03": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S5_C04": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S5_C05": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S5_C06": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S5_C07": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S5_C08": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S6_C01": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S6_C02": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S6_C03": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S6_C04": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S6_C05": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S6_C06": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S6_C07": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S6_C08": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S7_C01": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S7_C02": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S7_C03": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S7_C04": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S7_C05": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S7_C06": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S7_C07": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Bell_S7_C08": [
+      "Bell_Bronze",
+      "Bell_Dark",
+      "Bell_Rim",
+      "Iron_Dark"
+    ],
+    "Chain_1": [
+      "Iron_Dark",
+      "Iron_Mid"
+    ],
+    "Chain_2": [
+      "Iron_Dark",
+      "Iron_Mid"
+    ],
+    "Chain_3": [
+      "Iron_Dark",
+      "Iron_Mid"
+    ],
+    "Chain_4": [
+      "Iron_Dark",
+      "Iron_Mid"
+    ],
+    "ChainAnchors": [
+      "Iron_Dark",
+      "Iron_Mid"
+    ],
+    "CrackSeams_Side": [
+      "Crack_Seam_Violet"
+    ],
+    "CrackSeams_Top": [
+      "Crack_Seam_Violet"
+    ],
+    "Pagoda_Finial": [
+      "Bronze_Bright",
+      "Bronze_Dark",
+      "Bronze_Gold"
+    ],
+    "Pagoda_Storey_01": [
+      "Bronze_Dark",
+      "Bronze_Gold",
+      "Roof_Charcoal",
+      "Roof_Edge",
+      "Roof_Highlight",
+      "Roof_Teal",
+      "Roof_Under",
+      "Shoji_Glow",
+      "Vermilion",
+      "Vermilion_Dark",
+      "Vermilion_Hi",
+      "Wall_Plaster",
+      "Wall_Plaster_Shade",
+      "Wood_Dark",
+      "Wood_Mid"
+    ],
+    "Pagoda_Storey_02": [
+      "Bronze_Dark",
+      "Bronze_Gold",
+      "Roof_Charcoal",
+      "Roof_Edge",
+      "Roof_Highlight",
+      "Roof_Teal",
+      "Roof_Under",
+      "Shoji_Glow",
+      "Vermilion",
+      "Vermilion_Dark",
+      "Vermilion_Hi",
+      "Wall_Plaster",
+      "Wall_Plaster_Shade",
+      "Wood_Dark",
+      "Wood_Mid"
+    ],
+    "Pagoda_Storey_03": [
+      "Bronze_Dark",
+      "Bronze_Gold",
+      "Roof_Charcoal",
+      "Roof_Edge",
+      "Roof_Highlight",
+      "Roof_Teal",
+      "Roof_Under",
+      "Shoji_Glow",
+      "Vermilion",
+      "Vermilion_Dark",
+      "Vermilion_Hi",
+      "Wall_Plaster",
+      "Wall_Plaster_Shade",
+      "Wood_Dark",
+      "Wood_Mid"
+    ],
+    "Pagoda_Storey_04": [
+      "Bronze_Dark",
+      "Bronze_Gold",
+      "Roof_Charcoal",
+      "Roof_Edge",
+      "Roof_Highlight",
+      "Roof_Teal",
+      "Roof_Under",
+      "Shoji_Glow",
+      "Vermilion",
+      "Vermilion_Dark",
+      "Vermilion_Hi",
+      "Wall_Plaster",
+      "Wall_Plaster_Shade",
+      "Wood_Dark",
+      "Wood_Mid"
+    ],
+    "Pagoda_Storey_05": [
+      "Bronze_Dark",
+      "Bronze_Gold",
+      "Roof_Charcoal",
+      "Roof_Edge",
+      "Roof_Highlight",
+      "Roof_Teal",
+      "Roof_Under",
+      "Shoji_Glow",
+      "Vermilion",
+      "Vermilion_Dark",
+      "Vermilion_Hi",
+      "Wall_Plaster",
+      "Wall_Plaster_Shade",
+      "Wood_Dark",
+      "Wood_Mid"
+    ],
+    "Pagoda_Storey_06": [
+      "Bronze_Dark",
+      "Bronze_Gold",
+      "Roof_Charcoal",
+      "Roof_Edge",
+      "Roof_Highlight",
+      "Roof_Teal",
+      "Roof_Under",
+      "Shoji_Glow",
+      "Vermilion",
+      "Vermilion_Dark",
+      "Vermilion_Hi",
+      "Wall_Plaster",
+      "Wall_Plaster_Shade",
+      "Wood_Dark",
+      "Wood_Mid"
+    ],
+    "Pagoda_Storey_07": [
+      "Bronze_Dark",
+      "Bronze_Gold",
+      "Roof_Charcoal",
+      "Roof_Edge",
+      "Roof_Highlight",
+      "Roof_Teal",
+      "Roof_Under",
+      "Shoji_Glow",
+      "Vermilion",
+      "Vermilion_Dark",
+      "Vermilion_Hi",
+      "Wall_Plaster",
+      "Wall_Plaster_Shade",
+      "Wood_Dark",
+      "Wood_Mid"
+    ],
+    "Stone_Post_NE": [
+      "Stone_Post",
+      "Stone_Post_Cap",
+      "Stone_Post_Dark"
+    ],
+    "Stone_Post_NW": [
+      "Stone_Post",
+      "Stone_Post_Cap",
+      "Stone_Post_Dark"
+    ],
+    "Stone_Post_SE": [
+      "Stone_Post",
+      "Stone_Post_Cap",
+      "Stone_Post_Dark"
+    ],
+    "Stone_Post_SW": [
+      "Stone_Post",
+      "Stone_Post_Cap",
+      "Stone_Post_Dark"
+    ],
+    "Talisman_S1_01": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S1_02": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S1_03": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S1_04": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S1_05": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S1_06": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S1_07": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S2_08": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S2_09": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S2_10": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S2_11": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S2_12": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S2_13": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S3_14": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S3_15": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S3_16": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S3_17": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S3_18": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S4_19": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S4_20": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S4_21": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S4_22": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S4_23": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S5_24": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S5_25": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S5_26": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S5_27": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S5_28": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S6_29": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S6_30": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S6_31": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S6_32": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S7_33": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S7_34": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S7_35": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Talisman_S7_36": [
+      "Talisman_Glyph",
+      "Talisman_Paper"
+    ],
+    "Violet_Wisps": [
+      "Crack_Seam_Violet",
+      "Demon_Wisp_Violet"
+    ]
+  },
+  "notes": [
+    "Energy_Volumes (8 live Principled Volume crack domains) stay in scene.blend; the GLB carries only the opaque emissive seam strips and 32 faceted wisp shards.",
+    "56 separate bell sway actions are merged by the ACTIVE_ACTIONS exporter into one clip Bells_Sway_60f with 56 rotation-only channels. Force sampling is off so constant location/scale channels are omitted; the exporter's frame-1..61 times (1/24..61/24 s) are shifted by one frame to 0..2.5 s in the exporter before read-back.",
+    "Studio lights, world and backdrop are render-only and never exported; Model Room lights the model with its neutral environment."
+  ],
+  "checks": {
+    "glb_container_v2": true,
+    "single_digit_mb": true,
+    "single_root_demon_sealing_pagoda": true,
+    "root_children_complete_129": true,
+    "all_nodes_direct_children_of_root": true,
+    "triangles_match_blend_evaluated": true,
+    "triangles_under_40000": true,
+    "all_primitives_triangles": true,
+    "flat_shaded_normals_match_faces": true,
+    "no_textures_images": true,
+    "opaque_materials_only": true,
+    "all_materials_used": true,
+    "exactly_56_bells_108_tris_each": true,
+    "exactly_36_talismans_156_tris_each": true,
+    "chains_4_by_30_links": true,
+    "storeys_7": true,
+    "no_volume_objects_exported": true,
+    "opaque_energy_standins_present": true,
+    "no_cameras_skins_or_lights": true,
+    "extensions_only_emissive_strength": true,
+    "emissive_materials_complete": true,
+    "bounds_plan_2x2m": true,
+    "bounds_height_2p400m": true,
+    "one_animation_clip": true,
+    "clip_name_bells_sway_60f": true,
+    "clip_duration_2p5s": true,
+    "clip_61_linear_samples": true,
+    "clip_56_rotation_channels": true,
+    "clip_loops_seamlessly": true,
+    "clip_all_bells_sway_nonzero": true
+  },
+  "all_passed": true
+}

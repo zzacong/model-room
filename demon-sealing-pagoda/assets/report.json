@@ -1,0 +1,2416 @@
+{
+  "project": "demon-sealing-pagoda",
+  "title": "Demon-Sealing Pagoda",
+  "generated_by": "scripts/check_scene.py (read-only audit of saved scene.blend + model.glb read-back + model.json + PNG/WebP artifacts)",
+  "blender_version": "5.3.1",
+  "audit_seconds": 4.38,
+  "summary": {
+    "checks_total": 73,
+    "passed": 73,
+    "failed": 0,
+    "all_passed": true,
+    "summary_line": "AUDIT SUMMARY 73/73 checks passed"
+  },
+  "requirements": {
+    "scene_structure_procedural": {
+      "checks": [
+        "scene_collections_and_root",
+        "diorama_129_meshes_direct_children",
+        "studio_render_only_collection",
+        "blend_flat_shaded",
+        "procedural_no_modifiers_no_file_images"
+      ],
+      "status": "PASS",
+      "value": {
+        "blender_version": "5.3.1",
+        "diorama_meshes": 129,
+        "diorama_triangles": 25516,
+        "nodes_total_glb": 130,
+        "studio_objects": 13,
+        "live_volume_domains": 8,
+        "triangle_breakdown": {
+          "Base_Core": 12,
+          "Base_Slab_01": 12,
+          "Base_Slab_02": 12,
+          "Base_Slab_03": 12,
+          "Base_Slab_04": 12,
+          "Base_Slab_05": 12,
+          "Base_Slab_06": 12,
+          "Base_Slab_07": 12,
+          "Base_Slab_08": 12,
+          "Base_Slab_09": 12,
+          "Base_Slab_10": 12,
+          "Base_Slab_11": 12,
+          "Base_Slab_12": 12,
+          "Base_Slab_13": 12,
+          "Base_Slab_14": 12,
+          "Base_Slab_15": 12,
+          "Base_Slab_16": 12,
+          "Bell_S1_C01": 108,
+          "Bell_S1_C02": 108,
+          "Bell_S1_C03": 108,
+          "Bell_S1_C04": 108,
+          "Bell_S1_C05": 108,
+          "Bell_S1_C06": 108,
+          "Bell_S1_C07": 108,
+          "Bell_S1_C08": 108,
+          "Bell_S2_C01": 108,
+          "Bell_S2_C02": 108,
+          "Bell_S2_C03": 108,
+          "Bell_S2_C04": 108,
+          "Bell_S2_C05": 108,
+          "Bell_S2_C06": 108,
+          "Bell_S2_C07": 108,
+          "Bell_S2_C08": 108,
+          "Bell_S3_C01": 108,
+          "Bell_S3_C02": 108,
+          "Bell_S3_C03": 108,
+          "Bell_S3_C04": 108,
+          "Bell_S3_C05": 108,
+          "Bell_S3_C06": 108,
+          "Bell_S3_C07": 108,
+          "Bell_S3_C08": 108,
+          "Bell_S4_C01": 108,
+          "Bell_S4_C02": 108,
+          "Bell_S4_C03": 108,
+          "Bell_S4_C04": 108,
+          "Bell_S4_C05": 108,
+          "Bell_S4_C06": 108,
+          "Bell_S4_C07": 108,
+          "Bell_S4_C08": 108,
+          "Bell_S5_C01": 108,
+          "Bell_S5_C02": 108,
+          "Bell_S5_C03": 108,
+          "Bell_S5_C04": 108,
+          "Bell_S5_C05": 108,
+          "Bell_S5_C06": 108,
+          "Bell_S5_C07": 108,
+          "Bell_S5_C08": 108,
+          "Bell_S6_C01": 108,
+          "Bell_S6_C02": 108,
+          "Bell_S6_C03": 108,
+          "Bell_S6_C04": 108,
+          "Bell_S6_C05": 108,
+          "Bell_S6_C06": 108,
+          "Bell_S6_C07": 108,
+          "Bell_S6_C08": 108,
+          "Bell_S7_C01": 108,
+          "Bell_S7_C02": 108,
+          "Bell_S7_C03": 108,
+          "Bell_S7_C04": 108,
+          "Bell_S7_C05": 108,
+          "Bell_S7_C06": 108,
+          "Bell_S7_C07": 108,
+          "Bell_S7_C08": 108,
+          "ChainAnchors": 432,
+          "Chain_1": 1440,
+          "Chain_2": 1440,
+          "Chain_3": 1440,
+          "Chain_4": 1440,
+          "CrackSeams_Side": 44,
+          "CrackSeams_Top": 28,
+          "Pagoda_Finial": 712,
+          "Pagoda_Storey_01": 880,
+          "Pagoda_Storey_02": 880,
+          "Pagoda_Storey_03": 880,
+          "Pagoda_Storey_04": 880,
+          "Pagoda_Storey_05": 880,
+          "Pagoda_Storey_06": 880,
+          "Pagoda_Storey_07": 880,
+          "Stone_Post_NE": 64,
+          "Stone_Post_NW": 64,
+          "Stone_Post_SE": 64,
+          "Stone_Post_SW": 64,
+          "Talisman_S1_01": 156,
+          "Talisman_S1_02": 156,
+          "Talisman_S1_03": 156,
+          "Talisman_S1_04": 156,
+          "Talisman_S1_05": 156,
+          "Talisman_S1_06": 156,
+          "Talisman_S1_07": 156,
+          "Talisman_S2_08": 156,
+          "Talisman_S2_09": 156,
+          "Talisman_S2_10": 156,
+          "Talisman_S2_11": 156,
+          "Talisman_S2_12": 156,
+          "Talisman_S2_13": 156,
+          "Talisman_S3_14": 156,
+          "Talisman_S3_15": 156,
+          "Talisman_S3_16": 156,
+          "Talisman_S3_17": 156,
+          "Talisman_S3_18": 156,
+          "Talisman_S4_19": 156,
+          "Talisman_S4_20": 156,
+          "Talisman_S4_21": 156,
+          "Talisman_S4_22": 156,
+          "Talisman_S4_23": 156,
+          "Talisman_S5_24": 156,
+          "Talisman_S5_25": 156,
+          "Talisman_S5_26": 156,
+          "Talisman_S5_27": 156,
+          "Talisman_S5_28": 156,
+          "Talisman_S6_29": 156,
+          "Talisman_S6_30": 156,
+          "Talisman_S6_31": 156,
+          "Talisman_S6_32": 156,
+          "Talisman_S7_33": 156,
+          "Talisman_S7_34": 156,
+          "Talisman_S7_35": 156,
+          "Talisman_S7_36": 156,
+          "Violet_Wisps": 256
+        }
+      }
+    },
+    "cracked_stone_base_2x2": {
+      "checks": [
+        "base_plan_2x2m",
+        "base_sits_on_ground_z0",
+        "base_thickness_0p16_to_0p22",
+        "base_16_cracked_slabs",
+        "base_crack_gap_area",
+        "base_crack_recess_depth",
+        "base_side_crack_notches_open"
+      ],
+      "status": "PASS",
+      "value": {
+        "plan_x_m": 2.0,
+        "plan_y_m": 2.0,
+        "thickness_m": 0.18,
+        "slabs": 16,
+        "gap_area_fraction": 0.0862,
+        "core_top_z_m": 0.084,
+        "deepest_gap_m": 0.0845,
+        "side_notch_depth_m": 0.032,
+        "front_boundary_gaps_m": [
+          0.0267,
+          0.0359,
+          0.0351
+        ]
+      }
+    },
+    "seven_storey_octagonal_pagoda_2p400m": {
+      "checks": [
+        "storeys_exactly_7",
+        "storey_radii_measured_targets",
+        "storey_radius_ratio_0p900",
+        "storey_octagonal_walls_8_faces",
+        "eave_8_corner_tips_each",
+        "eave_corner_upturn_ge_0p04",
+        "pagoda_height_2p400m"
+      ],
+      "status": "PASS",
+      "value": {
+        "storey_count": 7,
+        "measured_radii_m": [
+          0.6,
+          0.54,
+          0.486,
+          0.4374,
+          0.39366,
+          0.354294,
+          0.318865
+        ],
+        "target_radii_m": [
+          0.6,
+          0.54,
+          0.486,
+          0.4374,
+          0.39366,
+          0.354294,
+          0.318865
+        ],
+        "radius_ratios": [
+          0.9,
+          0.9,
+          0.9,
+          0.9,
+          0.9,
+          0.9
+        ],
+        "wall_apothems_m": [
+          0.348,
+          0.3132,
+          0.28188,
+          0.25369,
+          0.22832,
+          0.20549,
+          0.18494
+        ],
+        "eave_corner_upturns_m": [
+          0.058,
+          0.058,
+          0.058,
+          0.058,
+          0.058,
+          0.058,
+          0.058
+        ],
+        "world_height_m": 2.4
+      }
+    },
+    "56_bronze_bells_sway_60f": {
+      "checks": [
+        "bells_exactly_56_eight_per_storey",
+        "bells_50_to_110_triangles_each",
+        "bells_pivots_under_eave_tips",
+        "bells_shared_bronze_materials",
+        "bells_single_rotation_fcurve_61_linear_keys",
+        "bells_fcurve_loop_closure",
+        "bells_sine_amplitude_6_to_11deg",
+        "bells_phase_stagger_56_distinct",
+        "bells_object_rotation_loop_closure"
+      ],
+      "status": "PASS",
+      "value": {
+        "bell_count": 56,
+        "triangles_per_bell": [
+          108,
+          108
+        ],
+        "loop_frames": 60,
+        "fps": 24,
+        "clip": "Bells_Sway_60f",
+        "amplitude_deg_range": [
+          6.732,
+          10.268
+        ],
+        "distinct_phases": 56,
+        "min_phase_separation_deg": 6.429,
+        "max_loop_closure_diff_rad": 0.0,
+        "glb_swing_deg_range": [
+          13.46,
+          20.54
+        ]
+      }
+    },
+    "36_yellow_talismans_emissive_red_glyphs": {
+      "checks": [
+        "talismans_exactly_36_at_least_4_per_storey",
+        "talismans_shared_paper_glyph_materials",
+        "talismans_flush_on_measured_wall_faces",
+        "talismans_in_upper_body_below_eave",
+        "talismans_glyph_7_raised_strokes",
+        "talismans_glyph_raised_ge_2mm_above_paper",
+        "talismans_geometry_8_paper_148_glyph_tris"
+      ],
+      "status": "PASS",
+      "value": {
+        "talisman_count": 36,
+        "per_storey": {
+          "1": 7,
+          "2": 6,
+          "3": 5,
+          "4": 5,
+          "5": 5,
+          "6": 4,
+          "7": 4
+        },
+        "paper_proud_mm_range": [
+          1.4,
+          2.8
+        ],
+        "min_glyph_gap_mm": 2.6,
+        "glyph_strokes_each": [
+          7,
+          7
+        ],
+        "paper_material": {
+          "base": "#F4D24E",
+          "emission": "#F4D24E",
+          "strength": 0.8
+        },
+        "glyph_material": {
+          "base": "#FF2E1F",
+          "emission": "#FF2E1F",
+          "strength": 7.0
+        }
+      }
+    },
+    "four_catenary_iron_chains_and_posts": {
+      "checks": [
+        "chains_exactly_4",
+        "chain_links_30_connected_each",
+        "chain_centres_follow_exact_catenary",
+        "chain_sag_depth_ge_0p06",
+        "chains_clear_base_top",
+        "chains_iron_dark_metallic",
+        "posts_4_at_corners_square_caps"
+      ],
+      "status": "PASS",
+      "value": {
+        "chain_count": 4,
+        "links_per_chain": [
+          30,
+          30,
+          30,
+          30
+        ],
+        "fitted_catenary": [
+          {
+            "name": "Chain_1",
+            "a": 0.65925,
+            "uc": 0.75197,
+            "c": -0.41925,
+            "max_dev_mm": 5e-05
+          },
+          {
+            "name": "Chain_2",
+            "a": 0.65925,
+            "uc": 0.75197,
+            "c": -0.41925,
+            "max_dev_mm": 5e-05
+          },
+          {
+            "name": "Chain_3",
+            "a": 0.65925,
+            "uc": 0.75197,
+            "c": -0.41925,
+            "max_dev_mm": 5e-05
+          },
+          {
+            "name": "Chain_4",
+            "a": 0.65925,
+            "uc": 0.75197,
+            "c": -0.41925,
+            "max_dev_mm": 5e-05
+          }
+        ],
+        "lowest_point_and_sag": [
+          {
+            "chain": "Chain_1",
+            "lowest_point_xyz_m": [
+              0.53507,
+              0.53507,
+              0.22852
+            ],
+            "sag_depth_m": 0.12418,
+            "mean_anchor_z_m": 0.3527
+          },
+          {
+            "chain": "Chain_2",
+            "lowest_point_xyz_m": [
+              -0.53507,
+              0.53507,
+              0.22852
+            ],
+            "sag_depth_m": 0.12418,
+            "mean_anchor_z_m": 0.3527
+          },
+          {
+            "chain": "Chain_3",
+            "lowest_point_xyz_m": [
+              -0.53507,
+              -0.53507,
+              0.22852
+            ],
+            "sag_depth_m": 0.12418,
+            "mean_anchor_z_m": 0.3527
+          },
+          {
+            "chain": "Chain_4",
+            "lowest_point_xyz_m": [
+              0.53507,
+              -0.53507,
+              0.22852
+            ],
+            "sag_depth_m": 0.12418,
+            "mean_anchor_z_m": 0.3527
+          }
+        ],
+        "posts": [
+          {
+            "name": "Stone_Post_NE",
+            "center_xy": [
+              0.84,
+              0.84
+            ],
+            "top_z": 0.448,
+            "cap_bbox_m": [
+              0.108,
+              0.108
+            ],
+            "materials": [
+              "Stone_Post",
+              "Stone_Post_Cap",
+              "Stone_Post_Dark"
+            ]
+          },
+          {
+            "name": "Stone_Post_NW",
+            "center_xy": [
+              -0.84,
+              0.84
+            ],
+            "top_z": 0.448,
+            "cap_bbox_m": [
+              0.108,
+              0.108
+            ],
+            "materials": [
+              "Stone_Post",
+              "Stone_Post_Cap",
+              "Stone_Post_Dark"
+            ]
+          },
+          {
+            "name": "Stone_Post_SE",
+            "center_xy": [
+              0.84,
+              -0.84
+            ],
+            "top_z": 0.448,
+            "cap_bbox_m": [
+              0.108,
+              0.108
+            ],
+            "materials": [
+              "Stone_Post",
+              "Stone_Post_Cap",
+              "Stone_Post_Dark"
+            ]
+          },
+          {
+            "name": "Stone_Post_SW",
+            "center_xy": [
+              -0.84,
+              -0.84
+            ],
+            "top_z": 0.448,
+            "cap_bbox_m": [
+              0.108,
+              0.108
+            ],
+            "materials": [
+              "Stone_Post",
+              "Stone_Post_Cap",
+              "Stone_Post_Dark"
+            ]
+          }
+        ]
+      }
+    },
+    "live_violet_demonic_crack_energy": {
+      "checks": [
+        "volumes_8_live_principled_volume",
+        "volumes_violet_emission_4_to_9",
+        "volumes_shallow_hug_base_cracks",
+        "violet_opaque_standins_32_wisps_and_seams"
+      ],
+      "status": "PASS",
+      "value": {
+        "volume_count": 8,
+        "volumes": [
+          {
+            "name": "Volume_CrackEnergy_01",
+            "material": "Demon_Vol_Dense",
+            "density": 7.0,
+            "emission_strength": 7.5,
+            "emission_hex": "#A64BFF",
+            "size_m": [
+              0.048,
+              0.54,
+              0.08
+            ],
+            "z_range": [
+              0.106,
+              0.186
+            ],
+            "in_energy_volumes_only": true
+          },
+          {
+            "name": "Volume_CrackEnergy_02",
+            "material": "Demon_Vol_Dense",
+            "density": 7.0,
+            "emission_strength": 7.5,
+            "emission_hex": "#A64BFF",
+            "size_m": [
+              0.052,
+              0.47,
+              0.084
+            ],
+            "z_range": [
+              0.108,
+              0.192
+            ],
+            "in_energy_volumes_only": true
+          },
+          {
+            "name": "Volume_CrackEnergy_03",
+            "material": "Demon_Vol_Dense",
+            "density": 7.0,
+            "emission_strength": 7.5,
+            "emission_hex": "#A64BFF",
+            "size_m": [
+              0.056,
+              0.45,
+              0.08
+            ],
+            "z_range": [
+              0.108,
+              0.188
+            ],
+            "in_energy_volumes_only": true
+          },
+          {
+            "name": "Volume_CrackEnergy_04",
+            "material": "Demon_Vol_Wispy",
+            "density": 4.5,
+            "emission_strength": 5.5,
+            "emission_hex": "#9A3CFF",
+            "size_m": [
+              0.57,
+              0.048,
+              0.072
+            ],
+            "z_range": [
+              0.118,
+              0.19
+            ],
+            "in_energy_volumes_only": true
+          },
+          {
+            "name": "Volume_CrackEnergy_05",
+            "material": "Demon_Vol_Wispy",
+            "density": 4.5,
+            "emission_strength": 5.5,
+            "emission_hex": "#9A3CFF",
+            "size_m": [
+              0.45,
+              0.048,
+              0.076
+            ],
+            "z_range": [
+              0.112,
+              0.188
+            ],
+            "in_energy_volumes_only": true
+          },
+          {
+            "name": "Volume_CrackEnergy_06",
+            "material": "Demon_Vol_Wispy",
+            "density": 4.5,
+            "emission_strength": 5.5,
+            "emission_hex": "#9A3CFF",
+            "size_m": [
+              0.052,
+              0.4,
+              0.08
+            ],
+            "z_range": [
+              0.108,
+              0.188
+            ],
+            "in_energy_volumes_only": true
+          },
+          {
+            "name": "Volume_CrackEnergy_07",
+            "material": "Demon_Vol_Wispy",
+            "density": 4.5,
+            "emission_strength": 5.5,
+            "emission_hex": "#9A3CFF",
+            "size_m": [
+              0.048,
+              0.39,
+              0.076
+            ],
+            "z_range": [
+              0.11,
+              0.186
+            ],
+            "in_energy_volumes_only": true
+          },
+          {
+            "name": "Volume_CrackEnergy_08",
+            "material": "Demon_Vol_Dense",
+            "density": 7.0,
+            "emission_strength": 7.5,
+            "emission_hex": "#A64BFF",
+            "size_m": [
+              0.4,
+              0.048,
+              0.096
+            ],
+            "z_range": [
+              0.094,
+              0.19
+            ],
+            "in_energy_volumes_only": true
+          }
+        ],
+        "opaque_standins": {
+          "Crack_Seam_Violet": {
+            "emission_hex": "#A64BFF",
+            "strength": 7.4,
+            "base_hex": "#7B2FE0"
+          },
+          "Demon_Wisp_Violet": {
+            "emission_hex": "#B24DFF",
+            "strength": 4.8,
+            "base_hex": "#8B3DF0"
+          }
+        },
+        "wisp_count": 32,
+        "wisp_triangles": 256,
+        "seam_triangles": {
+          "top": 28,
+          "side": 44
+        }
+      }
+    },
+    "cold_moonlight_against_warm_talismans": {
+      "checks": [
+        "moon_sun_single_cold_35_to_50deg",
+        "warm_talisman_lights_2_to_4",
+        "violet_crack_lights_present",
+        "moonlight_vs_warm_glow_contrast",
+        "night_backdrop_and_world_indigo"
+      ],
+      "status": "PASS",
+      "value": {
+        "sun": {
+          "name": "Light_Moon_Sun",
+          "energy_w_m2": 3.2,
+          "color_hex": "#A8C2FF",
+          "elevation_deg": 41.17,
+          "azimuth_deg": -57.995
+        },
+        "warm_lights": [
+          {
+            "name": "Light_Warm_Talisman_High",
+            "energy_w": 9.0,
+            "color_hex": "#FFB45A",
+            "location": [
+              0.58,
+              -0.55,
+              1.96
+            ]
+          },
+          {
+            "name": "Light_Warm_Talisman_Low",
+            "energy_w": 19.0,
+            "color_hex": "#FFB45A",
+            "location": [
+              0.98,
+              -0.88,
+              0.76
+            ]
+          },
+          {
+            "name": "Light_Warm_Talisman_Mid",
+            "energy_w": 14.0,
+            "color_hex": "#FFB45A",
+            "location": [
+              0.82,
+              -0.76,
+              1.38
+            ]
+          }
+        ],
+        "violet_crack_lights": [
+          {
+            "name": "Light_Violet_Crack_A",
+            "energy_w": 8.0,
+            "color_hex": "#A64BFF"
+          },
+          {
+            "name": "Light_Violet_Crack_B",
+            "energy_w": 6.0,
+            "color_hex": "#9A3CFF"
+          }
+        ],
+        "world": {
+          "color_hex": "#0A0B20",
+          "strength": 0.32
+        },
+        "backdrop_material": "Studio_Night_Backdrop"
+      }
+    },
+    "orthographic_hero_camera_and_render": {
+      "checks": [
+        "hero_camera_ortho_direction_and_framing",
+        "supporting_cameras_present",
+        "render_settings_cycles_128_samples_24fps"
+      ],
+      "status": "PASS",
+      "value": {
+        "camera": "Cam_Hero",
+        "projection": "ORTHO",
+        "ortho_scale_m": 3.5799,
+        "azimuth_deg": 22.0,
+        "elevation_deg": 22.0,
+        "fill_width_fraction": 0.9091,
+        "fill_height_fraction": 0.7535,
+        "margins_lr": 0.0455,
+        "margins_tb": 0.1233,
+        "clipped": false,
+        "supporting_cameras": [
+          {
+            "name": "Cam_Detail",
+            "type": "PERSP",
+            "lens_mm": 64.0,
+            "res": [
+              1400,
+              1000
+            ],
+            "exposure": 0.5
+          },
+          {
+            "name": "Cam_Base",
+            "type": "PERSP",
+            "lens_mm": 56.0,
+            "res": [
+              1400,
+              1000
+            ],
+            "exposure": 0.53
+          },
+          {
+            "name": "Cam_Energy",
+            "type": "PERSP",
+            "lens_mm": 58.0,
+            "res": [
+              1400,
+              1000
+            ],
+            "exposure": 0.25
+          }
+        ]
+      }
+    },
+    "manifest_renders_thumbnail_docs": {
+      "checks": [
+        "manifest_schema_description_200_320",
+        "manifest_hero_direction_matches_camera",
+        "hero_png_1200x1500_and_lit_readability",
+        "thumbnail_webp_1200x1500_tall_card",
+        "supporting_stills_1400x1000_present",
+        "docs_readme_sections_complete",
+        "gitignore_and_clean_workspace",
+        "scripts_present_with_cycles_gpu_helpers"
+      ],
+      "status": "PASS",
+      "value": {
+        "manifest": {
+          "title": "Demon-Sealing Pagoda",
+          "description": "A seven-storey octagonal pagoda rises 2.4 m on a cracked 2 m stone base: 56 bronze bells sway on upturned eaves, 36 glowing yellow talismans cling to vermilion walls, four iron chains sag from stone posts, and violet demonic light leaks from the fissures.",
+          "tags": [
+            "Low-poly diorama",
+            "Dark fantasy",
+            "Pagoda",
+            "Animated bells",
+            "Night scene"
+          ],
+          "shape": "tall",
+          "accent": "#B36BFF",
+          "viewer": {
+            "defaultView": "hero",
+            "exposure": 1.0,
+            "bloom": 0.5,
+            "bloomThreshold": 0.8,
+            "environmentIntensity": 0.9,
+            "heroDirection": [
+              0.8597,
+              0.3746,
+              0.3473
+            ]
+          }
+        },
+        "description_chars": 255,
+        "manifest_hero_direction_error": 3e-05,
+        "hero_png": {
+          "mean_luminance": 0.1723,
+          "median_luminance": 0.1265,
+          "std_luminance": 0.1413,
+          "bright_fraction": 0.0186,
+          "warm_yellow_fraction": 0.0167,
+          "violet_fraction": 0.0746,
+          "teal_roof_fraction": 0.2421,
+          "corner_mean_luminance": 0.0494,
+          "corner_max_luminance": 0.0725,
+          "center_luminance": 0.2767,
+          "rgb_mean": [
+            0.17343322932720184,
+            0.1591676026582718,
+            0.2995603084564209
+          ],
+          "w": 1200,
+          "h": 1500,
+          "bytes": 1822631
+        },
+        "thumbnail_webp": {
+          "dims": [
+            1200,
+            1500
+          ],
+          "bytes": 93730
+        },
+        "supporting_stills": {
+          "detail": {
+            "dims": [
+              1400,
+              1000
+            ],
+            "bytes": 1426544,
+            "mean_luminance": 0.2744,
+            "median_luminance": 0.2275,
+            "std_luminance": 0.2763,
+            "bright_fraction": 0.1282,
+            "warm_yellow_fraction": 0.1299,
+            "violet_fraction": 0.0004,
+            "teal_roof_fraction": 0.07,
+            "corner_mean_luminance": 0.0551,
+            "corner_max_luminance": 0.1429,
+            "center_luminance": 0.4141,
+            "rgb_mean": [
+              0.3544931709766388,
+              0.2562071979045868,
+              0.21832752227783203
+            ]
+          },
+          "base": {
+            "dims": [
+              1400,
+              1000
+            ],
+            "bytes": 1539406,
+            "mean_luminance": 0.2845,
+            "median_luminance": 0.2783,
+            "std_luminance": 0.2127,
+            "bright_fraction": 0.0768,
+            "warm_yellow_fraction": 0.0613,
+            "violet_fraction": 0.0543,
+            "teal_roof_fraction": 0.1338,
+            "corner_mean_luminance": 0.2013,
+            "corner_max_luminance": 0.3967,
+            "center_luminance": 0.3552,
+            "rgb_mean": [
+              0.321600079536438,
+              0.26742976903915405,
+              0.34484437108039856
+            ]
+          },
+          "energy": {
+            "dims": [
+              1400,
+              1000
+            ],
+            "bytes": 1284829,
+            "mean_luminance": 0.076,
+            "median_luminance": 0.0418,
+            "std_luminance": 0.1178,
+            "bright_fraction": 0.0202,
+            "warm_yellow_fraction": 0.0,
+            "violet_fraction": 0.1114,
+            "teal_roof_fraction": 0.0,
+            "corner_mean_luminance": 0.0451,
+            "corner_max_luminance": 0.0658,
+            "center_luminance": 0.0688,
+            "rgb_mean": [
+              0.10988129675388336,
+              0.052454061806201935,
+              0.20996277034282684
+            ]
+          }
+        }
+      }
+    },
+    "canonical_glb_readback_loop_clip": {
+      "checks": [
+        "glb_container_v2_single_digit_mb",
+        "glb_single_root_129_children_match_blend",
+        "glb_triangles_equal_blend_under_40000",
+        "glb_triangles_only_flat_normals_agree",
+        "glb_opaque_materials_no_textures_images",
+        "glb_emissive_materials_and_no_volume_objects",
+        "glb_bounds_y_up_2x2_height_2p4",
+        "glb_one_clip_bells_sway_60f_56_rotation_channels",
+        "glb_clip_61_linear_samples_0_to_2p5s",
+        "glb_clip_loop_closure_and_nonzero_sway",
+        "glb_export_report_matches_readback"
+      ],
+      "status": "PASS",
+      "value": {
+        "bytes": 1764184,
+        "mb": 1.682,
+        "nodes": 130,
+        "meshes": 129,
+        "primitives": 463,
+        "triangles": 25516,
+        "triangles_blend": 25516,
+        "materials": 34,
+        "emissive_materials": [
+          "Crack_Seam_Violet",
+          "Demon_Wisp_Violet",
+          "Shoji_Glow",
+          "Talisman_Glyph",
+          "Talisman_Paper"
+        ],
+        "animations": [
+          {
+            "name": "Bells_Sway_60f",
+            "channels": 56,
+            "samplers": 56
+          }
+        ],
+        "clip_channels": 56,
+        "clip_keys": [
+          61
+        ],
+        "clip_t_end_s": 2.5,
+        "glb_swing_deg_range": [
+          13.46,
+          20.54
+        ],
+        "max_first_last_diff": 0.0,
+        "bounds_y_up_min": [
+          -1.0003,
+          0.0,
+          -1.0001
+        ],
+        "bounds_y_up_max": [
+          1.0,
+          2.4,
+          1.0003
+        ],
+        "node_triangles": {
+          "Base_Core": 12,
+          "Base_Slab_01": 12,
+          "Base_Slab_02": 12,
+          "Base_Slab_03": 12,
+          "Base_Slab_04": 12,
+          "Base_Slab_05": 12,
+          "Base_Slab_06": 12,
+          "Base_Slab_07": 12,
+          "Base_Slab_08": 12,
+          "Base_Slab_09": 12,
+          "Base_Slab_10": 12,
+          "Base_Slab_11": 12,
+          "Base_Slab_12": 12,
+          "Base_Slab_13": 12,
+          "Base_Slab_14": 12,
+          "Base_Slab_15": 12,
+          "Base_Slab_16": 12,
+          "Bell_S1_C01": 108,
+          "Bell_S1_C02": 108,
+          "Bell_S1_C03": 108,
+          "Bell_S1_C04": 108,
+          "Bell_S1_C05": 108,
+          "Bell_S1_C06": 108,
+          "Bell_S1_C07": 108,
+          "Bell_S1_C08": 108,
+          "Bell_S2_C01": 108,
+          "Bell_S2_C02": 108,
+          "Bell_S2_C03": 108,
+          "Bell_S2_C04": 108,
+          "Bell_S2_C05": 108,
+          "Bell_S2_C06": 108,
+          "Bell_S2_C07": 108,
+          "Bell_S2_C08": 108,
+          "Bell_S3_C01": 108,
+          "Bell_S3_C02": 108,
+          "Bell_S3_C03": 108,
+          "Bell_S3_C04": 108,
+          "Bell_S3_C05": 108,
+          "Bell_S3_C06": 108,
+          "Bell_S3_C07": 108,
+          "Bell_S3_C08": 108,
+          "Bell_S4_C01": 108,
+          "Bell_S4_C02": 108,
+          "Bell_S4_C03": 108,
+          "Bell_S4_C04": 108,
+          "Bell_S4_C05": 108,
+          "Bell_S4_C06": 108,
+          "Bell_S4_C07": 108,
+          "Bell_S4_C08": 108,
+          "Bell_S5_C01": 108,
+          "Bell_S5_C02": 108,
+          "Bell_S5_C03": 108,
+          "Bell_S5_C04": 108,
+          "Bell_S5_C05": 108,
+          "Bell_S5_C06": 108,
+          "Bell_S5_C07": 108,
+          "Bell_S5_C08": 108,
+          "Bell_S6_C01": 108,
+          "Bell_S6_C02": 108,
+          "Bell_S6_C03": 108,
+          "Bell_S6_C04": 108,
+          "Bell_S6_C05": 108,
+          "Bell_S6_C06": 108,
+          "Bell_S6_C07": 108,
+          "Bell_S6_C08": 108,
+          "Bell_S7_C01": 108,
+          "Bell_S7_C02": 108,
+          "Bell_S7_C03": 108,
+          "Bell_S7_C04": 108,
+          "Bell_S7_C05": 108,
+          "Bell_S7_C06": 108,
+          "Bell_S7_C07": 108,
+          "Bell_S7_C08": 108,
+          "ChainAnchors": 432,
+          "Chain_1": 1440,
+          "Chain_2": 1440,
+          "Chain_3": 1440,
+          "Chain_4": 1440,
+          "CrackSeams_Side": 44,
+          "CrackSeams_Top": 28,
+          "Pagoda_Finial": 712,
+          "Pagoda_Storey_01": 880,
+          "Pagoda_Storey_02": 880,
+          "Pagoda_Storey_03": 880,
+          "Pagoda_Storey_04": 880,
+          "Pagoda_Storey_05": 880,
+          "Pagoda_Storey_06": 880,
+          "Pagoda_Storey_07": 880,
+          "Stone_Post_NE": 64,
+          "Stone_Post_NW": 64,
+          "Stone_Post_SE": 64,
+          "Stone_Post_SW": 64,
+          "Talisman_S1_01": 156,
+          "Talisman_S1_02": 156,
+          "Talisman_S1_03": 156,
+          "Talisman_S1_04": 156,
+          "Talisman_S1_05": 156,
+          "Talisman_S1_06": 156,
+          "Talisman_S1_07": 156,
+          "Talisman_S2_08": 156,
+          "Talisman_S2_09": 156,
+          "Talisman_S2_10": 156,
+          "Talisman_S2_11": 156,
+          "Talisman_S2_12": 156,
+          "Talisman_S2_13": 156,
+          "Talisman_S3_14": 156,
+          "Talisman_S3_15": 156,
+          "Talisman_S3_16": 156,
+          "Talisman_S3_17": 156,
+          "Talisman_S3_18": 156,
+          "Talisman_S4_19": 156,
+          "Talisman_S4_20": 156,
+          "Talisman_S4_21": 156,
+          "Talisman_S4_22": 156,
+          "Talisman_S4_23": 156,
+          "Talisman_S5_24": 156,
+          "Talisman_S5_25": 156,
+          "Talisman_S5_26": 156,
+          "Talisman_S5_27": 156,
+          "Talisman_S5_28": 156,
+          "Talisman_S6_29": 156,
+          "Talisman_S6_30": 156,
+          "Talisman_S6_31": 156,
+          "Talisman_S6_32": 156,
+          "Talisman_S7_33": 156,
+          "Talisman_S7_34": 156,
+          "Talisman_S7_35": 156,
+          "Talisman_S7_36": 156,
+          "Violet_Wisps": 256
+        }
+      }
+    }
+  },
+  "checks": {
+    "scene_collections_and_root": {
+      "label": "Diorama, Studio and Energy_Volumes collections + root empty exist",
+      "passed": true,
+      "measured": "diorama=True, studio=True, volumes=True, root=DemonSealingPagoda",
+      "group": "structure"
+    },
+    "diorama_129_meshes_direct_children": {
+      "label": "Diorama holds 129 meshes, all direct children of root, no lights/cameras/volumes",
+      "passed": true,
+      "measured": "meshes=129, total_objects=130, bad_parent=0, non_mesh_other=0",
+      "group": "structure"
+    },
+    "studio_render_only_collection": {
+      "label": "Studio holds lights, 4 cameras and backdrop (nothing exported)",
+      "passed": true,
+      "measured": "objects=13, types={'CAMERA': 4, 'LIGHT': 8, 'MESH': 1}",
+      "group": "structure"
+    },
+    "blend_flat_shaded": {
+      "label": "Every diorama polygon is flat shaded",
+      "passed": true,
+      "measured": "smooth_polys=0, all_triangles=True",
+      "group": "structure"
+    },
+    "procedural_no_modifiers_no_file_images": {
+      "label": "No mesh modifiers, linked libraries or file-backed images",
+      "passed": true,
+      "measured": "modifiers=0, libraries=0, file_images=0",
+      "group": "structure"
+    },
+    "base_plan_2x2m": {
+      "label": "Base top-plan bounds are 2.00 x 2.00 m (\u00b10.01)",
+      "passed": true,
+      "measured": "width_x=2.0, depth_y=2.0, x=[-1.0,1.0], y=[-1.0,1.0]",
+      "group": "base"
+    },
+    "base_sits_on_ground_z0": {
+      "label": "Base lowest vertex sits on z = 0",
+      "passed": true,
+      "measured": "min_z=0.0, max_z=0.18",
+      "group": "base"
+    },
+    "base_thickness_0p16_to_0p22": {
+      "label": "Base thickness is within 0.16\u20130.22 m",
+      "passed": true,
+      "measured": "thickness=0.18 m",
+      "group": "base"
+    },
+    "base_16_cracked_slabs": {
+      "label": "Base top is 16 separate inset stone slabs over a recessed core",
+      "passed": true,
+      "measured": "slabs=16, slab_names=Base_Slab_01..Base_Slab_16",
+      "group": "base"
+    },
+    "base_crack_gap_area": {
+      "label": "Crack gaps between slab tops open >= 6 % of plan area (real geometry)",
+      "passed": true,
+      "measured": "slab_top_area=3.6552 m2, gap_area=0.3448 m2 (8.62 %)",
+      "group": "base"
+    },
+    "base_crack_recess_depth": {
+      "label": "Slab tops sit >= 0.06 m above the recessed dark core; side notches >= 0.02 m deep",
+      "passed": true,
+      "measured": "core_top_z=0.084, lowest_slab_top_z=0.1685, deepest_gap=0.0845 m, side_notch_depth=0.032 m",
+      "group": "base"
+    },
+    "base_side_crack_notches_open": {
+      "label": "Front boundary shows >= 3 open slab gaps (>= 12 mm) reaching the side cracks",
+      "passed": true,
+      "measured": "front_boundary_cracks=3, gap_widths_m=[0.0267, 0.0359, 0.0351]",
+      "group": "base"
+    },
+    "storeys_exactly_7": {
+      "label": "Exactly seven octagonal storey objects Pagoda_Storey_01..07 exist",
+      "passed": true,
+      "measured": "storeys=7",
+      "group": "pagoda"
+    },
+    "storey_radii_measured_targets": {
+      "label": "Every storey circumradius matches r_k (0.600 x 0.9^(k-1)) within \u00b10.002 m",
+      "passed": true,
+      "measured": "radii_m=[0.6, 0.54, 0.486, 0.4374, 0.39366, 0.354294, 0.318865], max_error_m=0.0",
+      "group": "pagoda"
+    },
+    "storey_radius_ratio_0p900": {
+      "label": "Each storey shrinks by 10 %: all adjacent radius ratios are 0.900 \u00b1 0.002",
+      "passed": true,
+      "measured": "ratios=[0.9, 0.9, 0.9, 0.9, 0.9, 0.9], mean=0.9",
+      "group": "pagoda"
+    },
+    "storey_octagonal_walls_8_faces": {
+      "label": "Each storey body has 8 flat octagonal wall faces at apothem 0.58 r_k",
+      "passed": true,
+      "measured": "wall_face_counts=[8, 8, 8, 8, 8, 8, 8], apothems_m=[0.348, 0.3132, 0.28188, 0.25369, 0.22832, 0.20549, 0.18494]",
+      "group": "pagoda"
+    },
+    "eave_8_corner_tips_each": {
+      "label": "Every roof shell has exactly 8 eave corners at radius r_k and 8 eave mid-edge vertices",
+      "passed": true,
+      "measured": "tips=[8, 8, 8, 8, 8, 8, 8], mids=[8, 8, 8, 8, 8, 8, 8]",
+      "group": "pagoda"
+    },
+    "eave_corner_upturn_ge_0p04": {
+      "label": "Each eave's 8 corner tips curl >= 0.04 m above the eave mid-edge",
+      "passed": true,
+      "measured": "upturns_m=[0.058, 0.058, 0.058, 0.058, 0.058, 0.058, 0.058]",
+      "group": "pagoda"
+    },
+    "pagoda_height_2p400m": {
+      "label": "Total pagoda height from z = 0 to finial tip is 2.400 \u00b1 0.005 m",
+      "passed": true,
+      "measured": "world_max_z=2.4 (finial 2.4), world_min_z=0.0, height=2.4 m",
+      "group": "pagoda"
+    },
+    "bells_exactly_56_eight_per_storey": {
+      "label": "Exactly 56 bells named Bell_S<storey>_C<corner>, 8 per storey",
+      "passed": true,
+      "measured": "bells=56, per_storey={1: 8, 2: 8, 3: 8, 4: 8, 5: 8, 6: 8, 7: 8}",
+      "group": "bells"
+    },
+    "bells_50_to_110_triangles_each": {
+      "label": "Each bell is a faceted mesh of 50\u2013110 triangles",
+      "passed": true,
+      "measured": "tri_range=108..108, total=6048",
+      "group": "bells"
+    },
+    "bells_pivots_under_eave_tips": {
+      "label": "All 56 bell pivots sit directly below their unique eave corner tip (swing pivot at top loop)",
+      "passed": true,
+      "measured": "max_horizontal_error_m=0.0, vertical_offset_m=[0.004] (all 0.004)",
+      "group": "bells"
+    },
+    "bells_shared_bronze_materials": {
+      "label": "All bells share Bell_Bronze, Bell_Rim and Bell_Dark; bronze and gold rim colours read warm",
+      "passed": true,
+      "measured": "bronze=#C68B36 (metallic 0.8), rim=#F0BF5C (metallic 0.86), shared_slots=('Bell_Dark', 'Bell_Bronze', 'Bell_Rim', 'Iron_Dark')",
+      "group": "bells"
+    },
+    "bells_single_rotation_fcurve_61_linear_keys": {
+      "label": "Every bell has one rotation_euler.x fcurve with keys at frames 1..61, interpolated LINEAR",
+      "passed": true,
+      "measured": "bells_with_61_keys=56/56, interpolation=LINEAR",
+      "group": "bells"
+    },
+    "bells_fcurve_loop_closure": {
+      "label": "Bell sway fcurves close exactly: theta(61) == theta(1) within 1e-9 rad",
+      "passed": true,
+      "measured": "max_abs_diff_rad=0.000e+00, threshold=1e-9",
+      "group": "bells"
+    },
+    "bells_sine_amplitude_6_to_11deg": {
+      "label": "Fitted sway amplitude of every bell is in 6\u201311 degrees; pure sinusoid residual is tiny",
+      "passed": true,
+      "measured": "amplitude_deg_range=6.732..10.268, max_sine_fit_residual_rad=8.71e-09",
+      "group": "bells"
+    },
+    "bells_phase_stagger_56_distinct": {
+      "label": "All 56 measured phases are distinct and staggered around each eave and up the pagoda",
+      "passed": true,
+      "measured": "distinct=56, min_any_separation=6.43 deg, min_neighbour_corner=45.0 deg, min_vertical=25.71 deg",
+      "group": "bells"
+    },
+    "bells_object_rotation_loop_closure": {
+      "label": "Evaluated object rotations at frame 61 equal frame 1 for all 56 bells",
+      "passed": true,
+      "measured": "max_abs_diff_rad=0.000e+00",
+      "group": "bells"
+    },
+    "talismans_exactly_36_at_least_4_per_storey": {
+      "label": "Exactly 36 talismans, named Talisman_S<storey>_<nn>, at least 4 per storey",
+      "passed": true,
+      "measured": "count=36, per_storey={1: 7, 2: 6, 3: 5, 4: 5, 5: 5, 6: 4, 7: 4}",
+      "group": "talismans"
+    },
+    "talismans_shared_paper_glyph_materials": {
+      "label": "All 36 use the shared yellow paper and emissive red glyph materials with warm hues",
+      "passed": true,
+      "measured": "paper base #F4D24E emit #F4D24E x0.80; glyph base #FF2E1F emit #FF2E1F x7.00",
+      "group": "talismans"
+    },
+    "talismans_flush_on_measured_wall_faces": {
+      "label": "Every talisman is flush on a measured storey wall face (paper proud <= 4 mm, within face width)",
+      "passed": true,
+      "measured": "paper_proud_mm=1.4..2.8, min_side_margin_mm=6.32, violations=0",
+      "group": "talismans"
+    },
+    "talismans_in_upper_body_below_eave": {
+      "label": "Every talisman sits in the upper body below its storey eave",
+      "passed": true,
+      "measured": "min_eave_clearance_mm=12.0, all_below_eave=True",
+      "group": "talismans"
+    },
+    "talismans_glyph_7_raised_strokes": {
+      "label": "Every talisman carries 7 separate raised glyph strokes (connected components, >= 4 required)",
+      "passed": true,
+      "measured": "glyph_stroke_components=7..7 on all 36 talismans",
+      "group": "talismans"
+    },
+    "talismans_glyph_raised_ge_2mm_above_paper": {
+      "label": "Glyph strokes stand 2\u20134 mm in front of the paper (no z-fighting)",
+      "passed": true,
+      "measured": "min_paper_to_glyph_gap_mm=2.6, glyph_front_from_wall_mm=6.4",
+      "group": "talismans"
+    },
+    "talismans_geometry_8_paper_148_glyph_tris": {
+      "label": "Each talisman is 8 paper triangles + 148 raised glyph triangles (156 each)",
+      "passed": true,
+      "measured": "paper_tris={8}, glyph_tris={148}, total=5616",
+      "group": "talismans"
+    },
+    "chains_exactly_4": {
+      "label": "Exactly four chain objects Chain_1..Chain_4 exist",
+      "passed": true,
+      "measured": "chains=['Chain_1', 'Chain_2', 'Chain_3', 'Chain_4']",
+      "group": "chains"
+    },
+    "chain_links_30_connected_each": {
+      "label": "Every chain is 30 edge-connected oval torus links (48 triangles each, 1,440 tris/chain)",
+      "passed": true,
+      "measured": "links_per_chain=[30, 30, 30, 30], tris_per_chain=[1440, 1440, 1440, 1440]",
+      "group": "chains"
+    },
+    "chain_centres_follow_exact_catenary": {
+      "label": "All 120 link centres fit the exact catenary a*cosh((u-uc)/a)+c with max deviation < 1 mm",
+      "passed": true,
+      "measured": "max_deviations_mm=[5e-05, 5e-05, 5e-05, 5e-05], fitted_a=[0.65925, 0.65925, 0.65925, 0.65925]",
+      "group": "chains"
+    },
+    "chain_sag_depth_ge_0p06": {
+      "label": "Each chain sags >= 0.06 m below the mean anchor height",
+      "passed": true,
+      "measured": "sag_depths_m=[0.12418, 0.12418, 0.12418, 0.12418]",
+      "group": "chains"
+    },
+    "chains_clear_base_top": {
+      "label": "All chains clear the cracked base top by at least 0.02 m",
+      "passed": true,
+      "measured": "min_clearances_m=[0.04852, 0.04852, 0.04852, 0.04852]",
+      "group": "chains"
+    },
+    "chains_iron_dark_metallic": {
+      "label": "Chains use only dark metallic iron materials",
+      "passed": true,
+      "measured": "materials={'Iron_Dark': {'hex': '#343842', 'metallic': 0.68, 'roughness': 0.56}, 'Iron_Mid': {'hex': '#505662', 'metallic': 0.74, 'roughness': 0.48}}",
+      "group": "chains"
+    },
+    "posts_4_at_corners_square_caps": {
+      "label": "Four capped stone posts stand near (\u00b10.84, \u00b10.84) with square caps (0.108 m square, top 0.448 m)",
+      "passed": true,
+      "measured": "posts=[('Stone_Post_NE', [0.84, 0.84], 0.448, [0.108, 0.108]), ('Stone_Post_NW', [-0.84, 0.84], 0.448, [0.108, 0.108]), ('Stone_Post_SE', [0.84, -0.84], 0.448, [0.108, 0.108]), ('Stone_Post_SW', [-0.84, -0.84], 0.448, [0.108, 0.108])]",
+      "group": "chains"
+    },
+    "volumes_8_live_principled_volume": {
+      "label": "8 live Principled Volume crack domains exist in Energy_Volumes (not in the diorama/GLB collection)",
+      "passed": true,
+      "measured": "volumes=8, configured_principled_volume=8, materials=['Demon_Vol_Dense', 'Demon_Vol_Wispy']",
+      "group": "violet"
+    },
+    "volumes_violet_emission_4_to_9": {
+      "label": "Volume materials emit violet light with emission strength 4\u20139 and positive density",
+      "passed": true,
+      "measured": "strengths=[7.5, 7.5, 7.5, 5.5, 5.5, 5.5, 5.5, 7.5], densities=[7.0, 7.0, 7.0, 4.5, 4.5, 4.5, 4.5, 7.0], hex=['#A64BFF', '#A64BFF']",
+      "group": "violet"
+    },
+    "volumes_shallow_hug_base_cracks": {
+      "label": "All 8 domains are shallow volumes inside the cracked base top zone (z 0.09\u20130.21 m, height <= 0.12 m)",
+      "passed": true,
+      "measured": "domains=[('V01', [0.048, 0.54, 0.08], [0.106, 0.186]), ('V02', [0.052, 0.47, 0.084], [0.108, 0.192]), ('V03', [0.056, 0.45, 0.08], [0.108, 0.188]), ('V04', [0.57, 0.048, 0.072], [0.118, 0.19]), ('V05', [0.45, 0.048, 0.076], [0.112, 0.188]), ('V06', [0.052, 0.4, 0.08], [0.108, 0.188]), ('V07', [0.048, 0.39, 0.076], [0.11, 0.186]), ('V08', [0.4, 0.048, 0.096], [0.094, 0.19])]",
+      "group": "violet"
+    },
+    "violet_opaque_standins_32_wisps_and_seams": {
+      "label": "Opaque violet stand-ins exist: top/side seam strips + 32 faceted wisp shards (256 tris), emission 4.8\u20137.4",
+      "passed": true,
+      "measured": "wisp_components=32 x8 tris, top_seam_tris=28, side_seam_tris=44, mats={'Crack_Seam_Violet': {'emission_hex': '#A64BFF', 'strength': 7.4, 'base_hex': '#7B2FE0'}, 'Demon_Wisp_Violet': {'emission_hex': '#B24DFF', 'strength': 4.8, 'base_hex': '#8B3DF0'}}",
+      "group": "violet"
+    },
+    "moon_sun_single_cold_35_to_50deg": {
+      "label": "One cold moonlight SUN (bluish, 1.5\u20133.5 W/m\u00b2) at 35\u201350 deg elevation",
+      "passed": true,
+      "measured": "name=Light_Moon_Sun, energy=3.2 W/m2, color=#A8C2FF, elevation=41.17 deg, azimuth=-57.99 deg",
+      "group": "lighting"
+    },
+    "warm_talisman_lights_2_to_4": {
+      "label": "2\u20134 warm POINT lights pool #FFB45A light on the talisman walls (measured 3)",
+      "passed": true,
+      "measured": "count=3, lights=[{'name': 'Light_Warm_Talisman_High', 'energy_w': 9.0, 'color_hex': '#FFB45A', 'location': [0.58, -0.55, 1.96]}, {'name': 'Light_Warm_Talisman_Low', 'energy_w': 19.0, 'color_hex': '#FFB45A', 'location': [0.98, -0.88, 0.76]}, {'name': 'Light_Warm_Talisman_Mid', 'energy_w': 14.0, 'color_hex': '#FFB45A', 'location': [0.82, -0.76, 1.38]}], total_energy_w=42.0",
+      "group": "lighting"
+    },
+    "violet_crack_lights_present": {
+      "label": "Violet POINT lights spill crack energy onto the base and chains",
+      "passed": true,
+      "measured": "count=2, lights=[{'name': 'Light_Violet_Crack_A', 'energy_w': 8.0, 'color_hex': '#A64BFF'}, {'name': 'Light_Violet_Crack_B', 'energy_w': 6.0, 'color_hex': '#9A3CFF'}]",
+      "group": "lighting"
+    },
+    "moonlight_vs_warm_glow_contrast": {
+      "label": "Moonlight is cold (B > R) and talisman lights warm (R >> B) with strong hue contrast",
+      "passed": true,
+      "measured": "sun B/R=2.554 (#A8C2FF); warm mean R/B=9.781 (#FFB45A)",
+      "group": "lighting"
+    },
+    "night_backdrop_and_world_indigo": {
+      "label": "Studio backdrop carries an indigo-violet gradient with cold halo (Emission + >=2 ColorRamps); world is dim indigo",
+      "passed": true,
+      "measured": "backdrop_nodes={'VALTORGB': 4, 'EMISSION': 1, 'TEX_COORD': 1, 'MATH': 30}, world=#0A0B20 strength=0.32",
+      "group": "lighting"
+    },
+    "hero_camera_ortho_direction_and_framing": {
+      "label": "Cam_Hero is orthographic at 22 deg azimuth / 22 deg elevation, filling 80\u201390 % of frame width with nothing clipped",
+      "passed": true,
+      "measured": "ortho_scale=3.5799 m, azimuth=22.0 deg, elevation=22.0 deg, fill_w=90.91 %, fill_h=75.35 %, margins L/R=4.55 % T/B=12.33 %, clipped=False",
+      "group": "camera"
+    },
+    "supporting_cameras_present": {
+      "label": "Three supporting perspective cameras exist: detail, base close-up and energy diagnostic",
+      "passed": true,
+      "measured": "cameras=[{'name': 'Cam_Detail', 'type': 'PERSP', 'lens_mm': 64.0, 'res': [1400, 1000], 'exposure': 0.5}, {'name': 'Cam_Base', 'type': 'PERSP', 'lens_mm': 56.0, 'res': [1400, 1000], 'exposure': 0.53}, {'name': 'Cam_Energy', 'type': 'PERSP', 'lens_mm': 58.0, 'res': [1400, 1000], 'exposure': 0.25}]",
+      "group": "camera"
+    },
+    "render_settings_cycles_128_samples_24fps": {
+      "label": "Saved render config: Cycles, >=96 samples, denoising, Standard view, 1200x1500, 24 fps, frames 1..61",
+      "passed": true,
+      "measured": "engine=CYCLES, samples=128, denoise=True, view=Standard, res=1200x1500, fps=24, frames=1..61",
+      "group": "camera"
+    },
+    "manifest_schema_description_200_320": {
+      "label": "model.json has exactly the allowed keys, a 200\u2013320 character description, 4\u20136 tags and sensible viewer settings",
+      "passed": true,
+      "measured": "title=Demon-Sealing Pagoda, description_chars=255, tags=5, shape=tall, accent=#B36BFF, viewer_keys=['bloom', 'bloomThreshold', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection']",
+      "group": "manifest"
+    },
+    "manifest_hero_direction_matches_camera": {
+      "label": "heroDirection equals the Blender camera axis converted to Three.js Y-up (x, z, -y), normalised",
+      "passed": true,
+      "measured": "measured_three_direction=[0.8597, 0.3746, 0.3473], manifest=[0.8597, 0.3746, 0.3473], max_component_error=3e-05, norm_error=1.3e-05",
+      "group": "manifest"
+    },
+    "hero_png_1200x1500_and_lit_readability": {
+      "label": "renders/hero.png is 1200x1500 and reads bright warm talismans, violet energy and dark corners (not a black silhouette)",
+      "passed": true,
+      "measured": "size=1200x1500, bytes=1822631, mean_lum=0.172, bright_frac=0.0186, warm_yellow_frac=0.0167, violet_frac=0.0746, corner_lum=0.049, center_lum=0.277",
+      "group": "renders"
+    },
+    "thumbnail_webp_1200x1500_tall_card": {
+      "label": "thumbnail.webp is a valid 1200x1500 (4:5) WebP card derived from hero.png",
+      "passed": true,
+      "measured": "dims=(1200, 1500), bytes=93730",
+      "group": "renders"
+    },
+    "supporting_stills_1400x1000_present": {
+      "label": "Supporting stills exist at 1400x1000: storey detail, base detail and violet energy diagnostic",
+      "passed": true,
+      "measured": "stills={'detail': {'bytes': 1426544, 'mean_lum': 0.2744, 'violet_frac': 0.0004, 'warm_yellow_frac': 0.1299}, 'base': {'bytes': 1539406, 'mean_lum': 0.2845, 'violet_frac': 0.0543, 'warm_yellow_frac': 0.0613}, 'energy': {'bytes': 1284829, 'mean_lum': 0.076, 'violet_frac': 0.1114, 'warm_yellow_frac': 0.0}}",
+      "group": "renders"
+    },
+    "docs_readme_sections_complete": {
+      "label": "README.md documents overview, files, measured build, report, verification, rebuild and layout",
+      "passed": true,
+      "measured": "bytes=26370, sections_found={'# Demon-Sealing Pagoda': True, '## Files': True, '## The build': True, '## Report': True, '## Verification': True, '## Rebuild': True, '## Layout': True}",
+      "group": "docs"
+    },
+    "gitignore_and_clean_workspace": {
+      "label": ".gitignore lists caches/scratch and no __pycache__ or tmp scratch folder remains",
+      "passed": true,
+      "measured": "gitignore_patterns_ok=True, pycache_dirs=[], tmp_dir_exists=False",
+      "group": "docs"
+    },
+    "scripts_present_with_cycles_gpu_helpers": {
+      "label": "All build/audit/render/export scripts are present; Cycles scripts call a local Metal-GPU use_cycles_gpu helper with CPU fallback",
+      "passed": true,
+      "measured": "scripts=['build_pagoda.py', 'check_scene.py', 'render_views.py', 'export_glb.py', 'pagoda_spec.py'], missing=[], gpu_helpers=True",
+      "group": "docs"
+    },
+    "glb_container_v2_single_digit_mb": {
+      "label": "model.glb is a valid glTF 2.0 binary under 10 MB (single-digit)",
+      "passed": true,
+      "measured": "bytes=1764184 (1.682 MB), magic_ok=True",
+      "group": "glb"
+    },
+    "glb_single_root_129_children_match_blend": {
+      "label": "GLB has one root DemonSealingPagoda with exactly the 129 diorama meshes as direct children",
+      "passed": true,
+      "measured": "roots=['DemonSealingPagoda'], nodes=130, mesh_nodes=129, children_match_blend=True",
+      "group": "glb"
+    },
+    "glb_triangles_equal_blend_under_40000": {
+      "label": "GLB triangle count equals evaluated Blender triangle count and stays under 40,000",
+      "passed": true,
+      "measured": "glb_tris=25516, blend_tris=25516, margin_below_40000=14484, primitives=463",
+      "group": "glb"
+    },
+    "glb_triangles_only_flat_normals_agree": {
+      "label": "GLB contains only triangle primitives and every exported normal agrees with its flat face",
+      "passed": true,
+      "measured": "modes=[4], triangles_checked=25500, mismatches=0, min_dot=1.0",
+      "group": "glb"
+    },
+    "glb_opaque_materials_no_textures_images": {
+      "label": "GLB uses only opaque materials, all materials referenced, no textures/images/cameras/skins/lights, only emissive-strength extension",
+      "passed": true,
+      "measured": "materials=34, alpha_modes=['OPAQUE'], textures=0, images=0, extensionsUsed=['KHR_materials_emissive_strength']",
+      "group": "glb"
+    },
+    "glb_emissive_materials_and_no_volume_objects": {
+      "label": "GLB carries the 5 emissive materials (paper, glyph, shoji, seams, wisps) and no live volume objects or volume materials",
+      "passed": true,
+      "measured": "emissive=['Crack_Seam_Violet', 'Demon_Wisp_Violet', 'Shoji_Glow', 'Talisman_Glyph', 'Talisman_Paper'], bells_108_tris_each=True, volume_nodes=[]",
+      "group": "glb"
+    },
+    "glb_bounds_y_up_2x2_height_2p4": {
+      "label": "GLB Y-up bounds: plan 2.00 x 2.00 m, ground Y=0, finial top Y=2.400 m",
+      "passed": true,
+      "measured": "bounds_min=[-1.0003, 0.0, -1.0001], bounds_max=[1.0, 2.4, 1.0003], height=2.4 m",
+      "group": "glb"
+    },
+    "glb_one_clip_bells_sway_60f_56_rotation_channels": {
+      "label": "GLB has exactly one clip `Bells_Sway_60f` with rotation channels targeting all 56 bells and nothing else",
+      "passed": true,
+      "measured": "clips=['Bells_Sway_60f'], channels=56, rotations=56, targets_56=True",
+      "group": "glb"
+    },
+    "glb_clip_61_linear_samples_0_to_2p5s": {
+      "label": "Clip samples every frame 1..61 with 61 LINEAR quaternion keys at t = 0..2.5 s (60 intervals at 24 fps)",
+      "passed": true,
+      "measured": "keys={61}, interpolation=['LINEAR'], t0=0.0, t_end=2.5, dt=0.041667",
+      "group": "glb"
+    },
+    "glb_clip_loop_closure_and_nonzero_sway": {
+      "label": "Every bell rotation channel closes (first == last sample) and swings with nonzero amplitude matching the Blender fcurve span",
+      "passed": true,
+      "measured": "channels=56, max_first_last_diff=0.00e+00, glb_swing_deg=13.46..20.54, max_swing_vs_blend_range_error_deg=0.0",
+      "group": "glb"
+    },
+    "glb_export_report_matches_readback": {
+      "label": "assets/glb_report.json exists, passes all its checks and matches this independent read-back",
+      "passed": true,
+      "measured": "exists=True, all_passed=True, exporter_checks=30, bytes_match=True, tris_match=True",
+      "group": "glb"
+    }
+  },
+  "failed_checks": [],
+  "artifacts": {
+    "blend": true,
+    "blend_bytes": 393936,
+    "glb": true,
+    "glb_bytes": 1764184,
+    "manifest": true,
+    "manifest_bytes": 686,
+    "thumbnail": true,
+    "thumbnail_bytes": 93730,
+    "readme": true,
+    "readme_bytes": 26627,
+    "glb_report": true,
+    "glb_report_bytes": 46857
+  },
+  "measured": {
+    "storey_radii_m": [
+      0.6,
+      0.54,
+      0.486,
+      0.4374,
+      0.39366,
+      0.354294,
+      0.318865
+    ],
+    "storey_radius_ratios": [
+      0.9,
+      0.9,
+      0.9,
+      0.9,
+      0.9,
+      0.9
+    ],
+    "storey_eave_corner_upturns_m": [
+      0.058,
+      0.058,
+      0.058,
+      0.058,
+      0.058,
+      0.058,
+      0.058
+    ],
+    "storey_eave_mid_z_m": [
+      0.382,
+      0.648,
+      0.914,
+      1.18,
+      1.446,
+      1.712,
+      1.978
+    ],
+    "bell_amplitudes_deg": {
+      "Bell_S1_C01": 7.837,
+      "Bell_S1_C02": 6.848,
+      "Bell_S1_C03": 6.826,
+      "Bell_S1_C04": 7.785,
+      "Bell_S1_C05": 9.163,
+      "Bell_S1_C06": 10.152,
+      "Bell_S1_C07": 10.174,
+      "Bell_S1_C08": 9.215,
+      "Bell_S2_C01": 7.734,
+      "Bell_S2_C02": 9.11,
+      "Bell_S2_C03": 10.129,
+      "Bell_S2_C04": 10.194,
+      "Bell_S2_C05": 9.266,
+      "Bell_S2_C06": 7.89,
+      "Bell_S2_C07": 6.871,
+      "Bell_S2_C08": 6.806,
+      "Bell_S3_C01": 10.212,
+      "Bell_S3_C02": 9.317,
+      "Bell_S3_C03": 7.944,
+      "Bell_S3_C04": 6.896,
+      "Bell_S3_C05": 6.788,
+      "Bell_S3_C06": 7.683,
+      "Bell_S3_C07": 9.056,
+      "Bell_S3_C08": 10.104,
+      "Bell_S4_C01": 6.923,
+      "Bell_S4_C02": 6.772,
+      "Bell_S4_C03": 7.633,
+      "Bell_S4_C04": 9.002,
+      "Bell_S4_C05": 10.077,
+      "Bell_S4_C06": 10.229,
+      "Bell_S4_C07": 9.367,
+      "Bell_S4_C08": 7.998,
+      "Bell_S5_C01": 8.948,
+      "Bell_S5_C02": 10.049,
+      "Bell_S5_C03": 10.243,
+      "Bell_S5_C04": 9.416,
+      "Bell_S5_C05": 8.052,
+      "Bell_S5_C06": 6.951,
+      "Bell_S5_C07": 6.757,
+      "Bell_S5_C08": 7.584,
+      "Bell_S6_C01": 9.464,
+      "Bell_S6_C02": 8.107,
+      "Bell_S6_C03": 6.98,
+      "Bell_S6_C04": 6.743,
+      "Bell_S6_C05": 7.535,
+      "Bell_S6_C06": 8.893,
+      "Bell_S6_C07": 10.02,
+      "Bell_S6_C08": 10.257,
+      "Bell_S7_C01": 6.732,
+      "Bell_S7_C02": 7.488,
+      "Bell_S7_C03": 8.837,
+      "Bell_S7_C04": 9.989,
+      "Bell_S7_C05": 10.268,
+      "Bell_S7_C06": 9.512,
+      "Bell_S7_C07": 8.163,
+      "Bell_S7_C08": 7.011
+    },
+    "bell_phases_deg": {
+      "Bell_S1_C01": 25.714,
+      "Bell_S1_C02": 70.714,
+      "Bell_S1_C03": 115.714,
+      "Bell_S1_C04": 160.714,
+      "Bell_S1_C05": 205.714,
+      "Bell_S1_C06": 250.714,
+      "Bell_S1_C07": 295.714,
+      "Bell_S1_C08": 340.714,
+      "Bell_S2_C01": 51.429,
+      "Bell_S2_C02": 96.429,
+      "Bell_S2_C03": 141.429,
+      "Bell_S2_C04": 186.429,
+      "Bell_S2_C05": 231.429,
+      "Bell_S2_C06": 276.429,
+      "Bell_S2_C07": 321.429,
+      "Bell_S2_C08": 6.429,
+      "Bell_S3_C01": 77.143,
+      "Bell_S3_C02": 122.143,
+      "Bell_S3_C03": 167.143,
+      "Bell_S3_C04": 212.143,
+      "Bell_S3_C05": 257.143,
+      "Bell_S3_C06": 302.143,
+      "Bell_S3_C07": 347.143,
+      "Bell_S3_C08": 32.143,
+      "Bell_S4_C01": 102.857,
+      "Bell_S4_C02": 147.857,
+      "Bell_S4_C03": 192.857,
+      "Bell_S4_C04": 237.857,
+      "Bell_S4_C05": 282.857,
+      "Bell_S4_C06": 327.857,
+      "Bell_S4_C07": 12.857,
+      "Bell_S4_C08": 57.857,
+      "Bell_S5_C01": 128.571,
+      "Bell_S5_C02": 173.571,
+      "Bell_S5_C03": 218.571,
+      "Bell_S5_C04": 263.571,
+      "Bell_S5_C05": 308.571,
+      "Bell_S5_C06": 353.571,
+      "Bell_S5_C07": 38.571,
+      "Bell_S5_C08": 83.571,
+      "Bell_S6_C01": 154.286,
+      "Bell_S6_C02": 199.286,
+      "Bell_S6_C03": 244.286,
+      "Bell_S6_C04": 289.286,
+      "Bell_S6_C05": 334.286,
+      "Bell_S6_C06": 19.286,
+      "Bell_S6_C07": 64.286,
+      "Bell_S6_C08": 109.286,
+      "Bell_S7_C01": 180.0,
+      "Bell_S7_C02": 225.0,
+      "Bell_S7_C03": 270.0,
+      "Bell_S7_C04": 315.0,
+      "Bell_S7_C05": 0.0,
+      "Bell_S7_C06": 45.0,
+      "Bell_S7_C07": 90.0,
+      "Bell_S7_C08": 135.0
+    },
+    "chains": [
+      {
+        "name": "Chain_1",
+        "links": 30,
+        "angle_deg": 45.0,
+        "fit": {
+          "a": 0.65925,
+          "uc": 0.75197,
+          "c": -0.41925
+        },
+        "expected": {
+          "a": 0.65925,
+          "uc": 0.75197,
+          "c": -0.41925
+        },
+        "max_catenary_deviation_mm": 5e-05,
+        "rms_m": 0.0,
+        "lowest_point_xyz": [
+          0.53507,
+          0.53507,
+          0.22852
+        ],
+        "mean_anchor_z": 0.3527,
+        "sag_depth_m": 0.12418,
+        "center_sag_m": 0.1127,
+        "min_clearance_above_base_m": 0.04852
+      },
+      {
+        "name": "Chain_2",
+        "links": 30,
+        "angle_deg": 135.0,
+        "fit": {
+          "a": 0.65925,
+          "uc": 0.75197,
+          "c": -0.41925
+        },
+        "expected": {
+          "a": 0.65925,
+          "uc": 0.75197,
+          "c": -0.41925
+        },
+        "max_catenary_deviation_mm": 5e-05,
+        "rms_m": 0.0,
+        "lowest_point_xyz": [
+          -0.53507,
+          0.53507,
+          0.22852
+        ],
+        "mean_anchor_z": 0.3527,
+        "sag_depth_m": 0.12418,
+        "center_sag_m": 0.1127,
+        "min_clearance_above_base_m": 0.04852
+      },
+      {
+        "name": "Chain_3",
+        "links": 30,
+        "angle_deg": 225.0,
+        "fit": {
+          "a": 0.65925,
+          "uc": 0.75197,
+          "c": -0.41925
+        },
+        "expected": {
+          "a": 0.65925,
+          "uc": 0.75197,
+          "c": -0.41925
+        },
+        "max_catenary_deviation_mm": 5e-05,
+        "rms_m": 0.0,
+        "lowest_point_xyz": [
+          -0.53507,
+          -0.53507,
+          0.22852
+        ],
+        "mean_anchor_z": 0.3527,
+        "sag_depth_m": 0.12418,
+        "center_sag_m": 0.1127,
+        "min_clearance_above_base_m": 0.04852
+      },
+      {
+        "name": "Chain_4",
+        "links": 30,
+        "angle_deg": 315.0,
+        "fit": {
+          "a": 0.65925,
+          "uc": 0.75197,
+          "c": -0.41925
+        },
+        "expected": {
+          "a": 0.65925,
+          "uc": 0.75197,
+          "c": -0.41925
+        },
+        "max_catenary_deviation_mm": 5e-05,
+        "rms_m": 0.0,
+        "lowest_point_xyz": [
+          0.53507,
+          -0.53507,
+          0.22852
+        ],
+        "mean_anchor_z": 0.3527,
+        "sag_depth_m": 0.12418,
+        "center_sag_m": 0.1127,
+        "min_clearance_above_base_m": 0.04852
+      }
+    ],
+    "talismans": {
+      "count": 36,
+      "per_storey": {
+        "1": 7,
+        "2": 6,
+        "3": 5,
+        "4": 5,
+        "5": 5,
+        "6": 4,
+        "7": 4
+      },
+      "min_glyph_gap_mm": 2.6,
+      "paper_proud_max_mm": 2.8
+    },
+    "violet_volumes": [
+      {
+        "name": "Volume_CrackEnergy_01",
+        "material": "Demon_Vol_Dense",
+        "density": 7.0,
+        "emission_strength": 7.5,
+        "emission_hex": "#A64BFF",
+        "size_m": [
+          0.048,
+          0.54,
+          0.08
+        ],
+        "z_range": [
+          0.106,
+          0.186
+        ],
+        "in_energy_volumes_only": true
+      },
+      {
+        "name": "Volume_CrackEnergy_02",
+        "material": "Demon_Vol_Dense",
+        "density": 7.0,
+        "emission_strength": 7.5,
+        "emission_hex": "#A64BFF",
+        "size_m": [
+          0.052,
+          0.47,
+          0.084
+        ],
+        "z_range": [
+          0.108,
+          0.192
+        ],
+        "in_energy_volumes_only": true
+      },
+      {
+        "name": "Volume_CrackEnergy_03",
+        "material": "Demon_Vol_Dense",
+        "density": 7.0,
+        "emission_strength": 7.5,
+        "emission_hex": "#A64BFF",
+        "size_m": [
+          0.056,
+          0.45,
+          0.08
+        ],
+        "z_range": [
+          0.108,
+          0.188
+        ],
+        "in_energy_volumes_only": true
+      },
+      {
+        "name": "Volume_CrackEnergy_04",
+        "material": "Demon_Vol_Wispy",
+        "density": 4.5,
+        "emission_strength": 5.5,
+        "emission_hex": "#9A3CFF",
+        "size_m": [
+          0.57,
+          0.048,
+          0.072
+        ],
+        "z_range": [
+          0.118,
+          0.19
+        ],
+        "in_energy_volumes_only": true
+      },
+      {
+        "name": "Volume_CrackEnergy_05",
+        "material": "Demon_Vol_Wispy",
+        "density": 4.5,
+        "emission_strength": 5.5,
+        "emission_hex": "#9A3CFF",
+        "size_m": [
+          0.45,
+          0.048,
+          0.076
+        ],
+        "z_range": [
+          0.112,
+          0.188
+        ],
+        "in_energy_volumes_only": true
+      },
+      {
+        "name": "Volume_CrackEnergy_06",
+        "material": "Demon_Vol_Wispy",
+        "density": 4.5,
+        "emission_strength": 5.5,
+        "emission_hex": "#9A3CFF",
+        "size_m": [
+          0.052,
+          0.4,
+          0.08
+        ],
+        "z_range": [
+          0.108,
+          0.188
+        ],
+        "in_energy_volumes_only": true
+      },
+      {
+        "name": "Volume_CrackEnergy_07",
+        "material": "Demon_Vol_Wispy",
+        "density": 4.5,
+        "emission_strength": 5.5,
+        "emission_hex": "#9A3CFF",
+        "size_m": [
+          0.048,
+          0.39,
+          0.076
+        ],
+        "z_range": [
+          0.11,
+          0.186
+        ],
+        "in_energy_volumes_only": true
+      },
+      {
+        "name": "Volume_CrackEnergy_08",
+        "material": "Demon_Vol_Dense",
+        "density": 7.0,
+        "emission_strength": 7.5,
+        "emission_hex": "#A64BFF",
+        "size_m": [
+          0.4,
+          0.048,
+          0.096
+        ],
+        "z_range": [
+          0.094,
+          0.19
+        ],
+        "in_energy_volumes_only": true
+      }
+    ],
+    "lighting": {
+      "sun": {
+        "name": "Light_Moon_Sun",
+        "energy_w_m2": 3.2,
+        "color_hex": "#A8C2FF",
+        "elevation_deg": 41.17,
+        "azimuth_deg": -57.995
+      },
+      "warm_lights": [
+        {
+          "name": "Light_Warm_Talisman_High",
+          "energy_w": 9.0,
+          "color_hex": "#FFB45A",
+          "location": [
+            0.58,
+            -0.55,
+            1.96
+          ]
+        },
+        {
+          "name": "Light_Warm_Talisman_Low",
+          "energy_w": 19.0,
+          "color_hex": "#FFB45A",
+          "location": [
+            0.98,
+            -0.88,
+            0.76
+          ]
+        },
+        {
+          "name": "Light_Warm_Talisman_Mid",
+          "energy_w": 14.0,
+          "color_hex": "#FFB45A",
+          "location": [
+            0.82,
+            -0.76,
+            1.38
+          ]
+        }
+      ],
+      "violet_crack_lights": [
+        {
+          "name": "Light_Violet_Crack_A",
+          "energy_w": 8.0,
+          "color_hex": "#A64BFF"
+        },
+        {
+          "name": "Light_Violet_Crack_B",
+          "energy_w": 6.0,
+          "color_hex": "#9A3CFF"
+        }
+      ],
+      "world": {
+        "color_hex": "#0A0B20",
+        "strength": 0.32
+      },
+      "backdrop_material": "Studio_Night_Backdrop"
+    },
+    "hero_framing": {
+      "camera": "Cam_Hero",
+      "projection": "ORTHO",
+      "ortho_scale_m": 3.5799,
+      "azimuth_deg": 22.0,
+      "elevation_deg": 22.0,
+      "fill_width_fraction": 0.9091,
+      "fill_height_fraction": 0.7535,
+      "margins_lr": 0.0455,
+      "margins_tb": 0.1233,
+      "clipped": false,
+      "supporting_cameras": [
+        {
+          "name": "Cam_Detail",
+          "type": "PERSP",
+          "lens_mm": 64.0,
+          "res": [
+            1400,
+            1000
+          ],
+          "exposure": 0.5
+        },
+        {
+          "name": "Cam_Base",
+          "type": "PERSP",
+          "lens_mm": 56.0,
+          "res": [
+            1400,
+            1000
+          ],
+          "exposure": 0.53
+        },
+        {
+          "name": "Cam_Energy",
+          "type": "PERSP",
+          "lens_mm": 58.0,
+          "res": [
+            1400,
+            1000
+          ],
+          "exposure": 0.25
+        }
+      ]
+    },
+    "glb": {
+      "bytes": 1764184,
+      "nodes": 130,
+      "meshes": 129,
+      "primitives": 463,
+      "tris": 25516,
+      "mats": 34,
+      "emissive": [
+        "Crack_Seam_Violet",
+        "Demon_Wisp_Violet",
+        "Shoji_Glow",
+        "Talisman_Glyph",
+        "Talisman_Paper"
+      ],
+      "node_tris": {
+        "Base_Core": 12,
+        "Base_Slab_01": 12,
+        "Base_Slab_02": 12,
+        "Base_Slab_03": 12,
+        "Base_Slab_04": 12,
+        "Base_Slab_05": 12,
+        "Base_Slab_06": 12,
+        "Base_Slab_07": 12,
+        "Base_Slab_08": 12,
+        "Base_Slab_09": 12,
+        "Base_Slab_10": 12,
+        "Base_Slab_11": 12,
+        "Base_Slab_12": 12,
+        "Base_Slab_13": 12,
+        "Base_Slab_14": 12,
+        "Base_Slab_15": 12,
+        "Base_Slab_16": 12,
+        "Bell_S1_C01": 108,
+        "Bell_S1_C02": 108,
+        "Bell_S1_C03": 108,
+        "Bell_S1_C04": 108,
+        "Bell_S1_C05": 108,
+        "Bell_S1_C06": 108,
+        "Bell_S1_C07": 108,
+        "Bell_S1_C08": 108,
+        "Bell_S2_C01": 108,
+        "Bell_S2_C02": 108,
+        "Bell_S2_C03": 108,
+        "Bell_S2_C04": 108,
+        "Bell_S2_C05": 108,
+        "Bell_S2_C06": 108,
+        "Bell_S2_C07": 108,
+        "Bell_S2_C08": 108,
+        "Bell_S3_C01": 108,
+        "Bell_S3_C02": 108,
+        "Bell_S3_C03": 108,
+        "Bell_S3_C04": 108,
+        "Bell_S3_C05": 108,
+        "Bell_S3_C06": 108,
+        "Bell_S3_C07": 108,
+        "Bell_S3_C08": 108,
+        "Bell_S4_C01": 108,
+        "Bell_S4_C02": 108,
+        "Bell_S4_C03": 108,
+        "Bell_S4_C04": 108,
+        "Bell_S4_C05": 108,
+        "Bell_S4_C06": 108,
+        "Bell_S4_C07": 108,
+        "Bell_S4_C08": 108,
+        "Bell_S5_C01": 108,
+        "Bell_S5_C02": 108,
+        "Bell_S5_C03": 108,
+        "Bell_S5_C04": 108,
+        "Bell_S5_C05": 108,
+        "Bell_S5_C06": 108,
+        "Bell_S5_C07": 108,
+        "Bell_S5_C08": 108,
+        "Bell_S6_C01": 108,
+        "Bell_S6_C02": 108,
+        "Bell_S6_C03": 108,
+        "Bell_S6_C04": 108,
+        "Bell_S6_C05": 108,
+        "Bell_S6_C06": 108,
+        "Bell_S6_C07": 108,
+        "Bell_S6_C08": 108,
+        "Bell_S7_C01": 108,
+        "Bell_S7_C02": 108,
+        "Bell_S7_C03": 108,
+        "Bell_S7_C04": 108,
+        "Bell_S7_C05": 108,
+        "Bell_S7_C06": 108,
+        "Bell_S7_C07": 108,
+        "Bell_S7_C08": 108,
+        "Chain_1": 1440,
+        "Chain_2": 1440,
+        "Chain_3": 1440,
+        "Chain_4": 1440,
+        "ChainAnchors": 432,
+        "CrackSeams_Side": 44,
+        "CrackSeams_Top": 28,
+        "Pagoda_Finial": 712,
+        "Pagoda_Storey_01": 880,
+        "Pagoda_Storey_02": 880,
+        "Pagoda_Storey_03": 880,
+        "Pagoda_Storey_04": 880,
+        "Pagoda_Storey_05": 880,
+        "Pagoda_Storey_06": 880,
+        "Pagoda_Storey_07": 880,
+        "Stone_Post_NE": 64,
+        "Stone_Post_NW": 64,
+        "Stone_Post_SE": 64,
+        "Stone_Post_SW": 64,
+        "Talisman_S1_01": 156,
+        "Talisman_S1_02": 156,
+        "Talisman_S1_03": 156,
+        "Talisman_S1_04": 156,
+        "Talisman_S1_05": 156,
+        "Talisman_S1_06": 156,
+        "Talisman_S1_07": 156,
+        "Talisman_S2_08": 156,
+        "Talisman_S2_09": 156,
+        "Talisman_S2_10": 156,
+        "Talisman_S2_11": 156,
+        "Talisman_S2_12": 156,
+        "Talisman_S2_13": 156,
+        "Talisman_S3_14": 156,
+        "Talisman_S3_15": 156,
+        "Talisman_S3_16": 156,
+        "Talisman_S3_17": 156,
+        "Talisman_S3_18": 156,
+        "Talisman_S4_19": 156,
+        "Talisman_S4_20": 156,
+        "Talisman_S4_21": 156,
+        "Talisman_S4_22": 156,
+        "Talisman_S4_23": 156,
+        "Talisman_S5_24": 156,
+        "Talisman_S5_25": 156,
+        "Talisman_S5_26": 156,
+        "Talisman_S5_27": 156,
+        "Talisman_S5_28": 156,
+        "Talisman_S6_29": 156,
+        "Talisman_S6_30": 156,
+        "Talisman_S6_31": 156,
+        "Talisman_S6_32": 156,
+        "Talisman_S7_33": 156,
+        "Talisman_S7_34": 156,
+        "Talisman_S7_35": 156,
+        "Talisman_S7_36": 156,
+        "Violet_Wisps": 256
+      },
+      "bounds_min": [
+        -1.000291109085083,
+        0.0,
+        -1.0001392364501953
+      ],
+      "bounds_max": [
+        1.0000332593917847,
+        2.4000000953674316,
+        1.0003349781036377
+      ],
+      "roots": [
+        "DemonSealingPagoda"
+      ],
+      "root_children": [
+        "Base_Core",
+        "Base_Slab_01",
+        "Base_Slab_02",
+        "Base_Slab_03",
+        "Base_Slab_04",
+        "Base_Slab_05",
+        "Base_Slab_06",
+        "Base_Slab_07",
+        "Base_Slab_08",
+        "Base_Slab_09",
+        "Base_Slab_10",
+        "Base_Slab_11",
+        "Base_Slab_12",
+        "Base_Slab_13",
+        "Base_Slab_14",
+        "Base_Slab_15",
+        "Base_Slab_16",
+        "Bell_S1_C01",
+        "Bell_S1_C02",
+        "Bell_S1_C03",
+        "Bell_S1_C04",
+        "Bell_S1_C05",
+        "Bell_S1_C06",
+        "Bell_S1_C07",
+        "Bell_S1_C08",
+        "Bell_S2_C01",
+        "Bell_S2_C02",
+        "Bell_S2_C03",
+        "Bell_S2_C04",
+        "Bell_S2_C05",
+        "Bell_S2_C06",
+        "Bell_S2_C07",
+        "Bell_S2_C08",
+        "Bell_S3_C01",
+        "Bell_S3_C02",
+        "Bell_S3_C03",
+        "Bell_S3_C04",
+        "Bell_S3_C05",
+        "Bell_S3_C06",
+        "Bell_S3_C07",
+        "Bell_S3_C08",
+        "Bell_S4_C01",
+        "Bell_S4_C02",
+        "Bell_S4_C03",
+        "Bell_S4_C04",
+        "Bell_S4_C05",
+        "Bell_S4_C06",
+        "Bell_S4_C07",
+        "Bell_S4_C08",
+        "Bell_S5_C01",
+        "Bell_S5_C02",
+        "Bell_S5_C03",
+        "Bell_S5_C04",
+        "Bell_S5_C05",
+        "Bell_S5_C06",
+        "Bell_S5_C07",
+        "Bell_S5_C08",
+        "Bell_S6_C01",
+        "Bell_S6_C02",
+        "Bell_S6_C03",
+        "Bell_S6_C04",
+        "Bell_S6_C05",
+        "Bell_S6_C06",
+        "Bell_S6_C07",
+        "Bell_S6_C08",
+        "Bell_S7_C01",
+        "Bell_S7_C02",
+        "Bell_S7_C03",
+        "Bell_S7_C04",
+        "Bell_S7_C05",
+        "Bell_S7_C06",
+        "Bell_S7_C07",
+        "Bell_S7_C08",
+        "ChainAnchors",
+        "Chain_1",
+        "Chain_2",
+        "Chain_3",
+        "Chain_4",
+        "CrackSeams_Side",
+        "CrackSeams_Top",
+        "Pagoda_Finial",
+        "Pagoda_Storey_01",
+        "Pagoda_Storey_02",
+        "Pagoda_Storey_03",
+        "Pagoda_Storey_04",
+        "Pagoda_Storey_05",
+        "Pagoda_Storey_06",
+        "Pagoda_Storey_07",
+        "Stone_Post_NE",
+        "Stone_Post_NW",
+        "Stone_Post_SE",
+        "Stone_Post_SW",
+        "Talisman_S1_01",
+        "Talisman_S1_02",
+        "Talisman_S1_03",
+        "Talisman_S1_04",
+        "Talisman_S1_05",
+        "Talisman_S1_06",
+        "Talisman_S1_07",
+        "Talisman_S2_08",
+        "Talisman_S2_09",
+        "Talisman_S2_10",
+        "Talisman_S2_11",
+        "Talisman_S2_12",
+        "Talisman_S2_13",
+        "Talisman_S3_14",
+        "Talisman_S3_15",
+        "Talisman_S3_16",
+        "Talisman_S3_17",
+        "Talisman_S3_18",
+        "Talisman_S4_19",
+        "Talisman_S4_20",
+        "Talisman_S4_21",
+        "Talisman_S4_22",
+        "Talisman_S4_23",
+        "Talisman_S5_24",
+        "Talisman_S5_25",
+        "Talisman_S5_26",
+        "Talisman_S5_27",
+        "Talisman_S5_28",
+        "Talisman_S6_29",
+        "Talisman_S6_30",
+        "Talisman_S6_31",
+        "Talisman_S6_32",
+        "Talisman_S7_33",
+        "Talisman_S7_34",
+        "Talisman_S7_35",
+        "Talisman_S7_36",
+        "Violet_Wisps"
+      ],
+      "alpha": [
+        "OPAQUE"
+      ],
+      "ext": [
+        "KHR_materials_emissive_strength"
+      ],
+      "ext_req": [],
+      "flat_bad": 0,
+      "flat_checked": 25500,
+      "min_dot": 0.9999998472630978,
+      "used_mats": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "modes": [
+        4
+      ]
+    }
+  }
+}
