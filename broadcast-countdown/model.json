@@ -1,6 +1,6 @@
 {
   "title": "T-Minus Ten",
-  "description": "A twelve-second broadcast countdown assembled live in Blender 5.3's Video Sequence Editor from nothing but generated colour strips, Barlow Condensed text strips, keyed alpha and a set of procedurally synthesised WAV tones. Numerals 10 down to 1 each hold the stage for thirty frames, slamming in at 130% and easing to 100% over their first six frames while a twelve-segment progress track fills amber one second at a time; LAUNCH takes over in signal orange for sixty frames, a 1320 Hz tone marks the moment, and the last six frames fade to black. For Model Room the sequence is shown on the LUMEN TC-12, an on-air confidence monitor built procedurally in the same file: a graphite unibody with a titanium bezel and orange inlay, a glowing tally light bar that flips amber to gold for liftoff, a knurled chin knob and badge, and a hinged stand. Its emissive screen layers replay the VSE-rendered graphics in one baked 12-second, 30 fps glTF clip with 361 keys, so the numerals pop, the progress bar advances and the fade to black plays exactly as rendered.",
+  "description": "Twelve seconds of broadcast graphics built entirely in Blender's Video Sequence Editor: numerals 10 to 1 pop in and ease down each second, LAUNCH takes over in signal orange, then a six-frame fade to black. Replayed live on the LUMEN TC-12 on-air monitor.",
   "tags": [
     "Broadcast graphics",
     "Motion design",
@@ -15,7 +15,7 @@
     "bloom": 0,
     "environmentIntensity": 0.9,
     "heroDirection": [
-      -0.30,
+      -0.3,
       0.19,
       0.93
     ]

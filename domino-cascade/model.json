@@ -1,6 +1,6 @@
 {
   "title": "Serpentine",
-  "description": "Forty dominoes — one vermilion double-six starter and thirty-nine ivory tiles with raised pips and brass spinner bars — stand along a sweeping S-curve on a deep teal lacquered board with a brass-inlaid path. Built procedurally in Blender, the 5 m × 3 m table and 0.04 × 0.12 × 0.24 m dominoes are driven entirely by a baked rigid-body simulation: the first tile is tilted 25 degrees toward the second and released, and gravity carries the chain around both bends to topple all 40 before the 240-frame clip settles.",
+  "description": "Forty dominoes — a vermilion starter and thirty-nine ivory tiles with brass spinners — trace an S-curve across a teal lacquered board. The first tile leans 25 degrees and releases a baked 240-frame rigid-body cascade that topples all forty.",
   "tags": [
     "Rigid body simulation",
     "Animated",
