@@ -1,0 +1,23 @@
+{
+  "title": "The Breach",
+  "description": "A 4 × 1.5 × 2 m open-top glass wave tank holding a baked Blender Mantaflow liquid simulation. A still 1 × 1.4 × 1.5 m block of water at the left end collapses under gravity and surges downstream through three copper collision cylinders — each 0.15 m in radius and 0.80 m tall — in a 96-division, 120-frame bake at 24 fps. This frozen frame is the crown splash at frame 22: the reservoir slab is still sliding along the tank floor while spray climbs the downstream pillars and breaks against the graphite rim.",
+  "tags": [
+    "Fluid simulation",
+    "Mantaflow",
+    "Physics",
+    "Procedural"
+  ],
+  "shape": "wide",
+  "accent": "#22B8E6",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.05,
+    "bloom": 0,
+    "environmentIntensity": 1.0,
+    "heroDirection": [
+      -0.5348,
+      0.2924,
+      0.7928
+    ]
+  }
+}

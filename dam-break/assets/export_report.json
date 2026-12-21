@@ -1,0 +1,447 @@
+{
+  "project": "dam-break",
+  "generated_by": "scripts/export_glb.py",
+  "snapshot_frame": 22,
+  "snapshot": {
+    "name": "Liquid_Snapshot_Frame_022",
+    "source_vertices": 82288,
+    "source_triangles": 164596,
+    "exported_vertices": 29989,
+    "exported_triangles": 59998,
+    "decimate_ratio": 0.36453,
+    "triangle_budget": 60000
+  },
+  "exported_objects": [
+    "Liquid_Snapshot_Frame_022",
+    "Obstacle_1",
+    "Obstacle_2",
+    "Obstacle_3",
+    "Tank_BaseChannel_Back",
+    "Tank_BaseChannel_Front",
+    "Tank_BaseChannel_Left",
+    "Tank_BaseChannel_Right",
+    "Tank_CapRail_Back",
+    "Tank_CapRail_Front",
+    "Tank_CapRail_Left",
+    "Tank_CapRail_Right",
+    "Tank_Glass_Back",
+    "Tank_Glass_Floor",
+    "Tank_Glass_Front",
+    "Tank_Glass_Left",
+    "Tank_Glass_Right",
+    "Tank_Plinth",
+    "Tank_Post_BL",
+    "Tank_Post_BR",
+    "Tank_Post_FL",
+    "Tank_Post_FR"
+  ],
+  "excluded": [
+    "Fluid_Domain",
+    "Liquid_Reservoir",
+    "Studio sweep, lights and cameras"
+  ],
+  "blender_space_bounds_m": {
+    "min": [
+      -2.29,
+      -1.04,
+      -1.3
+    ],
+    "max": [
+      2.29,
+      1.04,
+      1.05
+    ],
+    "size": [
+      4.58,
+      2.08,
+      2.35
+    ]
+  },
+  "object_triangles": {
+    "Liquid_Snapshot_Frame_022": {
+      "triangles": 59998,
+      "vertices": 29989
+    },
+    "Obstacle_1": {
+      "triangles": 252,
+      "vertices": 128
+    },
+    "Obstacle_2": {
+      "triangles": 252,
+      "vertices": 128
+    },
+    "Obstacle_3": {
+      "triangles": 252,
+      "vertices": 128
+    },
+    "Tank_BaseChannel_Back": {
+      "triangles": 108,
+      "vertices": 56
+    },
+    "Tank_BaseChannel_Front": {
+      "triangles": 108,
+      "vertices": 56
+    },
+    "Tank_BaseChannel_Left": {
+      "triangles": 108,
+      "vertices": 56
+    },
+    "Tank_BaseChannel_Right": {
+      "triangles": 108,
+      "vertices": 56
+    },
+    "Tank_CapRail_Back": {
+      "triangles": 108,
+      "vertices": 56
+    },
+    "Tank_CapRail_Front": {
+      "triangles": 108,
+      "vertices": 56
+    },
+    "Tank_CapRail_Left": {
+      "triangles": 108,
+      "vertices": 56
+    },
+    "Tank_CapRail_Right": {
+      "triangles": 108,
+      "vertices": 56
+    },
+    "Tank_Glass_Back": {
+      "triangles": 12,
+      "vertices": 8
+    },
+    "Tank_Glass_Floor": {
+      "triangles": 12,
+      "vertices": 8
+    },
+    "Tank_Glass_Front": {
+      "triangles": 12,
+      "vertices": 8
+    },
+    "Tank_Glass_Left": {
+      "triangles": 12,
+      "vertices": 8
+    },
+    "Tank_Glass_Right": {
+      "triangles": 12,
+      "vertices": 8
+    },
+    "Tank_Plinth": {
+      "triangles": 188,
+      "vertices": 96
+    },
+    "Tank_Post_BL": {
+      "triangles": 108,
+      "vertices": 56
+    },
+    "Tank_Post_BR": {
+      "triangles": 108,
+      "vertices": 56
+    },
+    "Tank_Post_FL": {
+      "triangles": 108,
+      "vertices": 56
+    },
+    "Tank_Post_FR": {
+      "triangles": 108,
+      "vertices": 56
+    }
+  },
+  "collection_triangles": {
+    "Scene Collection": 59998,
+    "Obstacles": 756,
+    "Tank": 1544
+  },
+  "glb": {
+    "file": "model.glb",
+    "bytes": 1151468,
+    "megabytes": 1.15,
+    "magic": "glTF",
+    "version": 2,
+    "generator": "Khronos glTF Blender I/O v5.3.43",
+    "scene_roots": [
+      "Liquid_Snapshot_Frame_022",
+      "Obstacle_1",
+      "Obstacle_2",
+      "Obstacle_3",
+      "Tank_BaseChannel_Back",
+      "Tank_BaseChannel_Front",
+      "Tank_BaseChannel_Left",
+      "Tank_BaseChannel_Right",
+      "Tank_CapRail_Back",
+      "Tank_CapRail_Front",
+      "Tank_CapRail_Left",
+      "Tank_CapRail_Right",
+      "Tank_Glass_Back",
+      "Tank_Glass_Floor",
+      "Tank_Glass_Front",
+      "Tank_Glass_Left",
+      "Tank_Glass_Right",
+      "Tank_Plinth",
+      "Tank_Post_BL",
+      "Tank_Post_BR",
+      "Tank_Post_FL",
+      "Tank_Post_FR"
+    ],
+    "node_count": 22,
+    "mesh_count": 22,
+    "primitive_count": 22,
+    "triangles": 62298,
+    "vertices": 32125,
+    "material_count": 5,
+    "materials": [
+      {
+        "name": "Water_Liquid",
+        "baseColorFactor": [
+          0.5029,
+          0.855,
+          0.956,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.03,
+        "doubleSided": true,
+        "alphaMode": "OPAQUE",
+        "extensions": {
+          "KHR_materials_transmission": {
+            "transmissionFactor": 1.0
+          },
+          "KHR_materials_ior": {
+            "ior": 1.3329999446868896
+          },
+          "KHR_materials_volume": {
+            "thicknessFactor": 0.7,
+            "attenuationDistance": 1.5,
+            "attenuationColor": [
+              0.38,
+              0.8,
+              0.93
+            ]
+          }
+        },
+        "has_baseColorTexture": false
+      },
+      {
+        "name": "Obstacle_Copper",
+        "baseColorFactor": [
+          0.956,
+          0.2623,
+          0.0612,
+          1
+        ],
+        "metallicFactor": 0.82,
+        "roughnessFactor": 0.27,
+        "doubleSided": true,
+        "alphaMode": "OPAQUE",
+        "extensions": {},
+        "has_baseColorTexture": false
+      },
+      {
+        "name": "Tank_Frame_Graphite",
+        "baseColorFactor": [
+          0.0887,
+          0.1119,
+          0.15,
+          1
+        ],
+        "metallicFactor": 0.78,
+        "roughnessFactor": 0.3,
+        "doubleSided": true,
+        "alphaMode": "OPAQUE",
+        "extensions": {},
+        "has_baseColorTexture": false
+      },
+      {
+        "name": "Glass_Tank",
+        "baseColorFactor": [
+          0.78,
+          0.92,
+          0.97,
+          0.16
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.04,
+        "doubleSided": false,
+        "alphaMode": "BLEND",
+        "extensions": {},
+        "has_baseColorTexture": false
+      },
+      {
+        "name": "Plinth_Graphite",
+        "baseColorFactor": [
+          0.0273,
+          0.0369,
+          0.0545,
+          1
+        ],
+        "metallicFactor": 0.55,
+        "roughnessFactor": 0.38,
+        "doubleSided": true,
+        "alphaMode": "OPAQUE",
+        "extensions": {},
+        "has_baseColorTexture": false
+      }
+    ],
+    "images": 0,
+    "textures": 0,
+    "animations": 0,
+    "cameras": 0,
+    "skins": 0,
+    "extensionsUsed": [
+      "KHR_materials_transmission",
+      "KHR_materials_ior",
+      "KHR_materials_volume"
+    ],
+    "extensionsRequired": [],
+    "bounds_yup_m": {
+      "min": [
+        -2.29,
+        -1.3,
+        -1.04
+      ],
+      "max": [
+        2.29,
+        1.05,
+        1.04
+      ],
+      "size": [
+        4.58,
+        2.35,
+        2.08
+      ]
+    },
+    "nodes": [
+      {
+        "name": "Liquid_Snapshot_Frame_022",
+        "triangles": 59998,
+        "vertices": 29989
+      },
+      {
+        "name": "Obstacle_1",
+        "triangles": 252,
+        "vertices": 256
+      },
+      {
+        "name": "Obstacle_2",
+        "triangles": 252,
+        "vertices": 256
+      },
+      {
+        "name": "Obstacle_3",
+        "triangles": 252,
+        "vertices": 256
+      },
+      {
+        "name": "Tank_BaseChannel_Back",
+        "triangles": 108,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_BaseChannel_Front",
+        "triangles": 108,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_BaseChannel_Left",
+        "triangles": 108,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_BaseChannel_Right",
+        "triangles": 108,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_CapRail_Back",
+        "triangles": 108,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_CapRail_Front",
+        "triangles": 108,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_CapRail_Left",
+        "triangles": 108,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_CapRail_Right",
+        "triangles": 108,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_Glass_Back",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Tank_Glass_Floor",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Tank_Glass_Front",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Tank_Glass_Left",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Tank_Glass_Right",
+        "triangles": 12,
+        "vertices": 24
+      },
+      {
+        "name": "Tank_Plinth",
+        "triangles": 188,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_Post_BL",
+        "triangles": 108,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_Post_BR",
+        "triangles": 108,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_Post_FL",
+        "triangles": 108,
+        "vertices": 96
+      },
+      {
+        "name": "Tank_Post_FR",
+        "triangles": 108,
+        "vertices": 96
+      }
+    ],
+    "water_volume_patch": {
+      "thicknessFactor": 0.7,
+      "attenuationDistance": 1.5,
+      "attenuationColor": [
+        0.38,
+        0.8,
+        0.93
+      ]
+    },
+    "web_glass_material": {
+      "name": "Glass_Tank",
+      "alphaMode": "BLEND",
+      "baseColorFactor": [
+        0.78,
+        0.92,
+        0.97,
+        0.16
+      ],
+      "roughnessFactor": 0.04,
+      "reason": "Three.js transmissive objects do not composite behind other transmissive meshes; alpha-blended glass keeps the refractive water visible through the tank walls."
+    }
+  }
+}

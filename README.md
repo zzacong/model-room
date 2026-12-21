@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Twenty procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Twenty-one procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -26,6 +26,7 @@ Twenty procedurally built 3D scenes, each in its own top-level folder and each v
 | [spiral-staircase](spiral-staircase) | `/models/spiral-staircase` | `model.glb` · 1.1 MB | Dark steel and oak spiral staircase: 24 identical wedge treads climbing 3 m in 1½ turns around a 20 cm column, with a continuous helical oak handrail on one baluster per step |
 | [domino-cascade](domino-cascade) | `/models/domino-cascade` | `model.glb` · 1.9 MB | Serpentine: 40 rigid-body dominoes on a lacquered 5 × 3 m board, first tile tilted 25° and released, baked 240-frame cascade animation |
 | [fuzzy-tennis](fuzzy-tennis) | `/models/fuzzy-tennis` | `model.glb` · 5.9 MB | Fluoro Fuzz: 67 mm tennis ball with 32,000 hair-curve strands, 3 mm curved white seam and a density mask keeping fuzz off the seam |
+| [dam-break](dam-break) | `/models/dam-break` | `model.glb` · 1.2 MB | The Breach: 4 × 1.5 × 2 m glass wave tank with a baked 120-frame Mantaflow liquid surge past three copper cylinders |
 
 ## Shared project layout
 

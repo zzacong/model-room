@@ -1,0 +1,3 @@
+# Mantaflow cache (~380 MB): regenerate in ~40 s with scripts/build_dambreak.py.
+cache/
+*.blend1

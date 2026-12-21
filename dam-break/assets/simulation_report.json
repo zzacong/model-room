@@ -1,0 +1,2616 @@
+{
+  "project": "dam-break",
+  "generated_by": "scripts/build_dambreak.py",
+  "blender_version": "5.3.1",
+  "engine": "Blender Mantaflow liquid solver (headless bpy.ops.fluid.bake_all)",
+  "baked": true,
+  "bake_result": [
+    "FINISHED"
+  ],
+  "bake_seconds": 32.48,
+  "fps": 24,
+  "frame_start": 1,
+  "frame_end": 120,
+  "baked_frame_range": [
+    1,
+    120
+  ],
+  "baked_frame_count": 120,
+  "cache": {
+    "directory": "//cache/fluid",
+    "type": "ALL",
+    "has_baked_data": true,
+    "has_baked_mesh": true,
+    "files": 360,
+    "bytes": 390737968,
+    "megabytes": 390.74,
+    "data_frames": 120,
+    "mesh_frames": 120,
+    "gitignored": true
+  },
+  "domain": {
+    "name": "Fluid_Domain",
+    "size_m": [
+      4.0,
+      1.5,
+      2.0
+    ],
+    "center_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "min_m": [
+      -2.0,
+      -0.75,
+      -1.0
+    ],
+    "max_m": [
+      2.0,
+      0.75,
+      1.0
+    ],
+    "domain_type": "LIQUID",
+    "resolution_max": 96,
+    "expected_resolution_xyz": [
+      96,
+      36,
+      48
+    ],
+    "cell_size_m": 0.041667,
+    "mesh_enabled": true,
+    "mesh_scale": 2,
+    "mesh_generator": "IMPROVED",
+    "mantaflow_mesh_smooth_shaded": false,
+    "display_smooth_modifier": "Liquid_Display_Smooth (Geometry Nodes Set Shade Smooth; shading only, no geometry change)",
+    "collision_borders": {
+      "front_-y": true,
+      "back_+y": true,
+      "left_-x": true,
+      "right_+x": true,
+      "bottom_-z": true,
+      "top_+z": false
+    },
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "cache_frame_start": 1,
+    "cache_frame_end": 120,
+    "simulation_method": "FLIP",
+    "flip_ratio": 0.97
+  },
+  "flow": {
+    "name": "Liquid_Reservoir",
+    "flow_type": "LIQUID",
+    "flow_behavior": "GEOMETRY",
+    "flow_source": "MESH",
+    "size_m": [
+      1.0,
+      1.4,
+      1.5
+    ],
+    "center_m": [
+      -1.5,
+      0.0,
+      -0.25
+    ],
+    "min_m": [
+      -2.0,
+      -0.7,
+      -1.0
+    ],
+    "max_m": [
+      -1.0,
+      0.7,
+      0.5
+    ],
+    "initial_volume_m3": 2.1,
+    "stationary": true,
+    "use_initial_velocity": false,
+    "use_inflow": true,
+    "animated": false,
+    "hidden_from_render": true,
+    "measured_frame_1_bounds": {
+      "vertices": 22732,
+      "x_m": [
+        -1.9674,
+        -0.9788
+      ],
+      "y_m": [
+        -0.7174,
+        0.7174
+      ],
+      "z_m": [
+        -0.9674,
+        0.5211
+      ],
+      "enclosed_volume_m3": 2.0981
+    }
+  },
+  "obstacles": [
+    {
+      "name": "Obstacle_1",
+      "shape": "cylinder",
+      "radius_m": 0.15,
+      "diameter_m": 0.3,
+      "height_m": 0.8,
+      "center_xyz_m": [
+        0.55,
+        -0.38,
+        -0.6
+      ],
+      "bounds_x_m": [
+        0.4,
+        0.7
+      ],
+      "bounds_y_m": [
+        -0.53,
+        -0.23
+      ],
+      "bounds_z_m": [
+        -1.0,
+        -0.2
+      ],
+      "base_z_m": -1.0,
+      "top_z_m": -0.2,
+      "segments": 64,
+      "effector_type": "COLLISION",
+      "in_downstream_half": true,
+      "material": "Obstacle_Copper"
+    },
+    {
+      "name": "Obstacle_2",
+      "shape": "cylinder",
+      "radius_m": 0.15,
+      "diameter_m": 0.3,
+      "height_m": 0.8,
+      "center_xyz_m": [
+        1.15,
+        0.36,
+        -0.6
+      ],
+      "bounds_x_m": [
+        1.0,
+        1.3
+      ],
+      "bounds_y_m": [
+        0.21,
+        0.51
+      ],
+      "bounds_z_m": [
+        -1.0,
+        -0.2
+      ],
+      "base_z_m": -1.0,
+      "top_z_m": -0.2,
+      "segments": 64,
+      "effector_type": "COLLISION",
+      "in_downstream_half": true,
+      "material": "Obstacle_Copper"
+    },
+    {
+      "name": "Obstacle_3",
+      "shape": "cylinder",
+      "radius_m": 0.15,
+      "diameter_m": 0.3,
+      "height_m": 0.8,
+      "center_xyz_m": [
+        1.7,
+        -0.3,
+        -0.6
+      ],
+      "bounds_x_m": [
+        1.55,
+        1.85
+      ],
+      "bounds_y_m": [
+        -0.45,
+        -0.15
+      ],
+      "bounds_z_m": [
+        -1.0,
+        -0.2
+      ],
+      "base_z_m": -1.0,
+      "top_z_m": -0.2,
+      "segments": 64,
+      "effector_type": "COLLISION",
+      "in_downstream_half": true,
+      "material": "Obstacle_Copper"
+    }
+  ],
+  "tank": {
+    "interior_m": [
+      4.0,
+      1.5,
+      2.0
+    ],
+    "glass_thickness_m": 0.05,
+    "glass_parts": [
+      "Tank_Glass_Floor",
+      "Tank_Glass_Front",
+      "Tank_Glass_Back",
+      "Tank_Glass_Left",
+      "Tank_Glass_Right"
+    ],
+    "frame_material": "Tank_Frame_Graphite",
+    "plinth_material": "Plinth_Graphite",
+    "plinth_size_m": [
+      4.58,
+      2.08,
+      0.25
+    ],
+    "studio_floor_z_m": -1.3,
+    "water_material": "Water_Liquid",
+    "glass_material": "Glass_Tank"
+  },
+  "report": {
+    "baked_frame_range": [
+      1,
+      120
+    ],
+    "fps": 24,
+    "liquid_mesh_vertex_counts": {
+      "frame_10": 29206,
+      "frame_60": 67296,
+      "frame_120": 65970
+    },
+    "furthest_downstream_x_m_at_frame_60": 1.9674,
+    "furthest_downstream_from_left_end_m_at_frame_60": 3.9674,
+    "furthest_downstream_fraction_of_domain_at_frame_60": 0.9919,
+    "note": "Downstream is +X: the domain spans x = -2.0 m (left, upstream end) to +2.0 m (right, downstream end)."
+  },
+  "observed_frames": {
+    "frame_10": {
+      "frame": 10,
+      "vertices": 29206,
+      "triangles": 58408,
+      "bounds_x_m": [
+        -1.9674,
+        0.4297
+      ],
+      "bounds_y_m": [
+        -0.7174,
+        0.7174
+      ],
+      "bounds_z_m": [
+        -0.9674,
+        0.0926
+      ],
+      "centroid_xyz_m": [
+        -0.9716,
+        -0.0007,
+        -0.5812
+      ],
+      "enclosed_volume_m3": 2.1169,
+      "surface_area_m2": 11.4371,
+      "furthest_downstream_x_m": 0.4297,
+      "furthest_downstream_from_left_end_m": 2.4297
+    },
+    "frame_22": {
+      "frame": 22,
+      "vertices": 82288,
+      "triangles": 164596,
+      "bounds_x_m": [
+        -1.9674,
+        1.9674
+      ],
+      "bounds_y_m": [
+        -0.7174,
+        0.7174
+      ],
+      "bounds_z_m": [
+        -0.9674,
+        0.9635
+      ],
+      "centroid_xyz_m": [
+        0.7421,
+        -0.0145,
+        -0.3874
+      ],
+      "enclosed_volume_m3": 2.5388,
+      "surface_area_m2": 28.6543,
+      "furthest_downstream_x_m": 1.9674,
+      "furthest_downstream_from_left_end_m": 3.9674
+    },
+    "frame_60": {
+      "frame": 60,
+      "vertices": 67296,
+      "triangles": 134596,
+      "bounds_x_m": [
+        -1.9674,
+        1.9674
+      ],
+      "bounds_y_m": [
+        -0.7174,
+        0.7174
+      ],
+      "bounds_z_m": [
+        -0.9674,
+        0.9661
+      ],
+      "centroid_xyz_m": [
+        -0.084,
+        -0.0431,
+        -0.4353
+      ],
+      "enclosed_volume_m3": 3.8274,
+      "surface_area_m2": 24.4042,
+      "furthest_downstream_x_m": 1.9674,
+      "furthest_downstream_from_left_end_m": 3.9674
+    },
+    "frame_120": {
+      "frame": 120,
+      "vertices": 65970,
+      "triangles": 131940,
+      "bounds_x_m": [
+        -1.9674,
+        1.9674
+      ],
+      "bounds_y_m": [
+        -0.7174,
+        0.7174
+      ],
+      "bounds_z_m": [
+        -0.9674,
+        0.3591
+      ],
+      "centroid_xyz_m": [
+        0.2621,
+        -0.0066,
+        -0.4184
+      ],
+      "enclosed_volume_m3": 4.7654,
+      "surface_area_m2": 24.4387,
+      "furthest_downstream_x_m": 1.9674,
+      "furthest_downstream_from_left_end_m": 3.9674
+    }
+  },
+  "liquid_mesh_sha256": {
+    "10": "b701bcd9f4f4bc119a66cbca199d8fd9b1f157cb2ceeffc3158c5ec81ae7c87d",
+    "22": "9d158da5521a8f1c8f0349c627dc06a08704ffb4777ff7abda0cdc7dd29c8e89",
+    "60": "4aff094f88f2c43027a3fd5091392a57cdb6a81635c2ff93079cbe8f10c1544a",
+    "120": "db2d3e34def8c2157477120395fe75c830434deccbd43d92404b6939a054bbb1"
+  },
+  "hero": {
+    "frame": 22,
+    "camera": "Cam_Hero",
+    "location_m": [
+      -4.95,
+      -7.4128,
+      2.7337
+    ],
+    "target_m": [
+      0.05,
+      0.0,
+      0.0
+    ],
+    "lens_mm": 49.0,
+    "azimuth_deg": -34.0,
+    "elevation_deg": 17.0,
+    "distance_m": 9.35,
+    "viewer_hero_direction": [
+      -0.5348,
+      0.2924,
+      0.7928
+    ]
+  },
+  "cameras": {
+    "Cam_Hero": {
+      "frame": 22,
+      "res": [
+        1600,
+        1000
+      ],
+      "lens_mm": 49.0
+    },
+    "Cam_Early": {
+      "frame": 10,
+      "res": [
+        1600,
+        1000
+      ],
+      "lens_mm": 49.0
+    },
+    "Cam_Late": {
+      "frame": 120,
+      "res": [
+        1600,
+        1000
+      ],
+      "lens_mm": 49.0
+    },
+    "Cam_Surge": {
+      "frame": 60,
+      "res": [
+        1600,
+        1000
+      ],
+      "lens_mm": 55.0
+    },
+    "Cam_Detail": {
+      "frame": 22,
+      "res": [
+        1600,
+        1000
+      ],
+      "lens_mm": 62.0
+    },
+    "Cam_Top": {
+      "frame": 22,
+      "res": [
+        1600,
+        1000
+      ],
+      "lens_mm": 50.0
+    }
+  },
+  "trace": [
+    {
+      "frame": 1,
+      "vertices": 22732,
+      "triangles": 45460,
+      "x_min": -1.9674,
+      "x_max": -0.9788,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.5211,
+      "centroid_xyz": [
+        -1.4707,
+        0.0001,
+        -0.2198
+      ],
+      "enclosed_volume_m3": 2.0981,
+      "surface_area_m2": 9.7156
+    },
+    {
+      "frame": 2,
+      "vertices": 22920,
+      "triangles": 45836,
+      "x_min": -1.9674,
+      "x_max": -0.9444,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.5091,
+      "centroid_xyz": [
+        -1.4594,
+        0.0002,
+        -0.2385
+      ],
+      "enclosed_volume_m3": 2.1005,
+      "surface_area_m2": 9.7391
+    },
+    {
+      "frame": 3,
+      "vertices": 23256,
+      "triangles": 46508,
+      "x_min": -1.9674,
+      "x_max": -0.8781,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.4831,
+      "centroid_xyz": [
+        -1.4425,
+        0.0008,
+        -0.2589
+      ],
+      "enclosed_volume_m3": 2.0976,
+      "surface_area_m2": 9.756
+    },
+    {
+      "frame": 4,
+      "vertices": 23782,
+      "triangles": 47560,
+      "x_min": -1.9674,
+      "x_max": -0.7576,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.4435,
+      "centroid_xyz": [
+        -1.4111,
+        -0.0,
+        -0.2995
+      ],
+      "enclosed_volume_m3": 2.0987,
+      "surface_area_m2": 9.8447
+    },
+    {
+      "frame": 5,
+      "vertices": 24464,
+      "triangles": 48924,
+      "x_min": -1.9674,
+      "x_max": -0.6114,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.3935,
+      "centroid_xyz": [
+        -1.3715,
+        0.0002,
+        -0.343
+      ],
+      "enclosed_volume_m3": 2.0988,
+      "surface_area_m2": 9.9647
+    },
+    {
+      "frame": 6,
+      "vertices": 25120,
+      "triangles": 50236,
+      "x_min": -1.9674,
+      "x_max": -0.4384,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.3375,
+      "centroid_xyz": [
+        -1.3158,
+        0.0001,
+        -0.3953
+      ],
+      "enclosed_volume_m3": 2.1002,
+      "surface_area_m2": 10.138
+    },
+    {
+      "frame": 7,
+      "vertices": 25910,
+      "triangles": 51816,
+      "x_min": -1.9674,
+      "x_max": -0.2419,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.2766,
+      "centroid_xyz": [
+        -1.2491,
+        0.0001,
+        -0.4462
+      ],
+      "enclosed_volume_m3": 2.1027,
+      "surface_area_m2": 10.3693
+    },
+    {
+      "frame": 8,
+      "vertices": 26848,
+      "triangles": 53692,
+      "x_min": -1.9674,
+      "x_max": -0.0297,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.2137,
+      "centroid_xyz": [
+        -1.1697,
+        -0.0001,
+        -0.4948
+      ],
+      "enclosed_volume_m3": 2.1059,
+      "surface_area_m2": 10.6512
+    },
+    {
+      "frame": 9,
+      "vertices": 27892,
+      "triangles": 55780,
+      "x_min": -1.9674,
+      "x_max": 0.1889,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.151,
+      "centroid_xyz": [
+        -1.0799,
+        -0.0001,
+        -0.5391
+      ],
+      "enclosed_volume_m3": 2.1107,
+      "surface_area_m2": 10.994
+    },
+    {
+      "frame": 10,
+      "vertices": 29206,
+      "triangles": 58408,
+      "x_min": -1.9674,
+      "x_max": 0.4297,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.0926,
+      "centroid_xyz": [
+        -0.9716,
+        -0.0007,
+        -0.5812
+      ],
+      "enclosed_volume_m3": 2.1169,
+      "surface_area_m2": 11.4371
+    },
+    {
+      "frame": 11,
+      "vertices": 30974,
+      "triangles": 61944,
+      "x_min": -1.9674,
+      "x_max": 0.7402,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.037,
+      "centroid_xyz": [
+        -0.8484,
+        -0.002,
+        -0.6159
+      ],
+      "enclosed_volume_m3": 2.1258,
+      "surface_area_m2": 12.0184
+    },
+    {
+      "frame": 12,
+      "vertices": 33180,
+      "triangles": 66356,
+      "x_min": -1.9674,
+      "x_max": 1.3667,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": -0.02,
+      "centroid_xyz": [
+        -0.6862,
+        -0.0067,
+        -0.6516
+      ],
+      "enclosed_volume_m3": 2.1383,
+      "surface_area_m2": 12.8807
+    },
+    {
+      "frame": 13,
+      "vertices": 37170,
+      "triangles": 74336,
+      "x_min": -1.9674,
+      "x_max": 1.9633,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": -0.0695,
+      "centroid_xyz": [
+        -0.4503,
+        -0.0042,
+        -0.6832
+      ],
+      "enclosed_volume_m3": 2.1604,
+      "surface_area_m2": 14.2469
+    },
+    {
+      "frame": 14,
+      "vertices": 41330,
+      "triangles": 82660,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": -0.1207,
+      "centroid_xyz": [
+        -0.2257,
+        -0.0077,
+        -0.6995
+      ],
+      "enclosed_volume_m3": 2.1869,
+      "surface_area_m2": 15.7372
+    },
+    {
+      "frame": 15,
+      "vertices": 46170,
+      "triangles": 92344,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.0556,
+      "centroid_xyz": [
+        -0.0172,
+        -0.0212,
+        -0.697
+      ],
+      "enclosed_volume_m3": 2.22,
+      "surface_area_m2": 17.4374
+    },
+    {
+      "frame": 16,
+      "vertices": 51286,
+      "triangles": 102584,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.2249,
+      "centroid_xyz": [
+        0.1608,
+        -0.0305,
+        -0.6781
+      ],
+      "enclosed_volume_m3": 2.2583,
+      "surface_area_m2": 19.1407
+    },
+    {
+      "frame": 17,
+      "vertices": 56472,
+      "triangles": 112968,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.3661,
+      "centroid_xyz": [
+        0.3069,
+        -0.0325,
+        -0.6487
+      ],
+      "enclosed_volume_m3": 2.2977,
+      "surface_area_m2": 20.766
+    },
+    {
+      "frame": 18,
+      "vertices": 62368,
+      "triangles": 124756,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.4869,
+      "centroid_xyz": [
+        0.4424,
+        -0.0321,
+        -0.6033
+      ],
+      "enclosed_volume_m3": 2.3437,
+      "surface_area_m2": 22.4628
+    },
+    {
+      "frame": 19,
+      "vertices": 67716,
+      "triangles": 135456,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.6688,
+      "centroid_xyz": [
+        0.5425,
+        -0.0262,
+        -0.5492
+      ],
+      "enclosed_volume_m3": 2.3927,
+      "surface_area_m2": 24.1368
+    },
+    {
+      "frame": 20,
+      "vertices": 73548,
+      "triangles": 147140,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9228,
+      "centroid_xyz": [
+        0.6301,
+        -0.021,
+        -0.4927
+      ],
+      "enclosed_volume_m3": 2.4386,
+      "surface_area_m2": 25.9053
+    },
+    {
+      "frame": 21,
+      "vertices": 78208,
+      "triangles": 156444,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.889,
+      "centroid_xyz": [
+        0.6947,
+        -0.0159,
+        -0.4396
+      ],
+      "enclosed_volume_m3": 2.4874,
+      "surface_area_m2": 27.409
+    },
+    {
+      "frame": 22,
+      "vertices": 82288,
+      "triangles": 164596,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9635,
+      "centroid_xyz": [
+        0.7421,
+        -0.0145,
+        -0.3874
+      ],
+      "enclosed_volume_m3": 2.5388,
+      "surface_area_m2": 28.6543
+    },
+    {
+      "frame": 23,
+      "vertices": 85342,
+      "triangles": 170680,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9638,
+      "centroid_xyz": [
+        0.7785,
+        -0.0124,
+        -0.3385
+      ],
+      "enclosed_volume_m3": 2.5868,
+      "surface_area_m2": 29.6414
+    },
+    {
+      "frame": 24,
+      "vertices": 88520,
+      "triangles": 177028,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9632,
+      "centroid_xyz": [
+        0.8037,
+        -0.0045,
+        -0.292
+      ],
+      "enclosed_volume_m3": 2.6373,
+      "surface_area_m2": 30.5533
+    },
+    {
+      "frame": 25,
+      "vertices": 92218,
+      "triangles": 184356,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.965,
+      "centroid_xyz": [
+        0.8269,
+        0.0042,
+        -0.2445
+      ],
+      "enclosed_volume_m3": 2.6908,
+      "surface_area_m2": 31.7675
+    },
+    {
+      "frame": 26,
+      "vertices": 97412,
+      "triangles": 194804,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.966,
+      "centroid_xyz": [
+        0.8461,
+        0.0109,
+        -0.2008
+      ],
+      "enclosed_volume_m3": 2.7453,
+      "surface_area_m2": 33.3446
+    },
+    {
+      "frame": 27,
+      "vertices": 101316,
+      "triangles": 202604,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9666,
+      "centroid_xyz": [
+        0.8568,
+        0.0151,
+        -0.1702
+      ],
+      "enclosed_volume_m3": 2.7907,
+      "surface_area_m2": 34.5602
+    },
+    {
+      "frame": 28,
+      "vertices": 104144,
+      "triangles": 208280,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9666,
+      "centroid_xyz": [
+        0.8619,
+        0.0154,
+        -0.1494
+      ],
+      "enclosed_volume_m3": 2.8231,
+      "surface_area_m2": 35.4682
+    },
+    {
+      "frame": 29,
+      "vertices": 105932,
+      "triangles": 211864,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.966,
+      "centroid_xyz": [
+        0.8559,
+        0.0161,
+        -0.1318
+      ],
+      "enclosed_volume_m3": 2.8562,
+      "surface_area_m2": 36.1099
+    },
+    {
+      "frame": 30,
+      "vertices": 107448,
+      "triangles": 214872,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9661,
+      "centroid_xyz": [
+        0.8423,
+        0.0164,
+        -0.1197
+      ],
+      "enclosed_volume_m3": 2.8896,
+      "surface_area_m2": 36.669
+    },
+    {
+      "frame": 31,
+      "vertices": 109318,
+      "triangles": 218604,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9661,
+      "centroid_xyz": [
+        0.8264,
+        0.0141,
+        -0.1067
+      ],
+      "enclosed_volume_m3": 2.9292,
+      "surface_area_m2": 37.1715
+    },
+    {
+      "frame": 32,
+      "vertices": 112514,
+      "triangles": 225004,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9661,
+      "centroid_xyz": [
+        0.8057,
+        0.0131,
+        -0.0988
+      ],
+      "enclosed_volume_m3": 2.9689,
+      "surface_area_m2": 37.9071
+    },
+    {
+      "frame": 33,
+      "vertices": 115394,
+      "triangles": 230760,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9661,
+      "centroid_xyz": [
+        0.7957,
+        0.014,
+        -0.0957
+      ],
+      "enclosed_volume_m3": 3.0175,
+      "surface_area_m2": 38.7946
+    },
+    {
+      "frame": 34,
+      "vertices": 116282,
+      "triangles": 232544,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9665,
+      "centroid_xyz": [
+        0.7714,
+        0.0164,
+        -0.098
+      ],
+      "enclosed_volume_m3": 3.0774,
+      "surface_area_m2": 39.0209
+    },
+    {
+      "frame": 35,
+      "vertices": 115516,
+      "triangles": 231044,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.966,
+      "centroid_xyz": [
+        0.7517,
+        0.0105,
+        -0.1049
+      ],
+      "enclosed_volume_m3": 3.1251,
+      "surface_area_m2": 38.7084
+    },
+    {
+      "frame": 36,
+      "vertices": 114882,
+      "triangles": 229800,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.966,
+      "centroid_xyz": [
+        0.737,
+        0.0061,
+        -0.1122
+      ],
+      "enclosed_volume_m3": 3.1721,
+      "surface_area_m2": 38.4552
+    },
+    {
+      "frame": 37,
+      "vertices": 113118,
+      "triangles": 226268,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9649,
+      "centroid_xyz": [
+        0.7255,
+        0.0042,
+        -0.1263
+      ],
+      "enclosed_volume_m3": 3.2172,
+      "surface_area_m2": 37.9247
+    },
+    {
+      "frame": 38,
+      "vertices": 112338,
+      "triangles": 224744,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9536,
+      "centroid_xyz": [
+        0.6844,
+        0.0032,
+        -0.1616
+      ],
+      "enclosed_volume_m3": 3.2661,
+      "surface_area_m2": 37.4413
+    },
+    {
+      "frame": 39,
+      "vertices": 107232,
+      "triangles": 214492,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9544,
+      "centroid_xyz": [
+        0.6711,
+        -0.0009,
+        -0.19
+      ],
+      "enclosed_volume_m3": 3.3002,
+      "surface_area_m2": 35.9482
+    },
+    {
+      "frame": 40,
+      "vertices": 100480,
+      "triangles": 201048,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9495,
+      "centroid_xyz": [
+        0.621,
+        0.0052,
+        -0.2346
+      ],
+      "enclosed_volume_m3": 3.3374,
+      "surface_area_m2": 34.1228
+    },
+    {
+      "frame": 41,
+      "vertices": 93686,
+      "triangles": 187448,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9111,
+      "centroid_xyz": [
+        0.5429,
+        0.0161,
+        -0.2961
+      ],
+      "enclosed_volume_m3": 3.361,
+      "surface_area_m2": 32.0375
+    },
+    {
+      "frame": 42,
+      "vertices": 84064,
+      "triangles": 168204,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.8509,
+      "centroid_xyz": [
+        0.4576,
+        0.0322,
+        -0.3648
+      ],
+      "enclosed_volume_m3": 3.3736,
+      "surface_area_m2": 29.1912
+    },
+    {
+      "frame": 43,
+      "vertices": 74714,
+      "triangles": 149476,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.7789,
+      "centroid_xyz": [
+        0.3841,
+        0.0376,
+        -0.4359
+      ],
+      "enclosed_volume_m3": 3.3717,
+      "surface_area_m2": 26.4526
+    },
+    {
+      "frame": 44,
+      "vertices": 67988,
+      "triangles": 135968,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.6885,
+      "centroid_xyz": [
+        0.3397,
+        0.0275,
+        -0.4875
+      ],
+      "enclosed_volume_m3": 3.3718,
+      "surface_area_m2": 24.4387
+    },
+    {
+      "frame": 45,
+      "vertices": 65704,
+      "triangles": 131436,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.6396,
+      "centroid_xyz": [
+        0.3157,
+        0.0108,
+        -0.5065
+      ],
+      "enclosed_volume_m3": 3.3884,
+      "surface_area_m2": 23.6457
+    },
+    {
+      "frame": 46,
+      "vertices": 64990,
+      "triangles": 129976,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.808,
+      "centroid_xyz": [
+        0.3141,
+        -0.0067,
+        -0.5069
+      ],
+      "enclosed_volume_m3": 3.4149,
+      "surface_area_m2": 23.2675
+    },
+    {
+      "frame": 47,
+      "vertices": 65888,
+      "triangles": 131764,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9559,
+      "centroid_xyz": [
+        0.296,
+        -0.0204,
+        -0.5015
+      ],
+      "enclosed_volume_m3": 3.4504,
+      "surface_area_m2": 23.3148
+    },
+    {
+      "frame": 48,
+      "vertices": 67190,
+      "triangles": 134380,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9627,
+      "centroid_xyz": [
+        0.2712,
+        -0.025,
+        -0.4937
+      ],
+      "enclosed_volume_m3": 3.4865,
+      "surface_area_m2": 23.6471
+    },
+    {
+      "frame": 49,
+      "vertices": 69196,
+      "triangles": 138376,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9628,
+      "centroid_xyz": [
+        0.2287,
+        -0.0282,
+        -0.4878
+      ],
+      "enclosed_volume_m3": 3.5251,
+      "surface_area_m2": 24.2125
+    },
+    {
+      "frame": 50,
+      "vertices": 70284,
+      "triangles": 140564,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9586,
+      "centroid_xyz": [
+        0.1908,
+        -0.0329,
+        -0.4849
+      ],
+      "enclosed_volume_m3": 3.5687,
+      "surface_area_m2": 24.5542
+    },
+    {
+      "frame": 51,
+      "vertices": 69738,
+      "triangles": 139496,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9525,
+      "centroid_xyz": [
+        0.1627,
+        -0.0357,
+        -0.486
+      ],
+      "enclosed_volume_m3": 3.6086,
+      "surface_area_m2": 24.4714
+    },
+    {
+      "frame": 52,
+      "vertices": 68764,
+      "triangles": 137536,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9585,
+      "centroid_xyz": [
+        0.1445,
+        -0.0356,
+        -0.4912
+      ],
+      "enclosed_volume_m3": 3.6387,
+      "surface_area_m2": 24.2494
+    },
+    {
+      "frame": 53,
+      "vertices": 67390,
+      "triangles": 134808,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9573,
+      "centroid_xyz": [
+        0.1309,
+        -0.0377,
+        -0.497
+      ],
+      "enclosed_volume_m3": 3.671,
+      "surface_area_m2": 23.9099
+    },
+    {
+      "frame": 54,
+      "vertices": 64306,
+      "triangles": 128604,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9497,
+      "centroid_xyz": [
+        0.155,
+        -0.0371,
+        -0.5054
+      ],
+      "enclosed_volume_m3": 3.6944,
+      "surface_area_m2": 23.0323
+    },
+    {
+      "frame": 55,
+      "vertices": 62170,
+      "triangles": 124348,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9092,
+      "centroid_xyz": [
+        0.1807,
+        -0.0378,
+        -0.5144
+      ],
+      "enclosed_volume_m3": 3.7038,
+      "surface_area_m2": 22.523
+    },
+    {
+      "frame": 56,
+      "vertices": 62120,
+      "triangles": 124248,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.861,
+      "centroid_xyz": [
+        0.1504,
+        -0.0332,
+        -0.518
+      ],
+      "enclosed_volume_m3": 3.7179,
+      "surface_area_m2": 22.6555
+    },
+    {
+      "frame": 57,
+      "vertices": 62534,
+      "triangles": 125076,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.7882,
+      "centroid_xyz": [
+        0.1057,
+        -0.0239,
+        -0.5132
+      ],
+      "enclosed_volume_m3": 3.742,
+      "surface_area_m2": 22.8627
+    },
+    {
+      "frame": 58,
+      "vertices": 63924,
+      "triangles": 127848,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.7437,
+      "centroid_xyz": [
+        0.0431,
+        -0.0277,
+        -0.4933
+      ],
+      "enclosed_volume_m3": 3.7677,
+      "surface_area_m2": 23.3283
+    },
+    {
+      "frame": 59,
+      "vertices": 65746,
+      "triangles": 131496,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9546,
+      "centroid_xyz": [
+        -0.0245,
+        -0.0358,
+        -0.4645
+      ],
+      "enclosed_volume_m3": 3.798,
+      "surface_area_m2": 23.896
+    },
+    {
+      "frame": 60,
+      "vertices": 67296,
+      "triangles": 134596,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9661,
+      "centroid_xyz": [
+        -0.084,
+        -0.0431,
+        -0.4353
+      ],
+      "enclosed_volume_m3": 3.8274,
+      "surface_area_m2": 24.4042
+    },
+    {
+      "frame": 61,
+      "vertices": 67898,
+      "triangles": 135812,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9636,
+      "centroid_xyz": [
+        -0.1094,
+        -0.0451,
+        -0.4258
+      ],
+      "enclosed_volume_m3": 3.8469,
+      "surface_area_m2": 24.679
+    },
+    {
+      "frame": 62,
+      "vertices": 68700,
+      "triangles": 137416,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9651,
+      "centroid_xyz": [
+        -0.1369,
+        -0.0452,
+        -0.4104
+      ],
+      "enclosed_volume_m3": 3.8691,
+      "surface_area_m2": 25.0544
+    },
+    {
+      "frame": 63,
+      "vertices": 69616,
+      "triangles": 139256,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.965,
+      "centroid_xyz": [
+        -0.155,
+        -0.0414,
+        -0.398
+      ],
+      "enclosed_volume_m3": 3.8874,
+      "surface_area_m2": 25.4113
+    },
+    {
+      "frame": 64,
+      "vertices": 70262,
+      "triangles": 140552,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9649,
+      "centroid_xyz": [
+        -0.1705,
+        -0.0385,
+        -0.3884
+      ],
+      "enclosed_volume_m3": 3.9077,
+      "surface_area_m2": 25.664
+    },
+    {
+      "frame": 65,
+      "vertices": 70222,
+      "triangles": 140472,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9659,
+      "centroid_xyz": [
+        -0.187,
+        -0.0378,
+        -0.382
+      ],
+      "enclosed_volume_m3": 3.9253,
+      "surface_area_m2": 25.7257
+    },
+    {
+      "frame": 66,
+      "vertices": 70026,
+      "triangles": 140072,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9667,
+      "centroid_xyz": [
+        -0.1976,
+        -0.0389,
+        -0.3789
+      ],
+      "enclosed_volume_m3": 3.9396,
+      "surface_area_m2": 25.681
+    },
+    {
+      "frame": 67,
+      "vertices": 69950,
+      "triangles": 139924,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9662,
+      "centroid_xyz": [
+        -0.207,
+        -0.0395,
+        -0.3771
+      ],
+      "enclosed_volume_m3": 3.953,
+      "surface_area_m2": 25.6482
+    },
+    {
+      "frame": 68,
+      "vertices": 69510,
+      "triangles": 139036,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9666,
+      "centroid_xyz": [
+        -0.2223,
+        -0.039,
+        -0.3752
+      ],
+      "enclosed_volume_m3": 3.9675,
+      "surface_area_m2": 25.4906
+    },
+    {
+      "frame": 69,
+      "vertices": 68984,
+      "triangles": 137976,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9666,
+      "centroid_xyz": [
+        -0.2394,
+        -0.0397,
+        -0.3725
+      ],
+      "enclosed_volume_m3": 3.9804,
+      "surface_area_m2": 25.3261
+    },
+    {
+      "frame": 70,
+      "vertices": 68578,
+      "triangles": 137164,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9661,
+      "centroid_xyz": [
+        -0.2512,
+        -0.041,
+        -0.3711
+      ],
+      "enclosed_volume_m3": 3.995,
+      "surface_area_m2": 25.183
+    },
+    {
+      "frame": 71,
+      "vertices": 68140,
+      "triangles": 136300,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9665,
+      "centroid_xyz": [
+        -0.2597,
+        -0.0432,
+        -0.3736
+      ],
+      "enclosed_volume_m3": 4.0098,
+      "surface_area_m2": 24.9997
+    },
+    {
+      "frame": 72,
+      "vertices": 67524,
+      "triangles": 135076,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9558,
+      "centroid_xyz": [
+        -0.2588,
+        -0.0443,
+        -0.3797
+      ],
+      "enclosed_volume_m3": 4.0229,
+      "surface_area_m2": 24.8118
+    },
+    {
+      "frame": 73,
+      "vertices": 66968,
+      "triangles": 133960,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9289,
+      "centroid_xyz": [
+        -0.2459,
+        -0.0403,
+        -0.3896
+      ],
+      "enclosed_volume_m3": 4.036,
+      "surface_area_m2": 24.6031
+    },
+    {
+      "frame": 74,
+      "vertices": 66322,
+      "triangles": 132652,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.8779,
+      "centroid_xyz": [
+        -0.232,
+        -0.036,
+        -0.4028
+      ],
+      "enclosed_volume_m3": 4.0479,
+      "surface_area_m2": 24.3736
+    },
+    {
+      "frame": 75,
+      "vertices": 65348,
+      "triangles": 130668,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.8046,
+      "centroid_xyz": [
+        -0.2249,
+        -0.0294,
+        -0.4164
+      ],
+      "enclosed_volume_m3": 4.0596,
+      "surface_area_m2": 24.0246
+    },
+    {
+      "frame": 76,
+      "vertices": 64486,
+      "triangles": 128932,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.7088,
+      "centroid_xyz": [
+        -0.2126,
+        -0.021,
+        -0.4305
+      ],
+      "enclosed_volume_m3": 4.0731,
+      "surface_area_m2": 23.7484
+    },
+    {
+      "frame": 77,
+      "vertices": 63512,
+      "triangles": 127004,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.61,
+      "centroid_xyz": [
+        -0.199,
+        -0.012,
+        -0.4449
+      ],
+      "enclosed_volume_m3": 4.087,
+      "surface_area_m2": 23.454
+    },
+    {
+      "frame": 78,
+      "vertices": 62188,
+      "triangles": 124384,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.6052,
+      "centroid_xyz": [
+        -0.1659,
+        -0.0024,
+        -0.463
+      ],
+      "enclosed_volume_m3": 4.1025,
+      "surface_area_m2": 23.0262
+    },
+    {
+      "frame": 79,
+      "vertices": 60452,
+      "triangles": 120888,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.6119,
+      "centroid_xyz": [
+        -0.1307,
+        0.0092,
+        -0.4796
+      ],
+      "enclosed_volume_m3": 4.1126,
+      "surface_area_m2": 22.4727
+    },
+    {
+      "frame": 80,
+      "vertices": 60152,
+      "triangles": 120272,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.6021,
+      "centroid_xyz": [
+        -0.121,
+        0.0064,
+        -0.4831
+      ],
+      "enclosed_volume_m3": 4.1215,
+      "surface_area_m2": 22.356
+    },
+    {
+      "frame": 81,
+      "vertices": 60202,
+      "triangles": 120388,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.5831,
+      "centroid_xyz": [
+        -0.1133,
+        0.0024,
+        -0.4842
+      ],
+      "enclosed_volume_m3": 4.1332,
+      "surface_area_m2": 22.3474
+    },
+    {
+      "frame": 82,
+      "vertices": 59632,
+      "triangles": 119244,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.541,
+      "centroid_xyz": [
+        -0.1054,
+        -0.004,
+        -0.4883
+      ],
+      "enclosed_volume_m3": 4.1448,
+      "surface_area_m2": 22.1713
+    },
+    {
+      "frame": 83,
+      "vertices": 59192,
+      "triangles": 118356,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.4779,
+      "centroid_xyz": [
+        -0.0985,
+        -0.0092,
+        -0.4917
+      ],
+      "enclosed_volume_m3": 4.1563,
+      "surface_area_m2": 21.9749
+    },
+    {
+      "frame": 84,
+      "vertices": 58968,
+      "triangles": 117920,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.3941,
+      "centroid_xyz": [
+        -0.0866,
+        -0.0141,
+        -0.495
+      ],
+      "enclosed_volume_m3": 4.1673,
+      "surface_area_m2": 21.8687
+    },
+    {
+      "frame": 85,
+      "vertices": 58920,
+      "triangles": 117816,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.2936,
+      "centroid_xyz": [
+        -0.0735,
+        -0.0148,
+        -0.4975
+      ],
+      "enclosed_volume_m3": 4.1793,
+      "surface_area_m2": 21.8237
+    },
+    {
+      "frame": 86,
+      "vertices": 58886,
+      "triangles": 117760,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.2636,
+      "centroid_xyz": [
+        -0.0411,
+        -0.0139,
+        -0.5018
+      ],
+      "enclosed_volume_m3": 4.1957,
+      "surface_area_m2": 21.8238
+    },
+    {
+      "frame": 87,
+      "vertices": 58866,
+      "triangles": 117724,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.2414,
+      "centroid_xyz": [
+        -0.0052,
+        -0.0116,
+        -0.5054
+      ],
+      "enclosed_volume_m3": 4.2121,
+      "surface_area_m2": 21.7986
+    },
+    {
+      "frame": 88,
+      "vertices": 58476,
+      "triangles": 116940,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.2227,
+      "centroid_xyz": [
+        0.017,
+        -0.0155,
+        -0.5096
+      ],
+      "enclosed_volume_m3": 4.2299,
+      "surface_area_m2": 21.6738
+    },
+    {
+      "frame": 89,
+      "vertices": 58058,
+      "triangles": 116100,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.2042,
+      "centroid_xyz": [
+        0.0324,
+        -0.0135,
+        -0.514
+      ],
+      "enclosed_volume_m3": 4.2491,
+      "surface_area_m2": 21.5332
+    },
+    {
+      "frame": 90,
+      "vertices": 57230,
+      "triangles": 114436,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.1833,
+      "centroid_xyz": [
+        0.0386,
+        -0.0087,
+        -0.5177
+      ],
+      "enclosed_volume_m3": 4.2669,
+      "surface_area_m2": 21.3001
+    },
+    {
+      "frame": 91,
+      "vertices": 56970,
+      "triangles": 113924,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.1614,
+      "centroid_xyz": [
+        0.0488,
+        -0.0092,
+        -0.5192
+      ],
+      "enclosed_volume_m3": 4.28,
+      "surface_area_m2": 21.2762
+    },
+    {
+      "frame": 92,
+      "vertices": 57286,
+      "triangles": 114556,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.1391,
+      "centroid_xyz": [
+        0.0692,
+        -0.0067,
+        -0.5182
+      ],
+      "enclosed_volume_m3": 4.295,
+      "surface_area_m2": 21.4251
+    },
+    {
+      "frame": 93,
+      "vertices": 57918,
+      "triangles": 115832,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.1176,
+      "centroid_xyz": [
+        0.092,
+        -0.0067,
+        -0.515
+      ],
+      "enclosed_volume_m3": 4.3148,
+      "surface_area_m2": 21.7644
+    },
+    {
+      "frame": 94,
+      "vertices": 58680,
+      "triangles": 117352,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.0992,
+      "centroid_xyz": [
+        0.1017,
+        -0.0105,
+        -0.5099
+      ],
+      "enclosed_volume_m3": 4.3329,
+      "surface_area_m2": 22.1125
+    },
+    {
+      "frame": 95,
+      "vertices": 59934,
+      "triangles": 119864,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.0944,
+      "centroid_xyz": [
+        0.1202,
+        -0.0182,
+        -0.4999
+      ],
+      "enclosed_volume_m3": 4.3491,
+      "surface_area_m2": 22.6627
+    },
+    {
+      "frame": 96,
+      "vertices": 61282,
+      "triangles": 122556,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.253,
+      "centroid_xyz": [
+        0.1386,
+        -0.0209,
+        -0.4859
+      ],
+      "enclosed_volume_m3": 4.37,
+      "surface_area_m2": 23.2391
+    },
+    {
+      "frame": 97,
+      "vertices": 63092,
+      "triangles": 126176,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.4516,
+      "centroid_xyz": [
+        0.1791,
+        -0.0232,
+        -0.4637
+      ],
+      "enclosed_volume_m3": 4.3917,
+      "surface_area_m2": 23.9009
+    },
+    {
+      "frame": 98,
+      "vertices": 64930,
+      "triangles": 129852,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.6295,
+      "centroid_xyz": [
+        0.2181,
+        -0.0231,
+        -0.4382
+      ],
+      "enclosed_volume_m3": 4.4128,
+      "surface_area_m2": 24.5636
+    },
+    {
+      "frame": 99,
+      "vertices": 66934,
+      "triangles": 133868,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.794,
+      "centroid_xyz": [
+        0.2568,
+        -0.0223,
+        -0.408
+      ],
+      "enclosed_volume_m3": 4.4363,
+      "surface_area_m2": 25.2845
+    },
+    {
+      "frame": 100,
+      "vertices": 69066,
+      "triangles": 138136,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9516,
+      "centroid_xyz": [
+        0.3009,
+        -0.0187,
+        -0.3746
+      ],
+      "enclosed_volume_m3": 4.4608,
+      "surface_area_m2": 25.9956
+    },
+    {
+      "frame": 101,
+      "vertices": 70778,
+      "triangles": 141564,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9635,
+      "centroid_xyz": [
+        0.3423,
+        -0.014,
+        -0.3452
+      ],
+      "enclosed_volume_m3": 4.4845,
+      "surface_area_m2": 26.5715
+    },
+    {
+      "frame": 102,
+      "vertices": 72142,
+      "triangles": 144292,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9632,
+      "centroid_xyz": [
+        0.3852,
+        -0.0092,
+        -0.3218
+      ],
+      "enclosed_volume_m3": 4.505,
+      "surface_area_m2": 26.9694
+    },
+    {
+      "frame": 103,
+      "vertices": 73036,
+      "triangles": 146092,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.966,
+      "centroid_xyz": [
+        0.4154,
+        -0.0049,
+        -0.3053
+      ],
+      "enclosed_volume_m3": 4.5226,
+      "surface_area_m2": 27.209
+    },
+    {
+      "frame": 104,
+      "vertices": 73452,
+      "triangles": 146920,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9652,
+      "centroid_xyz": [
+        0.4445,
+        -0.0018,
+        -0.2929
+      ],
+      "enclosed_volume_m3": 4.5375,
+      "surface_area_m2": 27.2948
+    },
+    {
+      "frame": 105,
+      "vertices": 73968,
+      "triangles": 147948,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9653,
+      "centroid_xyz": [
+        0.4772,
+        0.0019,
+        -0.2785
+      ],
+      "enclosed_volume_m3": 4.554,
+      "surface_area_m2": 27.3686
+    },
+    {
+      "frame": 106,
+      "vertices": 75098,
+      "triangles": 150192,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9651,
+      "centroid_xyz": [
+        0.4942,
+        0.003,
+        -0.2635
+      ],
+      "enclosed_volume_m3": 4.5719,
+      "surface_area_m2": 27.6483
+    },
+    {
+      "frame": 107,
+      "vertices": 76564,
+      "triangles": 153140,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9653,
+      "centroid_xyz": [
+        0.5126,
+        0.0033,
+        -0.2465
+      ],
+      "enclosed_volume_m3": 4.5948,
+      "surface_area_m2": 28.0635
+    },
+    {
+      "frame": 108,
+      "vertices": 77878,
+      "triangles": 155760,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.966,
+      "centroid_xyz": [
+        0.5301,
+        0.0028,
+        -0.2325
+      ],
+      "enclosed_volume_m3": 4.62,
+      "surface_area_m2": 28.4364
+    },
+    {
+      "frame": 109,
+      "vertices": 78942,
+      "triangles": 157908,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.965,
+      "centroid_xyz": [
+        0.5443,
+        0.0037,
+        -0.2241
+      ],
+      "enclosed_volume_m3": 4.6439,
+      "surface_area_m2": 28.7389
+    },
+    {
+      "frame": 110,
+      "vertices": 79530,
+      "triangles": 159072,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9535,
+      "centroid_xyz": [
+        0.5529,
+        0.0044,
+        -0.2243
+      ],
+      "enclosed_volume_m3": 4.6672,
+      "surface_area_m2": 28.8797
+    },
+    {
+      "frame": 111,
+      "vertices": 79528,
+      "triangles": 159096,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.9134,
+      "centroid_xyz": [
+        0.5523,
+        0.0079,
+        -0.234
+      ],
+      "enclosed_volume_m3": 4.689,
+      "surface_area_m2": 28.8441
+    },
+    {
+      "frame": 112,
+      "vertices": 78750,
+      "triangles": 157556,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.8657,
+      "centroid_xyz": [
+        0.543,
+        0.0133,
+        -0.2517
+      ],
+      "enclosed_volume_m3": 4.7048,
+      "surface_area_m2": 28.5912
+    },
+    {
+      "frame": 113,
+      "vertices": 76542,
+      "triangles": 153124,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.7862,
+      "centroid_xyz": [
+        0.5165,
+        0.0212,
+        -0.281
+      ],
+      "enclosed_volume_m3": 4.7161,
+      "surface_area_m2": 27.9315
+    },
+    {
+      "frame": 114,
+      "vertices": 73150,
+      "triangles": 146316,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.6985,
+      "centroid_xyz": [
+        0.4706,
+        0.0237,
+        -0.3209
+      ],
+      "enclosed_volume_m3": 4.7219,
+      "surface_area_m2": 26.9084
+    },
+    {
+      "frame": 115,
+      "vertices": 69560,
+      "triangles": 139144,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.5807,
+      "centroid_xyz": [
+        0.4071,
+        0.0143,
+        -0.3665
+      ],
+      "enclosed_volume_m3": 4.727,
+      "surface_area_m2": 25.7982
+    },
+    {
+      "frame": 116,
+      "vertices": 65206,
+      "triangles": 130436,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.4542,
+      "centroid_xyz": [
+        0.3269,
+        0.0061,
+        -0.4149
+      ],
+      "enclosed_volume_m3": 4.7235,
+      "surface_area_m2": 24.4652
+    },
+    {
+      "frame": 117,
+      "vertices": 62746,
+      "triangles": 125496,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.3101,
+      "centroid_xyz": [
+        0.2717,
+        -0.0057,
+        -0.4425
+      ],
+      "enclosed_volume_m3": 4.7218,
+      "surface_area_m2": 23.6252
+    },
+    {
+      "frame": 118,
+      "vertices": 62980,
+      "triangles": 125952,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.3227,
+      "centroid_xyz": [
+        0.2558,
+        -0.0082,
+        -0.4423
+      ],
+      "enclosed_volume_m3": 4.7292,
+      "surface_area_m2": 23.6007
+    },
+    {
+      "frame": 119,
+      "vertices": 64522,
+      "triangles": 129040,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.3384,
+      "centroid_xyz": [
+        0.2586,
+        -0.0067,
+        -0.4293
+      ],
+      "enclosed_volume_m3": 4.7457,
+      "surface_area_m2": 23.9994
+    },
+    {
+      "frame": 120,
+      "vertices": 65970,
+      "triangles": 131940,
+      "x_min": -1.9674,
+      "x_max": 1.9674,
+      "y_min": -0.7174,
+      "y_max": 0.7174,
+      "z_min": -0.9674,
+      "z_max": 0.3591,
+      "centroid_xyz": [
+        0.2621,
+        -0.0066,
+        -0.4184
+      ],
+      "enclosed_volume_m3": 4.7654,
+      "surface_area_m2": 24.4387
+    }
+  ],
+  "trace_notes": {
+    "enclosed_volume_m3": "Divergence-theorem integral of the generated liquid surface mesh; it rises above the 2.1 m3 initial column because Blender's Geometry liquid flow keeps the source region topped up as the column drains.",
+    "units": "metres, seconds, frames at 24 fps"
+  }
+}
