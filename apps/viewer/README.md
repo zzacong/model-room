@@ -39,13 +39,14 @@ A top-level project is published when its root contains:
 └── thumbnail.webp    # card image (16:10 for "wide", 4:5 for "tall")
 ```
 
+...and its slug is listed in [`gallery.json`](gallery.json), an ordered JSON array of published project slugs. That file is the single source of truth for gallery display order: reorder the array to reorder the gallery, and add a new model's slug where it should appear. `pnpm sync` fails if a project has a `model.json` but is not listed, if an entry has no matching project, or if a slug is listed twice.
+
 Run `pnpm sync` (also runs before `dev` and `build`). It validates every manifest and file first, then stages both assets and swaps them into `public/models/` with content hashes before regenerating `src/generated/catalog.ts`. A validation error never leaves the previous published asset set half-deleted. Duplicate exports and old viewer builds inside a project are never scanned.
 
 Minimal `model.json`:
 
 ```json
 {
-  "order": 1,
   "title": "The Emerald Warden",
   "description": "A short gallery description.",
   "tags": ["Low-poly diorama", "Fantasy"],
@@ -71,6 +72,7 @@ Minimal `model.json`:
 
 ```text
 apps/viewer/
+├── gallery.json                 # ordered index of published project slugs
 ├── scripts/sync-models.mjs      # workspace scanner → catalog + hashed public assets
 ├── public/favicon.svg
 ├── src/

@@ -14,7 +14,6 @@ export interface ViewerSettings {
 
 export interface ModelEntry {
   slug: string;
-  order: number;
   title: string;
   description: string;
   tags: readonly string[];

@@ -1,5 +1,4 @@
 {
-  "order": 10,
   "title": "Hollowpine Trail",
   "description": "A procedural low-poly forest built with Geometry Nodes: a 20 × 20 m slab of rolling, noise-sculpted hills crossed by a 3 m winding dirt path, with 260-odd pines, autumn deciduous trees and bare snags scattered by exposed Density and Seed inputs and kept clear of the path and any slope steeper than 30 degrees.",
   "tags": [

@@ -1,5 +1,4 @@
 {
-  "order": 5,
   "title": "Kestrel K4",
   "description": "A four-axis industrial pick-and-place robot arm in glossy safety-orange enamel on a dark epoxy floor cell — a rotating turret bolted to a hazard-striped plinth, a shouldered upper link, a fork-jointed forearm and a two-finger parallel gripper with teal status LEDs. Driven by an IK rig over 120 frames, it descends on a teal cube at the floor pad, closes its rubber pads, slews 70 degrees across the cell and sets the cube on a 30 cm steel pedestal with a teal locator ring before returning home.",
   "tags": [
