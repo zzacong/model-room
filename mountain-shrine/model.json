@@ -1,0 +1,25 @@
+{
+  "title": "Sakura Summit Shrine",
+  "description": "A low-poly Japanese mountain shrine adrift at dusk: a 1.8 m floating rock tapers to a jagged violet point beneath a 14-step stone stair, a red torii, a teal two-tier shrine, two glowing lanterns and a 32-cluster cherry tree shedding 150 petals across the grass.",
+  "tags": [
+    "Low-poly diorama",
+    "Japanese shrine",
+    "Sakura",
+    "Floating island",
+    "Twilight"
+  ],
+  "shape": "tall",
+  "accent": "#F58BA8",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.08,
+    "bloom": 0.32,
+    "bloomThreshold": 0.85,
+    "environmentIntensity": 0.8,
+    "heroDirection": [
+      0.5774,
+      0.5774,
+      0.5774
+    ]
+  }
+}

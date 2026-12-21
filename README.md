@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Thirty procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Thirty-one procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -36,6 +36,7 @@ Thirty procedurally built 3D scenes, each in its own top-level folder and each v
 | [green-screen-composite](green-screen-composite) | `/models/green-screen-composite` | `model.glb` · 576 KB | Key Stage: 1920×1080, 48-frame two-layer VFX shot — rotating Suzanne keyed off a pure-green backdrop with despill, colour balance and an index-mask rim glow over a procedural desert sunset |
 | [sunken-shipwreck](sunken-shipwreck) | `/models/sunken-shipwreck` | `model.glb` · 667 KB | The Sunken Hoard: low-poly underwater diorama on a 2.5 m hex seabed — broken galleon heeled 20°, 72 instanced gold coins, 10 corals, 9 kelp strands and 15 fish looping over 96 frames, one noise-gobo caustic light |
 | [alchemists-workshop](alchemists-workshop) | `/models/alchemists-workshop` | `model.glb` · 889 KB | The Verdant Crucible: low-poly isometric alchemist's workshop on a 2 × 2 m chamfered plinth — 69 flat-shaded props (green elixir cauldron, 12 potion bottles in 5 colours, tilted-book bookcase, hanging lantern) between two 1.6 m plank walls, 12,390 tris |
+| [mountain-shrine](mountain-shrine) | `/models/mountain-shrine` | `model.glb` · 874 KB | Sakura Summit Shrine: floating low-poly island at dusk — 0.60 m torii, curved two-tier shrine roof, 14 winding stone steps, two glowing lanterns, 32-cluster cherry tree and 150 Geometry Nodes petals kept clear of the stairs, 11,238 tris |
 
 ## Shared project layout
 

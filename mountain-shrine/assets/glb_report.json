@@ -1,0 +1,538 @@
+{
+  "file": "model.glb",
+  "bytes": 873940,
+  "mb": 0.833,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "gltf_version": "2.0",
+  "scene_roots": [
+    "SakuraShrine"
+  ],
+  "root_children": [
+    "Ema_Rack",
+    "FloatingRock_1",
+    "FloatingRock_2",
+    "FloatingRock_3",
+    "Garden_Decor",
+    "Lantern_A",
+    "Lantern_B",
+    "Petal_Scatter",
+    "Rock_Base",
+    "Sakura_Canopy",
+    "Sakura_Trunk",
+    "Shrine_Base",
+    "Shrine_Body",
+    "Shrine_Crest",
+    "Shrine_Roof_Lower",
+    "Shrine_Roof_Upper",
+    "Shrine_Saisen",
+    "Shrine_Shide",
+    "Step_01",
+    "Step_02",
+    "Step_03",
+    "Step_04",
+    "Step_05",
+    "Step_06",
+    "Step_07",
+    "Step_08",
+    "Step_09",
+    "Step_10",
+    "Step_11",
+    "Step_12",
+    "Step_13",
+    "Step_14",
+    "Torii_Gate"
+  ],
+  "nodes": 34,
+  "mesh_nodes": 33,
+  "meshes": 33,
+  "primitives": 188,
+  "primitive_modes": [
+    4
+  ],
+  "attributes": [
+    "NORMAL",
+    "POSITION"
+  ],
+  "triangles": 11238,
+  "triangles_blend_evaluated": 11238,
+  "petal_instances": 150,
+  "petal_triangles": 900,
+  "materials": 74,
+  "materials_used_by_primitives": 74,
+  "material_names": [
+    "Bark_Dark",
+    "Bark_Hi",
+    "Bark_Mid",
+    "Ema_Wood",
+    "Flower_Coral",
+    "Flower_Violet",
+    "Flower_White",
+    "Flower_Yellow",
+    "Gold_Bright",
+    "Gold_Deep",
+    "Gold_Warm",
+    "Grass_Deep",
+    "Grass_Dry",
+    "Grass_Light",
+    "Grass_Mid",
+    "Grass_Moss",
+    "Grass_Sun",
+    "Ground_Gravel_A",
+    "Ground_Gravel_B",
+    "Lantern_Glow",
+    "Leaf_Deep",
+    "Leaf_Light",
+    "Leaf_Mid",
+    "Paper_White",
+    "Petal_Pale",
+    "Petal_Pink",
+    "Petal_Rose",
+    "Rock_Deep",
+    "Rock_Indigo",
+    "Rock_Mauve",
+    "Rock_Peach",
+    "Rock_Plum",
+    "Rock_Rose",
+    "Rock_Slate",
+    "Rock_Sun",
+    "Rock_Terracotta",
+    "Rock_Tip",
+    "Rock_Violet",
+    "Roof_Deep",
+    "Roof_Fascia",
+    "Roof_Jade",
+    "Roof_Mint",
+    "Roof_Soffit",
+    "Roof_Teal",
+    "Sakura_Blush",
+    "Sakura_Deep",
+    "Sakura_Pale",
+    "Sakura_Pink",
+    "Sakura_Rose",
+    "Shoji_Glow",
+    "Soil_Dark",
+    "Soil_Warm",
+    "Stone_Base_A",
+    "Stone_Base_B",
+    "Stone_Lantern_A",
+    "Stone_Lantern_B",
+    "Stone_Lantern_Moss",
+    "Stone_Rock_A",
+    "Stone_Rock_B",
+    "Stone_Rock_Warm",
+    "Stone_Step_Side_A",
+    "Stone_Step_Side_B",
+    "Stone_Step_Top_A",
+    "Stone_Step_Top_B",
+    "Straw_Rope",
+    "Vermilion",
+    "Vermilion_Dark",
+    "Vermilion_Deep",
+    "Wall_Cream",
+    "Wall_Shadow",
+    "Wood_Dark",
+    "Wood_Light",
+    "Wood_Mid",
+    "Wood_Red"
+  ],
+  "emissive_materials": [
+    {
+      "name": "Lantern_Glow",
+      "emissiveFactor": [
+        1,
+        0.3813,
+        0.0497
+      ],
+      "strength": 7.5
+    },
+    {
+      "name": "Shoji_Glow",
+      "emissiveFactor": [
+        1,
+        0.5457,
+        0.1441
+      ],
+      "strength": 3
+    }
+  ],
+  "textures": 0,
+  "images": 0,
+  "animations": 0,
+  "cameras": 0,
+  "skins": 0,
+  "extensionsUsed": [
+    "KHR_materials_emissive_strength"
+  ],
+  "extensionsRequired": [],
+  "alpha_modes": [
+    "OPAQUE"
+  ],
+  "bounds_gltf_y_up_min": [
+    -1.07139,
+    -1.46,
+    -0.97344
+  ],
+  "bounds_gltf_y_up_max": [
+    1.01653,
+    2.05937,
+    0.98122
+  ],
+  "bounds_blender_z_up_min": [
+    -1.07139,
+    -0.98122,
+    -1.46
+  ],
+  "bounds_blender_z_up_max": [
+    1.01653,
+    0.97344,
+    2.05937
+  ],
+  "flat_shading": {
+    "triangles_checked": 11238,
+    "mismatches": 0,
+    "min_normal_dot": 1.0
+  },
+  "node_triangles": {
+    "Ema_Rack": 560,
+    "FloatingRock_1": 48,
+    "FloatingRock_2": 48,
+    "FloatingRock_3": 48,
+    "Garden_Decor": 1742,
+    "Lantern_A": 404,
+    "Lantern_B": 404,
+    "Petal_Scatter": 900,
+    "Rock_Base": 1398,
+    "Sakura_Canopy": 1420,
+    "Sakura_Trunk": 828,
+    "Shrine_Base": 72,
+    "Shrine_Body": 1260,
+    "Shrine_Crest": 148,
+    "Shrine_Roof_Lower": 448,
+    "Shrine_Roof_Upper": 370,
+    "Shrine_Saisen": 248,
+    "Shrine_Shide": 188,
+    "Step_01": 20,
+    "Step_02": 20,
+    "Step_03": 20,
+    "Step_04": 20,
+    "Step_05": 20,
+    "Step_06": 20,
+    "Step_07": 20,
+    "Step_08": 20,
+    "Step_09": 20,
+    "Step_10": 20,
+    "Step_11": 20,
+    "Step_12": 20,
+    "Step_13": 20,
+    "Step_14": 20,
+    "Torii_Gate": 424
+  },
+  "node_materials": {
+    "Ema_Rack": [
+      "Ema_Wood",
+      "Flower_Coral",
+      "Flower_Violet",
+      "Flower_Yellow",
+      "Gold_Warm",
+      "Roof_Jade",
+      "Roof_Teal",
+      "Sakura_Pink",
+      "Stone_Base_A",
+      "Stone_Base_B",
+      "Vermilion",
+      "Wood_Dark",
+      "Wood_Mid"
+    ],
+    "FloatingRock_1": [
+      "Grass_Light",
+      "Grass_Mid",
+      "Rock_Indigo",
+      "Rock_Peach",
+      "Rock_Plum",
+      "Rock_Slate",
+      "Rock_Terracotta",
+      "Rock_Violet"
+    ],
+    "FloatingRock_2": [
+      "Grass_Light",
+      "Grass_Mid",
+      "Rock_Indigo",
+      "Rock_Peach",
+      "Rock_Plum",
+      "Rock_Slate",
+      "Rock_Terracotta",
+      "Rock_Violet"
+    ],
+    "FloatingRock_3": [
+      "Grass_Light",
+      "Grass_Mid",
+      "Rock_Indigo",
+      "Rock_Peach",
+      "Rock_Plum",
+      "Rock_Slate",
+      "Rock_Terracotta",
+      "Rock_Violet"
+    ],
+    "Garden_Decor": [
+      "Flower_Coral",
+      "Flower_Violet",
+      "Flower_White",
+      "Flower_Yellow",
+      "Grass_Deep",
+      "Grass_Light",
+      "Grass_Mid",
+      "Grass_Moss",
+      "Grass_Sun",
+      "Leaf_Deep",
+      "Leaf_Light",
+      "Leaf_Mid",
+      "Sakura_Pale",
+      "Sakura_Pink",
+      "Stone_Rock_A",
+      "Stone_Rock_B",
+      "Stone_Rock_Warm",
+      "Stone_Step_Side_B",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Lantern_A": [
+      "Lantern_Glow",
+      "Stone_Lantern_A",
+      "Stone_Lantern_B",
+      "Stone_Lantern_Moss"
+    ],
+    "Lantern_B": [
+      "Lantern_Glow",
+      "Stone_Lantern_A",
+      "Stone_Lantern_B",
+      "Stone_Lantern_Moss"
+    ],
+    "Petal_Scatter": [
+      "Petal_Pale",
+      "Petal_Pink",
+      "Petal_Rose"
+    ],
+    "Rock_Base": [
+      "Grass_Deep",
+      "Grass_Dry",
+      "Grass_Light",
+      "Grass_Mid",
+      "Grass_Moss",
+      "Grass_Sun",
+      "Ground_Gravel_A",
+      "Ground_Gravel_B",
+      "Rock_Deep",
+      "Rock_Indigo",
+      "Rock_Mauve",
+      "Rock_Peach",
+      "Rock_Plum",
+      "Rock_Rose",
+      "Rock_Slate",
+      "Rock_Sun",
+      "Rock_Terracotta",
+      "Rock_Tip",
+      "Rock_Violet",
+      "Soil_Dark",
+      "Soil_Warm"
+    ],
+    "Sakura_Canopy": [
+      "Sakura_Blush",
+      "Sakura_Deep",
+      "Sakura_Pale",
+      "Sakura_Pink",
+      "Sakura_Rose"
+    ],
+    "Sakura_Trunk": [
+      "Bark_Dark",
+      "Bark_Hi",
+      "Bark_Mid"
+    ],
+    "Shrine_Base": [
+      "Stone_Base_A",
+      "Stone_Base_B",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Shrine_Body": [
+      "Gold_Deep",
+      "Gold_Warm",
+      "Shoji_Glow",
+      "Vermilion",
+      "Vermilion_Deep",
+      "Wall_Cream",
+      "Wall_Shadow",
+      "Wood_Dark",
+      "Wood_Light",
+      "Wood_Mid",
+      "Wood_Red"
+    ],
+    "Shrine_Crest": [
+      "Gold_Bright",
+      "Gold_Deep",
+      "Gold_Warm",
+      "Roof_Deep"
+    ],
+    "Shrine_Roof_Lower": [
+      "Gold_Warm",
+      "Roof_Deep",
+      "Roof_Fascia",
+      "Roof_Jade",
+      "Roof_Mint",
+      "Roof_Soffit",
+      "Roof_Teal"
+    ],
+    "Shrine_Roof_Upper": [
+      "Gold_Warm",
+      "Roof_Deep",
+      "Roof_Fascia",
+      "Roof_Jade",
+      "Roof_Soffit",
+      "Roof_Teal"
+    ],
+    "Shrine_Saisen": [
+      "Gold_Bright",
+      "Gold_Deep",
+      "Gold_Warm",
+      "Paper_White",
+      "Vermilion",
+      "Wood_Dark",
+      "Wood_Light",
+      "Wood_Mid",
+      "Wood_Red"
+    ],
+    "Shrine_Shide": [
+      "Paper_White",
+      "Straw_Rope"
+    ],
+    "Step_01": [
+      "Stone_Step_Side_A",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_02": [
+      "Stone_Step_Side_B",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_03": [
+      "Stone_Step_Side_A",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_04": [
+      "Stone_Step_Side_B",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_05": [
+      "Stone_Step_Side_A",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_06": [
+      "Stone_Step_Side_B",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_07": [
+      "Stone_Step_Side_A",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_08": [
+      "Stone_Step_Side_B",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_09": [
+      "Stone_Step_Side_A",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_10": [
+      "Stone_Step_Side_B",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_11": [
+      "Stone_Step_Side_A",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_12": [
+      "Stone_Step_Side_B",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_13": [
+      "Stone_Step_Side_A",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Step_14": [
+      "Stone_Step_Side_B",
+      "Stone_Step_Top_A",
+      "Stone_Step_Top_B"
+    ],
+    "Torii_Gate": [
+      "Ema_Wood",
+      "Gold_Bright",
+      "Stone_Step_Side_B",
+      "Vermilion",
+      "Vermilion_Dark",
+      "Vermilion_Deep"
+    ]
+  },
+  "blend_triangle_breakdown": {
+    "Ema_Rack": 560,
+    "FloatingRock_1": 48,
+    "FloatingRock_2": 48,
+    "FloatingRock_3": 48,
+    "Garden_Decor": 1742,
+    "Lantern_A": 404,
+    "Lantern_B": 404,
+    "Petal_Scatter": 900,
+    "Rock_Base": 1398,
+    "Sakura_Canopy": 1420,
+    "Sakura_Trunk": 828,
+    "Shrine_Base": 72,
+    "Shrine_Body": 1260,
+    "Shrine_Crest": 148,
+    "Shrine_Roof_Lower": 448,
+    "Shrine_Roof_Upper": 370,
+    "Shrine_Saisen": 248,
+    "Shrine_Shide": 188,
+    "Step_01": 20,
+    "Step_02": 20,
+    "Step_03": 20,
+    "Step_04": 20,
+    "Step_05": 20,
+    "Step_06": 20,
+    "Step_07": 20,
+    "Step_08": 20,
+    "Step_09": 20,
+    "Step_10": 20,
+    "Step_11": 20,
+    "Step_12": 20,
+    "Step_13": 20,
+    "Step_14": 20,
+    "Torii_Gate": 424
+  },
+  "checks": {
+    "glb_magic_v2": true,
+    "single_digit_mb": true,
+    "triangles_match_blend": true,
+    "under_30k": true,
+    "petal_instances_realised_900": true,
+    "single_root_sakura_shrine": true,
+    "root_children_complete": true,
+    "no_textures_images": true,
+    "no_animations_cameras_skins_lights": true,
+    "opaque_materials_only": true,
+    "extensions_only_emissive_strength": true,
+    "emissive_materials_present": true,
+    "triangles_only": true,
+    "flat_shading_normals": true
+  },
+  "all_passed": true
+}

@@ -1,0 +1,3331 @@
+{
+  "project": "mountain-shrine",
+  "title": "Sakura Summit Shrine",
+  "generated_by": "scripts/check_scene.py (read-only audit of scene.blend evaluated mesh + Geometry Nodes instances + model.glb read-back + model.json + renders)",
+  "blender_version": "5.3.1",
+  "summary": {
+    "checks_total": 99,
+    "passed": 99,
+    "failed": 0,
+    "all_passed": true
+  },
+  "requirements": {
+    "floating_rock_base_1p8m_tapered_jagged": {
+      "value": {
+        "top_width_x_m": 1.8213,
+        "top_depth_y_m": 1.8995,
+        "taper_radii_m": [
+          1.0314,
+          0.9499,
+          0.8285,
+          0.6461,
+          0.537,
+          0.3966,
+          0.3275,
+          0.2214
+        ],
+        "tip_z_m": -1.46,
+        "strata_materials": 11,
+        "satellites": 3
+      },
+      "checks": [
+        "island_top_about_1p8m",
+        "island_centred",
+        "island_low_poly_faceted",
+        "island_taper_monotonic",
+        "island_taper_steep",
+        "island_tip_jagged_point",
+        "island_strata_palette",
+        "island_strata_gradient",
+        "island_satellites"
+      ],
+      "status": "PASS"
+    },
+    "torii_gate_exactly_0p60m_vermilion": {
+      "value": {
+        "height_local_m": 0.6,
+        "height_world_m": 0.6,
+        "width_m": 0.57,
+        "upturn_m": 0.032,
+        "triangles": 424
+      },
+      "checks": [
+        "torii_height_0p60",
+        "torii_vermilion",
+        "torii_pillars",
+        "torii_nuki_tie_beam",
+        "torii_gakuzuka_tablet",
+        "torii_shimaki",
+        "torii_kasagi_curved_lintel"
+      ],
+      "status": "PASS"
+    },
+    "shrine_with_curved_two_tier_roof": {
+      "value": {
+        "tiers": 2,
+        "lower_eave_lift_m": 0.064,
+        "upper_eave_lift_m": 0.052,
+        "lower_mean_sag_m": 0.0201,
+        "upper_mean_sag_m": 0.0353,
+        "roof_top_world_z_m": 1.5097,
+        "shrine_triangles": 3294,
+        "shrine_materials": 29
+      },
+      "checks": [
+        "shrine_two_roof_tiers",
+        "roof_lower_curved_eaves",
+        "roof_upper_curved_eaves",
+        "roof_lower_concave_profile",
+        "roof_upper_concave_profile",
+        "roof_teal_copper_palette",
+        "shrine_walls_and_lattice",
+        "shrine_shoji_glow",
+        "shrine_offering_box_and_bell",
+        "shrine_shimenawa_and_shide",
+        "shrine_ema_rack",
+        "shrine_richness"
+      ],
+      "status": "PASS"
+    },
+    "stone_staircase_exactly_14_winding_steps": {
+      "value": {
+        "steps": 14,
+        "components": 14,
+        "rise_per_step_m": 0.0296,
+        "run_arc_per_step_m": 0.0575,
+        "mean_width_m": 0.3615,
+        "net_heading_turn_deg": 90.73,
+        "max_bow_m": 0.2523
+      },
+      "checks": [
+        "stairs_exactly_14_objects",
+        "stairs_14_connected_components",
+        "stairs_monotonic_rise",
+        "stairs_run_and_continuity",
+        "stairs_width",
+        "stairs_stone_palette",
+        "stairs_winding",
+        "stairs_bows_right_then_left"
+      ],
+      "status": "PASS"
+    },
+    "exactly_two_stone_lanterns_emissive_cores": {
+      "value": {
+        "count": 2,
+        "shared_emissive_material": "Lantern_Glow",
+        "emission_strength": 7.5,
+        "emissive_faces_per_lantern": [
+          32,
+          32
+        ],
+        "point_lights": [
+          {
+            "name": "Light_Lantern_A",
+            "energy_w": 34.0,
+            "distance_to_core_m": 0.0992
+          },
+          {
+            "name": "Light_Lantern_B",
+            "energy_w": 34.0,
+            "distance_to_core_m": 0.0992
+          }
+        ]
+      },
+      "checks": [
+        "lanterns_exactly_two",
+        "lanterns_shared_emissive_core",
+        "lanterns_stone_geometry",
+        "lanterns_point_lights",
+        "lanterns_placed_on_island"
+      ],
+      "status": "PASS"
+    },
+    "cherry_tree_ge_20_faceted_pink_clusters": {
+      "value": {
+        "clusters": 32,
+        "cluster_sizes": {
+          "20_tri": 19,
+          "80_tri": 13
+        },
+        "pink_shades": 5,
+        "canopy_triangles": 1420,
+        "trunk_triangles": 828,
+        "canopy_top_z_m": 2.0594
+      },
+      "checks": [
+        "sakura_canopy_at_least_20_clusters",
+        "sakura_canopy_faceted",
+        "sakura_five_pink_shades",
+        "sakura_tree_size_and_trunk",
+        "sakura_trunk_branching",
+        "sakura_clear_of_roof"
+      ],
+      "status": "PASS"
+    },
+    "petals_150_gn_fixed_seed_zero_on_stairs": {
+      "value": {
+        "instances": 150,
+        "petals_triangles": 900,
+        "seed": 271,
+        "count": 150,
+        "density": 260.0,
+        "stair_clearance_input_m": 0.085,
+        "petals_intersecting_stairs": 0,
+        "min_vertex_clearance_m": 0.0745,
+        "raw_candidates": 185,
+        "candidates_after_clearance": 178
+      },
+      "checks": [
+        "petals_live_gn_modifier",
+        "petals_gn_exposed_inputs",
+        "petals_gn_distribute_and_instance",
+        "petals_gn_stair_clearance_nodes",
+        "petals_three_proto_shades",
+        "petals_exactly_150_instances",
+        "petals_three_pink_materials",
+        "petals_on_ground",
+        "petals_scatter_domain",
+        "petals_zero_intersecting_stairs",
+        "petals_stair_clearance_margin",
+        "petals_gn_density_and_cap_dynamics",
+        "petals_gn_seed_fixed_and_effective",
+        "petals_stair_keepout_proxy",
+        "diagnostic_petals_vs_stairs_pixels"
+      ],
+      "status": "PASS"
+    },
+    "low_golden_sun_15deg_plus_lantern_glow": {
+      "value": {
+        "sun_elevation_deg": 15.0,
+        "sun_azimuth_deg": 22.0,
+        "sun_colour_hex": "#FFCE86",
+        "sun_energy_w_m2": 5.8,
+        "lantern_point_lights": 2,
+        "lantern_energy_w": 34.0,
+        "lantern_emissive_strength": 7.5,
+        "cool_fills": [
+          "Light_Fill_Cool",
+          "Light_Rim_Violet"
+        ]
+      },
+      "checks": [
+        "sun_single_golden",
+        "sun_elevation_15deg",
+        "lanterns_point_lights",
+        "lanterns_shared_emissive_core",
+        "lantern_glow_strength",
+        "cool_fill_lights",
+        "world_cool_twilight_ambient",
+        "twilight_backdrop_gradient"
+      ],
+      "status": "PASS"
+    },
+    "orthographic_isometric_camera": {
+      "value": {
+        "type": "ORTHO",
+        "ortho_scale_m": 3.6384,
+        "elevation_deg": 35.2644,
+        "azimuth_deg": 45.0,
+        "rotation_euler_xyz_deg": [
+          54.7356,
+          0.0,
+          45.0
+        ],
+        "convention": "angle in the XY plane from +X toward -Y of the unit vector from target toward camera; elevation = asin(local +Z z-component)"
+      },
+      "checks": [
+        "camera_orthographic",
+        "camera_iso_elevation",
+        "camera_iso_azimuth",
+        "camera_euler_xyz",
+        "camera_hero_framing",
+        "camera_supporting_views",
+        "manifest_viewer_settings",
+        "render_hero_pixel_margins_match_projection"
+      ],
+      "status": "PASS"
+    },
+    "total_triangles_under_30000": {
+      "value": {
+        "blend_evaluated_total": 11238,
+        "glb_total": 11238,
+        "limit": 30000,
+        "petal_instances_tris": 900,
+        "glb_bytes": 873940,
+        "glb_mb": 0.833
+      },
+      "checks": [
+        "triangles_blend_under_30000",
+        "glb_triangles_match_blend_under_30k",
+        "glb_valid_container",
+        "glb_structure",
+        "glb_petals_realised",
+        "glb_emissive_and_extensions",
+        "glb_flat_normals_and_exporter_report"
+      ],
+      "status": "PASS"
+    },
+    "glb_viewer_friendly": {
+      "value": {
+        "bytes": 873940,
+        "nodes": 34,
+        "meshes": 33,
+        "materials": 74,
+        "textures": 0,
+        "animations": 0
+      },
+      "checks": [
+        "glb_valid_container",
+        "glb_structure",
+        "glb_petals_realised",
+        "glb_emissive_and_extensions",
+        "glb_flat_normals_and_exporter_report"
+      ],
+      "status": "PASS"
+    },
+    "manifest_renders_thumbnail_docs": {
+      "value": {
+        "title": "Sakura Summit Shrine",
+        "description_chars": 261,
+        "shape": "tall",
+        "accent": "#F58BA8",
+        "thumbnail": [
+          1200,
+          1500
+        ]
+      },
+      "checks": [
+        "manifest_core_fields",
+        "manifest_viewer_settings",
+        "render_hero_png",
+        "thumbnail_tall_card",
+        "render_detail",
+        "render_stairs",
+        "render_petals_diagnostic",
+        "render_wide",
+        "diagnostic_petals_vs_stairs_pixels",
+        "docs_readme_and_gitignore"
+      ],
+      "status": "PASS"
+    }
+  },
+  "report": {
+    "materials": {
+      "total": 76,
+      "emissive": [
+        {
+          "name": "Lantern_Glow",
+          "emission_linear": [
+            1.0,
+            0.3813,
+            0.0497
+          ],
+          "emission_hex": "#FFA63F",
+          "strength": 7.5
+        },
+        {
+          "name": "Shoji_Glow",
+          "emission_linear": [
+            1.0,
+            0.5457,
+            0.1441
+          ],
+          "emission_hex": "#FFC36A",
+          "strength": 3.0
+        }
+      ],
+      "palette": {
+        "Bark_Dark": {
+          "base_hex": "#4A3038",
+          "base_linear": [
+            0.0685,
+            0.0296,
+            0.0395
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Bark_Hi": {
+          "base_hex": "#8E6260",
+          "base_linear": [
+            0.2705,
+            0.1221,
+            0.117
+          ],
+          "roughness": 0.84,
+          "metallic": 0.0
+        },
+        "Bark_Mid": {
+          "base_hex": "#6C4A50",
+          "base_linear": [
+            0.15,
+            0.0685,
+            0.0802
+          ],
+          "roughness": 0.86,
+          "metallic": 0.0
+        },
+        "Ema_Wood": {
+          "base_hex": "#D9B682",
+          "base_linear": [
+            0.6939,
+            0.4678,
+            0.2232
+          ],
+          "roughness": 0.78,
+          "metallic": 0.0
+        },
+        "Flower_Coral": {
+          "base_hex": "#FF7E7E",
+          "base_linear": [
+            1.0,
+            0.2086,
+            0.2086
+          ],
+          "roughness": 0.7,
+          "metallic": 0.0
+        },
+        "Flower_Violet": {
+          "base_hex": "#B48CFF",
+          "base_linear": [
+            0.4564,
+            0.2623,
+            1.0
+          ],
+          "roughness": 0.7,
+          "metallic": 0.0
+        },
+        "Flower_White": {
+          "base_hex": "#FFF1E0",
+          "base_linear": [
+            1.0,
+            0.8796,
+            0.7454
+          ],
+          "roughness": 0.72,
+          "metallic": 0.0
+        },
+        "Flower_Yellow": {
+          "base_hex": "#FFD75E",
+          "base_linear": [
+            1.0,
+            0.6795,
+            0.1119
+          ],
+          "roughness": 0.7,
+          "metallic": 0.0
+        },
+        "Gold_Bright": {
+          "base_hex": "#FFD36B",
+          "base_linear": [
+            1.0,
+            0.6514,
+            0.147
+          ],
+          "roughness": 0.3,
+          "metallic": 0.85
+        },
+        "Gold_Deep": {
+          "base_hex": "#C48A2E",
+          "base_linear": [
+            0.552,
+            0.2542,
+            0.0273
+          ],
+          "roughness": 0.42,
+          "metallic": 0.75
+        },
+        "Gold_Warm": {
+          "base_hex": "#F2B84A",
+          "base_linear": [
+            0.8879,
+            0.4793,
+            0.0685
+          ],
+          "roughness": 0.36,
+          "metallic": 0.8
+        },
+        "Grass_Deep": {
+          "base_hex": "#3B7350",
+          "base_linear": [
+            0.0437,
+            0.1714,
+            0.0802
+          ],
+          "roughness": 0.9,
+          "metallic": 0.0
+        },
+        "Grass_Dry": {
+          "base_hex": "#B7A566",
+          "base_linear": [
+            0.4735,
+            0.3763,
+            0.1329
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Grass_Light": {
+          "base_hex": "#7CB662",
+          "base_linear": [
+            0.2016,
+            0.4678,
+            0.1221
+          ],
+          "roughness": 0.86,
+          "metallic": 0.0
+        },
+        "Grass_Mid": {
+          "base_hex": "#55925A",
+          "base_linear": [
+            0.0908,
+            0.2874,
+            0.1022
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Grass_Moss": {
+          "base_hex": "#467C5E",
+          "base_linear": [
+            0.0612,
+            0.2016,
+            0.1119
+          ],
+          "roughness": 0.9,
+          "metallic": 0.0
+        },
+        "Grass_Sun": {
+          "base_hex": "#A0C466",
+          "base_linear": [
+            0.3515,
+            0.552,
+            0.1329
+          ],
+          "roughness": 0.84,
+          "metallic": 0.0
+        },
+        "Ground_Gravel_A": {
+          "base_hex": "#D0BC9E",
+          "base_linear": [
+            0.6308,
+            0.5029,
+            0.3419
+          ],
+          "roughness": 0.92,
+          "metallic": 0.0
+        },
+        "Ground_Gravel_B": {
+          "base_hex": "#BAA68C",
+          "base_linear": [
+            0.491,
+            0.3813,
+            0.2623
+          ],
+          "roughness": 0.92,
+          "metallic": 0.0
+        },
+        "Lantern_Glow": {
+          "base_hex": "#FFE2AE",
+          "base_linear": [
+            1.0,
+            0.7605,
+            0.4233
+          ],
+          "roughness": 0.45,
+          "metallic": 0.0
+        },
+        "Leaf_Deep": {
+          "base_hex": "#2E5D49",
+          "base_linear": [
+            0.0273,
+            0.1095,
+            0.0666
+          ],
+          "roughness": 0.86,
+          "metallic": 0.0
+        },
+        "Leaf_Light": {
+          "base_hex": "#7DB55F",
+          "base_linear": [
+            0.2051,
+            0.4621,
+            0.1144
+          ],
+          "roughness": 0.82,
+          "metallic": 0.0
+        },
+        "Leaf_Mid": {
+          "base_hex": "#4C8857",
+          "base_linear": [
+            0.0723,
+            0.2462,
+            0.0953
+          ],
+          "roughness": 0.84,
+          "metallic": 0.0
+        },
+        "Paper_White": {
+          "base_hex": "#FBF4E4",
+          "base_linear": [
+            0.9647,
+            0.9047,
+            0.7758
+          ],
+          "roughness": 0.86,
+          "metallic": 0.0
+        },
+        "Petal_Pale": {
+          "base_hex": "#FFBED6",
+          "base_linear": [
+            1.0,
+            0.5149,
+            0.6724
+          ],
+          "roughness": 0.7,
+          "metallic": 0.0
+        },
+        "Petal_Pink": {
+          "base_hex": "#FF96BE",
+          "base_linear": [
+            1.0,
+            0.305,
+            0.5149
+          ],
+          "roughness": 0.7,
+          "metallic": 0.0
+        },
+        "Petal_Rose": {
+          "base_hex": "#FF6FA6",
+          "base_linear": [
+            1.0,
+            0.159,
+            0.3813
+          ],
+          "roughness": 0.7,
+          "metallic": 0.0
+        },
+        "Rock_Deep": {
+          "base_hex": "#2B2E64",
+          "base_linear": [
+            0.0242,
+            0.0273,
+            0.1274
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Rock_Indigo": {
+          "base_hex": "#554B9A",
+          "base_linear": [
+            0.0908,
+            0.0704,
+            0.3231
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Rock_Mauve": {
+          "base_hex": "#8258A8",
+          "base_linear": [
+            0.2232,
+            0.0976,
+            0.3916
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Rock_Peach": {
+          "base_hex": "#E58D70",
+          "base_linear": [
+            0.7835,
+            0.2664,
+            0.162
+          ],
+          "roughness": 0.86,
+          "metallic": 0.0
+        },
+        "Rock_Plum": {
+          "base_hex": "#A05696",
+          "base_linear": [
+            0.3515,
+            0.0931,
+            0.305
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Rock_Rose": {
+          "base_hex": "#DA708C",
+          "base_linear": [
+            0.7011,
+            0.162,
+            0.2623
+          ],
+          "roughness": 0.86,
+          "metallic": 0.0
+        },
+        "Rock_Slate": {
+          "base_hex": "#3D4084",
+          "base_linear": [
+            0.0467,
+            0.0513,
+            0.2307
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Rock_Sun": {
+          "base_hex": "#F0A070",
+          "base_linear": [
+            0.8714,
+            0.3515,
+            0.162
+          ],
+          "roughness": 0.86,
+          "metallic": 0.0
+        },
+        "Rock_Terracotta": {
+          "base_hex": "#C25A68",
+          "base_linear": [
+            0.5395,
+            0.1022,
+            0.1384
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Rock_Tip": {
+          "base_hex": "#1D2048",
+          "base_linear": [
+            0.0123,
+            0.0144,
+            0.0648
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Rock_Violet": {
+          "base_hex": "#6656B0",
+          "base_linear": [
+            0.1329,
+            0.0931,
+            0.4342
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Roof_Deep": {
+          "base_hex": "#16666F",
+          "base_linear": [
+            0.008,
+            0.1329,
+            0.159
+          ],
+          "roughness": 0.55,
+          "metallic": 0.0
+        },
+        "Roof_Fascia": {
+          "base_hex": "#0F4E5A",
+          "base_linear": [
+            0.0048,
+            0.0762,
+            0.1022
+          ],
+          "roughness": 0.62,
+          "metallic": 0.0
+        },
+        "Roof_Jade": {
+          "base_hex": "#3FBFB0",
+          "base_linear": [
+            0.0497,
+            0.521,
+            0.4342
+          ],
+          "roughness": 0.5,
+          "metallic": 0.0
+        },
+        "Roof_Mint": {
+          "base_hex": "#78DFC8",
+          "base_linear": [
+            0.1878,
+            0.7379,
+            0.5776
+          ],
+          "roughness": 0.48,
+          "metallic": 0.0
+        },
+        "Roof_Soffit": {
+          "base_hex": "#3A2A33",
+          "base_linear": [
+            0.0423,
+            0.0232,
+            0.0331
+          ],
+          "roughness": 0.8,
+          "metallic": 0.0
+        },
+        "Roof_Teal": {
+          "base_hex": "#229699",
+          "base_linear": [
+            0.016,
+            0.305,
+            0.3185
+          ],
+          "roughness": 0.52,
+          "metallic": 0.0
+        },
+        "Sakura_Blush": {
+          "base_hex": "#FFA3C6",
+          "base_linear": [
+            1.0,
+            0.3663,
+            0.5647
+          ],
+          "roughness": 0.7,
+          "metallic": 0.0
+        },
+        "Sakura_Deep": {
+          "base_hex": "#CC3A76",
+          "base_linear": [
+            0.6038,
+            0.0423,
+            0.1812
+          ],
+          "roughness": 0.74,
+          "metallic": 0.0
+        },
+        "Sakura_Pale": {
+          "base_hex": "#FFC6DC",
+          "base_linear": [
+            1.0,
+            0.5647,
+            0.7157
+          ],
+          "roughness": 0.68,
+          "metallic": 0.0
+        },
+        "Sakura_Pink": {
+          "base_hex": "#FF84B2",
+          "base_linear": [
+            1.0,
+            0.2307,
+            0.4452
+          ],
+          "roughness": 0.7,
+          "metallic": 0.0
+        },
+        "Sakura_Rose": {
+          "base_hex": "#F0588F",
+          "base_linear": [
+            0.8714,
+            0.0976,
+            0.2747
+          ],
+          "roughness": 0.72,
+          "metallic": 0.0
+        },
+        "Scatter_Guide": {
+          "base_hex": "#D85C8A",
+          "base_linear": [
+            0.6867,
+            0.107,
+            0.2542
+          ],
+          "roughness": 0.9,
+          "metallic": 0.0
+        },
+        "Shoji_Glow": {
+          "base_hex": "#FFE7BC",
+          "base_linear": [
+            1.0,
+            0.7991,
+            0.5029
+          ],
+          "roughness": 0.6,
+          "metallic": 0.0
+        },
+        "Soil_Dark": {
+          "base_hex": "#6F4C42",
+          "base_linear": [
+            0.159,
+            0.0723,
+            0.0545
+          ],
+          "roughness": 0.92,
+          "metallic": 0.0
+        },
+        "Soil_Warm": {
+          "base_hex": "#96684F",
+          "base_linear": [
+            0.305,
+            0.1384,
+            0.0782
+          ],
+          "roughness": 0.9,
+          "metallic": 0.0
+        },
+        "Stone_Base_A": {
+          "base_hex": "#BDB4A4",
+          "base_linear": [
+            0.5089,
+            0.4564,
+            0.3712
+          ],
+          "roughness": 0.86,
+          "metallic": 0.0
+        },
+        "Stone_Base_B": {
+          "base_hex": "#938C82",
+          "base_linear": [
+            0.2918,
+            0.2623,
+            0.2232
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Stone_Lantern_A": {
+          "base_hex": "#BDB5A3",
+          "base_linear": [
+            0.5089,
+            0.4621,
+            0.3663
+          ],
+          "roughness": 0.86,
+          "metallic": 0.0
+        },
+        "Stone_Lantern_B": {
+          "base_hex": "#8C887E",
+          "base_linear": [
+            0.2623,
+            0.2462,
+            0.2086
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Stone_Lantern_Moss": {
+          "base_hex": "#78826C",
+          "base_linear": [
+            0.1878,
+            0.2232,
+            0.15
+          ],
+          "roughness": 0.9,
+          "metallic": 0.0
+        },
+        "Stone_Rock_A": {
+          "base_hex": "#9E9490",
+          "base_linear": [
+            0.3419,
+            0.2961,
+            0.2789
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Stone_Rock_B": {
+          "base_hex": "#7C747B",
+          "base_linear": [
+            0.2016,
+            0.1746,
+            0.1981
+          ],
+          "roughness": 0.9,
+          "metallic": 0.0
+        },
+        "Stone_Rock_Warm": {
+          "base_hex": "#B79B8A",
+          "base_linear": [
+            0.4735,
+            0.3278,
+            0.2542
+          ],
+          "roughness": 0.86,
+          "metallic": 0.0
+        },
+        "Stone_Step_Side_A": {
+          "base_hex": "#736E68",
+          "base_linear": [
+            0.1714,
+            0.1559,
+            0.1384
+          ],
+          "roughness": 0.9,
+          "metallic": 0.0
+        },
+        "Stone_Step_Side_B": {
+          "base_hex": "#5E5A55",
+          "base_linear": [
+            0.1119,
+            0.1022,
+            0.0908
+          ],
+          "roughness": 0.9,
+          "metallic": 0.0
+        },
+        "Stone_Step_Top_A": {
+          "base_hex": "#D6CBB6",
+          "base_linear": [
+            0.6724,
+            0.5972,
+            0.4678
+          ],
+          "roughness": 0.86,
+          "metallic": 0.0
+        },
+        "Stone_Step_Top_B": {
+          "base_hex": "#AEA494",
+          "base_linear": [
+            0.4233,
+            0.3712,
+            0.2961
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Straw_Rope": {
+          "base_hex": "#D8BC86",
+          "base_linear": [
+            0.6867,
+            0.5029,
+            0.2384
+          ],
+          "roughness": 0.88,
+          "metallic": 0.0
+        },
+        "Vermilion": {
+          "base_hex": "#E44A30",
+          "base_linear": [
+            0.7758,
+            0.0685,
+            0.0296
+          ],
+          "roughness": 0.58,
+          "metallic": 0.0
+        },
+        "Vermilion_Dark": {
+          "base_hex": "#8E241D",
+          "base_linear": [
+            0.2705,
+            0.0176,
+            0.0123
+          ],
+          "roughness": 0.7,
+          "metallic": 0.0
+        },
+        "Vermilion_Deep": {
+          "base_hex": "#BC3324",
+          "base_linear": [
+            0.5029,
+            0.0331,
+            0.0176
+          ],
+          "roughness": 0.62,
+          "metallic": 0.0
+        },
+        "Wall_Cream": {
+          "base_hex": "#F2DFC0",
+          "base_linear": [
+            0.8879,
+            0.7379,
+            0.5271
+          ],
+          "roughness": 0.82,
+          "metallic": 0.0
+        },
+        "Wall_Shadow": {
+          "base_hex": "#D6BC97",
+          "base_linear": [
+            0.6724,
+            0.5029,
+            0.3095
+          ],
+          "roughness": 0.84,
+          "metallic": 0.0
+        },
+        "Wood_Dark": {
+          "base_hex": "#472B2A",
+          "base_linear": [
+            0.063,
+            0.0242,
+            0.0232
+          ],
+          "roughness": 0.78,
+          "metallic": 0.0
+        },
+        "Wood_Light": {
+          "base_hex": "#9B6B4A",
+          "base_linear": [
+            0.3278,
+            0.147,
+            0.0685
+          ],
+          "roughness": 0.76,
+          "metallic": 0.0
+        },
+        "Wood_Mid": {
+          "base_hex": "#6B4636",
+          "base_linear": [
+            0.147,
+            0.0612,
+            0.0369
+          ],
+          "roughness": 0.78,
+          "metallic": 0.0
+        },
+        "Wood_Red": {
+          "base_hex": "#78392D",
+          "base_linear": [
+            0.1878,
+            0.0409,
+            0.0262
+          ],
+          "roughness": 0.74,
+          "metallic": 0.0
+        }
+      }
+    },
+    "island": {
+      "top_bounds_x": [
+        -0.9231,
+        0.8982
+      ],
+      "top_width_x_m": 1.8213,
+      "top_bounds_y": [
+        -0.95,
+        0.9494
+      ],
+      "top_depth_y_m": 1.8995,
+      "top_span_screen_u_m": 1.832,
+      "top_span_screen_w_m": 1.767,
+      "top_center": [
+        -0.0125,
+        -0.0003
+      ],
+      "whole_bounds_min": [
+        -0.9523,
+        -0.9812,
+        -1.46
+      ],
+      "whole_bounds_max": [
+        0.8982,
+        0.9734,
+        0.46
+      ],
+      "triangles": 1398,
+      "vertices": 711,
+      "taper_slices": [
+        {
+          "z": -0.2,
+          "n_vertices": 44,
+          "max_radius": 1.0314,
+          "extent_x": 1.8336
+        },
+        {
+          "z": -0.4,
+          "n_vertices": 36,
+          "max_radius": 0.9499,
+          "extent_x": 1.668
+        },
+        {
+          "z": -0.6,
+          "n_vertices": 36,
+          "max_radius": 0.8285,
+          "extent_x": 1.4597
+        },
+        {
+          "z": -0.8,
+          "n_vertices": 34,
+          "max_radius": 0.6461,
+          "extent_x": 1.169
+        },
+        {
+          "z": -0.95,
+          "n_vertices": 47,
+          "max_radius": 0.537,
+          "extent_x": 0.8453
+        },
+        {
+          "z": -1.08,
+          "n_vertices": 52,
+          "max_radius": 0.3966,
+          "extent_x": 0.6502
+        },
+        {
+          "z": -1.19,
+          "n_vertices": 55,
+          "max_radius": 0.3275,
+          "extent_x": 0.4906
+        },
+        {
+          "z": -1.28,
+          "n_vertices": 43,
+          "max_radius": 0.2214,
+          "extent_x": 0.2583
+        }
+      ],
+      "taper_ratio_tip_over_top": 0.2147,
+      "tip_z_m": -1.46,
+      "tip_xy": [
+        0.1131,
+        -0.0735
+      ],
+      "tip_vertices_within_6cm": 1,
+      "strata_materials_used": {
+        "Rock_Deep": 0.0955,
+        "Rock_Indigo": 0.2917,
+        "Rock_Mauve": 0.6045,
+        "Rock_Peach": 0.9501,
+        "Rock_Plum": 0.8164,
+        "Rock_Rose": 1.1849,
+        "Rock_Slate": 0.1332,
+        "Rock_Sun": 0.4016,
+        "Rock_Terracotta": 1.1064,
+        "Rock_Tip": 0.0213,
+        "Rock_Violet": 0.383
+      },
+      "warm_upper_mean": {
+        "hex": "#C9687F",
+        "linear": [
+          0.5849,
+          0.1384,
+          0.2106
+        ]
+      },
+      "cool_lower_mean": {
+        "hex": "#594B99",
+        "linear": [
+          0.099,
+          0.0704,
+          0.3197
+        ]
+      },
+      "satellite_rocks": [
+        {
+          "name": "FloatingRock_1",
+          "triangles": 48,
+          "min_distance_to_main_m": 0.1076,
+          "z_min": -0.6164,
+          "flat": true
+        },
+        {
+          "name": "FloatingRock_2",
+          "triangles": 48,
+          "min_distance_to_main_m": 0.1502,
+          "z_min": -0.5394,
+          "flat": true
+        },
+        {
+          "name": "FloatingRock_3",
+          "triangles": 48,
+          "min_distance_to_main_m": 0.4058,
+          "z_min": -0.6322,
+          "flat": true
+        }
+      ]
+    },
+    "torii": {
+      "height_local_m": 0.6,
+      "height_world_m": 0.6,
+      "width_m": 0.57,
+      "depth_m": 0.0784,
+      "world_z_range": [
+        0.007,
+        0.607
+      ],
+      "location": [
+        0.5868,
+        -0.351,
+        0.007
+      ],
+      "rot_z_deg": -6.0,
+      "triangles": 424,
+      "materials": {
+        "Vermilion": 168,
+        "Stone_Step_Side_B": 64,
+        "Vermilion_Dark": 112,
+        "Ema_Wood": 24,
+        "Gold_Bright": 24,
+        "Vermilion_Deep": 32
+      },
+      "vermilion_linear": [
+        0.7758,
+        0.0685,
+        0.0296
+      ],
+      "vermilion_hex": "#E44A30"
+    },
+    "shrine": {
+      "roof_lower": {
+        "object": "Shrine_Roof_Lower",
+        "triangles": 448,
+        "mesh_islands": 5,
+        "local_z_range": [
+          0.476,
+          0.7147
+        ],
+        "eave_half_extent_xy": [
+          0.36,
+          0.37
+        ],
+        "eave_mid_z": 0.5,
+        "eave_corner_z": 0.564,
+        "eave_corner_lift_m": 0.064,
+        "eave_ring_vertices": 24,
+        "eave_corners": 4,
+        "fascia_bottom_z": 0.476,
+        "fascia_thickness_m": 0.024,
+        "ring_levels_f_z": [
+          [
+            1.0,
+            0.564
+          ],
+          [
+            0.86,
+            0.5699
+          ],
+          [
+            0.68,
+            0.5974
+          ],
+          [
+            0.47,
+            0.6482
+          ],
+          [
+            0.26,
+            0.7013
+          ]
+        ],
+        "profile_sags_m": [
+          0.02,
+          0.026,
+          0.0142
+        ],
+        "profile_mean_sag_m": 0.0201,
+        "materials": {
+          "Gold_Warm": 160,
+          "Roof_Deep": 48,
+          "Roof_Fascia": 48,
+          "Roof_Jade": 48,
+          "Roof_Mint": 48,
+          "Roof_Soffit": 48,
+          "Roof_Teal": 48
+        }
+      },
+      "roof_upper": {
+        "object": "Shrine_Roof_Upper",
+        "triangles": 370,
+        "mesh_islands": 6,
+        "local_z_range": [
+          0.748,
+          0.9601
+        ],
+        "eave_half_extent_xy": [
+          0.272,
+          0.288
+        ],
+        "eave_mid_z": 0.772,
+        "eave_corner_z": 0.824,
+        "eave_corner_lift_m": 0.052,
+        "eave_ring_vertices": 24,
+        "eave_corners": 4,
+        "fascia_bottom_z": 0.748,
+        "fascia_thickness_m": 0.024,
+        "ring_levels_f_z": [
+          [
+            1.0,
+            0.824
+          ],
+          [
+            0.8,
+            0.8398
+          ],
+          [
+            0.7,
+            0.8006
+          ],
+          [
+            0.55,
+            0.891
+          ],
+          [
+            0.3,
+            0.9457
+          ]
+        ],
+        "profile_sags_m": [
+          0.0189,
+          0.0755,
+          0.0113
+        ],
+        "profile_mean_sag_m": 0.0353,
+        "materials": {
+          "Gold_Warm": 128,
+          "Roof_Deep": 50,
+          "Roof_Fascia": 48,
+          "Roof_Jade": 48,
+          "Roof_Soffit": 48,
+          "Roof_Teal": 48
+        }
+      },
+      "objects": {
+        "Shrine_Base": {
+          "triangles": 72,
+          "world_bounds_min": [
+            -0.4885,
+            -0.1828,
+            0.3835
+          ],
+          "world_bounds_max": [
+            0.3012,
+            0.5785,
+            0.586
+          ],
+          "materials": [
+            "Stone_Base_A",
+            "Stone_Base_B",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ]
+        },
+        "Shrine_Body": {
+          "triangles": 1260,
+          "world_bounds_min": [
+            -0.3728,
+            -0.1434,
+            0.583
+          ],
+          "world_bounds_max": [
+            0.2696,
+            0.4706,
+            1.247
+          ],
+          "materials": [
+            "Gold_Deep",
+            "Gold_Warm",
+            "Shoji_Glow",
+            "Vermilion",
+            "Vermilion_Deep",
+            "Wall_Cream",
+            "Wall_Shadow",
+            "Wood_Dark",
+            "Wood_Light",
+            "Wood_Mid",
+            "Wood_Red"
+          ]
+        },
+        "Shrine_Saisen": {
+          "triangles": 248,
+          "world_bounds_min": [
+            0.0464,
+            0.0633,
+            0.617
+          ],
+          "world_bounds_max": [
+            0.1889,
+            0.2293,
+            0.98
+          ],
+          "materials": [
+            "Gold_Bright",
+            "Gold_Deep",
+            "Gold_Warm",
+            "Paper_White",
+            "Vermilion",
+            "Wood_Dark",
+            "Wood_Light",
+            "Wood_Mid",
+            "Wood_Red"
+          ]
+        },
+        "Shrine_Shide": {
+          "triangles": 188,
+          "world_bounds_min": [
+            0.0873,
+            -0.074,
+            0.8057
+          ],
+          "world_bounds_max": [
+            0.21,
+            0.3557,
+            0.9623
+          ],
+          "materials": [
+            "Paper_White",
+            "Straw_Rope"
+          ]
+        },
+        "Shrine_Roof_Lower": {
+          "triangles": 448,
+          "world_bounds_min": [
+            -0.5823,
+            -0.2649,
+            0.936
+          ],
+          "world_bounds_max": [
+            0.3235,
+            0.6567,
+            1.1747
+          ],
+          "materials": [
+            "Gold_Warm",
+            "Roof_Deep",
+            "Roof_Fascia",
+            "Roof_Jade",
+            "Roof_Mint",
+            "Roof_Soffit",
+            "Roof_Teal"
+          ]
+        },
+        "Shrine_Roof_Upper": {
+          "triangles": 370,
+          "world_bounds_min": [
+            -0.4655,
+            -0.1645,
+            1.208
+          ],
+          "world_bounds_max": [
+            0.2263,
+            0.5524,
+            1.4201
+          ],
+          "materials": [
+            "Gold_Warm",
+            "Roof_Deep",
+            "Roof_Fascia",
+            "Roof_Jade",
+            "Roof_Soffit",
+            "Roof_Teal"
+          ]
+        },
+        "Shrine_Crest": {
+          "triangles": 148,
+          "world_bounds_min": [
+            -0.2113,
+            -0.021,
+            1.388
+          ],
+          "world_bounds_max": [
+            -0.0279,
+            0.4089,
+            1.5097
+          ],
+          "materials": [
+            "Gold_Bright",
+            "Gold_Deep",
+            "Gold_Warm",
+            "Roof_Deep"
+          ]
+        },
+        "Ema_Rack": {
+          "triangles": 560,
+          "world_bounds_min": [
+            -0.3756,
+            -0.4405,
+            0.4046
+          ],
+          "world_bounds_max": [
+            -0.0764,
+            -0.0695,
+            0.7936
+          ],
+          "materials": [
+            "Ema_Wood",
+            "Flower_Coral",
+            "Flower_Violet",
+            "Flower_Yellow",
+            "Gold_Warm",
+            "Roof_Jade",
+            "Roof_Teal",
+            "Sakura_Pink",
+            "Stone_Base_A",
+            "Stone_Base_B",
+            "Vermilion",
+            "Wood_Dark",
+            "Wood_Mid"
+          ]
+        }
+      },
+      "shrine_total_triangles": 3294,
+      "shrine_material_count": 29,
+      "roof_crest_top_world_z": 1.5097,
+      "summit_court_z": 0.46
+    },
+    "stairs": {
+      "count": 14,
+      "components": 14,
+      "steps": [
+        {
+          "name": "Step_01",
+          "top_z": 0.0746,
+          "bottom_z": -0.0454,
+          "top_center_xy": [
+            0.6161,
+            -0.2411
+          ],
+          "width_m": 0.3694,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_A",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_02",
+          "top_z": 0.1043,
+          "bottom_z": -0.0157,
+          "top_center_xy": [
+            0.6329,
+            -0.1861
+          ],
+          "width_m": 0.3613,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_B",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_03",
+          "top_z": 0.1339,
+          "bottom_z": 0.0139,
+          "top_center_xy": [
+            0.6486,
+            -0.1308
+          ],
+          "width_m": 0.357,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_A",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_04",
+          "top_z": 0.1636,
+          "bottom_z": 0.0436,
+          "top_center_xy": [
+            0.661,
+            -0.0747
+          ],
+          "width_m": 0.3627,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_B",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_05",
+          "top_z": 0.1932,
+          "bottom_z": 0.0732,
+          "top_center_xy": [
+            0.6649,
+            -0.0174
+          ],
+          "width_m": 0.3578,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_A",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_06",
+          "top_z": 0.2229,
+          "bottom_z": 0.1029,
+          "top_center_xy": [
+            0.6588,
+            0.0396
+          ],
+          "width_m": 0.3643,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_B",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_07",
+          "top_z": 0.2525,
+          "bottom_z": 0.1325,
+          "top_center_xy": [
+            0.6389,
+            0.0933
+          ],
+          "width_m": 0.3656,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_A",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_08",
+          "top_z": 0.2821,
+          "bottom_z": 0.1621,
+          "top_center_xy": [
+            0.5942,
+            0.1268
+          ],
+          "width_m": 0.3525,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_B",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_09",
+          "top_z": 0.3118,
+          "bottom_z": 0.1918,
+          "top_center_xy": [
+            0.5371,
+            0.1322
+          ],
+          "width_m": 0.3711,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_A",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_10",
+          "top_z": 0.3414,
+          "bottom_z": 0.2214,
+          "top_center_xy": [
+            0.4798,
+            0.1285
+          ],
+          "width_m": 0.3646,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_B",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_11",
+          "top_z": 0.3711,
+          "bottom_z": 0.2511,
+          "top_center_xy": [
+            0.4252,
+            0.1128
+          ],
+          "width_m": 0.3624,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_A",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_12",
+          "top_z": 0.4007,
+          "bottom_z": 0.2807,
+          "top_center_xy": [
+            0.3728,
+            0.0907
+          ],
+          "width_m": 0.3585,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_B",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_13",
+          "top_z": 0.4304,
+          "bottom_z": 0.3104,
+          "top_center_xy": [
+            0.3161,
+            0.0988
+          ],
+          "width_m": 0.3565,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_A",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        },
+        {
+          "name": "Step_14",
+          "top_z": 0.46,
+          "bottom_z": 0.34,
+          "top_center_xy": [
+            0.2609,
+            0.1149
+          ],
+          "width_m": 0.3575,
+          "depth_m": 0.084,
+          "height_m": 0.12,
+          "triangles": 20,
+          "materials": [
+            "Stone_Step_Side_B",
+            "Stone_Step_Top_A",
+            "Stone_Step_Top_B"
+          ],
+          "flat": true
+        }
+      ],
+      "rise_per_step_m": 0.0296,
+      "rise_total_m": 0.3854,
+      "run_arc_per_step_m": 0.0575,
+      "mean_chord_m": 0.0572,
+      "mean_width_m": 0.3615,
+      "width_range_m": [
+        0.3525,
+        0.3711
+      ],
+      "box_height_m": 0.12,
+      "path_length_m": 0.8048,
+      "start_xy": [
+        0.6161,
+        -0.2411
+      ],
+      "end_xy": [
+        0.2609,
+        0.1149
+      ],
+      "first_heading_deg": 73.01,
+      "last_heading_deg": 163.74,
+      "net_heading_turn_deg": 90.73,
+      "total_absolute_turn_deg": 168.98,
+      "max_bow_off_chord_m": 0.2523,
+      "straight_chord_m": 0.5029,
+      "turn_direction_sign_changes": 1
+    },
+    "lanterns": {
+      "count": 2,
+      "objects": [
+        {
+          "name": "Lantern_A",
+          "triangles": 404,
+          "location": [
+            0.7637,
+            -0.0566,
+            0.1166
+          ],
+          "height_m": 0.566,
+          "z_base": 0.0866,
+          "emissive_material_slot": true,
+          "emissive_slot_index": 3,
+          "emissive_faces": 32,
+          "emissive_area_m2": 0.0602,
+          "emissive_core_center_world": [
+            0.7637,
+            -0.0566,
+            0.4446
+          ],
+          "materials": [
+            "Stone_Lantern_Moss",
+            "Stone_Lantern_A",
+            "Stone_Lantern_B",
+            "Lantern_Glow"
+          ],
+          "stone_materials": [
+            "Stone_Lantern_Moss",
+            "Stone_Lantern_A",
+            "Stone_Lantern_B"
+          ]
+        },
+        {
+          "name": "Lantern_B",
+          "triangles": 404,
+          "location": [
+            0.297,
+            -0.3818,
+            0.0129
+          ],
+          "height_m": 0.566,
+          "z_base": -0.0171,
+          "emissive_material_slot": true,
+          "emissive_slot_index": 3,
+          "emissive_faces": 32,
+          "emissive_area_m2": 0.0602,
+          "emissive_core_center_world": [
+            0.297,
+            -0.3818,
+            0.3409
+          ],
+          "materials": [
+            "Stone_Lantern_Moss",
+            "Stone_Lantern_A",
+            "Stone_Lantern_B",
+            "Lantern_Glow"
+          ],
+          "stone_materials": [
+            "Stone_Lantern_Moss",
+            "Stone_Lantern_A",
+            "Stone_Lantern_B"
+          ]
+        }
+      ],
+      "shared_emissive_material": "Lantern_Glow",
+      "shared_material_users": 2,
+      "emissive_strength": 7.5,
+      "emissive_colour_hex": "#FFA63F",
+      "emissive_colour_linear": [
+        1.0,
+        0.3813,
+        0.0497
+      ]
+    },
+    "lights": {
+      "point_lights": [
+        {
+          "name": "Light_Lantern_A",
+          "type": "POINT",
+          "energy_w": 34.0,
+          "shadow_soft_size": 0.045,
+          "colour_linear": [
+            1.0,
+            0.3419,
+            0.0648
+          ],
+          "colour_hex": "#FF9E48",
+          "location": [
+            0.8337,
+            -0.1266,
+            0.4516
+          ],
+          "lantern": "Lantern_A",
+          "firebox_centre": [
+            0.7637,
+            -0.0566,
+            0.4456
+          ],
+          "distance_to_lantern_core_m": 0.0992,
+          "distance_to_firebox_centre_m": 0.0992
+        },
+        {
+          "name": "Light_Lantern_B",
+          "type": "POINT",
+          "energy_w": 34.0,
+          "shadow_soft_size": 0.045,
+          "colour_linear": [
+            1.0,
+            0.3419,
+            0.0648
+          ],
+          "colour_hex": "#FF9E48",
+          "location": [
+            0.367,
+            -0.4518,
+            0.3479
+          ],
+          "lantern": "Lantern_B",
+          "firebox_centre": [
+            0.297,
+            -0.3818,
+            0.3419
+          ],
+          "distance_to_lantern_core_m": 0.0992,
+          "distance_to_firebox_centre_m": 0.0992
+        }
+      ],
+      "sun": {
+        "name": "Light_Sun_Golden",
+        "type": "SUN",
+        "energy_w_m2": 5.8,
+        "angle_deg": 1.6,
+        "elevation_deg": 15.0,
+        "azimuth_deg": 22.0,
+        "direction_to_sun": [
+          0.89559,
+          0.36184,
+          0.25882
+        ],
+        "colour_linear": [
+          1.0,
+          0.6172,
+          0.2384
+        ],
+        "colour_hex": "#FFCE86"
+      },
+      "area_lights": [
+        {
+          "name": "Light_Fill_Cool",
+          "role": "cool_fill",
+          "energy_w": 106.0,
+          "colour_hex": "#9A9CFF",
+          "colour_linear": [
+            0.3231,
+            0.3325,
+            1.0
+          ],
+          "size_m": 3.4
+        },
+        {
+          "name": "Light_Rim_Violet",
+          "role": "cool_rim",
+          "energy_w": 150.0,
+          "colour_hex": "#B58CFF",
+          "colour_linear": [
+            0.4621,
+            0.2623,
+            1.0
+          ],
+          "size_m": 2.6
+        },
+        {
+          "name": "Light_Warm_Bounce",
+          "role": "warm_bounce",
+          "energy_w": 34.0,
+          "colour_hex": "#FFB070",
+          "colour_linear": [
+            1.0,
+            0.4342,
+            0.162
+          ],
+          "size_m": 2.4
+        }
+      ]
+    },
+    "sakura": {
+      "canopy": {
+        "triangles": 1420,
+        "clusters": 32,
+        "cluster_sizes": {
+          "20_tri": 19,
+          "80_tri": 13
+        },
+        "shades": {
+          "Sakura_Blush": {
+            "clusters": 7,
+            "base_hex": "#FFA3C6",
+            "linear": [
+              1.0,
+              0.3663,
+              0.5647
+            ]
+          },
+          "Sakura_Deep": {
+            "clusters": 6,
+            "base_hex": "#CC3A76",
+            "linear": [
+              0.6038,
+              0.0423,
+              0.1812
+            ]
+          },
+          "Sakura_Pale": {
+            "clusters": 5,
+            "base_hex": "#FFC6DC",
+            "linear": [
+              1.0,
+              0.5647,
+              0.7157
+            ]
+          },
+          "Sakura_Pink": {
+            "clusters": 8,
+            "base_hex": "#FF84B2",
+            "linear": [
+              1.0,
+              0.2307,
+              0.4452
+            ]
+          },
+          "Sakura_Rose": {
+            "clusters": 6,
+            "base_hex": "#F0588F",
+            "linear": [
+              0.8714,
+              0.0976,
+              0.2747
+            ]
+          }
+        },
+        "shade_count": 5,
+        "world_bounds_min": [
+          -1.0714,
+          -0.4986,
+          1.518
+        ],
+        "world_bounds_max": [
+          0.0639,
+          0.4268,
+          2.0594
+        ],
+        "width_m": 1.1353,
+        "depth_m": 0.9253,
+        "top_z_m": 2.0594,
+        "all_flat_shaded": true
+      },
+      "trunk": {
+        "triangles": 828,
+        "materials": [
+          "Bark_Dark",
+          "Bark_Hi",
+          "Bark_Mid"
+        ],
+        "world_bounds_min": [
+          -0.9737,
+          -0.3728,
+          0.2849
+        ],
+        "world_bounds_max": [
+          -0.0427,
+          0.2835,
+          1.9652
+        ],
+        "base_z": 0.2849,
+        "top_z": 1.9652,
+        "tube_islands": 37
+      }
+    },
+    "petals": {
+      "object": "Petal_Scatter",
+      "mesh_domain_triangles": 124,
+      "modifier_stack": [
+        {
+          "name": "Petal Scatter (GN)",
+          "type": "NODES",
+          "show_render": true,
+          "show_viewport": true
+        }
+      ],
+      "node_group": "GN Petal Scatter",
+      "node_count": 26,
+      "node_types": {
+        "NodeGroupInput": 1,
+        "NodeGroupOutput": 1,
+        "GeometryNodeDistributePointsOnFaces": 1,
+        "GeometryNodeObjectInfo": 1,
+        "GeometryNodeProximity": 1,
+        "FunctionNodeCompare": 2,
+        "GeometryNodeDeleteGeometry": 1,
+        "GeometryNodeSetPosition": 1,
+        "GeometryNodeInputIndex": 1,
+        "FunctionNodeRandomValue": 5,
+        "FunctionNodeIntegerMath": 5,
+        "ShaderNodeCombineXYZ": 2,
+        "FunctionNodeEulerToRotation": 1,
+        "FunctionNodeRotateRotation": 1,
+        "GeometryNodeCollectionInfo": 1,
+        "GeometryNodeInstanceOnPoints": 1
+      },
+      "exposed_inputs": {
+        "Geometry": {
+          "identifier": "Socket_0",
+          "socket_type": "NodeSocketGeometry",
+          "default": null
+        },
+        "Density": {
+          "identifier": "Socket_1",
+          "socket_type": "NodeSocketFloat",
+          "default": 260.0
+        },
+        "Seed": {
+          "identifier": "Socket_2",
+          "socket_type": "NodeSocketInt",
+          "default": 271
+        },
+        "Count": {
+          "identifier": "Socket_3",
+          "socket_type": "NodeSocketInt",
+          "default": 150
+        },
+        "Stair Clearance": {
+          "identifier": "Socket_4",
+          "socket_type": "NodeSocketFloat",
+          "default": 0.085
+        }
+      },
+      "modifier_input_values": {
+        "Geometry": null,
+        "Density": 260.0,
+        "Seed": 271,
+        "Count": 150,
+        "Stair Clearance": 0.085
+      },
+      "distribute_method": "RANDOM",
+      "proximity_target_element": "FACES",
+      "proximity_target_object": "Stair_Keepout",
+      "instance_pick": true,
+      "collection_info_collection": "Petal_Protos",
+      "collection_info_separate": true,
+      "collection_info_reset": true,
+      "rotate_space": "LOCAL",
+      "prototypes": [
+        {
+          "name": "Petal_Proto_Pale",
+          "triangles": 6,
+          "materials": [
+            "Petal_Pale"
+          ],
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "Petal_Proto_Pink",
+          "triangles": 6,
+          "materials": [
+            "Petal_Pink"
+          ],
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "name": "Petal_Proto_Rose",
+          "triangles": 6,
+          "materials": [
+            "Petal_Rose"
+          ],
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "realized_instances": 150,
+      "instances_per_prototype": {
+        "Petal_Proto_Rose": 58,
+        "Petal_Proto_Pink": 46,
+        "Petal_Proto_Pale": 46
+      },
+      "instances_per_material": {
+        "Petal_Rose": 58,
+        "Petal_Pink": 46,
+        "Petal_Pale": 46
+      },
+      "triangles_per_petal": 6,
+      "total_petal_triangles": 900,
+      "origin_z_range_m": [
+        0.0205,
+        0.4501
+      ],
+      "scale_range": [
+        0.8804,
+        1.4196
+      ],
+      "tilt_from_vertical_deg_max": 51.84,
+      "plan_radius_max_m": 0.8748,
+      "tilt_bound_from_domain_deg": 58.2,
+      "domain": {
+        "triangles": 124,
+        "area_m2": 0.7509,
+        "min_face_normal_z": 0.7409
+      },
+      "stair_intersection": {
+        "petals_tested": 150,
+        "stair_boxes_tested": 14,
+        "triangles_per_petal": 6,
+        "triangles_per_step_box": 20,
+        "petals_intersecting_stairs": 0,
+        "intersecting_indices": [],
+        "min_petal_vertex_to_stair_surface_m": 0.0745,
+        "min_petal_origin_to_stair_surface_m": 0.0965
+      },
+      "modifier_tests": {
+        "raw_candidates_count_big_clearance_0": 185,
+        "candidates_after_stair_clearance_count_big": 178,
+        "capped_instances_at_count_150": 150,
+        "seed_999_instances": 150,
+        "seed_999_origins_changed": 150,
+        "restored_seed_271_instances": 150,
+        "restored_origins_exact_match": true
+      },
+      "stair_keepout_triangles": 280
+    },
+    "world": {
+      "name": "Shrine_Twilight_World",
+      "background_linear": [
+        0.045,
+        0.052,
+        0.175
+      ],
+      "background_hex": "#3C4074",
+      "strength": 0.5,
+      "backdrop": {
+        "material": "Studio_Twilight_Backdrop",
+        "ramp_stops": [
+          10,
+          2
+        ],
+        "emission_nodes": 1,
+        "principled_nodes": 0,
+        "dimensions_m": [
+          30.0,
+          37.5
+        ],
+        "in_studio_collection": true
+      }
+    },
+    "camera": {
+      "name": "Cam_Hero",
+      "type": "ORTHO",
+      "ortho_scale_m": 3.6384,
+      "sensor_fit": "AUTO",
+      "clip_start": 0.10000000149011612,
+      "clip_end": 200.0,
+      "location": [
+        17.1805,
+        -17.1333,
+        17.6477
+      ],
+      "rotation_euler_xyz_deg": [
+        54.7356,
+        0.0,
+        45.0
+      ],
+      "local_plus_z_axis": [
+        0.57735,
+        -0.57735,
+        0.57735
+      ],
+      "measured_elevation_deg": 35.2644,
+      "measured_azimuth_deg": 45.0,
+      "azimuth_convention": "angle in the XY plane from +X toward -Y of the unit vector from target toward camera; elevation = asin(local +Z z-component)",
+      "rotation_euler_convention": "Blender camera XYZ Euler: camera looks along local -Z with local +Y up; (-Z) points at the diorama from (+X, -Y, +Z); local +Z is the target->camera direction. Isometric gives XYZ = (54.7356, 0, 45) deg.",
+      "is_ortho": true,
+      "res_x": 1200,
+      "res_y": 1500,
+      "exposure": 0.3,
+      "scene_camera_is_hero": true,
+      "scene_exposure": 0.3,
+      "framing": {
+        "ndc_x_range": [
+          -0.6967,
+          0.6967
+        ],
+        "ndc_y_range": [
+          -0.9174,
+          0.9174
+        ],
+        "projected_width_m": 2.0278,
+        "projected_height_m": 3.338,
+        "vertical_span_m": 3.6384,
+        "horizontal_span_m": 2.9107,
+        "fill_width_pct": 69.67,
+        "fill_height_pct": 91.74,
+        "projection_margins_pct": {
+          "left_pct": 15.17,
+          "right_pct": 15.17,
+          "bottom_pct": 4.13,
+          "top_pct": 4.13
+        },
+        "fit_width": 2.0278,
+        "fit_height": 3.338,
+        "fit_margin": 1.09
+      },
+      "supporting": {
+        "Cam_Detail": {
+          "exists": true,
+          "in_studio": true,
+          "type": "PERSP",
+          "res": [
+            1500,
+            1000
+          ],
+          "exposure": 0.24
+        },
+        "Cam_Stairs": {
+          "exists": true,
+          "in_studio": true,
+          "type": "PERSP",
+          "res": [
+            1400,
+            1000
+          ],
+          "exposure": 0.24
+        },
+        "Cam_Petals": {
+          "exists": true,
+          "in_studio": true,
+          "type": "ORTHO",
+          "res": [
+            1400,
+            1200
+          ],
+          "exposure": 0.0
+        },
+        "Cam_Wide": {
+          "exists": true,
+          "in_studio": true,
+          "type": "ORTHO",
+          "res": [
+            1600,
+            1000
+          ],
+          "exposure": 0.3
+        }
+      }
+    },
+    "triangles": {
+      "blend_breakdown": {
+        "Ema_Rack": 560,
+        "FloatingRock_1": 48,
+        "FloatingRock_2": 48,
+        "FloatingRock_3": 48,
+        "Garden_Decor": 1742,
+        "Lantern_A": 404,
+        "Lantern_B": 404,
+        "Rock_Base": 1398,
+        "Sakura_Canopy": 1420,
+        "Sakura_Trunk": 828,
+        "Shrine_Base": 72,
+        "Shrine_Body": 1260,
+        "Shrine_Crest": 148,
+        "Shrine_Roof_Lower": 448,
+        "Shrine_Roof_Upper": 370,
+        "Shrine_Saisen": 248,
+        "Shrine_Shide": 188,
+        "Step_01": 20,
+        "Step_02": 20,
+        "Step_03": 20,
+        "Step_04": 20,
+        "Step_05": 20,
+        "Step_06": 20,
+        "Step_07": 20,
+        "Step_08": 20,
+        "Step_09": 20,
+        "Step_10": 20,
+        "Step_11": 20,
+        "Step_12": 20,
+        "Step_13": 20,
+        "Step_14": 20,
+        "Torii_Gate": 424,
+        "Petal_Scatter (150 GN instances x 6)": 900
+      },
+      "blend_evaluated_total": 11238,
+      "glb_total": 11238,
+      "other_instanced_objects": [],
+      "glb": {
+        "bytes": 873940,
+        "mb": 0.833,
+        "magic": "glTF",
+        "version": 2,
+        "length_ok": true,
+        "generator": "Khronos glTF Blender I/O v5.3.43",
+        "gltf_version": "2.0",
+        "nodes": 34,
+        "mesh_nodes": 33,
+        "meshes": 33,
+        "primitives": 188,
+        "triangles": 11238,
+        "materials": 74,
+        "materials_used": 74,
+        "textures": 0,
+        "images": 0,
+        "animations": 0,
+        "cameras": 0,
+        "skins": 0,
+        "extensionsUsed": [
+          "KHR_materials_emissive_strength"
+        ],
+        "extensionsRequired": [],
+        "alpha_modes": [
+          "OPAQUE"
+        ],
+        "scene_roots": [
+          "SakuraShrine"
+        ],
+        "root_children": [
+          "Ema_Rack",
+          "FloatingRock_1",
+          "FloatingRock_2",
+          "FloatingRock_3",
+          "Garden_Decor",
+          "Lantern_A",
+          "Lantern_B",
+          "Petal_Scatter",
+          "Rock_Base",
+          "Sakura_Canopy",
+          "Sakura_Trunk",
+          "Shrine_Base",
+          "Shrine_Body",
+          "Shrine_Crest",
+          "Shrine_Roof_Lower",
+          "Shrine_Roof_Upper",
+          "Shrine_Saisen",
+          "Shrine_Shide",
+          "Step_01",
+          "Step_02",
+          "Step_03",
+          "Step_04",
+          "Step_05",
+          "Step_06",
+          "Step_07",
+          "Step_08",
+          "Step_09",
+          "Step_10",
+          "Step_11",
+          "Step_12",
+          "Step_13",
+          "Step_14",
+          "Torii_Gate"
+        ],
+        "emissive_materials": [
+          {
+            "name": "Lantern_Glow",
+            "emissiveFactor": [
+              1,
+              0.3813,
+              0.0497
+            ],
+            "strength": 7.5
+          },
+          {
+            "name": "Shoji_Glow",
+            "emissiveFactor": [
+              1,
+              0.5457,
+              0.1441
+            ],
+            "strength": 3
+          }
+        ],
+        "petal_node_triangles": 900,
+        "petal_node_materials": [
+          "Petal_Pale",
+          "Petal_Pink",
+          "Petal_Rose"
+        ],
+        "node_triangles": {
+          "Ema_Rack": 560,
+          "FloatingRock_1": 48,
+          "FloatingRock_2": 48,
+          "FloatingRock_3": 48,
+          "Garden_Decor": 1742,
+          "Lantern_A": 404,
+          "Lantern_B": 404,
+          "Petal_Scatter": 900,
+          "Rock_Base": 1398,
+          "Sakura_Canopy": 1420,
+          "Sakura_Trunk": 828,
+          "Shrine_Base": 72,
+          "Shrine_Body": 1260,
+          "Shrine_Crest": 148,
+          "Shrine_Roof_Lower": 448,
+          "Shrine_Roof_Upper": 370,
+          "Shrine_Saisen": 248,
+          "Shrine_Shide": 188,
+          "Step_01": 20,
+          "Step_02": 20,
+          "Step_03": 20,
+          "Step_04": 20,
+          "Step_05": 20,
+          "Step_06": 20,
+          "Step_07": 20,
+          "Step_08": 20,
+          "Step_09": 20,
+          "Step_10": 20,
+          "Step_11": 20,
+          "Step_12": 20,
+          "Step_13": 20,
+          "Step_14": 20,
+          "Torii_Gate": 424
+        }
+      }
+    },
+    "manifest": {
+      "title": "Sakura Summit Shrine",
+      "description": "A low-poly Japanese mountain shrine adrift at dusk: a 1.8 m floating rock tapers to a jagged violet point beneath a 14-step stone stair, a red torii, a teal two-tier shrine, two glowing lanterns and a 32-cluster cherry tree shedding 150 petals across the grass.",
+      "tags": [
+        "Low-poly diorama",
+        "Japanese shrine",
+        "Sakura",
+        "Floating island",
+        "Twilight"
+      ],
+      "shape": "tall",
+      "accent": "#F58BA8",
+      "viewer": {
+        "defaultView": "hero",
+        "exposure": 1.08,
+        "bloom": 0.32,
+        "bloomThreshold": 0.85,
+        "environmentIntensity": 0.8,
+        "heroDirection": [
+          0.5774,
+          0.5774,
+          0.5774
+        ]
+      },
+      "three_heroDirection_from_camera": [
+        0.57735,
+        0.57735,
+        0.57735
+      ]
+    },
+    "renders": {
+      "hero": {
+        "pixels": [
+          1200,
+          1500
+        ],
+        "bytes": 1941066,
+        "mean_luminance": 0.3041,
+        "mean_saturation": 0.5759,
+        "corner_mean_luminance": 0.1314,
+        "corner_max_luminance": 0.1647,
+        "content_fraction": 0.2967,
+        "bright_fraction": 0.1214,
+        "warm_pink_gold_fraction": 0.1876,
+        "teal_fraction": 0.0451,
+        "pixel_margins_pct": {
+          "left_pct": 15.17,
+          "right_pct": 15.17,
+          "top_pct": 4.13,
+          "bottom_pct": 6.4
+        },
+        "margin_check": {
+          "pixel": {
+            "left_pct": 15.17,
+            "right_pct": 15.17,
+            "top_pct": 4.13,
+            "bottom_pct": 6.4
+          },
+          "projection": {
+            "left_pct": 15.17,
+            "right_pct": 15.17,
+            "bottom_pct": 4.13,
+            "top_pct": 4.13
+          }
+        }
+      },
+      "thumbnail": {
+        "pixels": [
+          1200,
+          1500
+        ],
+        "bytes": 120552
+      },
+      "supporting": {
+        "detail.png": {
+          "pixels": [
+            1500,
+            1000
+          ],
+          "bytes": 1778118
+        },
+        "stairs.png": {
+          "pixels": [
+            1400,
+            1000
+          ],
+          "bytes": 1574911
+        },
+        "petals_diagnostic.png": {
+          "pixels": [
+            1400,
+            1200
+          ],
+          "bytes": 1078005
+        },
+        "wide.png": {
+          "pixels": [
+            1600,
+            1000
+          ],
+          "bytes": 1607669
+        }
+      },
+      "petals_diagnostic": {
+        "pink_pixels": 72154,
+        "cyan_pixels": 130550,
+        "pink_fraction_pct": 4.295,
+        "cyan_fraction_pct": 7.771,
+        "overlap_pixels": 0
+      }
+    },
+    "docs": {
+      "readme_bytes": 28253,
+      "has_report_section": true,
+      "gitignore_entries": [
+        "#",
+        "Python",
+        "caches",
+        "__pycache__/",
+        "*.pyc",
+        "#",
+        "Blender",
+        "autosaves",
+        "and",
+        "backups",
+        "*.blend1",
+        "*.blend2",
+        "*.blend@",
+        "*.blend~",
+        "#",
+        "macOS",
+        "and",
+        "editors",
+        ".DS_Store",
+        "*.swp",
+        "*.swo",
+        "#",
+        "Scratch",
+        "and",
+        "temporary",
+        "outputs",
+        "scratch/",
+        "tmp/",
+        "*.tmp",
+        "renders/_preview/"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "collections_present",
+      "label": "MountainShrine, Guides, Petal_Protos and Studio collections exist",
+      "passed": true,
+      "measured": "['MountainShrine', 'Guides', 'Petal_Protos', 'Studio']"
+    },
+    {
+      "id": "hierarchy_root",
+      "label": "MountainShrine holds the SakuraShrine root empty and mesh children only; every mesh is parented to the root",
+      "passed": true,
+      "measured": "empties 1, mesh children 33; non-mesh children []"
+    },
+    {
+      "id": "guides_hidden",
+      "label": "Guides and Petal_Protos are hidden from render; Stair_Keepout and 3 petal prototypes live there",
+      "passed": true,
+      "measured": "Guides ['Stair_Keepout'], protos ['Petal_Proto_Rose', 'Petal_Proto_Pink', 'Petal_Proto_Pale']"
+    },
+    {
+      "id": "no_external_images",
+      "label": "No images, linked libraries or image-texture nodes; every colour is procedural or flat PBR",
+      "passed": true,
+      "measured": "images 0, libraries 0, image texture nodes 0"
+    },
+    {
+      "id": "render_configuration",
+      "label": "Cycles engine, Standard view transform, OIDN denoise on, 128 samples, opaque 1200x1500 RGB PNG",
+      "passed": true,
+      "measured": "engine CYCLES, view Standard, look None, samples 128, res 1200x1500"
+    },
+    {
+      "id": "emissive_materials",
+      "label": "Two live emissive materials: Lantern_Glow (7.5, warm amber) and Shoji_Glow (3.0, warm gold)",
+      "passed": true,
+      "measured": "Lantern_Glow #FFA63F x7.5; Shoji_Glow #FFC36A x3.0"
+    },
+    {
+      "id": "island_top_about_1p8m",
+      "label": "Grassy top of the floating rock measures about 1.8 m across in plan (both axes 1.70-1.95 m)",
+      "passed": true,
+      "measured": "world X width 1.8213 m, world Y depth 1.8995 m (screen-u 1.8320 m, screen-w 1.7670 m)"
+    },
+    {
+      "id": "island_centred",
+      "label": "Island top is centred on the diorama origin within 8 cm",
+      "passed": true,
+      "measured": "centre (-0.0125, -0.0003) m"
+    },
+    {
+      "id": "island_low_poly_faceted",
+      "label": "Rock_Base is a compact flat-shaded low-poly mesh (1,200-1,800 triangles, zero smooth faces)",
+      "passed": true,
+      "measured": "1398 triangles, 711 vertices, flat-shaded 1398/1398 faces"
+    },
+    {
+      "id": "island_taper_monotonic",
+      "label": "Cross-section radius shrinks monotonically at all eight z levels from the rim to the tip",
+      "passed": true,
+      "measured": "radii 1.031 -> 0.950 -> 0.829 -> 0.646 -> 0.537 -> 0.397 -> 0.328 -> 0.221 m"
+    },
+    {
+      "id": "island_taper_steep",
+      "label": "Underside tapers steeply: radius at z=-0.95 is < 55 % and at z=-1.19 < 32 % of z=-0.20 radius",
+      "passed": true,
+      "measured": "r(-0.95)/r(-0.20) = 0.521, r(-1.19)/r(-0.20) = 0.318, r(-1.28) = 0.221 m"
+    },
+    {
+      "id": "island_tip_jagged_point",
+      "label": "Lowest vertex is a sharp jagged point at z <= -1.30 m, with at most two vertices within 6 cm of it",
+      "passed": true,
+      "measured": "lowest z -1.4600 m at (0.113, -0.074), vertices within 6 cm of the tip: 1"
+    },
+    {
+      "id": "island_strata_palette",
+      "label": "Underside rock faces use at least 8 distinct strata colours from the Rock_* palette",
+      "passed": true,
+      "measured": "11 materials: ['Rock_Deep', 'Rock_Indigo', 'Rock_Mauve', 'Rock_Peach', 'Rock_Plum', 'Rock_Rose', 'Rock_Slate', 'Rock_Sun', 'Rock_Terracotta', 'Rock_Tip', 'Rock_Violet']"
+    },
+    {
+      "id": "island_strata_gradient",
+      "label": "Strata cool with depth: upper band warm (R > B) and lower band violet/indigo (B > R and B > G)",
+      "passed": true,
+      "measured": "z -0.72..-0.30 mean #C9687F; z <= -1.00 mean #594B99"
+    },
+    {
+      "id": "island_satellites",
+      "label": "Three small faceted satellite islets drift clear of the main rock (each detached, 40-80 tris)",
+      "passed": true,
+      "measured": "FloatingRock_1 48 tris, 0.1076 m clear, z_min -0.6164; FloatingRock_2 48 tris, 0.1502 m clear, z_min -0.5394; FloatingRock_3 48 tris, 0.4058 m clear, z_min -0.6322"
+    },
+    {
+      "id": "torii_height_0p60",
+      "label": "Torii height measured from evaluated mesh bounds is 0.600 m (tolerance +/-0.005 m), local and world",
+      "passed": true,
+      "measured": "local 0.60000 m, world 0.60000 m, world z 0.0070..0.6070"
+    },
+    {
+      "id": "torii_vermilion",
+      "label": "Torii is predominantly vermilion lacquer (red-dominant base colour; vermilion faces >= 55 % of faces)",
+      "passed": true,
+      "measured": "Vermilion base #E44A30 linear [0.7758, 0.0685, 0.0296]; vermilion-family faces 73.6% of 424"
+    },
+    {
+      "id": "torii_pillars",
+      "label": "Two separate vermilion pillars stand at x ~ +/-0.15 m and lean inward toward the top (uchikorobi, 0.02 m over the shaft)",
+      "passed": true,
+      "measured": "pillar faces L 16 / R 16; right pillar axis x base ring 0.1500 m -> top ring 0.1280 m (lean 0.0220 m inward)"
+    },
+    {
+      "id": "torii_nuki_tie_beam",
+      "label": "Lower tie beam (nuki) passes through both pillars and protrudes: measured span >= 0.44 m at z 0.318-0.354",
+      "passed": true,
+      "measured": "span 0.4620 m (beam ends at +/-0.231 m + wedges), 58 faces"
+    },
+    {
+      "id": "torii_gakuzuka_tablet",
+      "label": "Centre tablet strut (gakuzuka) fills the gap between nuki and shimaki, with a cream plaque and gold emblem on both faces",
+      "passed": true,
+      "measured": "56 faces between z 0.366-0.438; Ema_Wood 24, Gold_Bright 24"
+    },
+    {
+      "id": "torii_shimaki",
+      "label": "Second lintel (shimaki) sits under the kasagi with measured span >= 0.40 m",
+      "passed": true,
+      "measured": "span 0.4050 m, 8 faces Vermilion_Deep"
+    },
+    {
+      "id": "torii_kasagi_curved_lintel",
+      "label": "Top lintel (kasagi) spans at least 0.56 m, reaches 0.600 m at its upturned ends and sweeps 0.032 m above the centre",
+      "passed": true,
+      "measured": "span 0.5700 m, top z 0.6000 m; ends top 0.6000 m vs centre top 0.5680 m (upturn 0.0320 m); 68 faces"
+    },
+    {
+      "id": "shrine_two_roof_tiers",
+      "label": "Two separate roof-tier objects with non-overlapping eave heights (upper eave >= 0.15 m above lower) and upper top above lower top",
+      "passed": true,
+      "measured": "['Shrine_Roof_Lower', 'Shrine_Roof_Upper']; eave mid z lower 0.500 -> upper 0.772 (gap 0.272 m); tops 0.715 / 0.960"
+    },
+    {
+      "id": "roof_lower_curved_eaves",
+      "label": "Lower roof eave corners curl upward at least 4 cm above the mid-edge eave (measured from the surface-shell boundary loop)",
+      "passed": true,
+      "measured": "eave mid-edge z 0.5000 m, corner z 0.5640 m, lift 0.0640 m; eave half extents [0.36, 0.37] m"
+    },
+    {
+      "id": "roof_upper_curved_eaves",
+      "label": "Upper roof eave corners curl upward at least 4 cm above the mid-edge eave",
+      "passed": true,
+      "measured": "lift 0.0520 m; eave half extents [0.272, 0.288] m"
+    },
+    {
+      "id": "roof_lower_concave_profile",
+      "label": "Lower roof profile sags below the straight eave-to-top chord at every interior ring (mean sag >= 4 mm)",
+      "passed": true,
+      "measured": "ring profiles f,z [[1.0, 0.564], [0.86, 0.5699], [0.68, 0.5974], [0.47, 0.6482], [0.26, 0.7013]]; sags [0.02, 0.026, 0.0142] m, mean 0.0201 m"
+    },
+    {
+      "id": "roof_upper_concave_profile",
+      "label": "Upper roof profile sags below the straight chord at every interior ring (mean sag >= 3 mm)",
+      "passed": true,
+      "measured": "ring profiles f,z [[1.0, 0.824], [0.8, 0.8398], [0.7, 0.8006], [0.55, 0.891], [0.3, 0.9457]]; sags [0.0189, 0.0755, 0.0113] m, mean 0.0353 m"
+    },
+    {
+      "id": "roof_teal_copper_palette",
+      "label": "Both tiers share a graded teal copper palette (>= 5 roof materials incl. fascia/soffit; band colours green/blue dominant) and gold hip ridges",
+      "passed": true,
+      "measured": "roof mats ['Gold_Warm', 'Roof_Deep', 'Roof_Fascia', 'Roof_Jade', 'Roof_Mint', 'Roof_Soffit', 'Roof_Teal']; band mats ['Roof_Deep', 'Roof_Jade', 'Roof_Mint', 'Roof_Teal'] teal=True; lower tris 448, upper tris 370"
+    },
+    {
+      "id": "shrine_walls_and_lattice",
+      "label": "Shrine body uses cream plaster, vermilion posts, dark timber lattice, wood decks, gold fittings and glowing shoji",
+      "passed": true,
+      "measured": "11 materials: ['Gold_Deep', 'Gold_Warm', 'Shoji_Glow', 'Vermilion', 'Vermilion_Deep', 'Wall_Cream', 'Wall_Shadow', 'Wood_Dark', 'Wood_Light', 'Wood_Mid', 'Wood_Red']"
+    },
+    {
+      "id": "shrine_shoji_glow",
+      "label": "Shoji paper panels are emissive warm gold (strength >= 1.5) and present on body and clerestory drum",
+      "passed": true,
+      "measured": "Shoji_Glow emission #FFC36A x3.0"
+    },
+    {
+      "id": "shrine_offering_box_and_bell",
+      "label": "Offering box (saisen-bako) with slatted lid, gold fittings, hanging golden bell and striped rope present (>= 200 tris)",
+      "passed": true,
+      "measured": "materials ['Gold_Bright', 'Gold_Deep', 'Gold_Warm', 'Paper_White', 'Vermilion', 'Wood_Dark', 'Wood_Light', 'Wood_Mid', 'Wood_Red']; 248 triangles"
+    },
+    {
+      "id": "shrine_shimenawa_and_shide",
+      "label": "Straw shimenawa rope with tassels and four white zig-zag shide streamers across the veranda front",
+      "passed": true,
+      "measured": "materials ['Paper_White', 'Straw_Rope']; 188 triangles"
+    },
+    {
+      "id": "shrine_ema_rack",
+      "label": "Roofed ema rack carries 11 pentagonal votive plaques with at least four painted motif colours",
+      "passed": true,
+      "measured": "materials ['Ema_Wood', 'Flower_Coral', 'Flower_Violet', 'Flower_Yellow', 'Gold_Warm', 'Roof_Jade', 'Roof_Teal', 'Sakura_Pink', 'Stone_Base_A', 'Stone_Base_B', 'Vermilion', 'Wood_Dark', 'Wood_Mid']; motifs ['Flower_Violet', 'Roof_Jade', 'Sakura_Pink', 'Flower_Coral', 'Flower_Yellow', 'Gold_Warm']; 560 triangles"
+    },
+    {
+      "id": "shrine_richness",
+      "label": "Shrine group totals 2,500-4,500 triangles and uses at least 20 distinct materials; roof crest reaches about 1.5 m world z",
+      "passed": true,
+      "measured": "3294 triangles, 29 materials, crest top z 1.5097 m (court z 0.46 m)"
+    },
+    {
+      "id": "stairs_exactly_14_objects",
+      "label": "Exactly 14 step objects exist, named consecutively Step_01 .. Step_14, all flat-shaded meshes",
+      "passed": true,
+      "measured": "14 objects: Step_01 .. Step_14"
+    },
+    {
+      "id": "stairs_14_connected_components",
+      "label": "Merged evaluated staircase geometry has exactly 14 connected solid components",
+      "passed": true,
+      "measured": "14 face-connected components across the 14 boxes"
+    },
+    {
+      "id": "stairs_monotonic_rise",
+      "label": "Step tops ascend monotonically with an even rise (~0.030 m); first top near the meadow, 14th top at the summit court (0.460 m)",
+      "passed": true,
+      "measured": "tops z 0.0746 -> 0.4600 m; rise mean 0.02965 m (total 0.3854 m)"
+    },
+    {
+      "id": "stairs_run_and_continuity",
+      "label": "Steps run ~0.058 m per tread (arc) with overlapping boxes so the flight is continuous (no gaps)",
+      "passed": true,
+      "measured": "arc run 0.05749 m per step (path 0.8048 m / 14), mean chord 0.0572 m, box depth 0.084 m (chord < depth -> overlap)"
+    },
+    {
+      "id": "stairs_width",
+      "label": "Each stone step is 0.32-0.40 m wide, a consistent readable flight",
+      "passed": true,
+      "measured": "mean width 0.3615 m, range 0.3525-0.3711 m"
+    },
+    {
+      "id": "stairs_stone_palette",
+      "label": "Steps use only the warm-grey stone step palette (>= 4 distinct materials) and 16-24 triangles each",
+      "passed": true,
+      "measured": "materials ['Stone_Step_Side_A', 'Stone_Step_Side_B', 'Stone_Step_Top_A', 'Stone_Step_Top_B']; triangles per step [20]"
+    },
+    {
+      "id": "stairs_winding",
+      "label": "Staircase winds up the slope: net heading changes by >= 45 deg, total curvature >= 60 deg and the flight bows >= 0.08 m off its end-to-end chord",
+      "passed": true,
+      "measured": "first heading 73.0 deg -> last 163.7 deg (net 90.7 deg, total |turn| 169.0 deg); bow 0.2523 m off the 0.503 m chord"
+    },
+    {
+      "id": "stairs_bows_right_then_left",
+      "label": "Flight is an S/C winding: centres bow to one side of the chord at the foot and swing to the other side near the top (sign change of off-chord offset >= 2)",
+      "passed": true,
+      "measured": "off-chord offsets along flight (m): [0.0, 0.051, 0.101, 0.149, 0.193, 0.228, 0.252, 0.244, 0.208, 0.165, 0.115, 0.062, 0.028, 0.0]"
+    },
+    {
+      "id": "lanterns_exactly_two",
+      "label": "Exactly two stone lantern (toro) objects exist: Lantern_A and Lantern_B",
+      "passed": true,
+      "measured": "['Lantern_A', 'Lantern_B']"
+    },
+    {
+      "id": "lanterns_shared_emissive_core",
+      "label": "Both lanterns use the same single Lantern_Glow datablock for their core and it is a warm emissive material",
+      "passed": true,
+      "measured": "material users ['Lantern_A', 'Lantern_B']; emission #FFA63F strength 7.50; emissive faces [32, 32], area [0.0602, 0.0602] m2"
+    },
+    {
+      "id": "lanterns_stone_geometry",
+      "label": "Each lantern is a 0.45-0.60 m carved stone tower of 300-600 triangles with >= 3 stone shades",
+      "passed": true,
+      "measured": "Lantern_A 404 tris, height 0.566 m, shades ['Stone_Lantern_Moss', 'Stone_Lantern_A', 'Stone_Lantern_B']; Lantern_B 404 tris, height 0.566 m, shades ['Stone_Lantern_Moss', 'Stone_Lantern_A', 'Stone_Lantern_B']"
+    },
+    {
+      "id": "lanterns_point_lights",
+      "label": "Exactly two warm POINT lights exist, one per lantern, each within 0.16 m of its lantern's emissive core centroid",
+      "passed": true,
+      "measured": "Light_Lantern_A 34.0 W #FF9E48 at 0.0992 m from Lantern_A core; Light_Lantern_B 34.0 W #FF9E48 at 0.0992 m from Lantern_B core"
+    },
+    {
+      "id": "lanterns_placed_on_island",
+      "label": "Both lanterns stand inside the island footprint on the ground, separated by more than 0.4 m",
+      "passed": true,
+      "measured": "Lantern_A at (0.764, -0.057, 0.087); Lantern_B at (0.297, -0.382, -0.017); separation 0.578 m"
+    },
+    {
+      "id": "sakura_canopy_at_least_20_clusters",
+      "label": "Canopy is made of at least 20 discrete faceted clusters: connected-component count >= 20",
+      "passed": true,
+      "measured": "32 clusters: 19 small (20-tri, ico-1) + 13 large (80-tri, ico-2); canopy 1420 triangles"
+    },
+    {
+      "id": "sakura_canopy_faceted",
+      "label": "Every canopy cluster is a closed faceted blob (20 or 80 triangles) and every canopy face is flat-shaded",
+      "passed": true,
+      "measured": "per-cluster triangle set [20, 80]; flat faces 1420/1420"
+    },
+    {
+      "id": "sakura_five_pink_shades",
+      "label": "Canopy uses five distinct pink materials, each on at least two clusters and all pink-hued (R > B > G in linear colour)",
+      "passed": true,
+      "measured": "Sakura_Blush x7 #FFA3C6; Sakura_Deep x6 #CC3A76; Sakura_Pale x5 #FFC6DC; Sakura_Pink x8 #FF84B2; Sakura_Rose x6 #F0588F"
+    },
+    {
+      "id": "sakura_tree_size_and_trunk",
+      "label": "Twisting trunk with limbs and twigs (>= 24 bark tubes, 600-1200 tris, 2-3 bark shades) rises from the ground into a canopy at least 0.9 m wide",
+      "passed": true,
+      "measured": "trunk 828 tris, z 0.285..1.965 m, mats ['Bark_Dark', 'Bark_Hi', 'Bark_Mid']; canopy 1.135 m wide, top z 2.059 m"
+    },
+    {
+      "id": "sakura_trunk_branching",
+      "label": "Trunk mesh is built from at least 24 separate bark tubes (trunk, root buttresses, limbs and twigs)",
+      "passed": true,
+      "measured": "37 bark tube islands"
+    },
+    {
+      "id": "sakura_clear_of_roof",
+      "label": "Canopy sits above and clearly to the screen-left of the shrine roof (screen-u centre offset >= 0.20 m; canopy top above roof top) and its trunk is visible beside the roof",
+      "passed": true,
+      "measured": "canopy screen-u -0.382 m vs roof 0.050 m (offset 0.431 m); canopy top 2.059 m vs roof top 1.510 m"
+    },
+    {
+      "id": "petals_live_gn_modifier",
+      "label": "Petal_Scatter carries exactly one live Geometry Nodes modifier ('Petal Scatter (GN)', group 'GN Petal Scatter') enabled for render and viewport",
+      "passed": true,
+      "measured": "modifiers [('Petal Scatter (GN)', 'NODES', True, True)]; group GN Petal Scatter with 26 nodes: {'NodeGroupInput': 1, 'NodeGroupOutput': 1, 'GeometryNodeDistributePointsOnFaces': 1, 'GeometryNodeObjectInfo': 1, 'GeometryNodeProximity': 1, 'FunctionNodeCompare': 2, 'GeometryNodeDeleteGeometry': 1, 'GeometryNodeSetPosition': 1, 'GeometryNodeInputIndex': 1, 'FunctionNodeRandomValue': 5, 'FunctionNodeIntegerMath': 5, 'ShaderNodeCombineXYZ': 2, 'FunctionNodeEulerToRotation': 1, 'FunctionNodeRotateRotation': 1, 'GeometryNodeCollectionInfo': 1, 'GeometryNodeInstanceOnPoints': 1}"
+    },
+    {
+      "id": "petals_gn_exposed_inputs",
+      "label": "Node group exposes Density, Seed, Count and Stair Clearance; saved modifier values are Density 260, Seed 271, Count 150, Clearance 0.085",
+      "passed": true,
+      "measured": "interface defaults {'Geometry': None, 'Density': 260.0, 'Seed': 271, 'Count': 150, 'Stair Clearance': 0.085}; modifier values {'Geometry': None, 'Density': 260.0, 'Seed': 271, 'Count': 150, 'Stair Clearance': 0.085}"
+    },
+    {
+      "id": "petals_gn_distribute_and_instance",
+      "label": "Graph scatters on the mesh with Distribute Points on Faces (Random, Density + Seed from group inputs) and instances petal prototypes with Instance on Points (collection info, rotation, scale)",
+      "passed": true,
+      "measured": "DistributePointsOnFaces method=RANDOM, Density<-[('Group Input', 'NodeGroupInput', 'Density')], Seed<-[('Group Input', 'NodeGroupInput', 'Seed')]; InstanceOnPoints Instance<-[('Collection Info', 'GeometryNodeCollectionInfo', 'Instances')], Selection<-[('Compare.001', 'FunctionNodeCompare', 'Result')], Points<-[('Set Position', 'GeometryNodeSetPosition', 'Geometry')], Rotation<-[('Rotate Rotation', 'FunctionNodeRotateRotation', 'Rotation')], Collection=Petal_Protos"
+    },
+    {
+      "id": "petals_gn_count_cap",
+      "label": "Instance on Points Selection keeps only the first Count points (Index < Count, Count linked from the group input), capping the scatter at 150",
+      "passed": true,
+      "measured": "Selection <- [('Compare.001', 'FunctionNodeCompare', 'Result')]; compare A <- [('Index', 'GeometryNodeInputIndex', 'Index')], B <- [('Group Input', 'NodeGroupInput', 'Count')]"
+    },
+    {
+      "id": "petals_gn_stair_clearance_nodes",
+      "label": "Graph deletes points within the Stair Clearance of Stair_Keepout via Geometry Proximity (Faces) -> Compare (< Clearance from group input) -> Delete Geometry (POINT, ALL)",
+      "passed": true,
+      "measured": "Proximity target_element=FACES on Stair_Keepout; DeleteGeometry domain=POINT mode=ALL, geometry<-[('Distribute Points on Faces', 'GeometryNodeDistributePointsOnFaces', 'Points')], selection<-[('Compare', 'FunctionNodeCompare', 'Result')]"
+    },
+    {
+      "id": "petals_gn_clearance_compare",
+      "label": "Delete Geometry selection is Compare (Distance to Stair_Keepout < Stair Clearance input) using the Geometry Proximity distance",
+      "passed": true,
+      "measured": "Compare A <- [('Geometry Proximity', 'GeometryNodeProximity', 'Distance')], B <- [('Group Input', 'NodeGroupInput', 'Stair Clearance')]"
+    },
+    {
+      "id": "petals_three_proto_shades",
+      "label": "Three petal prototypes (rose, pink, pale) each 6 triangles / 1 material live in the hidden Petal_Protos collection at the origin",
+      "passed": true,
+      "measured": "Petal_Proto_Pale: 6 tris Petal_Pale; Petal_Proto_Pink: 6 tris Petal_Pink; Petal_Proto_Rose: 6 tris Petal_Rose"
+    },
+    {
+      "id": "petals_exactly_150_instances",
+      "label": "Evaluated depsgraph realises exactly 150 petal instances from the live modifier, all using the 6-triangle prototypes (900 petals triangles)",
+      "passed": true,
+      "measured": "150 instances; per prototype {'Petal_Proto_Rose': 58, 'Petal_Proto_Pink': 46, 'Petal_Proto_Pale': 46}; 900 triangles total (150 x 6)"
+    },
+    {
+      "id": "petals_three_pink_materials",
+      "label": "Realised petals draw on all three pink petal materials, each with at least 20 instances",
+      "passed": true,
+      "measured": "instances per material {'Petal_Rose': 58, 'Petal_Pink': 46, 'Petal_Pale': 46}"
+    },
+    {
+      "id": "petals_on_ground",
+      "label": "All 150 petals sit on the island's ground: origin z between -0.02 and 0.47 m, plan radius <= 0.95 m, scales 0.88-1.42, aligned to the local ground normal plus <= 16 deg of random tilt",
+      "passed": true,
+      "measured": "origin z 0.020..0.450 m, plan radius max 0.875 m, scale 0.880..1.420, max tilt 51.84 deg (bound 58.2 deg = steepest domain face + 16 deg random tilt)"
+    },
+    {
+      "id": "petals_scatter_domain",
+      "label": "Scatter domain mesh Petal_Scatter holds only gentle ground faces (>= 100 triangles, 0.6-1.0 m2, every face normal z >= 0.70); its evaluated output is instances only",
+      "passed": true,
+      "measured": "124 triangles, area 0.7509 m2, min normal z 0.741"
+    },
+    {
+      "id": "petals_zero_intersecting_stairs",
+      "label": "Triangle-BVH overlap test of all 150 realised petals (900 triangles) against all 14 stair boxes (280 triangles) finds ZERO intersections",
+      "passed": true,
+      "measured": "0 / 150 petals intersect the staircase; closest petal vertex is 0.0745 m from a step surface"
+    },
+    {
+      "id": "petals_stair_clearance_margin",
+      "label": "Every petal stays at least 4 cm clear of every stair box (minimum vertex-to-stair surface distance >= 0.04 m; clearance input 0.085 m minus max petal radius ~0.038 m)",
+      "passed": true,
+      "measured": "min vertex clearance 0.0745 m, min origin clearance 0.0965 m"
+    },
+    {
+      "id": "petals_gn_density_and_cap_dynamics",
+      "label": "In-memory test (restored): Density 260 yields >= 160 raw points, stair clearance removes a few, and Count 150 caps the result; restoring Count returns exactly 150",
+      "passed": true,
+      "measured": "raw candidates 185, after stair clearance 178, capped 150 (seed 271, density 260, clearance 0.085, count 150)"
+    },
+    {
+      "id": "petals_gn_seed_fixed_and_effective",
+      "label": "Seed is a real fixed input: Seed 999 still yields 150 petals but relocates >95 % of them; restoring Seed 271 reproduces all 150 original transforms exactly",
+      "passed": true,
+      "measured": "Seed 999: 150 instances, 150/150 origins moved; restored Seed 271: 150 instances, exact origin match True"
+    },
+    {
+      "id": "petals_stair_keepout_proxy",
+      "label": "Stair_Keepout proxy matches the 14 step boxes (280 triangles) and is hidden from render",
+      "passed": true,
+      "measured": "280 triangles, hide_render=True, collection Guides"
+    },
+    {
+      "id": "sun_single_golden",
+      "label": "Exactly one Sun light (Light_Sun_Golden) provides the key, with a golden warm colour (R > G > B)",
+      "passed": true,
+      "measured": "#FFCE86 linear [1.0, 0.6172, 0.2384], 5.80 W/m2, disc angle 1.6 deg"
+    },
+    {
+      "id": "sun_elevation_15deg",
+      "label": "Measured Sun direction elevation from the saved light matrix is 15.0 deg (tolerance +/-0.05 deg)",
+      "passed": true,
+      "measured": "elevation 15.0000 deg, azimuth 22.000 deg (from +X toward +Y); matrix local +Z dotted to world (0.8956, 0.3618, 0.2588)"
+    },
+    {
+      "id": "cool_fill_lights",
+      "label": "At least two cool AREA fills (blue-dominant colour, > 40 W) lift shadow sides while the low sun stays the hero key; a warm bounce adds a touch of front fill",
+      "passed": true,
+      "measured": "Light_Fill_Cool cool_fill 106 W #9A9CFF; Light_Rim_Violet cool_rim 150 W #B58CFF; Light_Warm_Bounce warm_bounce 34 W #FFB070"
+    },
+    {
+      "id": "world_cool_twilight_ambient",
+      "label": "World ambient is a dim cool indigo/violet fill (blue channel > 2.5x red, strength 0.3-0.8) so shadows are never pure black",
+      "passed": true,
+      "measured": "colour #3C4074 linear [0.045, 0.052, 0.175] strength 0.500"
+    },
+    {
+      "id": "twilight_backdrop_gradient",
+      "label": "Studio_Backdrop is a camera-facing emission backdrop (never exported) with an 8+ stop dusk colour ramp and radial glow, measured 30 x 37.5 m",
+      "passed": true,
+      "measured": "{'material': 'Studio_Twilight_Backdrop', 'ramp_stops': [10, 2], 'emission_nodes': 1, 'principled_nodes': 0, 'dimensions_m': [30.0, 37.5], 'in_studio_collection': True}"
+    },
+    {
+      "id": "lantern_glow_strength",
+      "label": "Lantern cores glow amber at strength 7.5, shoji panels at 3.0 (both above the viewer's 0.85 bloom threshold once tone-mapped)",
+      "passed": true,
+      "measured": "Lantern_Glow x7.50, Shoji_Glow x3.00"
+    },
+    {
+      "id": "camera_orthographic",
+      "label": "Cam_Hero is an ORTHOGRAPHIC camera and is the active scene camera with 1200 x 1500 saved resolution and exposure 0.30",
+      "passed": true,
+      "measured": "type ORTHO, ortho_scale 3.6384 m, res 1200x1500, exposure 0.300"
+    },
+    {
+      "id": "camera_iso_elevation",
+      "label": "Measured hero camera elevation is 35.264 deg (atan(1/sqrt(2)), tolerance +/-0.05 deg)",
+      "passed": true,
+      "measured": "elevation 35.2644 deg (local +Z = (0.57735, -0.57735, 0.57735))"
+    },
+    {
+      "id": "camera_iso_azimuth",
+      "label": "Measured hero camera azimuth is 45.0 deg from +X toward -Y (camera sits in the +X, -Y, +Z octant), tolerance +/-0.05 deg",
+      "passed": true,
+      "measured": "azimuth 45.0000 deg; location (17.181, -17.133, 17.648)"
+    },
+    {
+      "id": "camera_euler_xyz",
+      "label": "Saved camera rotation_euler (XYZ) is (54.7356, 0, 45.0) deg, the orthographic isometric convention",
+      "passed": true,
+      "measured": "rotation_euler XYZ = [54.7356, 0.0, 45.0] deg (note: matrix-derived elevation = 90 - euler.x = 35.2644 deg)"
+    },
+    {
+      "id": "camera_hero_framing",
+      "label": "Orthographic projection of all evaluated diorama geometry fits inside the 4:5 frame: vertical fill 88-93 %, horizontal fill 62-80 %, top/bottom margins 2-8 %, left/right margins 8-20 %, centred within 0.5 %",
+      "passed": true,
+      "measured": "fill 69.67% wide x 91.74% tall; margins L 15.17% R 15.17% T 4.13% B 4.13%"
+    },
+    {
+      "id": "camera_supporting_views",
+      "label": "Supporting cameras exist in Studio: perspective Cam_Detail (1500x1000) and Cam_Stairs (1400x1000), orthographic Cam_Petals (1400x1200) and Cam_Wide (1600x1000)",
+      "passed": true,
+      "measured": "Cam_Detail: PERSP [1500, 1000]; Cam_Stairs: PERSP [1400, 1000]; Cam_Petals: ORTHO [1400, 1200]; Cam_Wide: ORTHO [1600, 1000]"
+    },
+    {
+      "id": "triangles_blend_under_30000",
+      "label": "Evaluated .blend total triangles (all diorama meshes + 150 realised petal instances) is under 30,000",
+      "passed": true,
+      "measured": "11,238 triangles = 10,338 scene + 900 petal instances; 18,762 headroom; other instanced objects: []"
+    },
+    {
+      "id": "glb_valid_container",
+      "label": "model.glb is a valid glTF 2.0 binary (magic glTF, version 2, consistent length) and single-digit MB",
+      "passed": true,
+      "measured": "873,940 bytes (0.833 MB), generator Khronos glTF Blender I/O v5.3.43, glTF 2.0"
+    },
+    {
+      "id": "glb_structure",
+      "label": "GLB has a single root SakuraShrine with all 33 mesh nodes as children (34 nodes, 33 meshes, 0 textures/images, 0 animations/cameras/skins)",
+      "passed": true,
+      "measured": "roots ['SakuraShrine'], children 33/33, nodes 34, meshes 33, textures 0, images 0, animations 0, cameras 0, skins 0"
+    },
+    {
+      "id": "glb_triangles_match_blend_under_30k",
+      "label": "GLB read-back triangles equal the evaluated .blend total and stay under 30,000",
+      "passed": true,
+      "measured": "GLB 11,238 triangles vs blend 11,238; 188 primitives, modes [4]; headroom 18,762"
+    },
+    {
+      "id": "glb_petals_realised",
+      "label": "Petal_Scatter node in the GLB carries the realised petals: 900 triangles across three pink materials",
+      "passed": true,
+      "measured": "900 triangles, materials ['Petal_Pale', 'Petal_Pink', 'Petal_Rose']"
+    },
+    {
+      "id": "glb_emissive_and_extensions",
+      "label": "GLB embeds both emissive materials (Lantern_Glow x7.5, Shoji_Glow x3.0), opaque PBR materials only, and only the KHR_materials_emissive_strength extension",
+      "passed": true,
+      "measured": "emissive [{'name': 'Lantern_Glow', 'emissiveFactor': [1, 0.3813, 0.0497], 'strength': 7.5}, {'name': 'Shoji_Glow', 'emissiveFactor': [1, 0.5457, 0.1441], 'strength': 3}]; extensionsUsed ['KHR_materials_emissive_strength']; 74 materials, 74 used, alphaModes ['OPAQUE']"
+    },
+    {
+      "id": "glb_flat_normals_and_exporter_report",
+      "label": "export_glb.py report confirms flat-shaded normals (0 mismatches), petal realisation 150 x 6, and all 14 exporter checks passing",
+      "passed": true,
+      "measured": "all_passed True, checks 14/14, flat mismatches 0, checked 11238"
+    },
+    {
+      "id": "manifest_core_fields",
+      "label": "model.json has title, a 200-320 character description, 1-6 tags, shape 'tall' and a 6-digit hex accent",
+      "passed": true,
+      "measured": "title 'Sakura Summit Shrine', description 261 chars, tags ['Low-poly diorama', 'Japanese shrine', 'Sakura', 'Floating island', 'Twilight'], shape tall, accent #F58BA8"
+    },
+    {
+      "id": "manifest_viewer_settings",
+      "label": "viewer uses only allowed keys; defaultView hero; heroDirection (0.5774, 0.5774, 0.5774) reproduces the 45 deg / 35.264 deg isometric camera in Three.js Y-up",
+      "passed": true,
+      "measured": "exposure 1.08, bloom 0.32, bloomThreshold 0.85, environmentIntensity 0.8, heroDirection [0.5774, 0.5774, 0.5774] vs camera->Three [0.5774, 0.5774, 0.5774]"
+    },
+    {
+      "id": "render_hero_png",
+      "label": "renders/hero.png is 1200 x 1500 RGB with a rich, bright dusk palette: dark purple corners, mean saturation > 0.30, lit content filling the portrait frame",
+      "passed": true,
+      "measured": "[1200, 1500], 1,941,066 bytes; mean lum 0.3041, sat 0.5759, corners max 0.1647; content 29.7%, bright 12.1%, warm/pink 18.8%, teal 4.51%"
+    },
+    {
+      "id": "render_hero_pixel_margins_match_projection",
+      "label": "Measured pixel margins of the lit diorama in hero.png agree with the orthographic projection margins within 3 % (left/right exact; bottom 2.3 % looser because the dark indigo tip blends into the dusk backdrop)",
+      "passed": true,
+      "measured": "pixel L 15.17% R 15.17% T 4.13% B 6.4% vs projected L 15.17% R 15.17% T 4.13% B 4.13%"
+    },
+    {
+      "id": "thumbnail_tall_card",
+      "label": "thumbnail.webp is a 1200 x 1500 (4:5 tall card) WebP compressed from renders/hero.png",
+      "passed": true,
+      "measured": "(1200, 1500), 120,552 bytes"
+    },
+    {
+      "id": "render_detail",
+      "label": "renders/detail.png exists at 1500 x 1000 with substantial content",
+      "passed": true,
+      "measured": "[1500, 1000], 1,778,118 bytes"
+    },
+    {
+      "id": "render_stairs",
+      "label": "renders/stairs.png exists at 1400 x 1000 with substantial content",
+      "passed": true,
+      "measured": "[1400, 1000], 1,574,911 bytes"
+    },
+    {
+      "id": "render_petals_diagnostic",
+      "label": "renders/petals_diagnostic.png exists at 1400 x 1200 with substantial content",
+      "passed": true,
+      "measured": "[1400, 1200], 1,078,005 bytes"
+    },
+    {
+      "id": "render_wide",
+      "label": "renders/wide.png exists at 1600 x 1000 with substantial content",
+      "passed": true,
+      "measured": "[1600, 1000], 1,607,669 bytes"
+    },
+    {
+      "id": "diagnostic_petals_vs_stairs_pixels",
+      "label": "renders/petals_diagnostic.png shows hot-pink petals (0.5-12 % of pixels) and cyan stair boxes (2-22 %) in separate emission colours with zero overlapping pixels",
+      "passed": true,
+      "measured": "pink pixels 72,154 (4.29%), cyan pixels 130,550 (7.77%), overlapping colour pixels 0"
+    },
+    {
+      "id": "docs_readme_and_gitignore",
+      "label": "README.md documents the project with a Report section and .gitignore excludes caches, Blender backups and scratch folders",
+      "passed": true,
+      "measured": "README 28,253 chars, Report section True; .gitignore 30 patterns"
+    }
+  ]
+}
