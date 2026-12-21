@@ -1,0 +1,714 @@
+{
+  "project": {
+    "title": "Badlands Descent",
+    "shape": "tall",
+    "seed": 20261221,
+    "folder": "eroded-canyon"
+  },
+  "report": {
+    "terrain_min_elevation_m": 5.2,
+    "terrain_max_elevation_m": 40.0,
+    "terrain_elevation_range_m": 34.8,
+    "river_bed_start_m": 14.0,
+    "river_bed_end_m": 5.2,
+    "river_bed_total_drop_m": 8.8,
+    "river_water_start_m": 15.4433,
+    "river_water_end_m": 6.7279,
+    "river_water_total_drop_m": 8.7153,
+    "channel_sample_points": 201,
+    "channel_descent_steps": 200,
+    "downhill_flow_violations": 0,
+    "water_surface_descent_violations": 0,
+    "channel_top_width_min_m": 6.36,
+    "channel_top_width_max_m": 8.96,
+    "channel_top_width_mean_m": 7.874,
+    "channel_depth_min_m": 3.583,
+    "channel_depth_mean_m": 4.095,
+    "channel_depth_max_m": 4.678,
+    "waterline_width_min_m": 3.898,
+    "waterline_width_max_m": 6.0,
+    "steep_area_percent_gt_35deg": 35.889,
+    "steep_area_m2": 17786.7,
+    "terrain_surface_area_m2": 49560.9,
+    "plan_area_m2": 40000.0
+  },
+  "terrain": {
+    "object": "Canyon_Terrain",
+    "grid": 512,
+    "vertices": 262144,
+    "quads": 261121,
+    "triangles": 522242,
+    "spacing_m": 0.391389,
+    "bounds_xy_m": [
+      -100.0,
+      100.0,
+      -100.0,
+      100.0
+    ],
+    "z_min_m": 5.2,
+    "z_max_m": 40.0,
+    "z_mean_m": 28.3898,
+    "recompute_max_abs_dz_m": 1.907e-06,
+    "seed": 20261221,
+    "modifiers": 0,
+    "shape_keys": false
+  },
+  "slope": {
+    "threshold_deg": 35.0,
+    "steep_area_pct": 35.889,
+    "steep_area_m2": 17786.7,
+    "total_surface_area_m2": 49560.9,
+    "plan_area_m2": 40000.0,
+    "area_inflation": 1.239,
+    "median_slope_deg": 27.01,
+    "triangles_total": 522242,
+    "triangles_steep": 132912
+  },
+  "river": {
+    "stations": 201,
+    "guide_xy_bounds_m": [
+      -25.14,
+      24.91
+    ],
+    "station_spacing_m": [
+      1.0,
+      1.295
+    ],
+    "bed_start_m": 14.0,
+    "bed_end_m": 5.2,
+    "bed_step_drop_m": [
+      0.0395,
+      0.0484
+    ],
+    "water_start_m": 15.4433,
+    "water_end_m": 6.7279,
+    "water_step_drop_m": [
+      0.02,
+      0.0676
+    ],
+    "flow_depth_m": [
+      0.95,
+      1.276,
+      1.55
+    ],
+    "downhill_violations": 0,
+    "water_descent_violations": 0,
+    "water_ribbon_vertices": 1005,
+    "water_columns": 5,
+    "water_rows": 201,
+    "water_triangles": 1600,
+    "water_max_row_z_spread_m": 0.0,
+    "water_across_flow_probe_max_dev_m": 3.72e-05,
+    "ribbon_edge_clearance_m": [
+      0.326,
+      0.503
+    ],
+    "ribbon_edge_violations": 0,
+    "ribbon_inner_violations": 0,
+    "interpretation": "The river bed (thalweg) and the water surface both descend strictly from station 0 (north edge) to station 200 (south edge). The water is one planar-per-reach ribbon: every cross-section is horizontal (all five row vertices share one elevation) and the surface steps down station by station along the channel."
+  },
+  "channel_survey": {
+    "stations_total": 201,
+    "stations_surveyed": 190,
+    "stations_skipped_near_edges": 11,
+    "top_width_m": {
+      "min": 6.36,
+      "mean": 7.874,
+      "max": 8.96,
+      "violations_outside_6_10": 0
+    },
+    "depth_below_surroundings_m": {
+      "min": 3.583,
+      "mean": 4.095,
+      "max": 4.678,
+      "violations_below_3": 0
+    },
+    "waterline_width_m": {
+      "min": 3.898,
+      "mean": 5.019,
+      "max": 6.0
+    },
+    "method": "At each station the saved terrain height field is sampled along the perpendicular to the centreline (0.04 m steps, +/-9 m). The bank crests are where the smoothed outward slope leaves the channel wall (drops below 0.45 after exceeding 0.8). Stations whose survey line would leave the 200 x 200 m tile are skipped (entry and exit bends)."
+  },
+  "materials": {
+    "ground_procedural": {
+      "name": "Canyon_Ground_Procedural",
+      "nodes": 75,
+      "links": 99,
+      "types": {
+        "ShaderNodeNewGeometry": 1,
+        "ShaderNodeSeparateXYZ": 2,
+        "ShaderNodeTexNoise": 12,
+        "ShaderNodeMapRange": 16,
+        "ShaderNodeMath": 22,
+        "ShaderNodeValToRGB": 9,
+        "ShaderNodeMix": 10,
+        "ShaderNodeBump": 1,
+        "ShaderNodeBsdfPrincipled": 1,
+        "ShaderNodeOutputMaterial": 1
+      },
+      "image_textures": 0
+    },
+    "water_procedural": {
+      "name": "Canyon_Water_Procedural",
+      "nodes": 16
+    },
+    "skirt_cut": {
+      "name": "Canyon_Strata_Cut"
+    },
+    "skirt_web": {
+      "name": "Canyon_Strata_Web"
+    },
+    "diagnostic_slope": {
+      "name": "Diagnostic_Slope_35deg"
+    }
+  },
+  "studio": {
+    "lights": [
+      {
+        "name": "Light_Fill_Cool",
+        "energy": 1.0,
+        "color": [
+          0.64,
+          0.78,
+          1.0
+        ],
+        "angle_deg": 25.0
+      },
+      {
+        "name": "Light_Key_Sun",
+        "energy": 8.0,
+        "color": [
+          1.0,
+          0.89,
+          0.77
+        ],
+        "angle_deg": 1.8
+      },
+      {
+        "name": "Light_Rim_North",
+        "energy": 0.7,
+        "color": [
+          1.0,
+          0.84,
+          0.7
+        ],
+        "angle_deg": 12.0
+      }
+    ],
+    "cameras": {
+      "Cam_Detail": {
+        "type": "PERSP",
+        "lens_mm": 38.0,
+        "ortho_scale_m": null,
+        "location": [
+          -28.82,
+          -79.61,
+          33.66
+        ],
+        "res": [
+          1600,
+          1000
+        ]
+      },
+      "Cam_Hero": {
+        "type": "PERSP",
+        "lens_mm": 38.0,
+        "ortho_scale_m": null,
+        "location": [
+          186.01,
+          -179.63,
+          377.31
+        ],
+        "res": [
+          1200,
+          1500
+        ]
+      },
+      "Cam_Slope": {
+        "type": "ORTHO",
+        "lens_mm": null,
+        "ortho_scale_m": 236.0,
+        "location": [
+          0.0,
+          0.0,
+          320.0
+        ],
+        "res": [
+          1400,
+          1400
+        ]
+      },
+      "Cam_Top": {
+        "type": "ORTHO",
+        "lens_mm": null,
+        "ortho_scale_m": 236.0,
+        "location": [
+          0.0,
+          0.0,
+          320.0
+        ],
+        "res": [
+          1400,
+          1400
+        ]
+      }
+    },
+    "hero_direction_blender": [
+      0.397,
+      -0.3846,
+      0.8333
+    ],
+    "hero_direction_gltf": [
+      0.397,
+      0.8333,
+      0.3846
+    ],
+    "render": {
+      "engine": "CYCLES",
+      "samples": 128,
+      "adaptive": true,
+      "adaptive_threshold": 0.015,
+      "denoiser": "OPENIMAGEDENOISE",
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast",
+      "exposure": 0.68
+    }
+  },
+  "glb": {
+    "path": "model.glb",
+    "bytes": 7248992,
+    "megabytes": 7.249,
+    "nodes": [
+      "Canyon_Skirt_LOD",
+      "Canyon_Terrain_LOD",
+      "River_Water"
+    ],
+    "meshes": [
+      "Canyon_Skirt_LOD",
+      "Canyon_Terrain_LOD",
+      "River_Water"
+    ],
+    "materials": [
+      "Canyon_Strata_Web",
+      "Canyon_Ground_Baked",
+      "Canyon_Water_Baked"
+    ],
+    "textures": 3,
+    "images": [
+      {
+        "name": "canyon_normal",
+        "mime": "image/jpeg",
+        "bytes": 455150,
+        "pixels": [
+          1024,
+          1024
+        ]
+      },
+      {
+        "name": "canyon_albedo",
+        "mime": "image/jpeg",
+        "bytes": 1542070,
+        "pixels": [
+          2048,
+          2048
+        ]
+      },
+      {
+        "name": "canyon_water",
+        "mime": "image/jpeg",
+        "bytes": 44992,
+        "pixels": [
+          256,
+          1024
+        ]
+      }
+    ],
+    "animations": 0,
+    "extensionsUsed": [],
+    "terrain_lod": {
+      "grid": 288,
+      "vertices": 82944,
+      "triangles": 164738,
+      "plan_bounds_m": [
+        -100.0,
+        100.0
+      ],
+      "elevation_min_m": 5.2,
+      "elevation_max_m": 39.9968,
+      "max_abs_dz_vs_saved_m": 1.64e-05
+    },
+    "skirt": {
+      "vertices": 11480,
+      "triangles": 19514,
+      "has_color0": true
+    },
+    "water": {
+      "vertices": 1005,
+      "triangles": 1600,
+      "elevation_min_m": 6.7279,
+      "elevation_max_m": 15.4433
+    },
+    "triangles_total": 185852,
+    "bounds_gltf_yup_m": {
+      "x": [
+        -100.0,
+        100.0
+      ],
+      "y": [
+        0.0,
+        39.9968
+      ],
+      "z": [
+        -100.0,
+        100.0
+      ]
+    }
+  },
+  "files": {
+    "renders": {
+      "hero.png": {
+        "exists": true,
+        "size_px": [
+          1200,
+          1500
+        ],
+        "bytes": 1965289
+      },
+      "top.png": {
+        "exists": true,
+        "size_px": [
+          1400,
+          1400
+        ],
+        "bytes": 2789572
+      },
+      "detail.png": {
+        "exists": true,
+        "size_px": [
+          1600,
+          1000
+        ],
+        "bytes": 1985694
+      },
+      "slope.png": {
+        "exists": true,
+        "size_px": [
+          1400,
+          1400
+        ],
+        "bytes": 1461469
+      }
+    },
+    "thumbnail_webp": {
+      "pixels": [
+        1200,
+        1500
+      ],
+      "bytes": 88470
+    },
+    "scene_blend_bytes": 8097989
+  },
+  "checks": [
+    {
+      "label": "scene.terrain_object",
+      "pass": true,
+      "detail": "Canyon_Terrain present and a mesh"
+    },
+    {
+      "label": "scene.water_object",
+      "pass": true,
+      "detail": "River_Water present and a mesh"
+    },
+    {
+      "label": "scene.no_modifiers_or_shapes",
+      "pass": true,
+      "detail": "terrain has 0 modifiers and no shape keys (displacement is baked from the seeded script only)"
+    },
+    {
+      "label": "scene.terrain_identity_transform",
+      "pass": true,
+      "detail": "Canyon_Terrain world matrix is identity (metres, +Z up)"
+    },
+    {
+      "label": "terrain.vertex_grid",
+      "pass": true,
+      "detail": "262,144 vertices = 512 x 512, 261,121 quads (1,044,484 loops)"
+    },
+    {
+      "label": "terrain.regular_grid_200m",
+      "pass": true,
+      "detail": "regular 512 x 512 grid, X -100.000..100.000 m, Y -100.000..100.000 m, spacing 0.39139 m"
+    },
+    {
+      "label": "terrain.max_elevation_40m",
+      "pass": true,
+      "detail": "maximum elevation 40.00000 m (target 40.0 m)"
+    },
+    {
+      "label": "terrain.min_elevation",
+      "pass": true,
+      "detail": "minimum elevation 5.20000 m, mean 28.390 m"
+    },
+    {
+      "label": "terrain.reproducible_from_seed",
+      "pass": true,
+      "detail": "recomputed seeded field matches all 262,144 saved vertices: max |dz| = 1.91e-06 m (seed 20261221)"
+    },
+    {
+      "label": "terrain.adopted_samplers",
+      "pass": true,
+      "detail": "recomputed grid coordinates match the saved mesh"
+    },
+    {
+      "label": "terrain.triangles",
+      "pass": true,
+      "detail": "522,242 triangles after tessellation (261,121 quads)"
+    },
+    {
+      "label": "slope.steep_area_fraction",
+      "pass": true,
+      "detail": "35.89% of terrain area (17,787 m2 of 49,561 m2 surface, plan area 40,000 m2) has slope > 35 deg; median slope 27.0 deg; area inflation x1.239"
+    },
+    {
+      "label": "material.assigned",
+      "pass": true,
+      "detail": "terrain material slots ['Canyon_Ground_Procedural']"
+    },
+    {
+      "label": "material.procedural_inventory",
+      "pass": true,
+      "detail": "75 nodes, 99 links, no image textures; types: BsdfPrincipled x1, Bump x1, MapRange x16, Math x22, Mix x10, NewGeometry x1, OutputMaterial x1, SeparateXYZ x2, TexNoise x12, ValToRGB x9"
+    },
+    {
+      "label": "material.output_connected",
+      "pass": true,
+      "detail": "Principled_BSDF -> Material_Output: surface linked True; Base Color upstream node types: ['ShaderNodeMapRange', 'ShaderNodeMath', 'ShaderNodeMix', 'ShaderNodeNewGeometry', 'ShaderNodeSeparateXYZ', 'ShaderNodeTexNoise', 'ShaderNodeValToRGB']"
+    },
+    {
+      "label": "material.slope_and_altitude_drive_blend",
+      "pass": true,
+      "detail": "Geometry Normal -> Separate XYZ -> Map Range -> steepness -> Mix_Grass_Rock; Geometry Position -> altitude ramps and water-level height -> Color_Blend"
+    },
+    {
+      "label": "material.three_layers",
+      "pass": true,
+      "detail": "grass ramp -> Mix_Grass_Rock.A, strata ramp -> Mix_Grass_Rock.B, sediment ramp -> Color_Blend.B; Noise -> Bump -> Principled Normal"
+    },
+    {
+      "label": "material.height_above_water",
+      "pass": true,
+      "detail": "sediment weight driven by local height above the river water level, reconstructed in nodes from Position.Y and Position.Z"
+    },
+    {
+      "label": "material.no_external_images",
+      "pass": true,
+      "detail": "0 image texture nodes in Canyon_Ground_Procedural; 0 image datablocks in scene.blend"
+    },
+    {
+      "label": "river.guide_polyline",
+      "pass": true,
+      "detail": "River_Centerline: 201 stations, 200 edges, 0 faces, hide_render=True"
+    },
+    {
+      "label": "river.edge_to_edge",
+      "pass": true,
+      "detail": "station 0 enters at north edge (12.54, 100.00) m; station 200 exits at south edge (12.54, -100.00) m; Y falls 100.00 -> -100.00 m"
+    },
+    {
+      "label": "river.continuous_single_polyline",
+      "pass": true,
+      "detail": "consecutive station spacing 1.000..1.295 m (mean 1.140 m), X range -25.14..24.91 m, 1 connected polyline"
+    },
+    {
+      "label": "water.ribbon_topology",
+      "pass": true,
+      "detail": "1005 vertices = 201 stations x 5 columns, 800 quads, 1600 triangles"
+    },
+    {
+      "label": "water.one_component",
+      "pass": true,
+      "detail": "single quad strip: every interior column and row is shared, 1 connected component"
+    },
+    {
+      "label": "water.flat_cross_section",
+      "pass": true,
+      "detail": "maximum elevation spread across any of the 201 cross-sections is 0.00e+00 m (every row lies in one horizontal plane)"
+    },
+    {
+      "label": "water.material",
+      "pass": true,
+      "detail": "water material slots ['Canyon_Water_Procedural']; procedural Water_Ramp / Noise ripples / Bump present"
+    },
+    {
+      "label": "river.bed_sampler_crosscheck",
+      "pass": true,
+      "detail": "BVH ray cast and bilinear grid sampling agree on the bed at all 201 stations (max diff 7.51e-05 m)"
+    },
+    {
+      "label": "river.water_sampler_crosscheck",
+      "pass": true,
+      "detail": "water mesh row elevation vs ray cast at all 201 stations: max diff 3.67e-05 m"
+    },
+    {
+      "label": "river.bed_descends_monotonically",
+      "pass": true,
+      "detail": "0 downhill violations over 200 steps (201 stations): bed 14.0000 -> 5.2000 m, drop 8.8000 m, step drop 0.0395..0.0484 m"
+    },
+    {
+      "label": "river.water_descends_monotonically",
+      "pass": true,
+      "detail": "0 violations over 200 steps: water surface 15.4433 -> 6.7279 m, drop 8.7153 m, step drop 0.0200..0.0676 m"
+    },
+    {
+      "label": "river.water_above_bed_everywhere",
+      "pass": true,
+      "detail": "flow depth at the centreline 0.950..1.550 m (mean 1.276 m) at every station"
+    },
+    {
+      "label": "channel.top_width_6_to_10m",
+      "pass": true,
+      "detail": "190 stations surveyed inside the tile: bank-crest top width 6.36..8.96 m (mean 7.87 m); 0 stations outside 6-10 m; design 6.32..8.74 m"
+    },
+    {
+      "label": "channel.depth_at_least_3m",
+      "pass": true,
+      "detail": "bank-crest carve depth 3.58..4.68 m (mean 4.10 m) below the surrounding ground measured 0.8 m outside each crest; 0 stations shallower than 3 m"
+    },
+    {
+      "label": "channel.waterline_width",
+      "pass": true,
+      "detail": "waterline width where the terrain meets the water surface: 3.90..6.00 m (mean 5.02 m)"
+    },
+    {
+      "label": "water.horizontal_across_flow",
+      "pass": true,
+      "detail": "760 ray probes across the ribbon at lateral offsets: max |z - station water level| = 3.72e-05 m"
+    },
+    {
+      "label": "water.ribbon_edges_under_banks",
+      "pass": true,
+      "detail": "398 interior ribbon edge vertices: terrain above water by 0.326..0.503 m (max 0 violations); ends exit at the tile edges"
+    },
+    {
+      "label": "water.ribbon_covers_bed",
+      "pass": true,
+      "detail": "599 interior ribbon vertices (columns 1-3): terrain below water at every one (0 violations)"
+    },
+    {
+      "label": "skirt.cut_faces",
+      "pass": true,
+      "detail": "18,396 vertices, 16,353 faces (16352 side quads + 1 underside), z 0.00..38.90 m (top row matches the terrain perimeter, max |dz| 0.0e+00 m), materials ['Canyon_Strata_Cut', 'Canyon_Strata_Web'], colour attribute Col present"
+    },
+    {
+      "label": "skirt.vertex_colour_twin",
+      "pass": true,
+      "detail": "Canyon_Strata_Web reads the Col colour attribute with no image textures (used for the GLB)"
+    },
+    {
+      "label": "studio.cameras",
+      "pass": true,
+      "detail": "cameras: Cam_Detail 1600x1000 38.0mm, Cam_Hero 1200x1500 38.0mm, Cam_Slope 1400x1400 ortho, Cam_Top 1400x1400 ortho; active Cam_Hero"
+    },
+    {
+      "label": "studio.lights_and_world",
+      "pass": true,
+      "detail": "3 suns (Light_Fill_Cool, Light_Key_Sun, Light_Rim_North), Studio_Floor, world Canyon_Sky with Sky_Ramp"
+    },
+    {
+      "label": "studio.render_settings",
+      "pass": true,
+      "detail": "engine CYCLES, samples 128, adaptive True (0.014999999664723873), denoise True OPENIMAGEDENOISE, view AgX / AgX - Medium High Contrast, default output 1200x1500"
+    },
+    {
+      "label": "files.model_json",
+      "pass": true,
+      "detail": "title 'Badlands Descent', description 282 chars (200-320), shape tall, accent #C97A4B, viewer keys ['bloom', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection']"
+    },
+    {
+      "label": "files.hero_direction_matches_camera",
+      "pass": true,
+      "detail": "model.json heroDirection [0.397, 0.8333, 0.3846] vs Cam_Hero direction in glTF axes [0.397, 0.833, 0.385]"
+    },
+    {
+      "label": "files.renders",
+      "pass": true,
+      "detail": "hero.png [1200, 1500] 1919 KB; top.png [1400, 1400] 2724 KB; detail.png [1600, 1000] 1939 KB; slope.png [1400, 1400] 1427 KB"
+    },
+    {
+      "label": "files.thumbnail_webp",
+      "pass": true,
+      "detail": "thumbnail.webp (1200, 1500) 86.4 KB (1200 x 1500, 4:5 portrait)"
+    },
+    {
+      "label": "files.readme",
+      "pass": true,
+      "detail": "README.md 18,786 chars with a Report section covering the measured river figures"
+    },
+    {
+      "label": "glb.container",
+      "pass": true,
+      "detail": "glTF 2.0 binary, 7,248,992 bytes (7.25 MB), 1 scene, 3 nodes ['Canyon_Skirt_LOD', 'Canyon_Terrain_LOD', 'River_Water'], 3 meshes, 0 extensions"
+    },
+    {
+      "label": "glb.size_single_digit_mb",
+      "pass": true,
+      "detail": "7,248,992 bytes = 7.25 MB (< 10 MB)"
+    },
+    {
+      "label": "glb.no_animation_camera_skin_light",
+      "pass": true,
+      "detail": "animations 0, cameras 0, skins 0, extensionsUsed []"
+    },
+    {
+      "label": "glb.terrain_lod_geometry",
+      "pass": true,
+      "detail": "Canyon_Terrain_LOD: 288 x 288 regular grid, 82,944 vertices, 164,738 triangles, plan bounds X -100.0..100.0 m, Z(glTF) -100.0..100.0 m"
+    },
+    {
+      "label": "glb.terrain_lod_faithful",
+      "pass": true,
+      "detail": "LOD heights vs bilinear resample of the saved 512 grid: max |dz| = 1.64e-05 m; LOD elevation 5.2000..39.9968 m (saved 5.2000..40.0000 m)"
+    },
+    {
+      "label": "glb.terrain_normals_uvs",
+      "pass": true,
+      "detail": "NORMAL unit length (max |len-1| 1.4e-07, min upward component 0.128); TEXCOORD_0 planar top-down 0..1 matching POSITION"
+    },
+    {
+      "label": "glb.terrain_material_textured",
+      "pass": true,
+      "detail": "material Canyon_Ground_Baked: baseColorTexture + normalTexture, roughness 0.86, single-sided True"
+    },
+    {
+      "label": "glb.water_ribbon",
+      "pass": true,
+      "detail": "River_Water: 1005 vertices, 1600 triangles, glTF Y 6.7279..15.4433 m, X/Z within +/-100 m, material Canyon_Water_Baked with baseColorTexture, emissiveFactor [0.0014, 0.0154, 0.0168]"
+    },
+    {
+      "label": "glb.water_heights_match_scene",
+      "pass": true,
+      "detail": "exported water elevations match the saved ribbon row-for-row (max |dz| = 0.00e+00 m)"
+    },
+    {
+      "label": "glb.skirt_vertex_colours",
+      "pass": true,
+      "detail": "Canyon_Skirt_LOD: 11,480 vertices (expected 10,332 + bottom split), 19,514 triangles (expected 19,514), COLOR_0 VEC3 present (11,480 values, range 0.016..0.491), glTF Y 0.000000..38.894 m, material Canyon_Strata_Web"
+    },
+    {
+      "label": "glb.embedded_textures",
+      "pass": true,
+      "detail": "canyon_normal image/jpeg [1024, 1024] 444 KB; canyon_albedo image/jpeg [2048, 2048] 1506 KB; canyon_water image/jpeg [256, 1024] 44 KB; 3 textures, 0 external URIs"
+    },
+    {
+      "label": "glb.materials",
+      "pass": true,
+      "detail": "materials ['Canyon_Strata_Web', 'Canyon_Ground_Baked', 'Canyon_Water_Baked']"
+    },
+    {
+      "label": "glb.node_summary",
+      "pass": true,
+      "detail": "3 mesh nodes, 185,852 triangles total (terrain LOD 164,738 + skirt 19,514 + water 1,600), glTF bounds X -100.0..100.0, Y 0.0..39.9968, Z -100.0..100.0 m"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Blender autosaves and backups
+*.blend1
+*.blend2
+*.blend@
+
+# Scratch renders, bakes and analysis files
+.scratch/
+
+# macOS
+.DS_Store

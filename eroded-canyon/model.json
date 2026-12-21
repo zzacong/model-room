@@ -1,0 +1,22 @@
+{
+  "title": "Badlands Descent",
+  "description": "A 200 m x 200 m procedurally eroded canyon: layered-noise badlands carved by a river that falls almost 9 m from the north edge to the south. Strata rock claims the steep walls, grass settles the benches, sediment traces the banks, and a turquoise river fills the channel end to end.",
+  "tags": [
+    "Procedural terrain",
+    "Canyon",
+    "Hydrology"
+  ],
+  "shape": "tall",
+  "accent": "#C97A4B",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.0,
+    "bloom": 0,
+    "environmentIntensity": 0.95,
+    "heroDirection": [
+      0.397,
+      0.8333,
+      0.3846
+    ]
+  }
+}
