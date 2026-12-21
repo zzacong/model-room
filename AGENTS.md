@@ -20,7 +20,7 @@ This workspace holds procedurally built Blender scenes and **Model Room**, the w
 
 ## Blender builds
 
-Scene building, baking, rendering and export run in headless background Blender from the shell — not through a live GUI or the retired Blender MCP server. Use the installed app at `/Applications/Blender.app/Contents/MacOS/Blender`, for example:
+Scene building, baking, rendering and export run in headless background Blender from the shell. Use the installed app at `/Applications/Blender.app/Contents/MacOS/Blender`, for example:
 
 ```sh
 /Applications/Blender.app/Contents/MacOS/Blender -b --factory-startup --python scripts/build.py
