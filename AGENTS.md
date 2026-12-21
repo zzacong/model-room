@@ -27,6 +27,6 @@ Scene building, baking, rendering and export run in headless background Blender 
 /Applications/Blender.app/Contents/MacOS/Blender -b scene.blend --python scripts/render_views.py
 ```
 
-Cycles render defaults, stills and texture bakes use the Metal GPU: every script that configures, renders or bakes Cycles (`build_*.py`, `render_views.py`, `bake_*.py`) calls a local `use_cycles_gpu()` helper that enables GPU rendering, denoising and the compositor, with an automatic CPU fallback. Background Blender does not persist GPU preferences, so each script must keep this setup. On the current 24 GB Apple Silicon machine, run at most 3 model builds concurrently (4 max) when GPU rendering — unified memory is the limit, while geometry, simulation, export and audits still run on CPU.
+Cycles render defaults, stills and texture bakes use GPU rendering: every script that configures, renders or bakes Cycles (`build_*.py`, `render_views.py`, `bake_*.py`) calls a local `use_cycles_gpu()` helper that enables GPU rendering, GPU denoising and the GPU compositor where available, with an automatic CPU fallback. GPU preferences are not persisted between background Blender runs, so each script must set them up itself. Limit how many model builds run concurrently so GPU memory and CPU-bound work (geometry, simulation, export, audits) keep headroom.
 
 Keep each project's scripts procedural and self-contained, resolve paths relative to the script rather than the caller, and commit them alongside `scene.blend` and the generated outputs.
