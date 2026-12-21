@@ -1,0 +1,627 @@
+{
+  "groups": {
+    "shell": {
+      "tris": 3796,
+      "objects": 1
+    },
+    "floors": {
+      "tris": 936,
+      "objects": 3
+    },
+    "stairs": {
+      "tris": 1888,
+      "objects": 4
+    },
+    "roof": {
+      "tris": 960,
+      "objects": 5
+    },
+    "base": {
+      "tris": 283,
+      "objects": 1
+    },
+    "library": {
+      "tris": 4381,
+      "objects": 8
+    },
+    "observatory": {
+      "tris": 2660,
+      "objects": 7
+    },
+    "study": {
+      "tris": 3287,
+      "objects": 8
+    }
+  },
+  "total_tris": 18191,
+  "studio_tris": 292,
+  "objects": [
+    {
+      "name": "Base_Rock",
+      "group": "base",
+      "tris": 283,
+      "modifiers": []
+    },
+    {
+      "name": "Floor_Library_Slab",
+      "group": "floors",
+      "tris": 200,
+      "modifiers": [
+        "Cut_Wedge_90deg"
+      ]
+    },
+    {
+      "name": "Floor_Observatory_Slab",
+      "group": "floors",
+      "tris": 368,
+      "modifiers": [
+        "Cut_Wedge_90deg",
+        "Cut_Hatch_F2"
+      ]
+    },
+    {
+      "name": "Floor_Study_Slab",
+      "group": "floors",
+      "tris": 368,
+      "modifiers": [
+        "Cut_Wedge_90deg",
+        "Cut_Hatch_F3"
+      ]
+    },
+    {
+      "name": "Lib_Armchair",
+      "group": "library",
+      "tris": 216,
+      "modifiers": []
+    },
+    {
+      "name": "Lib_BookStacks",
+      "group": "library",
+      "tris": 188,
+      "modifiers": []
+    },
+    {
+      "name": "Lib_Bookcase_1",
+      "group": "library",
+      "tris": 847,
+      "modifiers": []
+    },
+    {
+      "name": "Lib_Bookcase_2",
+      "group": "library",
+      "tris": 886,
+      "modifiers": []
+    },
+    {
+      "name": "Lib_Bookcase_3",
+      "group": "library",
+      "tris": 952,
+      "modifiers": []
+    },
+    {
+      "name": "Lib_Chandelier",
+      "group": "library",
+      "tris": 708,
+      "modifiers": []
+    },
+    {
+      "name": "Lib_Rug",
+      "group": "library",
+      "tris": 166,
+      "modifiers": []
+    },
+    {
+      "name": "Lib_Table",
+      "group": "library",
+      "tris": 418,
+      "modifiers": []
+    },
+    {
+      "name": "Obs_Chart_Table",
+      "group": "observatory",
+      "tris": 450,
+      "modifiers": []
+    },
+    {
+      "name": "Obs_Chart_Wall",
+      "group": "observatory",
+      "tris": 480,
+      "modifiers": []
+    },
+    {
+      "name": "Obs_Clutter",
+      "group": "observatory",
+      "tris": 260,
+      "modifiers": []
+    },
+    {
+      "name": "Obs_FloorMedallion",
+      "group": "observatory",
+      "tris": 136,
+      "modifiers": []
+    },
+    {
+      "name": "Obs_Globe",
+      "group": "observatory",
+      "tris": 564,
+      "modifiers": []
+    },
+    {
+      "name": "Obs_StarLantern",
+      "group": "observatory",
+      "tris": 140,
+      "modifiers": []
+    },
+    {
+      "name": "Obs_Telescope",
+      "group": "observatory",
+      "tris": 630,
+      "modifiers": []
+    },
+    {
+      "name": "Orb_Crystal",
+      "group": "study",
+      "tris": 144,
+      "modifiers": []
+    },
+    {
+      "name": "Roof_Core",
+      "group": "roof",
+      "tris": 22,
+      "modifiers": []
+    },
+    {
+      "name": "Roof_Eave",
+      "group": "roof",
+      "tris": 288,
+      "modifiers": []
+    },
+    {
+      "name": "Roof_Finial",
+      "group": "roof",
+      "tris": 98,
+      "modifiers": []
+    },
+    {
+      "name": "Roof_Ribs",
+      "group": "roof",
+      "tris": 192,
+      "modifiers": []
+    },
+    {
+      "name": "Roof_Tiles",
+      "group": "roof",
+      "tris": 360,
+      "modifiers": []
+    },
+    {
+      "name": "Shell_Tower",
+      "group": "shell",
+      "tris": 3796,
+      "modifiers": [
+        "Cut_Wedge_90deg"
+      ]
+    },
+    {
+      "name": "Stair_Balusters",
+      "group": "stairs",
+      "tris": 736,
+      "modifiers": []
+    },
+    {
+      "name": "Stair_Handrail",
+      "group": "stairs",
+      "tris": 388,
+      "modifiers": []
+    },
+    {
+      "name": "Stair_Newel",
+      "group": "stairs",
+      "tris": 92,
+      "modifiers": []
+    },
+    {
+      "name": "Stair_Treads",
+      "group": "stairs",
+      "tris": 672,
+      "modifiers": []
+    },
+    {
+      "name": "Study_Banner",
+      "group": "study",
+      "tris": 173,
+      "modifiers": []
+    },
+    {
+      "name": "Study_Bookcase",
+      "group": "study",
+      "tris": 706,
+      "modifiers": []
+    },
+    {
+      "name": "Study_Candles",
+      "group": "study",
+      "tris": 132,
+      "modifiers": []
+    },
+    {
+      "name": "Study_Dais",
+      "group": "study",
+      "tris": 564,
+      "modifiers": []
+    },
+    {
+      "name": "Study_Desk",
+      "group": "study",
+      "tris": 342,
+      "modifiers": []
+    },
+    {
+      "name": "Study_MagicRing",
+      "group": "study",
+      "tris": 576,
+      "modifiers": []
+    },
+    {
+      "name": "Study_RuneInlay",
+      "group": "study",
+      "tris": 650,
+      "modifiers": []
+    }
+  ],
+  "shell_and_slabs": {
+    "Shell_Tower": {
+      "base_v": 2432,
+      "base_f": 2432,
+      "base_edge_face": {
+        "2": 4864
+      },
+      "eval_v": 1900,
+      "eval_f": 1864,
+      "eval_edge_face": {
+        "2": 3762
+      },
+      "modifiers": [
+        "Cut_Wedge_90deg"
+      ],
+      "materials": [
+        "Stone_Base",
+        "Stone_Outer_A",
+        "Stone_Outer_B",
+        "Stone_Outer_C",
+        "Stone_Outer_D",
+        "Stone_Trim",
+        "Wall_Library_A",
+        "Wall_Library_B",
+        "Wall_Observatory_A",
+        "Wall_Observatory_B",
+        "Wall_Study_A",
+        "Wall_Study_B",
+        "Section_Cut"
+      ]
+    },
+    "Floor_Library_Slab": {
+      "base_v": 128,
+      "base_f": 66,
+      "base_edge_face": {
+        "2": 192
+      },
+      "eval_v": 102,
+      "eval_f": 53,
+      "eval_edge_face": {
+        "2": 153
+      },
+      "modifiers": [
+        "Cut_Wedge_90deg"
+      ],
+      "materials": [
+        "Floor_Library_Oak",
+        "Section_Cut"
+      ]
+    },
+    "Floor_Observatory_Slab": {
+      "base_v": 128,
+      "base_f": 66,
+      "base_edge_face": {
+        "2": 192
+      },
+      "eval_v": 184,
+      "eval_f": 95,
+      "eval_edge_face": {
+        "2": 279
+      },
+      "modifiers": [
+        "Cut_Wedge_90deg",
+        "Cut_Hatch_F2"
+      ],
+      "materials": [
+        "Floor_Observatory_Slate",
+        "Section_Cut"
+      ]
+    },
+    "Floor_Study_Slab": {
+      "base_v": 128,
+      "base_f": 66,
+      "base_edge_face": {
+        "2": 192
+      },
+      "eval_v": 184,
+      "eval_f": 95,
+      "eval_edge_face": {
+        "2": 279
+      },
+      "modifiers": [
+        "Cut_Wedge_90deg",
+        "Cut_Hatch_F3"
+      ],
+      "materials": [
+        "Floor_Study_Plum",
+        "Section_Cut"
+      ]
+    }
+  },
+  "lights": [
+    {
+      "name": "Light_Library_Warm",
+      "type": "POINT",
+      "energy_w": 40.0,
+      "location": [
+        0.2,
+        0.06,
+        0.905
+      ],
+      "role": "interior_light",
+      "floor": "library"
+    },
+    {
+      "name": "Light_Observatory_Blue",
+      "type": "POINT",
+      "energy_w": 15.0,
+      "location": [
+        0.4,
+        0.02,
+        1.545
+      ],
+      "role": "interior_light",
+      "floor": "observatory"
+    },
+    {
+      "name": "Light_Orb_Glow",
+      "type": "POINT",
+      "energy_w": 18.0,
+      "location": [
+        0.13,
+        0.06,
+        2.395
+      ],
+      "role": "interior_light",
+      "floor": "study"
+    },
+    {
+      "name": "Light_Studio_Fill",
+      "type": "AREA",
+      "energy_w": 36.0,
+      "location": [
+        4.8,
+        -4.6,
+        2.2
+      ],
+      "role": "studio_light",
+      "floor": ""
+    },
+    {
+      "name": "Light_Studio_Key",
+      "type": "AREA",
+      "energy_w": 155.0,
+      "location": [
+        -4.5,
+        -5.2,
+        5.6
+      ],
+      "role": "studio_light",
+      "floor": ""
+    },
+    {
+      "name": "Light_Studio_Rim",
+      "type": "AREA",
+      "energy_w": 340.0,
+      "location": [
+        3.4,
+        4.2,
+        4.6
+      ],
+      "role": "studio_light",
+      "floor": ""
+    },
+    {
+      "name": "Light_Studio_Top",
+      "type": "AREA",
+      "energy_w": 95.0,
+      "location": [
+        0.6,
+        -2.4,
+        6.6
+      ],
+      "role": "studio_light",
+      "floor": ""
+    }
+  ],
+  "description_chars": 263,
+  "cameras": {
+    "library": {
+      "name": "Cam_Floor1_Library",
+      "lens": 78.0,
+      "res": [
+        1200,
+        1200
+      ],
+      "distance": 3.5749,
+      "location": [
+        0.6571,
+        -3.4674,
+        0.8716
+      ],
+      "direction_to_camera": [
+        0.15584,
+        -0.98393,
+        0.08716
+      ],
+      "az_deg": 279.0,
+      "elev_deg": 5.0,
+      "target": [
+        0.10000000149011612,
+        0.05000000074505806,
+        0.5600000023841858
+      ],
+      "ndc_x": [
+        0.0826,
+        0.94
+      ],
+      "ndc_y": [
+        0.1782,
+        0.7658
+      ],
+      "exposure": 0.4
+    },
+    "observatory": {
+      "name": "Cam_Floor2_Observatory",
+      "lens": 78.0,
+      "res": [
+        1200,
+        1200
+      ],
+      "distance": 4.0821,
+      "location": [
+        0.6667,
+        -3.9526,
+        1.8448
+      ],
+      "direction_to_camera": [
+        0.13883,
+        -0.98786,
+        0.06976
+      ],
+      "az_deg": 278.0,
+      "elev_deg": 4.0,
+      "target": [
+        0.10000000149011612,
+        0.07999999821186066,
+        1.559999942779541
+      ],
+      "ndc_x": [
+        0.06,
+        0.8528
+      ],
+      "ndc_y": [
+        0.2219,
+        0.7355
+      ],
+      "exposure": 0.45
+    },
+    "study": {
+      "name": "Cam_Floor3_Study",
+      "lens": 78.0,
+      "res": [
+        1200,
+        1200
+      ],
+      "distance": 2.8588,
+      "location": [
+        0.6642,
+        -2.6995,
+        2.7094
+      ],
+      "direction_to_camera": [
+        0.19034,
+        -0.97924,
+        0.06976
+      ],
+      "az_deg": 281.0,
+      "elev_deg": 4.0,
+      "target": [
+        0.11999999731779099,
+        0.10000000149011612,
+        2.509999990463257
+      ],
+      "ndc_x": [
+        0.06,
+        0.9046
+      ],
+      "ndc_y": [
+        0.1198,
+        0.6862
+      ],
+      "exposure": 0.45
+    },
+    "hero": {
+      "name": "Cam_Hero",
+      "lens": 100.0,
+      "res": [
+        1200,
+        1500
+      ],
+      "distance": 15.2167,
+      "location": [
+        2.5938,
+        -14.7102,
+        4.8435
+      ],
+      "direction_to_camera": [
+        0.17046,
+        -0.96671,
+        0.19081
+      ],
+      "az_deg": 280.0,
+      "elev_deg": 11.0,
+      "target": [
+        0.0,
+        0.0,
+        1.940000057220459
+      ],
+      "ndc_x": [
+        0.2229,
+        0.7773
+      ],
+      "ndc_y": [
+        0.0462,
+        0.965
+      ],
+      "exposure": 0.35
+    },
+    "wide": {
+      "name": "Cam_Wide",
+      "lens": 80.0,
+      "res": [
+        1600,
+        1000
+      ],
+      "distance": 20.2252,
+      "location": [
+        -2.7312,
+        -19.4335,
+        6.7929
+      ],
+      "direction_to_camera": [
+        -0.13504,
+        -0.96085,
+        0.24192
+      ],
+      "az_deg": 262.0,
+      "elev_deg": 14.0,
+      "target": [
+        0.0,
+        0.0,
+        1.899999976158142
+      ],
+      "ndc_x": [
+        0.3583,
+        0.6498
+      ],
+      "ndc_y": [
+        0.0697,
+        0.95
+      ],
+      "exposure": 0.35
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Thirty-one procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Thirty-two procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -37,6 +37,7 @@ Thirty-one procedurally built 3D scenes, each in its own top-level folder and ea
 | [sunken-shipwreck](sunken-shipwreck) | `/models/sunken-shipwreck` | `model.glb` · 667 KB | The Sunken Hoard: low-poly underwater diorama on a 2.5 m hex seabed — broken galleon heeled 20°, 72 instanced gold coins, 10 corals, 9 kelp strands and 15 fish looping over 96 frames, one noise-gobo caustic light |
 | [alchemists-workshop](alchemists-workshop) | `/models/alchemists-workshop` | `model.glb` · 889 KB | The Verdant Crucible: low-poly isometric alchemist's workshop on a 2 × 2 m chamfered plinth — 69 flat-shaded props (green elixir cauldron, 12 potion bottles in 5 colours, tilted-book bookcase, hanging lantern) between two 1.6 m plank walls, 12,390 tris |
 | [mountain-shrine](mountain-shrine) | `/models/mountain-shrine` | `model.glb` · 874 KB | Sakura Summit Shrine: floating low-poly island at dusk — 0.60 m torii, curved two-tier shrine roof, 14 winding stone steps, two glowing lanterns, 32-cluster cherry tree and 150 Geometry Nodes petals kept clear of the stairs, 11,238 tris |
+| [wizard-tower-cutaway](wizard-tower-cutaway) | `/models/wizard-tower-cutaway` | `model.glb` · 1.1 MB | The Cutaway Spire: 3 m × R1 m wizard tower opened by a live 90° Exact Boolean — three lit floors (library, telescope + star charts, levitating orb bobbing 0.05 m over a 48-frame loop), spiral stair, 12-segment tiled cone roof, 0 non-manifold shell edges, 18,191 tris |
 
 ## Shared project layout
 

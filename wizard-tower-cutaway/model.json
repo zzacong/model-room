@@ -1,0 +1,25 @@
+{
+  "title": "The Cutaway Spire",
+  "description": "A low-poly wizard tower sliced open by a live 90-degree Boolean cutaway. Three lit floors spiral past a book-walled library, a brass telescope under glowing star charts, and a crystal orb that bobs on a seamless 48-frame loop beneath a 12-segment tiled cone roof.",
+  "tags": [
+    "Low-poly diorama",
+    "Wizard tower",
+    "Cutaway",
+    "Animated",
+    "Emissive"
+  ],
+  "shape": "tall",
+  "accent": "#9B7BFF",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.12,
+    "bloom": 0.42,
+    "bloomThreshold": 0.8,
+    "environmentIntensity": 0.72,
+    "heroDirection": [
+      0.1705,
+      0.1908,
+      0.9667
+    ]
+  }
+}

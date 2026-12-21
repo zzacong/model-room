@@ -1,0 +1,1997 @@
+{
+  "file": "model.glb",
+  "bytes": 1104072,
+  "megabytes": 1.053,
+  "blender_evaluated_triangles": 18191,
+  "per_object_triangles": {
+    "Base_Rock": 283,
+    "Floor_Library_Slab": 200,
+    "Floor_Observatory_Slab": 368,
+    "Floor_Study_Slab": 368,
+    "Lib_Armchair": 216,
+    "Lib_BookStacks": 188,
+    "Lib_Bookcase_1": 847,
+    "Lib_Bookcase_2": 886,
+    "Lib_Bookcase_3": 952,
+    "Lib_Chandelier": 708,
+    "Lib_Rug": 166,
+    "Lib_Table": 418,
+    "Obs_Chart_Table": 450,
+    "Obs_Chart_Wall": 480,
+    "Obs_Clutter": 260,
+    "Obs_FloorMedallion": 136,
+    "Obs_Globe": 564,
+    "Obs_StarLantern": 140,
+    "Obs_Telescope": 630,
+    "Orb_Crystal": 144,
+    "Roof_Core": 22,
+    "Roof_Eave": 288,
+    "Roof_Finial": 98,
+    "Roof_Ribs": 192,
+    "Roof_Tiles": 360,
+    "Shell_Tower": 3796,
+    "Stair_Balusters": 736,
+    "Stair_Handrail": 388,
+    "Stair_Newel": 92,
+    "Stair_Treads": 672,
+    "Study_Banner": 173,
+    "Study_Bookcase": 706,
+    "Study_Candles": 132,
+    "Study_Dais": 564,
+    "Study_Desk": 342,
+    "Study_MagicRing": 576,
+    "Study_RuneInlay": 650
+  },
+  "counts": {
+    "nodes": 37,
+    "meshes": 37,
+    "primitives": 242,
+    "materials": 79,
+    "textures": 0,
+    "images": 0,
+    "animations": 1,
+    "skins": 0,
+    "cameras": 0
+  },
+  "glb_triangles": {
+    "unique_mesh": 18191,
+    "rendered": 18191,
+    "mesh_verts": 36287,
+    "per_mesh": [
+      283,
+      200,
+      368,
+      368,
+      216,
+      847,
+      886,
+      952,
+      188,
+      708,
+      166,
+      418,
+      450,
+      480,
+      260,
+      136,
+      564,
+      140,
+      630,
+      144,
+      22,
+      288,
+      98,
+      192,
+      360,
+      3796,
+      736,
+      388,
+      92,
+      672,
+      173,
+      706,
+      132,
+      564,
+      342,
+      576,
+      650
+    ]
+  },
+  "attributes": [
+    "NORMAL",
+    "POSITION"
+  ],
+  "bounds_gltf_yup_min": [
+    -1.275,
+    -0.64,
+    -1.23456
+  ],
+  "bounds_gltf_yup_max": [
+    1.33976,
+    4.504,
+    1.35322
+  ],
+  "gltf_extensions_used": [
+    "KHR_materials_emissive_strength"
+  ],
+  "gltf_extensions_required": [],
+  "scene_roots": [
+    "Base_Rock",
+    "Floor_Library_Slab",
+    "Floor_Observatory_Slab",
+    "Floor_Study_Slab",
+    "Lib_Armchair",
+    "Lib_Bookcase_1",
+    "Lib_Bookcase_2",
+    "Lib_Bookcase_3",
+    "Lib_BookStacks",
+    "Lib_Chandelier",
+    "Lib_Rug",
+    "Lib_Table",
+    "Obs_Chart_Table",
+    "Obs_Chart_Wall",
+    "Obs_Clutter",
+    "Obs_FloorMedallion",
+    "Obs_Globe",
+    "Obs_StarLantern",
+    "Obs_Telescope",
+    "Orb_Crystal",
+    "Roof_Core",
+    "Roof_Eave",
+    "Roof_Finial",
+    "Roof_Ribs",
+    "Roof_Tiles",
+    "Shell_Tower",
+    "Stair_Balusters",
+    "Stair_Handrail",
+    "Stair_Newel",
+    "Stair_Treads",
+    "Study_Banner",
+    "Study_Bookcase",
+    "Study_Candles",
+    "Study_Dais",
+    "Study_Desk",
+    "Study_MagicRing",
+    "Study_RuneInlay"
+  ],
+  "node_names": [
+    "Base_Rock",
+    "Floor_Library_Slab",
+    "Floor_Observatory_Slab",
+    "Floor_Study_Slab",
+    "Lib_Armchair",
+    "Lib_Bookcase_1",
+    "Lib_Bookcase_2",
+    "Lib_Bookcase_3",
+    "Lib_BookStacks",
+    "Lib_Chandelier",
+    "Lib_Rug",
+    "Lib_Table",
+    "Obs_Chart_Table",
+    "Obs_Chart_Wall",
+    "Obs_Clutter",
+    "Obs_FloorMedallion",
+    "Obs_Globe",
+    "Obs_StarLantern",
+    "Obs_Telescope",
+    "Orb_Crystal",
+    "Roof_Core",
+    "Roof_Eave",
+    "Roof_Finial",
+    "Roof_Ribs",
+    "Roof_Tiles",
+    "Shell_Tower",
+    "Stair_Balusters",
+    "Stair_Handrail",
+    "Stair_Newel",
+    "Stair_Treads",
+    "Study_Banner",
+    "Study_Bookcase",
+    "Study_Candles",
+    "Study_Dais",
+    "Study_Desk",
+    "Study_MagicRing",
+    "Study_RuneInlay"
+  ],
+  "materials_count": 79,
+  "emissive_materials": [
+    "Chart_Paper",
+    "Emit_Candle_Wax",
+    "Emit_Chart_Line",
+    "Emit_Crystal_Teal",
+    "Emit_Flame_Blue",
+    "Emit_Flame_Warm",
+    "Emit_Grimoire_Rune",
+    "Emit_Lens_Cyan",
+    "Emit_Orb_Core",
+    "Emit_Orb_Cyan",
+    "Emit_Orb_Deep",
+    "Emit_Orb_Mid",
+    "Emit_Orb_Violet",
+    "Emit_Potion_Amber",
+    "Emit_Potion_Green",
+    "Emit_Potion_Pink",
+    "Emit_Rune_Cyan",
+    "Emit_Rune_Violet",
+    "Emit_StarLantern",
+    "Emit_Star_Gold",
+    "Emit_Star_Tip"
+  ],
+  "materials": [
+    {
+      "name": "Rock_C",
+      "base": [
+        0.09305896610021591,
+        0.08228270709514618,
+        0.32314321398735046,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.88,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Rock_B",
+      "base": [
+        0.05951123684644699,
+        0.05448027700185776,
+        0.22322796285152435,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.9,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Rock_A",
+      "base": [
+        0.03560131415724754,
+        0.03310476616024971,
+        0.1441284716129303,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Rock_D",
+      "base": [
+        0.023153366521000862,
+        0.020288562402129173,
+        0.08865558356046677,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.94,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Emit_Crystal_Teal",
+      "base": [
+        0.061246052384376526,
+        0.7454041838645935,
+        0.6038273572921753,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.25,
+      "emissive": [
+        0.05525582926582265,
+        1,
+        0.7890410235602477
+      ],
+      "emissive_strength": 2.14708,
+      "emissive_total": 2.14708,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Floor_Library_Oak",
+      "base": [
+        0.3915724754333496,
+        0.16202937066555023,
+        0.04970656707882881,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Section_Cut",
+      "base": [
+        0.9301108717918396,
+        0.6444796919822693,
+        0.2622506618499756,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Floor_Observatory_Slate",
+      "base": [
+        0.028426039963960648,
+        0.04373503103852272,
+        0.2015562504529953,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Floor_Study_Plum",
+      "base": [
+        0.04666508734226227,
+        0.02518685907125473,
+        0.18782077729701996,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Dark",
+      "base": [
+        0.04666508734226227,
+        0.023153366521000862,
+        0.017641954123973846,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.7,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Fabric_Teal",
+      "base": [
+        0.02518685907125473,
+        0.27049779891967773,
+        0.2622506618499756,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.85,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Fabric_Cream",
+      "base": [
+        0.8227857351303101,
+        0.7083757519721985,
+        0.4969329833984375,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.9,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Walnut",
+      "base": [
+        0.10702310502529144,
+        0.04373503103852272,
+        0.024157632142305374,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.65,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Oak",
+      "base": [
+        0.48514994978904724,
+        0.22322796285152435,
+        0.07036009430885315,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Book_09_Magenta",
+      "base": [
+        0.5711248517036438,
+        0.07227185368537903,
+        0.34670406579971313,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Page_Cream",
+      "base": [
+        0.8713670969009399,
+        0.7605245113372803,
+        0.533276379108429,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.8,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Cream",
+      "base": [
+        0.68668532371521,
+        0.5394794940948486,
+        0.32314321398735046,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.7,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Book_05_Forest",
+      "base": [
+        0.04817182570695877,
+        0.27049779891967773,
+        0.10702310502529144,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Metal_Gold",
+      "base": [
+        0.8307698965072632,
+        0.4564110338687897,
+        0.06847816705703735,
+        1
+      ],
+      "metallic": 0.9,
+      "roughness": 0.28,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Book_08_Orange",
+      "base": [
+        0.7083757519721985,
+        0.18782077729701996,
+        0.03688944876194,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Book_10_Sky",
+      "base": [
+        0.1119324266910553,
+        0.3967552185058594,
+        0.7304607629776001,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Book_04_Violet",
+      "base": [
+        0.20863686501979828,
+        0.07036009430885315,
+        0.5972017645835876,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Book_06_Navy",
+      "base": [
+        0.028426039963960648,
+        0.07036009430885315,
+        0.37123769521713257,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Book_03_Mustard",
+      "base": [
+        0.7083757519721985,
+        0.3915724754333496,
+        0.0423114113509655,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Book_07_Cream",
+      "base": [
+        0.8069522380828857,
+        0.6653872728347778,
+        0.423267662525177,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Book_01_Crimson",
+      "base": [
+        0.44520118832588196,
+        0.0423114113509655,
+        0.06480326503515244,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Book_02_Teal",
+      "base": [
+        0.02518685907125473,
+        0.3324515223503113,
+        0.3324515223503113,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Metal_Brass",
+      "base": [
+        0.5840784311294556,
+        0.3049873113632202,
+        0.04970656707882881,
+        1
+      ],
+      "metallic": 0.85,
+      "roughness": 0.34,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Emit_Candle_Wax",
+      "base": [
+        1,
+        0.7991027235984802,
+        0.5028864741325378,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.5,
+        0.2920392155647278,
+        0.09391038864850998
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.5,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Emit_Flame_Warm",
+      "base": [
+        1,
+        0.38132601976394653,
+        0.0423114113509655,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "emissive": [
+        1,
+        0.32314321398735046,
+        0.027320891618728638
+      ],
+      "emissive_strength": 9,
+      "emissive_total": 9,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Emit_Potion_Pink",
+      "base": [
+        1,
+        0.11697066575288773,
+        0.44520118832588196,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.2,
+      "emissive": [
+        1,
+        0.07818742096424103,
+        0.3915724754333496
+      ],
+      "emissive_strength": 2.2,
+      "emissive_total": 2.2,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Obs_Globe_Teal",
+      "base": [
+        0.027320891618728638,
+        0.15592646598815918,
+        0.34191441535949707,
+        1
+      ],
+      "metallic": 0.1,
+      "roughness": 0.42,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Emit_Potion_Green",
+      "base": [
+        0.07036009430885315,
+        0.7454041838645935,
+        0.1946178376674652,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.2,
+      "emissive": [
+        0.0673079013143956,
+        1,
+        0.2178676649890267
+      ],
+      "emissive_strength": 1.57453,
+      "emissive_total": 1.57453,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Metal_Iron",
+      "base": [
+        0.023153366521000862,
+        0.026241222396492958,
+        0.061246052384376526,
+        1
+      ],
+      "metallic": 0.55,
+      "roughness": 0.5,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Carpet_Gold",
+      "base": [
+        0.6938717365264893,
+        0.37123769521713257,
+        0.052860647439956665,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.9,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Carpet_Red",
+      "base": [
+        0.2015562504529953,
+        0.023153366521000862,
+        0.05780543014407158,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.95,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Fabric_Crimson",
+      "base": [
+        0.35153260827064514,
+        0.02518685907125473,
+        0.061246052384376526,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.85,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Mahogany",
+      "base": [
+        0.2015562504529953,
+        0.045186202973127365,
+        0.02955683507025242,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Ink_Dark",
+      "base": [
+        0.0423114113509655,
+        0.028426039963960648,
+        0.05951123684644699,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.8,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Chart_Paper",
+      "base": [
+        0.8962693810462952,
+        0.7605245113372803,
+        0.4793201684951782,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.8,
+      "emissive": [
+        0.2868061955241963,
+        0.2433678381882345,
+        0.15338245049009203
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.28681,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Emit_Star_Gold",
+      "base": [
+        1,
+        0.6583748459815979,
+        0.1441284716129303,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.4,
+      "emissive": [
+        1,
+        0.6583748459815979,
+        0.1441284716129303
+      ],
+      "emissive_strength": 4,
+      "emissive_total": 4,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Emit_Chart_Line",
+      "base": [
+        0.21223075687885284,
+        0.7454041838645935,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "emissive": [
+        0.11443537473678589,
+        0.6583748459815979,
+        1
+      ],
+      "emissive_strength": 2.4,
+      "emissive_total": 2.4,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Emit_Flame_Blue",
+      "base": [
+        0.15896083414554596,
+        0.577580451965332,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "emissive": [
+        0.07818742096424103,
+        0.4564110338687897,
+        1
+      ],
+      "emissive_strength": 10,
+      "emissive_total": 10,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Carpet_Sky",
+      "base": [
+        0.04817182570695877,
+        0.15896083414554596,
+        0.4793201684951782,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.95,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Carpet_Navy",
+      "base": [
+        0.020288562402129173,
+        0.03310476616024971,
+        0.1946178376674652,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.95,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Emit_StarLantern",
+      "base": [
+        0.11443537473678589,
+        0.4564110338687897,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.2,
+      "emissive": [
+        0.01850022003054619,
+        0.2961382567882538,
+        1
+      ],
+      "emissive_strength": 2.3,
+      "emissive_total": 2.3,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Obs_Tube_Blue",
+      "base": [
+        0.023153366521000862,
+        0.07227185368537903,
+        0.34191441535949707,
+        1
+      ],
+      "metallic": 0.15,
+      "roughness": 0.32,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Emit_Lens_Cyan",
+      "base": [
+        0.15896083414554596,
+        0.68668532371521,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.15,
+      "emissive": [
+        0.11443537473678589,
+        0.577580451965332,
+        1
+      ],
+      "emissive_strength": 2.5,
+      "emissive_total": 2.5,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Emit_Orb_Core",
+      "base": [
+        0.05951123684644699,
+        0.6444796919822693,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.12,
+      "emissive": [
+        0.017641954123973846,
+        0.5149176716804504,
+        1
+      ],
+      "emissive_strength": 2.7,
+      "emissive_total": 2.7,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Emit_Orb_Mid",
+      "base": [
+        0.06847816705703735,
+        0.3324515223503113,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.16,
+      "emissive": [
+        0.028426039963960648,
+        0.23839756846427917,
+        1
+      ],
+      "emissive_strength": 2.3,
+      "emissive_total": 2.3,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Emit_Orb_Deep",
+      "base": [
+        0.2541520893573761,
+        0.14995978772640228,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.16,
+      "emissive": [
+        0.17464740574359894,
+        0.07227185368537903,
+        1
+      ],
+      "emissive_strength": 3,
+      "emissive_total": 3,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Emit_Orb_Cyan",
+      "base": [
+        0.03310476616024971,
+        0.577580451965332,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.25,
+      "emissive": [
+        0.005181516520678997,
+        0.4564110338687897,
+        1
+      ],
+      "emissive_strength": 3.2,
+      "emissive_total": 3.2,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Emit_Orb_Violet",
+      "base": [
+        0.2622506618499756,
+        0.10702310502529144,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.25,
+      "emissive": [
+        0.17144110798835754,
+        0.039546236395835876,
+        1
+      ],
+      "emissive_strength": 3.6,
+      "emissive_total": 3.6,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Roof_Soffit",
+      "base": [
+        0.0423114113509655,
+        0.024157632142305374,
+        0.07618538290262222,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.8,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Roof_Indigo",
+      "base": [
+        0.039546236395835876,
+        0.027320891618728638,
+        0.2541520893573761,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Roof_Fascia",
+      "base": [
+        0.02518685907125473,
+        0.01850022003054619,
+        0.1384316086769104,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Roof_Ridge",
+      "base": [
+        0.019382361322641373,
+        0.013702083379030228,
+        0.11697066575288773,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Emit_Star_Tip",
+      "base": [
+        1,
+        0.6583748459815979,
+        0.16202937066555023,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.4,
+      "emissive": [
+        1,
+        0.6583748459815979,
+        0.16202937066555023
+      ],
+      "emissive_strength": 4.5,
+      "emissive_total": 4.5,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Roof_Amethyst",
+      "base": [
+        0.14995978772640228,
+        0.06480326503515244,
+        0.6038273572921753,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.52,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Roof_Violet",
+      "base": [
+        0.08865558356046677,
+        0.05126945674419403,
+        0.5149176716804504,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.56,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Roof_Plum",
+      "base": [
+        0.2622506618499756,
+        0.0802198201417923,
+        0.6038273572921753,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.52,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Stone_Base",
+      "base": [
+        0.02518685907125473,
+        0.02955683507025242,
+        0.12213877588510513,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.88,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Stone_Outer_A",
+      "base": [
+        0.10702310502529144,
+        0.12477181851863861,
+        0.3915724754333496,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.88,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Stone_Outer_B",
+      "base": [
+        0.14995978772640228,
+        0.17464740574359894,
+        0.5028864741325378,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.86,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Stone_Outer_C",
+      "base": [
+        0.07227185368537903,
+        0.08650045841932297,
+        0.2961382567882538,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.9,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Stone_Outer_D",
+      "base": [
+        0.20507873594760895,
+        0.2345505803823471,
+        0.6038273572921753,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.84,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Stone_Trim",
+      "base": [
+        0.03433980792760849,
+        0.0423114113509655,
+        0.18782077729701996,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.8,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wall_Library_A",
+      "base": [
+        0.5840784311294556,
+        0.2541520893573761,
+        0.16826939582824707,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wall_Library_B",
+      "base": [
+        0.46207699179649353,
+        0.18782077729701996,
+        0.12743768095970154,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wall_Observatory_A",
+      "base": [
+        0.12477181851863861,
+        0.18447498977184296,
+        0.5394794940948486,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wall_Observatory_B",
+      "base": [
+        0.08437620848417282,
+        0.12743768095970154,
+        0.423267662525177,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wall_Study_A",
+      "base": [
+        0.2961382567882538,
+        0.18782077729701996,
+        0.6444796919822693,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wall_Study_B",
+      "base": [
+        0.21223075687885284,
+        0.12743768095970154,
+        0.5149176716804504,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Cherry",
+      "base": [
+        0.35153260827064514,
+        0.11953842639923096,
+        0.045186202973127365,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Fabric_Indigo",
+      "base": [
+        0.04373503103852272,
+        0.04970656707882881,
+        0.3324515223503113,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.85,
+      "emissive": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "emissive_strength": 1.0,
+      "emissive_total": 0.0,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": []
+    },
+    {
+      "name": "Emit_Potion_Amber",
+      "base": [
+        1,
+        0.43415364623069763,
+        0.0423114113509655,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.2,
+      "emissive": [
+        1,
+        0.35153260827064514,
+        0.023153366521000862
+      ],
+      "emissive_strength": 2,
+      "emissive_total": 2,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Emit_Rune_Cyan",
+      "base": [
+        0.15896083414554596,
+        0.8227857351303101,
+        0.9046611785888672,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "emissive": [
+        0.10230808092809782,
+        0.8737493184813624,
+        1
+      ],
+      "emissive_strength": 3.10773,
+      "emissive_total": 3.10773,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Emit_Rune_Violet",
+      "base": [
+        0.37123769521713257,
+        0.2015562504529953,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "emissive": [
+        0.32314321398735046,
+        0.14702726900577545,
+        1
+      ],
+      "emissive_strength": 3.5,
+      "emissive_total": 3.5,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Emit_Grimoire_Rune",
+      "base": [
+        0.2746773064136505,
+        0.8713670969009399,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.4,
+      "emissive": [
+        0.16826939582824707,
+        0.8069522380828857,
+        1
+      ],
+      "emissive_strength": 3,
+      "emissive_total": 3,
+      "alpha_mode": "OPAQUE",
+      "double_sided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    }
+  ],
+  "animation": {
+    "name": "Orb_Bob_48f",
+    "channels": [
+      {
+        "node": "Orb_Crystal",
+        "path": "translation",
+        "keys": 49,
+        "interpolation": "LINEAR",
+        "t0": 0.0,
+        "t1": 2.0,
+        "first": [
+          0.13,
+          2.58,
+          -0.06
+        ],
+        "last": [
+          0.13,
+          2.58,
+          -0.06
+        ],
+        "first_last_delta": 0.0,
+        "y_min": 2.555,
+        "y_max": 2.605,
+        "y_peak_to_peak": 0.05,
+        "x_const": true,
+        "z_const": true,
+        "max_sine_error_m": 1.1444091807533141e-07
+      },
+      {
+        "node": "Orb_Crystal",
+        "path": "rotation",
+        "keys": 49,
+        "interpolation": "LINEAR",
+        "t0": 0.0,
+        "t1": 2.0,
+        "first": [
+          0.0,
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "last": [
+          0.0,
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "first_last_delta": 0.0,
+        "rotation_first_last_abs_dot": 1.0,
+        "rotation_step_deg_min": 7.4999,
+        "rotation_step_deg_max": 7.5001
+      },
+      {
+        "node": "Orb_Crystal",
+        "path": "scale",
+        "keys": 49,
+        "interpolation": "LINEAR",
+        "t0": 0.0,
+        "t1": 2.0,
+        "first": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "last": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "first_last_delta": 0.0
+      }
+    ],
+    "duration_s": 2.0,
+    "orb_translation_ok": true,
+    "orb_rotation_ok": true
+  },
+  "problems": [],
+  "all_passed": true
+}
