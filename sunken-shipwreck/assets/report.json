@@ -1,0 +1,2104 @@
+{
+  "project": "sunken-shipwreck",
+  "title": "The Sunken Hoard",
+  "audit": {
+    "total_checks": 47,
+    "passed": 47,
+    "failed": 0,
+    "summary": "AUDIT SUMMARY 47/47 checks passed",
+    "elapsed_s": 0.12,
+    "generated_local": "2026-12-21 16:59:41"
+  },
+  "figures": {
+    "slab_hexagon": {
+      "circumradius_m": 1.25,
+      "across_corners_m": 2.5,
+      "inradius_m": 1.08253,
+      "across_flats_m": 2.16506
+    },
+    "slab_thickness_m": 0.34,
+    "hull_tilt_deg": 20.0,
+    "hull": {
+      "break_gap_m": 0.1586,
+      "rib_frames": 9,
+      "exposed_rib_frames": 3,
+      "parts": 7,
+      "materials": 23,
+      "scale": 1.22
+    },
+    "bow_burial": {
+      "bow_zone_design_x_min": 0.3,
+      "bow_zone_length_m": 0.244,
+      "vertices_bow_zone": 33,
+      "vertices_below_sand": 15,
+      "buried_fraction": 0.4545,
+      "mean_depth_below_sand_m": 0.0468,
+      "max_depth_below_sand_m": 0.119
+    },
+    "chest": {
+      "lid_open_deg": 108.0,
+      "scale": 1.24,
+      "position_xy": [
+        0.6,
+        -0.43
+      ]
+    },
+    "coins": {
+      "instances": 72,
+      "unique_mesh_datablocks": 1,
+      "mesh_name": "Coin_SourceMesh",
+      "triangles_per_coin": 72,
+      "realized_triangles": 5184,
+      "sides": 12
+    },
+    "coin_spill": {
+      "in_chest": 12,
+      "tumbling_stream": 26,
+      "landing_scatter": 34,
+      "mean_z_chest_m": 0.2745,
+      "mean_z_scatter_m": 0.0614,
+      "vertical_drop_m": 0.2131,
+      "max_horizontal_reach_from_chest_m": 0.5843,
+      "flow_z_span_m": 0.1705,
+      "min_clearance_above_sand_m": 0.004,
+      "coins_outside_hex": 0,
+      "landing_dune_relief_m": 0.0251
+    },
+    "treasure_extras": {
+      "gems": 7,
+      "gem_materials": [
+        "Gem_Amethyst",
+        "Gem_Emerald",
+        "Gem_Ruby",
+        "Gem_Sapphire"
+      ],
+      "goblet_triangles": 116
+    },
+    "corals": {
+      "count": 10,
+      "triangles": 2306,
+      "materials": [
+        "Coral_Amber",
+        "Coral_AmberGroove",
+        "Coral_Magenta",
+        "Coral_MagentaRim",
+        "Coral_Orange",
+        "Coral_OrangeRim",
+        "Coral_Orchid",
+        "Coral_OrchidTip",
+        "Coral_Pink",
+        "Coral_PinkTip",
+        "Coral_Purple",
+        "Coral_PurpleRim",
+        "Coral_Red",
+        "Coral_RedTip",
+        "Coral_Rose",
+        "Coral_RoseTip",
+        "Coral_Salmon",
+        "Coral_SalmonGroove",
+        "Coral_TubeInside",
+        "Coral_Violet",
+        "Coral_VioletTip"
+      ],
+      "clusters": [
+        {
+          "name": "Coral_01_Staghorn_Red",
+          "kind": "branch",
+          "xy": [
+            -0.88,
+            0.44
+          ],
+          "triangles": 336,
+          "palette": "Coral_Red/Coral_RedTip",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 20.0
+        },
+        {
+          "name": "Coral_02_Staghorn_Rose",
+          "kind": "branch",
+          "xy": [
+            -0.25,
+            -0.8
+          ],
+          "triangles": 336,
+          "palette": "Coral_Rose/Coral_RoseTip",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 140.0
+        },
+        {
+          "name": "Coral_03_Staghorn_Violet",
+          "kind": "branch",
+          "xy": [
+            0.88,
+            0.27
+          ],
+          "triangles": 336,
+          "palette": "Coral_Violet/Coral_VioletTip",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 250.0
+        },
+        {
+          "name": "Coral_04_Brain_Salmon",
+          "kind": "brain",
+          "xy": [
+            -0.62,
+            -0.55
+          ],
+          "triangles": 100,
+          "palette": "Coral_Salmon/Coral_SalmonGroove",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 10.0
+        },
+        {
+          "name": "Coral_05_Brain_Amber",
+          "kind": "brain",
+          "xy": [
+            0.99,
+            -0.24
+          ],
+          "triangles": 100,
+          "palette": "Coral_Amber/Coral_AmberGroove",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 75.0
+        },
+        {
+          "name": "Coral_06_Tube_Orange",
+          "kind": "tube",
+          "xy": [
+            0.1,
+            -0.88
+          ],
+          "triangles": 240,
+          "palette": "Coral_Orange/Coral_OrangeRim",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": -15.0
+        },
+        {
+          "name": "Coral_07_Tube_Magenta",
+          "kind": "tube",
+          "xy": [
+            -0.97,
+            0.05
+          ],
+          "triangles": 240,
+          "palette": "Coral_Magenta/Coral_MagentaRim",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 60.0
+        },
+        {
+          "name": "Coral_08_Tube_Purple",
+          "kind": "tube",
+          "xy": [
+            0.46,
+            0.84
+          ],
+          "triangles": 240,
+          "palette": "Coral_Purple/Coral_PurpleRim",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 200.0
+        },
+        {
+          "name": "Coral_09_Fan_Orchid",
+          "kind": "fan",
+          "xy": [
+            -0.32,
+            0.92
+          ],
+          "triangles": 189,
+          "palette": "Coral_Orchid/Coral_OrchidTip",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 8.0
+        },
+        {
+          "name": "Coral_10_Fan_Coral",
+          "kind": "fan",
+          "xy": [
+            0.03,
+            0.97
+          ],
+          "triangles": 189,
+          "palette": "Coral_Pink/Coral_PinkTip",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": -22.0
+        }
+      ]
+    },
+    "kelp": {
+      "strands": 9,
+      "triangles": 562,
+      "strand_rows": [
+        {
+          "name": "Kelp_01",
+          "triangles": 56,
+          "height_m": 0.71,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -1.0,
+            0.34
+          ],
+          "base_z": -0.0061
+        },
+        {
+          "name": "Kelp_02",
+          "triangles": 78,
+          "height_m": 0.85,
+          "z_levels": 19,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.86,
+            0.6
+          ],
+          "base_z": -0.0101
+        },
+        {
+          "name": "Kelp_03",
+          "triangles": 52,
+          "height_m": 0.77,
+          "z_levels": 13,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.55,
+            0.8
+          ],
+          "base_z": 0.0094
+        },
+        {
+          "name": "Kelp_04",
+          "triangles": 56,
+          "height_m": 0.63,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.24,
+            0.95
+          ],
+          "base_z": -0.0037
+        },
+        {
+          "name": "Kelp_05",
+          "triangles": 78,
+          "height_m": 0.83,
+          "z_levels": 19,
+          "main_blade_segments": 7,
+          "base_xy": [
+            0.2,
+            0.93
+          ],
+          "base_z": 0.0044
+        },
+        {
+          "name": "Kelp_06",
+          "triangles": 56,
+          "height_m": 0.71,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            0.56,
+            0.79
+          ],
+          "base_z": 0.0357
+        },
+        {
+          "name": "Kelp_07",
+          "triangles": 78,
+          "height_m": 0.86,
+          "z_levels": 19,
+          "main_blade_segments": 7,
+          "base_xy": [
+            0.93,
+            0.48
+          ],
+          "base_z": -0.0091
+        },
+        {
+          "name": "Kelp_08",
+          "triangles": 56,
+          "height_m": 0.64,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            1.04,
+            0.06
+          ],
+          "base_z": 0.0271
+        },
+        {
+          "name": "Kelp_09",
+          "triangles": 52,
+          "height_m": 0.59,
+          "z_levels": 13,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.94,
+            -0.27
+          ],
+          "base_z": 0.0095
+        }
+      ]
+    },
+    "fish": {
+      "instances": 15,
+      "unique_mesh_datablocks": 1,
+      "mesh_name": "Fish_SourceMesh",
+      "triangles_per_fish": 83,
+      "realized_triangles": 1245
+    },
+    "fish_path": {
+      "min_path_length_m": 4.289,
+      "max_path_length_m": 5.364,
+      "min_xy_enclosed_area_m2": 1.181,
+      "max_heading_error_deg": 8.137,
+      "max_loop_closure_error_m": 0.0,
+      "min_z_m": 0.484,
+      "max_z_m": 0.925
+    },
+    "fish_clearance": {
+      "min_center_to_surface_m": 0.0923,
+      "frame": 9,
+      "fish": "Fish_07",
+      "nearest_object": "Kelp_01"
+    },
+    "depth_world": {
+      "stops_hex": [
+        "#020A14",
+        "#041C2B",
+        "#083848",
+        "#0E5E73",
+        "#17879B",
+        "#38C2CC"
+      ],
+      "stop_positions": [
+        0.0,
+        0.26,
+        0.46,
+        0.64,
+        0.82,
+        1.0
+      ],
+      "ambient_strength": 0.5,
+      "camera_backdrop_strength": 1.35
+    },
+    "depth_volume": {
+      "object": "Ocean_Volume",
+      "material": "Ocean_Haze",
+      "density": 0.0085,
+      "anisotropy": 0.42,
+      "scatter_color_hex": "#A9E4EE",
+      "in_studio_only": true,
+      "size_m": [
+        13.0,
+        13.0,
+        7.0
+      ]
+    },
+    "caustic_veil": {
+      "triangles": 324,
+      "clearance_above_sand_m": {
+        "min": 0.008,
+        "mean": 0.008,
+        "max": 0.008
+      },
+      "inside_hex": true
+    },
+    "glb_depth_approx": {
+      "fx_nodes": [
+        "FX_CausticVeil",
+        "FX_Bubbles",
+        "FX_LightShaft_01",
+        "FX_LightShaft_02",
+        "FX_LightShaft_03",
+        "FX_LightShaft_04",
+        "FX_LightShaft_05"
+      ],
+      "fx_triangles": 484,
+      "FX_CausticGlow": {
+        "alphaMode": "BLEND",
+        "emissive": [
+          0.167,
+          0.932,
+          0.881
+        ]
+      },
+      "FX_Shaft": {
+        "alphaMode": "BLEND",
+        "emissive": [
+          0.192,
+          0.565,
+          0.7
+        ]
+      }
+    },
+    "light": {
+      "count_light_objects": 1,
+      "name": "Caustic_Light",
+      "type": "SPOT",
+      "location": [
+        0.88,
+        -1.05,
+        3.4
+      ],
+      "aim": [
+        -0.2469,
+        0.3031,
+        -0.9204
+      ],
+      "aim_down_cosine": 0.92042,
+      "energy_w": 2560.0,
+      "spot_size_deg": 64.0,
+      "spot_blend": 0.42,
+      "shadow_soft_size_m": 0.03
+    },
+    "light_caustic_nodes": {
+      "noise_texture_count": 2,
+      "noise_scales": [
+        1.55,
+        4.3
+      ],
+      "ramp_colors_hex": [
+        "#2E7A92",
+        "#8FD9E4",
+        "#FFEFD2",
+        "#FFF8E6"
+      ],
+      "node_types": [
+        "ShaderNodeEmission",
+        "ShaderNodeMapping",
+        "ShaderNodeMath",
+        "ShaderNodeOutputLight",
+        "ShaderNodeTexCoord",
+        "ShaderNodeTexNoise",
+        "ShaderNodeValToRGB"
+      ],
+      "chain_noise_to_emission_colour_to_output": true
+    },
+    "triangles": {
+      "diorama_total": 14250,
+      "budget": 35000,
+      "by_group": {
+        "chest": 839,
+        "coins": 5184,
+        "corals": 2306,
+        "fish": 1245,
+        "fx": 484,
+        "kelp": 562,
+        "seabed": 806,
+        "treasure_extra": 172,
+        "wreck": 2652
+      },
+      "diorama_mesh_objects": 130,
+      "unique_mesh_triangles_glb": 7976,
+      "rendered_triangles_glb": 14250
+    },
+    "glb_instancing": {
+      "coin_nodes": 72,
+      "coin_mesh_ids": [
+        4
+      ],
+      "coin_mesh_name": "Coin_SourceMesh",
+      "coin_triangles_per_mesh": 72,
+      "fish_nodes": 15,
+      "fish_mesh_ids": [
+        15
+      ],
+      "fish_mesh_name": "Fish_SourceMesh",
+      "fish_triangles_per_mesh": 83
+    },
+    "glb": {
+      "nodes": 132,
+      "meshes": 45,
+      "materials": 84,
+      "textures": 0,
+      "images": 0,
+      "animations": 1,
+      "skins": 0,
+      "cameras": 0,
+      "lights": 0,
+      "bytes": 682988,
+      "megabytes": 0.651,
+      "extensions_used": [
+        "KHR_materials_emissive_strength"
+      ],
+      "extensions_required": [],
+      "generator": "Khronos glTF Blender I/O v5.3.43"
+    },
+    "loop": {
+      "fps": 24.0,
+      "frame_start": 1,
+      "frame_end": 97,
+      "unique_frames": 96,
+      "intervals": 96,
+      "duration_s": 4.0
+    },
+    "frame1_vs_frame97": {
+      "animated_objects_compared": 24,
+      "max_matrix_element_delta": 0.0,
+      "worst_object": "Fish_01",
+      "all_objects_max_delta": 0.0
+    },
+    "fcurves": {
+      "total_fcurves": 132,
+      "expected": 132,
+      "keys_per_fcurve": [
+        97
+      ],
+      "interpolation": [
+        "LINEAR"
+      ],
+      "max_first_last_key_delta": 0.0,
+      "keys_not_on_frames_1_to_97": 0
+    },
+    "motion": {
+      "kelp_max_matrix_delta_range": [
+        0.137,
+        0.2141
+      ],
+      "fish_max_matrix_delta_range_m": [
+        1.7512,
+        2.7388
+      ]
+    },
+    "glb_clip": {
+      "animations": 1,
+      "name": "OceanLoop_96f",
+      "channels": 72,
+      "channel_paths": {
+        "translation": 24,
+        "rotation": 24,
+        "scale": 24
+      },
+      "moving_channels": {
+        "translation": 15,
+        "rotation": 24,
+        "scale": 0
+      },
+      "animated_targets": 24,
+      "kelp_targets": 9,
+      "fish_targets": 15,
+      "keys_per_channel": [
+        97
+      ],
+      "interpolation": [
+        "LINEAR"
+      ],
+      "time_start_s": 0.0,
+      "time_end_s": 4.0,
+      "duration_s": 4.0,
+      "max_first_last_key_delta": 0.0,
+      "per_object_max_first_last_delta": {
+        "Fish_01": 0.0,
+        "Fish_02": 0.0,
+        "Fish_03": 0.0,
+        "Fish_04": 0.0,
+        "Fish_05": 0.0,
+        "Fish_06": 0.0,
+        "Fish_07": 0.0,
+        "Fish_08": 0.0,
+        "Fish_09": 0.0,
+        "Fish_10": 0.0,
+        "Fish_11": 0.0,
+        "Fish_12": 0.0,
+        "Fish_13": 0.0,
+        "Fish_14": 0.0,
+        "Fish_15": 0.0,
+        "Kelp_01": 0.0,
+        "Kelp_02": 0.0,
+        "Kelp_03": 0.0,
+        "Kelp_04": 0.0,
+        "Kelp_05": 0.0,
+        "Kelp_06": 0.0,
+        "Kelp_07": 0.0,
+        "Kelp_08": 0.0,
+        "Kelp_09": 0.0
+      }
+    },
+    "glb_tilt_deg": 20.0,
+    "manifest": {
+      "title": "The Sunken Hoard",
+      "description_chars": 301,
+      "tags": [
+        "Low-poly diorama",
+        "Underwater",
+        "Animated",
+        "Shipwreck"
+      ],
+      "shape": "wide",
+      "accent": "#F2C14E",
+      "viewer": {
+        "defaultView": "hero",
+        "exposure": 1.0,
+        "bloom": 0.2,
+        "bloomThreshold": 0.9,
+        "environmentIntensity": 0.85,
+        "heroDirection": [
+          0.33,
+          0.38,
+          0.865
+        ]
+      }
+    },
+    "hero_camera": {
+      "blender_location": [
+        2.8261,
+        -7.3846,
+        3.5692
+      ],
+      "toward_camera_gltf": [
+        0.3285,
+        0.3804,
+        0.8645
+      ],
+      "heroDirection": [
+        0.33,
+        0.38,
+        0.865
+      ],
+      "cosine": 0.999999,
+      "lens_mm": 80.0,
+      "resolution": [
+        1600,
+        1000
+      ]
+    },
+    "outputs": {
+      "renders": {
+        "hero.png": {
+          "exists": true,
+          "width": 1600,
+          "height": 1000,
+          "bytes": 1803050
+        },
+        "detail.png": {
+          "exists": true,
+          "width": 1600,
+          "height": 1000,
+          "bytes": 1957861
+        },
+        "top.png": {
+          "exists": true,
+          "width": 1600,
+          "height": 1000,
+          "bytes": 1933801
+        },
+        "frame48.png": {
+          "exists": true,
+          "width": 1600,
+          "height": 1000,
+          "bytes": 1805960
+        },
+        "caustics.png": {
+          "exists": true,
+          "width": 1600,
+          "height": 1000,
+          "bytes": 1805071
+        }
+      },
+      "thumbnail.webp": {
+        "exists": true,
+        "bytes": 127206,
+        "webp": true
+      },
+      "scene.blend_bytes": 524488,
+      "model.glb_bytes": 682988
+    }
+  },
+  "checks": [
+    {
+      "id": "SLAB-1",
+      "group": "slab",
+      "label": "Seabed_Slab mesh exists at the world origin in SunkenHoard",
+      "status": "PASS",
+      "measured": "present, parent=None, loc=[0.0, 0.0, 0.0]",
+      "target": "mesh object, no parent, location (0,0,0)",
+      "detail": {
+        "object": "Seabed_Slab"
+      }
+    },
+    {
+      "id": "SLAB-2",
+      "group": "slab",
+      "label": "Exactly 6 top-rim corners lie on radius 1.25 m at 60 deg spacing",
+      "status": "PASS",
+      "measured": "rim vertices=36, corner vertices=6, radius 1.25000..1.25000 m, angles [240.0, 300.0, 0.0, 60.0, 120.0, 180.0]",
+      "target": "6 corners at r=1.2500 +-0.0005 m, 60.00 deg apart; 36 boundary vertices total",
+      "detail": {
+        "rim_vertex_count": 36,
+        "corner_radii_m": [
+          1.25,
+          1.25,
+          1.25,
+          1.25,
+          1.25,
+          1.25
+        ],
+        "corner_angles_deg": [
+          240.0,
+          300.0,
+          0.0,
+          60.0,
+          120.0,
+          180.0
+        ]
+      }
+    },
+    {
+      "id": "SLAB-3",
+      "group": "slab",
+      "label": "Regular hexagon: across-corners 2.500 m, across-flats 2.165 m",
+      "status": "PASS",
+      "measured": "across-corners 2.5000..2.5000 m; apothems 1.0825..1.0825 m -> across-flats 2.1651 m",
+      "target": "across-corners 2.500 +-0.003 m; across-flats 2.165 +-0.004 m",
+      "detail": {
+        "circumradius_m": 1.25,
+        "across_corners_m": 2.5,
+        "inradius_m": 1.08253,
+        "across_flats_m": 2.16506
+      }
+    },
+    {
+      "id": "SLAB-4",
+      "group": "slab",
+      "label": "Slab thickness and vertical position",
+      "status": "PASS",
+      "measured": "top rim z = 0.00000 m, bottom z = -0.34000 m, thickness = 0.3400 m (rim strata at z = -0.078 / -0.195 / -0.340 m)",
+      "target": "top rim z=0.000 m, bottom z=-0.340 m, thickness 0.340 +-0.005 m"
+    },
+    {
+      "id": "SLAB-5",
+      "group": "slab",
+      "label": "Sand-top vertices match the analytic sand_height(x, y) (used for bow-burial containment)",
+      "status": "PASS",
+      "measured": "91 interior top vertices, max |z - sand_height| = 2.06e-08 m, z range -0.0002..0.1361 m",
+      "target": ">= 80 vertices; max error < 5e-4 m"
+    },
+    {
+      "id": "SLAB-6",
+      "group": "slab",
+      "label": "Faceted sand top: triangles, sand palette and dune relief",
+      "status": "PASS",
+      "measured": "top triangles=216 (slab total 468), sand materials=['Sand_Cream', 'Sand_Gold', 'Sand_Shade', 'Sand_Warm', 'Sand_Wet'] (5), highest interior sand vertex z=0.1361 m",
+      "target": ">= 200 top triangles, >= 4 sand materials, interior dune/shoulder peak > 0.10 m"
+    },
+    {
+      "id": "WRECK-1",
+      "group": "wreck",
+      "label": "Hull tilt: angle between hull local +Z (deck normal / local up) and world +Z",
+      "status": "PASS",
+      "measured": "measured 20.00000 deg (decomposition: trim 12.000 deg bow-down pitch, roll 16.119 deg to the camera side, yaw 167.00 deg; cos(tilt)=cos(trim)cos(roll))",
+      "target": "20.00 +-0.05 deg",
+      "detail": {
+        "roll_deg": -16.11925,
+        "trim_pitch_deg": 12.0,
+        "yaw_deg": 167.0
+      }
+    },
+    {
+      "id": "WRECK-2",
+      "group": "wreck",
+      "label": "Every wreck part inherits the same 20 deg tilt (single rigid Wreck_Root frame)",
+      "status": "PASS",
+      "measured": "7 mesh parts: Wreck_Deck 20.000 deg, Wreck_Hull 20.000 deg, Wreck_Masts 20.000 deg, Wreck_Portholes 20.000 deg, Wreck_Rails 20.000 deg, Wreck_Ribs 20.000 deg, Wreck_Splinters 20.000 deg",
+      "target": "7 parts (Hull, Stern-in-Hull, Ribs, Deck, Rails, Portholes, Masts, Splinters), all 20.00 +-0.05 deg",
+      "detail": {
+        "Wreck_Deck": 20.0,
+        "Wreck_Hull": 20.0,
+        "Wreck_Masts": 20.0,
+        "Wreck_Portholes": 20.0,
+        "Wreck_Rails": 20.0,
+        "Wreck_Ribs": 20.0,
+        "Wreck_Splinters": 20.0
+      }
+    },
+    {
+      "id": "WRECK-3",
+      "group": "wreck",
+      "label": "Hull is visibly broken: severed stern gap, exposed rib skeleton, planked/ribbed/porthole/sail detail",
+      "status": "PASS",
+      "measured": "break gap 0.1586 m between main hull and displaced stern; 9 rib frames (3 exposed across the break at design x=[-0.457, -0.3, -0.252]); 23 materials incl. planking, deck, rails, portholes, glowing stern windows, tattered sail, mast stubs, bowsprit",
+      "target": "gap > 0.08 m, 9 rib frames with 3 frames exposed at the break, all detail materials present",
+      "detail": {
+        "exposed_rib_design_x": [
+          -0.457,
+          -0.3,
+          -0.252
+        ],
+        "missing_materials": []
+      }
+    },
+    {
+      "id": "WRECK-4",
+      "group": "wreck",
+      "label": "Bow half-buried in the sand mound: hull bow vertices below analytic sand surface",
+      "status": "PASS",
+      "measured": "15/33 bow-zone vertices below sand = 45.5% buried (zone = hull-local forward 0.244 m of the 1.41 m hull; mean depth 0.0468 m, max 0.119 m)",
+      "target": "38%..62% of bow-zone vertices below the local sand surface",
+      "detail": {
+        "bow_zone_design_x_min": 0.3,
+        "bow_zone_length_m": 0.244,
+        "vertices_bow_zone": 33,
+        "vertices_below_sand": 15,
+        "buried_fraction": 0.4545,
+        "mean_depth_below_sand_m": 0.0468,
+        "max_depth_below_sand_m": 0.119
+      }
+    },
+    {
+      "id": "WRECK-5",
+      "group": "wreck",
+      "label": "Bow sand mound is a real dune above the surrounding seabed",
+      "status": "PASS",
+      "measured": "mound peak sand z = 0.1393 m at (-0.52, 0.135); mean ring (r=0.45 m) z = 0.0527 m; relief = 0.0866 m",
+      "target": "mound peak >= 0.10 m, relief >= 0.06 m",
+      "detail": {
+        "peak_z_m": 0.1393,
+        "ring_mean_z_m": 0.0527,
+        "relief_m": 0.0866
+      }
+    },
+    {
+      "id": "WRECK-6",
+      "group": "wreck",
+      "label": "Wreck dressing: loose debris planks + iron anchor on the sand",
+      "status": "PASS",
+      "measured": "Wreck_Debris 72 tris, Wreck_Anchor 152 tris with materials ['Metal_Iron', 'Metal_DarkIron', 'Metal_Brass', 'Metal_Rust']",
+      "target": "both objects present with geometry and materials"
+    },
+    {
+      "id": "CHEST-1",
+      "group": "treasure",
+      "label": "Open treasure chest: root, body, arched lid hinged open, trim, gold heap",
+      "status": "PASS",
+      "measured": "Chest_Root at [0.6, -0.43, 0.0564] scale 1.24; Chest_Lid opened 108.00 deg about its rear hinge; body/trim/heap meshes present",
+      "target": "lid open 70..125 deg; all 5 chest objects present",
+      "detail": {
+        "lid_open_deg": 108.0,
+        "scale": 1.24,
+        "position_xy": [
+          0.6,
+          -0.43
+        ]
+      }
+    },
+    {
+      "id": "CHEST-2",
+      "group": "treasure",
+      "label": "Chest detail: planked body, red band, iron straps, gold trim/lock plate, keyhole, gold heap",
+      "status": "PASS",
+      "measured": "faces per material: Chest_Red=30, Chest_Wood=42, Chest_WoodDark=120, Gold_Coin=20, Gold_Goblet=10, Gold_Trim=116, Metal_DarkIron=13, Metal_Iron=74",
+      "target": "all 8 chest materials used; Gold_Trim >= 20 faces; Metal_Iron >= 10 faces",
+      "detail": {
+        "faces_by_material": {
+          "Chest_Wood": 42,
+          "Chest_WoodDark": 120,
+          "Chest_Red": 30,
+          "Gold_Trim": 116,
+          "Metal_Iron": 74,
+          "Metal_DarkIron": 13,
+          "Gold_Coin": 20,
+          "Gold_Goblet": 10
+        }
+      }
+    },
+    {
+      "id": "COINS-1",
+      "group": "treasure",
+      "label": "At least 60 real instanced gold coins sharing ONE coin mesh datablock",
+      "status": "PASS",
+      "measured": "72 linked-duplicate objects (Coin_01..Coin_72) sharing 1 mesh datablock 'Coin_SourceMesh' (users=72); 72 tris per 12-sided coin -> 5184 realized tris",
+      "target": ">= 60 instances, exactly 1 shared mesh datablock",
+      "detail": {
+        "instances": 72,
+        "unique_mesh_datablocks": 1,
+        "mesh_name": "Coin_SourceMesh",
+        "triangles_per_coin": 72,
+        "realized_triangles": 5184,
+        "sides": 12
+      }
+    },
+    {
+      "id": "COINS-2",
+      "group": "treasure",
+      "label": "Coins visibly spill from the chest across a low sand dune (descending, inside slab, resting on sand)",
+      "status": "PASS",
+      "measured": "12 in chest (mean z 0.275 m), 26 in tumbling stream, 34 scattered; mean drop 0.213 m; flow span 0.171 m; horizontal reach 0.584 m from chest; landing dune relief 0.025 m; min sand clearance 4.0 mm; outside hex 0",
+      "target": "60 flow coins, reach > 0.40 m, drop > 0.12 m, z span > 0.15 m, all on/above sand and inside hex, dune relief > 0.015 m",
+      "detail": {
+        "in_chest": 12,
+        "tumbling_stream": 26,
+        "landing_scatter": 34,
+        "mean_z_chest_m": 0.2745,
+        "mean_z_scatter_m": 0.0614,
+        "vertical_drop_m": 0.2131,
+        "max_horizontal_reach_from_chest_m": 0.5843,
+        "flow_z_span_m": 0.1705,
+        "min_clearance_above_sand_m": 0.004,
+        "coins_outside_hex": 0,
+        "landing_dune_relief_m": 0.0251
+      }
+    },
+    {
+      "id": "CHEST-3",
+      "group": "treasure",
+      "label": "Bonus treasure: cut gems in four colours + gold goblet spilled on the sand",
+      "status": "PASS",
+      "measured": "Treasure_Gems: 7 octahedral gems (56 tris) in ['Gem_Amethyst', 'Gem_Emerald', 'Gem_Ruby', 'Gem_Sapphire']; Treasure_Goblet: 116 tris, materials ['Gold_Coin', 'Gold_Goblet']",
+      "target": ">= 6 gems across 4 gem materials; goblet present",
+      "detail": {
+        "gems": 7,
+        "gem_materials": [
+          "Gem_Amethyst",
+          "Gem_Emerald",
+          "Gem_Ruby",
+          "Gem_Sapphire"
+        ],
+        "goblet_triangles": 116
+      }
+    },
+    {
+      "id": "CORAL-1",
+      "group": "corals",
+      "label": "8 to 12 distinct coral clusters",
+      "status": "PASS",
+      "measured": "10 clusters: Coral_01_Staghorn_Red (branch, 336 tris), Coral_02_Staghorn_Rose (branch, 336 tris), Coral_03_Staghorn_Violet (branch, 336 tris), Coral_04_Brain_Salmon (brain, 100 tris), Coral_05_Brain_Amber (brain, 100 tris), Coral_06_Tube_Orange (tube, 240 tris), Coral_07_Tube_Magenta (tube, 240 tris), Coral_08_Tube_Purple (tube, 240 tris), Coral_09_Fan_Orchid (fan, 189 tris), Coral_10_Fan_Coral (fan, 189 tris)",
+      "target": "8..12 clusters, each its own mesh/object",
+      "detail": [
+        {
+          "name": "Coral_01_Staghorn_Red",
+          "kind": "branch",
+          "xy": [
+            -0.88,
+            0.44
+          ],
+          "triangles": 336,
+          "palette": "Coral_Red/Coral_RedTip",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 20.0
+        },
+        {
+          "name": "Coral_02_Staghorn_Rose",
+          "kind": "branch",
+          "xy": [
+            -0.25,
+            -0.8
+          ],
+          "triangles": 336,
+          "palette": "Coral_Rose/Coral_RoseTip",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 140.0
+        },
+        {
+          "name": "Coral_03_Staghorn_Violet",
+          "kind": "branch",
+          "xy": [
+            0.88,
+            0.27
+          ],
+          "triangles": 336,
+          "palette": "Coral_Violet/Coral_VioletTip",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 250.0
+        },
+        {
+          "name": "Coral_04_Brain_Salmon",
+          "kind": "brain",
+          "xy": [
+            -0.62,
+            -0.55
+          ],
+          "triangles": 100,
+          "palette": "Coral_Salmon/Coral_SalmonGroove",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 10.0
+        },
+        {
+          "name": "Coral_05_Brain_Amber",
+          "kind": "brain",
+          "xy": [
+            0.99,
+            -0.24
+          ],
+          "triangles": 100,
+          "palette": "Coral_Amber/Coral_AmberGroove",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 75.0
+        },
+        {
+          "name": "Coral_06_Tube_Orange",
+          "kind": "tube",
+          "xy": [
+            0.1,
+            -0.88
+          ],
+          "triangles": 240,
+          "palette": "Coral_Orange/Coral_OrangeRim",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": -15.0
+        },
+        {
+          "name": "Coral_07_Tube_Magenta",
+          "kind": "tube",
+          "xy": [
+            -0.97,
+            0.05
+          ],
+          "triangles": 240,
+          "palette": "Coral_Magenta/Coral_MagentaRim",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 60.0
+        },
+        {
+          "name": "Coral_08_Tube_Purple",
+          "kind": "tube",
+          "xy": [
+            0.46,
+            0.84
+          ],
+          "triangles": 240,
+          "palette": "Coral_Purple/Coral_PurpleRim",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 200.0
+        },
+        {
+          "name": "Coral_09_Fan_Orchid",
+          "kind": "fan",
+          "xy": [
+            -0.32,
+            0.92
+          ],
+          "triangles": 189,
+          "palette": "Coral_Orchid/Coral_OrchidTip",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": 8.0
+        },
+        {
+          "name": "Coral_10_Fan_Coral",
+          "kind": "fan",
+          "xy": [
+            0.03,
+            0.97
+          ],
+          "triangles": 189,
+          "palette": "Coral_Pink/Coral_PinkTip",
+          "sand_seat_error_m": 0.0,
+          "yaw_deg": -22.0
+        }
+      ]
+    },
+    {
+      "id": "CORAL-2",
+      "group": "corals",
+      "label": "Coral variety (branching, brain, tube, fan), red/pink/orange/purple palette, seated on sand",
+      "status": "PASS",
+      "measured": "kinds=['brain', 'branch', 'fan', 'tube']; 21 coral materials incl. reds/pinks (Coral_Red, Coral_Rose, Coral_Pink), oranges (Coral_Orange, Coral_Amber), purples (Coral_Purple, Coral_Orchid, Coral_Violet); missing=[]; seat/tri issues=[]; total 2306 tris",
+      "target": ">= 3 kinds, all 10 palette materials used, every cluster seated on sand with >= 50 tris",
+      "detail": {
+        "kinds": [
+          "brain",
+          "branch",
+          "fan",
+          "tube"
+        ],
+        "missing_materials": []
+      }
+    },
+    {
+      "id": "KELP-1",
+      "group": "kelp",
+      "label": "At least 6 low-poly kelp strands",
+      "status": "PASS",
+      "measured": "9 strands: Kelp_01 0.71 m 56 tris, Kelp_02 0.85 m 78 tris, Kelp_03 0.77 m 52 tris, Kelp_04 0.63 m 56 tris, Kelp_05 0.83 m 78 tris, Kelp_06 0.71 m 56 tris, Kelp_07 0.86 m 78 tris, Kelp_08 0.64 m 56 tris, Kelp_09 0.59 m 52 tris; total 562 tris",
+      "target": ">= 6 strands (designed 9)",
+      "detail": [
+        {
+          "name": "Kelp_01",
+          "triangles": 56,
+          "height_m": 0.71,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -1.0,
+            0.34
+          ],
+          "base_z": -0.0061
+        },
+        {
+          "name": "Kelp_02",
+          "triangles": 78,
+          "height_m": 0.85,
+          "z_levels": 19,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.86,
+            0.6
+          ],
+          "base_z": -0.0101
+        },
+        {
+          "name": "Kelp_03",
+          "triangles": 52,
+          "height_m": 0.77,
+          "z_levels": 13,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.55,
+            0.8
+          ],
+          "base_z": 0.0094
+        },
+        {
+          "name": "Kelp_04",
+          "triangles": 56,
+          "height_m": 0.63,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.24,
+            0.95
+          ],
+          "base_z": -0.0037
+        },
+        {
+          "name": "Kelp_05",
+          "triangles": 78,
+          "height_m": 0.83,
+          "z_levels": 19,
+          "main_blade_segments": 7,
+          "base_xy": [
+            0.2,
+            0.93
+          ],
+          "base_z": 0.0044
+        },
+        {
+          "name": "Kelp_06",
+          "triangles": 56,
+          "height_m": 0.71,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            0.56,
+            0.79
+          ],
+          "base_z": 0.0357
+        },
+        {
+          "name": "Kelp_07",
+          "triangles": 78,
+          "height_m": 0.86,
+          "z_levels": 19,
+          "main_blade_segments": 7,
+          "base_xy": [
+            0.93,
+            0.48
+          ],
+          "base_z": -0.0091
+        },
+        {
+          "name": "Kelp_08",
+          "triangles": 56,
+          "height_m": 0.64,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            1.04,
+            0.06
+          ],
+          "base_z": 0.0271
+        },
+        {
+          "name": "Kelp_09",
+          "triangles": 52,
+          "height_m": 0.59,
+          "z_levels": 13,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.94,
+            -0.27
+          ],
+          "base_z": 0.0095
+        }
+      ]
+    },
+    {
+      "id": "KELP-2",
+      "group": "kelp",
+      "label": "Every strand is a ribbon blade strip 5-7 segments tall (main blade 7 segments, extra side blades)",
+      "status": "PASS",
+      "measured": "Kelp_01: main blade 7 segs, 14 vertex rows, H=0.710 m; Kelp_02: main blade 7 segs, 19 vertex rows, H=0.850 m; Kelp_03: main blade 7 segs, 13 vertex rows, H=0.770 m; Kelp_04: main blade 7 segs, 14 vertex rows, H=0.630 m; Kelp_05: main blade 7 segs, 19 vertex rows, H=0.830 m; Kelp_06: main blade 7 segs, 14 vertex rows, H=0.710 m; Kelp_07: main blade 7 segs, 19 vertex rows, H=0.860 m; Kelp_08: main blade 7 segs, 14 vertex rows, H=0.640 m; Kelp_09: main blade 7 segs, 13 vertex rows, H=0.590 m",
+      "target": "main blade 7 segments (8 rows) on every strand; strand heights 0.50..0.95 m",
+      "detail": [
+        {
+          "name": "Kelp_01",
+          "triangles": 56,
+          "height_m": 0.71,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -1.0,
+            0.34
+          ],
+          "base_z": -0.0061
+        },
+        {
+          "name": "Kelp_02",
+          "triangles": 78,
+          "height_m": 0.85,
+          "z_levels": 19,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.86,
+            0.6
+          ],
+          "base_z": -0.0101
+        },
+        {
+          "name": "Kelp_03",
+          "triangles": 52,
+          "height_m": 0.77,
+          "z_levels": 13,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.55,
+            0.8
+          ],
+          "base_z": 0.0094
+        },
+        {
+          "name": "Kelp_04",
+          "triangles": 56,
+          "height_m": 0.63,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.24,
+            0.95
+          ],
+          "base_z": -0.0037
+        },
+        {
+          "name": "Kelp_05",
+          "triangles": 78,
+          "height_m": 0.83,
+          "z_levels": 19,
+          "main_blade_segments": 7,
+          "base_xy": [
+            0.2,
+            0.93
+          ],
+          "base_z": 0.0044
+        },
+        {
+          "name": "Kelp_06",
+          "triangles": 56,
+          "height_m": 0.71,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            0.56,
+            0.79
+          ],
+          "base_z": 0.0357
+        },
+        {
+          "name": "Kelp_07",
+          "triangles": 78,
+          "height_m": 0.86,
+          "z_levels": 19,
+          "main_blade_segments": 7,
+          "base_xy": [
+            0.93,
+            0.48
+          ],
+          "base_z": -0.0091
+        },
+        {
+          "name": "Kelp_08",
+          "triangles": 56,
+          "height_m": 0.64,
+          "z_levels": 14,
+          "main_blade_segments": 7,
+          "base_xy": [
+            1.04,
+            0.06
+          ],
+          "base_z": 0.0271
+        },
+        {
+          "name": "Kelp_09",
+          "triangles": 52,
+          "height_m": 0.59,
+          "z_levels": 13,
+          "main_blade_segments": 7,
+          "base_xy": [
+            -0.94,
+            -0.27
+          ],
+          "base_z": 0.0095
+        }
+      ]
+    },
+    {
+      "id": "KELP-3",
+      "group": "kelp",
+      "label": "Every kelp strand sways with real animated rotation over the 96-frame loop",
+      "status": "PASS",
+      "measured": "peak rotation from frame 1 (sampled every 4 frames): Kelp_01 9.05 deg, Kelp_02 13.54 deg, Kelp_03 11.29 deg, Kelp_04 10.24 deg, Kelp_05 10.39 deg, Kelp_06 12.08 deg, Kelp_07 13.20 deg, Kelp_08 8.36 deg, Kelp_09 11.48 deg (3-axis Euler keys, X/Y amplitude 4-6 deg)",
+      "target": "every strand peak sway >= 2.0 deg",
+      "detail": {
+        "Kelp_01": 9.047,
+        "Kelp_02": 13.538,
+        "Kelp_03": 11.29,
+        "Kelp_04": 10.241,
+        "Kelp_05": 10.387,
+        "Kelp_06": 12.08,
+        "Kelp_07": 13.203,
+        "Kelp_08": 8.362,
+        "Kelp_09": 11.477
+      }
+    },
+    {
+      "id": "FISH-1",
+      "group": "fish",
+      "label": "School of exactly 15 instanced fish sharing ONE fish mesh datablock",
+      "status": "PASS",
+      "measured": "15 linked-duplicate objects (Fish_01..Fish_15) sharing 1 mesh datablock 'Fish_SourceMesh' (users=15); 83 tris per fish -> 1245 realized tris",
+      "target": "15 instances, exactly 1 shared mesh datablock",
+      "detail": {
+        "instances": 15,
+        "unique_mesh_datablocks": 1,
+        "mesh_name": "Fish_SourceMesh",
+        "triangles_per_fish": 83,
+        "realized_triangles": 1245
+      }
+    },
+    {
+      "id": "FISH-2",
+      "group": "fish",
+      "label": "Every fish swims a closed curved 3D loop over 96 frames (seamless loop, real travel, curved path)",
+      "status": "PASS",
+      "measured": "per-fish loop path length 4.29..5.36 m; enclosed XY area 1.18..2.08 m^2; height 0.484..0.925 m; max frame-1-to-97 closure error 0.00e+00 m",
+      "target": "path length > 2.8 m, enclosed area > 0.8 m^2, closure < 1e-4 m",
+      "detail": [
+        {
+          "name": "Fish_01",
+          "scale": 1.231,
+          "path_length_m": 4.87,
+          "xy_enclosed_area_m2": 1.61,
+          "z_range_m": [
+            0.496,
+            0.915
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 3.202
+        },
+        {
+          "name": "Fish_02",
+          "scale": 1.049,
+          "path_length_m": 4.394,
+          "xy_enclosed_area_m2": 1.312,
+          "z_range_m": [
+            0.517,
+            0.9
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 6.754
+        },
+        {
+          "name": "Fish_03",
+          "scale": 1.368,
+          "path_length_m": 5.277,
+          "xy_enclosed_area_m2": 1.92,
+          "z_range_m": [
+            0.484,
+            0.925
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 3.219
+        },
+        {
+          "name": "Fish_04",
+          "scale": 1.14,
+          "path_length_m": 4.667,
+          "xy_enclosed_area_m2": 1.459,
+          "z_range_m": [
+            0.497,
+            0.915
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 3.842
+        },
+        {
+          "name": "Fish_05",
+          "scale": 0.98,
+          "path_length_m": 5.076,
+          "xy_enclosed_area_m2": 1.766,
+          "z_range_m": [
+            0.497,
+            0.921
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 5.319
+        },
+        {
+          "name": "Fish_06",
+          "scale": 1.277,
+          "path_length_m": 4.289,
+          "xy_enclosed_area_m2": 1.181,
+          "z_range_m": [
+            0.499,
+            0.909
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 8.137
+        },
+        {
+          "name": "Fish_07",
+          "scale": 1.094,
+          "path_length_m": 5.364,
+          "xy_enclosed_area_m2": 2.083,
+          "z_range_m": [
+            0.529,
+            0.891
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 7.162
+        },
+        {
+          "name": "Fish_08",
+          "scale": 1.345,
+          "path_length_m": 4.73,
+          "xy_enclosed_area_m2": 1.534,
+          "z_range_m": [
+            0.509,
+            0.9
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 1.223
+        },
+        {
+          "name": "Fish_09",
+          "scale": 1.026,
+          "path_length_m": 4.847,
+          "xy_enclosed_area_m2": 1.687,
+          "z_range_m": [
+            0.546,
+            0.865
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 6.144
+        },
+        {
+          "name": "Fish_10",
+          "scale": 1.186,
+          "path_length_m": 4.544,
+          "xy_enclosed_area_m2": 1.38,
+          "z_range_m": [
+            0.507,
+            0.903
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 2.889
+        },
+        {
+          "name": "Fish_11",
+          "scale": 1.003,
+          "path_length_m": 5.104,
+          "xy_enclosed_area_m2": 1.843,
+          "z_range_m": [
+            0.525,
+            0.895
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 6.955
+        },
+        {
+          "name": "Fish_12",
+          "scale": 1.3,
+          "path_length_m": 4.364,
+          "xy_enclosed_area_m2": 1.238,
+          "z_range_m": [
+            0.495,
+            0.913
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 8.039
+        },
+        {
+          "name": "Fish_13",
+          "scale": 1.117,
+          "path_length_m": 5.34,
+          "xy_enclosed_area_m2": 2.0,
+          "z_range_m": [
+            0.495,
+            0.921
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 5.309
+        },
+        {
+          "name": "Fish_14",
+          "scale": 1.391,
+          "path_length_m": 4.706,
+          "xy_enclosed_area_m2": 1.489,
+          "z_range_m": [
+            0.497,
+            0.917
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 4.877
+        },
+        {
+          "name": "Fish_15",
+          "scale": 1.072,
+          "path_length_m": 5.045,
+          "xy_enclosed_area_m2": 1.723,
+          "z_range_m": [
+            0.486,
+            0.92
+          ],
+          "loop_closure_error_m": 0.0,
+          "max_heading_error_deg": 2.904
+        }
+      ]
+    },
+    {
+      "id": "FISH-3",
+      "group": "fish",
+      "label": "Fish heading follows the path tangent (nose +X aligned with velocity)",
+      "status": "PASS",
+      "measured": "max heading error across all 15 fish x 95 interior frames = 8.14 deg (cos_min = 0.9899)",
+      "target": "max heading error <= 14 deg",
+      "detail": {
+        "max_heading_error_deg": 8.137
+      }
+    },
+    {
+      "id": "FISH-4",
+      "group": "fish",
+      "label": "School threads the wreck and kelp without intersecting geometry (BVH clearances, frames every 4)",
+      "status": "PASS",
+      "measured": "closest fish-centre approach to any wreck/chest/coral/kelp surface = 0.092 m (Fish_07 vs Kelp_01 at frame 9); fish half-extents ~0.07 m",
+      "target": "min centre-to-surface distance >= 0.05 m",
+      "detail": {
+        "min_center_to_surface_m": 0.0923,
+        "frame": 9,
+        "fish": "Fish_07",
+        "nearest_object": "Kelp_01"
+      }
+    },
+    {
+      "id": "DEPTH-1",
+      "group": "depth",
+      "label": "Blue-green gradient world (6-stop teal ramp; dim ambient + brighter camera-ray water column)",
+      "status": "PASS",
+      "measured": "world 'Ocean_World' ColorRamp stops ['#020A14', '#041C2B', '#083848', '#0E5E73', '#17879B', '#38C2CC'] (positions [0.0, 0.26, 0.46, 0.64, 0.82, 1.0]); Background strengths [0.5, 1.35] via Light Path 'Is Camera Ray' mix; every stop has G>R and B>R",
+      "target": ">= 4 blue/green stops; ambient + camera-ray strength split",
+      "detail": {
+        "stops_hex": [
+          "#020A14",
+          "#041C2B",
+          "#083848",
+          "#0E5E73",
+          "#17879B",
+          "#38C2CC"
+        ],
+        "stop_positions": [
+          0.0,
+          0.26,
+          0.46,
+          0.64,
+          0.82,
+          1.0
+        ],
+        "ambient_strength": 0.5,
+        "camera_backdrop_strength": 1.35
+      }
+    },
+    {
+      "id": "DEPTH-2",
+      "group": "depth",
+      "label": "Real volumetric scatter haze in the .blend (Principled Volume, render-only Studio box, not exported)",
+      "status": "PASS",
+      "measured": "Ocean_Volume [13.0, 13.0, 7.0] m in Studio only; Ocean_Haze = Principled Volume density 0.0085, anisotropy 0.42, scatter colour #A9E4EE; linked to Material Output Volume",
+      "target": "Principled Volume density 0.002..0.05, anisotropy > 0.1, Studio-only",
+      "detail": {
+        "object": "Ocean_Volume",
+        "material": "Ocean_Haze",
+        "density": 0.0085,
+        "anisotropy": 0.42,
+        "scatter_color_hex": "#A9E4EE",
+        "in_studio_only": true,
+        "size_m": [
+          13.0,
+          13.0,
+          7.0
+        ]
+      }
+    },
+    {
+      "id": "DEPTH-3",
+      "group": "depth",
+      "label": "GLB caustic approximation: emissive caustic web floats 8 mm above the sand (no z-fighting)",
+      "status": "PASS",
+      "measured": "FX_CausticVeil 324 tris; clearance above analytic sand min 8.00 / mean 8.00 / max 8.00 mm; inside hex=True",
+      "target": "every vertex floats 8.0 +-0.5 mm above the analytic sand surface; inside hex",
+      "detail": {
+        "triangles": 324,
+        "clearance_above_sand_m": {
+          "min": 0.008,
+          "mean": 0.008,
+          "max": 0.008
+        },
+        "inside_hex": true
+      }
+    },
+    {
+      "id": "DEPTH-4",
+      "group": "depth",
+      "label": "GLB carries the depth/water look without volumes: emissive alpha-blend caustic web, 5 light shafts, bubbles",
+      "status": "PASS",
+      "measured": "GLB FX nodes: FX_CausticVeil (FX_CausticGlow alphaMode=BLEND, emissive=[0.167, 0.932, 0.881]), 5 x FX_LightShaft_* (FX_Shaft alphaMode=BLEND, emissive=[0.192, 0.565, 0.7]), FX_Bubbles; 484 FX tris; cool rim strata + teal backdrop in the hero render; no textures",
+      "target": "all FX nodes present with BLEND + emissive materials",
+      "detail": {
+        "fx_nodes": [
+          "FX_CausticVeil",
+          "FX_Bubbles",
+          "FX_LightShaft_01",
+          "FX_LightShaft_02",
+          "FX_LightShaft_03",
+          "FX_LightShaft_04",
+          "FX_LightShaft_05"
+        ],
+        "fx_triangles": 484,
+        "FX_CausticGlow": {
+          "alphaMode": "BLEND",
+          "emissive": [
+            0.167,
+            0.932,
+            0.881
+          ]
+        },
+        "FX_Shaft": {
+          "alphaMode": "BLEND",
+          "emissive": [
+            0.192,
+            0.565,
+            0.7
+          ]
+        }
+      }
+    },
+    {
+      "id": "LIGHT-1",
+      "group": "light",
+      "label": "EXACTLY ONE light object in the entire scene: a single Spot from above (no fill lights)",
+      "status": "PASS",
+      "measured": "LIGHT objects in bpy.data.objects = 1 (Caustic_Light); type SPOT at [0.88, -1.05, 3.4] m, aim [-0.247, 0.303, -0.92] (down cosine 0.9204); energy 2560 W, cone 64.0 deg blend 0.42; Studio contains 0 other lights",
+      "target": "exactly 1 LIGHT object; SPOT above z=2.5 aimed downward",
+      "detail": {
+        "count_light_objects": 1,
+        "name": "Caustic_Light",
+        "type": "SPOT",
+        "location": [
+          0.88,
+          -1.05,
+          3.4
+        ],
+        "aim": [
+          -0.2469,
+          0.3031,
+          -0.9204
+        ],
+        "aim_down_cosine": 0.92042,
+        "energy_w": 2560.0,
+        "spot_size_deg": 64.0,
+        "spot_blend": 0.42,
+        "shadow_soft_size_m": 0.03
+      }
+    },
+    {
+      "id": "LIGHT-2",
+      "group": "light",
+      "label": "Caustic-style gobo: light node tree projects a Noise Texture pattern through a ColorRamp into Emission",
+      "status": "PASS",
+      "measured": "light node tree: 2 Noise Texture nodes (scales [1.55, 4.3]) -> Mapping -> Math mix -> ColorRamp ['#2E7A92', '#8FD9E4', '#FFEFD2', '#FFF8E6'] -> Emission Color -> Light Output; strength 1.0",
+      "target": ">= 1 Noise Texture node linked through ColorRamp to Emission -> OutputLight",
+      "detail": {
+        "noise_texture_count": 2,
+        "noise_scales": [
+          1.55,
+          4.3
+        ],
+        "ramp_colors_hex": [
+          "#2E7A92",
+          "#8FD9E4",
+          "#FFEFD2",
+          "#FFF8E6"
+        ],
+        "node_types": [
+          "ShaderNodeEmission",
+          "ShaderNodeMapping",
+          "ShaderNodeMath",
+          "ShaderNodeOutputLight",
+          "ShaderNodeTexCoord",
+          "ShaderNodeTexNoise",
+          "ShaderNodeValToRGB"
+        ],
+        "chain_noise_to_emission_colour_to_output": true
+      }
+    },
+    {
+      "id": "TRI-1",
+      "group": "triangles",
+      "label": "Total scene triangles < 35,000 (evaluated .blend, SunkenHoard incl. all linked-duplicate instances)",
+      "status": "PASS",
+      "measured": "14,250 triangles across 130 mesh objects: chest 839, coins 5,184, corals 2,306, fish 1,245, fx 484, kelp 562, seabed 806, treasure_extra 172, wreck 2,652",
+      "target": "< 35,000 triangles; no unclassified objects",
+      "detail": {
+        "diorama_total": 14250,
+        "budget": 35000,
+        "by_group": {
+          "chest": 839,
+          "coins": 5184,
+          "corals": 2306,
+          "fish": 1245,
+          "fx": 484,
+          "kelp": 562,
+          "seabed": 806,
+          "treasure_extra": 172,
+          "wreck": 2652
+        },
+        "diorama_mesh_objects": 130,
+        "unique_mesh_triangles_glb": 7976,
+        "rendered_triangles_glb": 14250
+      }
+    },
+    {
+      "id": "TRI-2",
+      "group": "triangles",
+      "label": "GLB rendered triangles < 35,000 and equal to the evaluated diorama total",
+      "status": "PASS",
+      "measured": "GLB instanced triangles = 14,250 (unique mesh triangles 7,976) == Blender evaluated diorama 14,250; groups chest 839, coins 5,184, corals 2,306, fish 1,245, fx 484, kelp 562, seabed 806, treasure_extra 172, wreck 2,652",
+      "target": "GLB triangles == evaluated total and < 35,000"
+    },
+    {
+      "id": "TRI-3",
+      "group": "triangles",
+      "label": "GLB keeps real GPU instancing: 72 coin nodes -> 1 shared glTF mesh; 15 fish nodes -> 1 shared glTF mesh",
+      "status": "PASS",
+      "measured": "coin nodes=72 -> meshIds [4] 'Coin_SourceMesh' (72 tris each); fish nodes=15 -> meshIds [15] 'Fish_SourceMesh' (83 tris each)",
+      "target": "coins 72 -> 1 mesh; fish 15 -> 1 mesh",
+      "detail": {
+        "coin_nodes": 72,
+        "coin_mesh_ids": [
+          4
+        ],
+        "coin_mesh_name": "Coin_SourceMesh",
+        "coin_triangles_per_mesh": 72,
+        "fish_nodes": 15,
+        "fish_mesh_ids": [
+          15
+        ],
+        "fish_mesh_name": "Fish_SourceMesh",
+        "fish_triangles_per_mesh": 83
+      }
+    },
+    {
+      "id": "TRI-4",
+      "group": "triangles",
+      "label": "GLB hygiene: glTF 2.0 binary, single-digit MB, zero images/textures/cameras/skins/lights",
+      "status": "PASS",
+      "measured": "682,988 bytes (0.651 MB); nodes 132, meshes 45, materials 84, animations 1, textures/images/cameras/skins/lights 0; extensionsUsed ['KHR_materials_emissive_strength']",
+      "target": "< 8 MB, no images/textures/cameras/skins/lights, declared length matches",
+      "detail": {
+        "nodes": 132,
+        "meshes": 45,
+        "materials": 84,
+        "textures": 0,
+        "images": 0,
+        "animations": 1,
+        "skins": 0,
+        "cameras": 0,
+        "lights": 0,
+        "bytes": 682988,
+        "megabytes": 0.651,
+        "extensions_used": [
+          "KHR_materials_emissive_strength"
+        ],
+        "extensions_required": [],
+        "generator": "Khronos glTF Blender I/O v5.3.43"
+      }
+    },
+    {
+      "id": "LOOP-1",
+      "group": "loop",
+      "label": "Loop convention: 24 fps, frames 1..97 => 96 intervals = 4.000 s clip (unique frames 1..96, frame 97 duplicates frame 1)",
+      "status": "PASS",
+      "measured": "fps 24, frame_start 1, frame_end 97, 96 frame intervals = 4.0 s",
+      "target": "24 fps; frame_start=1; frame_end=97",
+      "detail": {
+        "fps": 24.0,
+        "frame_start": 1,
+        "frame_end": 97,
+        "unique_frames": 96,
+        "intervals": 96,
+        "duration_s": 4.0
+      }
+    },
+    {
+      "id": "LOOP-2",
+      "group": "loop",
+      "label": "Exactly the 9 kelp strands + 15 fish are animated (24 objects, 2 empties excluded)",
+      "status": "PASS",
+      "measured": "animated objects = 24: kelp 9, fish 15; matches Kelp_01..09 + Fish_01..15",
+      "target": "24 animated objects, no others",
+      "detail": {
+        "animated_objects": [
+          "Fish_01",
+          "Fish_02",
+          "Fish_03",
+          "Fish_04",
+          "Fish_05",
+          "Fish_06",
+          "Fish_07",
+          "Fish_08",
+          "Fish_09",
+          "Fish_10",
+          "Fish_11",
+          "Fish_12",
+          "Fish_13",
+          "Fish_14",
+          "Fish_15",
+          "Kelp_01",
+          "Kelp_02",
+          "Kelp_03",
+          "Kelp_04",
+          "Kelp_05",
+          "Kelp_06",
+          "Kelp_07",
+          "Kelp_08",
+          "Kelp_09"
+        ]
+      }
+    },
+    {
+      "id": "LOOP-3",
+      "group": "loop",
+      "label": "Frame 1 matches frame 97 for EVERY animated object (evaluated matrix_world equality)",
+      "status": "PASS",
+      "measured": "24/24 animated objects compared; max |matrix_world(1) - matrix_world(97)| element delta = 0.000e+00 (Fish_01); every object <= 1e-5",
+      "target": "max delta <= 1e-5 across all 24 animated objects",
+      "detail": {
+        "animated_objects_compared": 24,
+        "max_matrix_element_delta": 0.0,
+        "worst_object": "Fish_01",
+        "all_objects_max_delta": 0.0
+      }
+    },
+    {
+      "id": "LOOP-4",
+      "group": "loop",
+      "label": "Keys are periodic: every animated f-curve has 97 LINEAR keys on frames 1..97 with identical first and last values",
+      "status": "PASS",
+      "measured": "132 f-curves (9 kelp x 3 Euler + 15 fish x 7 loc/quat), [97] keys each, frames 1..97, interpolation ['LINEAR'], max |key(1) - key(97)| = 0.000e+00",
+      "target": "132 f-curves, 97 LINEAR keys, frames 1..97, endpoints equal",
+      "detail": {
+        "total_fcurves": 132,
+        "expected": 132,
+        "keys_per_fcurve": [
+          97
+        ],
+        "interpolation": [
+          "LINEAR"
+        ],
+        "max_first_last_key_delta": 0.0,
+        "keys_not_on_frames_1_to_97": 0
+      }
+    },
+    {
+      "id": "LOOP-5",
+      "group": "loop",
+      "label": "Motion is real for every animated object over the loop (kelp rotates, fish travel along the path)",
+      "status": "PASS",
+      "measured": "max matrix change vs frame 1: kelp 0.137..0.214; fish 1.75..2.74 m-equivalent",
+      "target": "kelp delta >= 0.02, fish delta >= 0.3",
+      "detail": {
+        "kelp_max_matrix_delta_range": [
+          0.137,
+          0.2141
+        ],
+        "fish_max_matrix_delta_range_m": [
+          1.7512,
+          2.7388
+        ]
+      }
+    },
+    {
+      "id": "GLB-1",
+      "group": "glb",
+      "label": "GLB clip 'OceanLoop_96f': 1 animation, 24 targets x TRS = 72 channels, 97 LINEAR keys, 0.000-4.000 s, first key == last key on every channel",
+      "status": "PASS",
+      "measured": "animations=1 'OceanLoop_96f', channels 72 {'translation': 24, 'rotation': 24, 'scale': 24} (moving: R 24, T 15, S 0), targets 24 (9 kelp + 15 fish), keys [97], interpolation ['LINEAR'], t 0.000..4.000 s (duration 4.000 s), max first/last key delta 0.000e+00",
+      "target": "1 clip, 96 intervals = 4.000 s, 97 LINEAR keys, endpoint delta <= 1e-5",
+      "detail": {
+        "animations": 1,
+        "name": "OceanLoop_96f",
+        "channels": 72,
+        "channel_paths": {
+          "translation": 24,
+          "rotation": 24,
+          "scale": 24
+        },
+        "moving_channels": {
+          "translation": 15,
+          "rotation": 24,
+          "scale": 0
+        },
+        "animated_targets": 24,
+        "kelp_targets": 9,
+        "fish_targets": 15,
+        "keys_per_channel": [
+          97
+        ],
+        "interpolation": [
+          "LINEAR"
+        ],
+        "time_start_s": 0.0,
+        "time_end_s": 4.0,
+        "duration_s": 4.0,
+        "max_first_last_key_delta": 0.0
+      }
+    },
+    {
+      "id": "GLB-2",
+      "group": "glb",
+      "label": "GLB preserves the 20 deg hull tilt on Wreck_Root (glTF Y-up node matrix)",
+      "status": "PASS",
+      "measured": "Wreck_Root local +Y (glTF) vs world up = 20.0000 deg; world axis column = [-0.25707, 0.93969, 0.22559]",
+      "target": "20.00 +-0.05 deg",
+      "detail": {
+        "wreck_root_tilt_from_glb_deg": 20.0
+      }
+    },
+    {
+      "id": "META-1",
+      "group": "meta",
+      "label": "model.json: title, 200-320 char description, tags, shape 'wide', accent hex, allowed viewer overrides only",
+      "status": "PASS",
+      "measured": "title 'The Sunken Hoard'; description 301 chars; tags ['Low-poly diorama', 'Underwater', 'Animated', 'Shipwreck']; shape wide; accent #F2C14E; viewer keys ['bloom', 'bloomThreshold', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection']",
+      "target": "200..320 char description; wide; hex accent; viewer keys subset of allowed",
+      "detail": {
+        "title": "The Sunken Hoard",
+        "description_chars": 301,
+        "tags": [
+          "Low-poly diorama",
+          "Underwater",
+          "Animated",
+          "Shipwreck"
+        ],
+        "shape": "wide",
+        "accent": "#F2C14E",
+        "viewer": {
+          "defaultView": "hero",
+          "exposure": 1.0,
+          "bloom": 0.2,
+          "bloomThreshold": 0.9,
+          "environmentIntensity": 0.85,
+          "heroDirection": [
+            0.33,
+            0.38,
+            0.865
+          ]
+        }
+      }
+    },
+    {
+      "id": "META-2",
+      "group": "meta",
+      "label": "Viewer heroDirection matches the Cam_Hero direction (Blender -> glTF Y-up mapping)",
+      "status": "PASS",
+      "measured": "Cam_Hero at [2.826, -7.385, 3.569] (80 mm, 1600x1000); glTF toward-camera [0.3285, 0.3804, 0.8645]; model.json heroDirection [0.33, 0.38, 0.865] (cosine 0.999999)",
+      "target": "cosine > 0.9995",
+      "detail": {
+        "blender_location": [
+          2.8261,
+          -7.3846,
+          3.5692
+        ],
+        "toward_camera_gltf": [
+          0.3285,
+          0.3804,
+          0.8645
+        ],
+        "heroDirection": [
+          0.33,
+          0.38,
+          0.865
+        ],
+        "cosine": 0.999999,
+        "lens_mm": 80.0,
+        "resolution": [
+          1600,
+          1000
+        ]
+      }
+    },
+    {
+      "id": "META-3",
+      "group": "meta",
+      "label": "Final outputs present: 1600x1000 hero/detail/top/frame48/caustics PNGs, thumbnail.webp, scene.blend, model.glb",
+      "status": "PASS",
+      "measured": "renders: hero.png 1600x1000 1761 KB, detail.png 1600x1000 1912 KB, top.png 1600x1000 1888 KB, frame48.png 1600x1000 1764 KB, caustics.png 1600x1000 1763 KB; thumbnail.webp 124 KB; scene.blend 512 KB; model.glb 667 KB",
+      "target": "all files present; PNGs 1600x1000; valid WebP thumbnail",
+      "detail": {
+        "renders": {
+          "hero.png": {
+            "exists": true,
+            "width": 1600,
+            "height": 1000,
+            "bytes": 1803050
+          },
+          "detail.png": {
+            "exists": true,
+            "width": 1600,
+            "height": 1000,
+            "bytes": 1957861
+          },
+          "top.png": {
+            "exists": true,
+            "width": 1600,
+            "height": 1000,
+            "bytes": 1933801
+          },
+          "frame48.png": {
+            "exists": true,
+            "width": 1600,
+            "height": 1000,
+            "bytes": 1805960
+          },
+          "caustics.png": {
+            "exists": true,
+            "width": 1600,
+            "height": 1000,
+            "bytes": 1805071
+          }
+        },
+        "thumbnail.webp": {
+          "exists": true,
+          "bytes": 127206,
+          "webp": true
+        },
+        "scene.blend_bytes": 524488,
+        "model.glb_bytes": 682988
+      }
+    },
+    {
+      "id": "META-4",
+      "group": "meta",
+      "label": "README.md documents the project and carries the Report, Verification and Rebuild sections",
+      "status": "PASS",
+      "measured": "README.md 23,226 chars; sections Report/Verification/Rebuild present; key figures cited: yes",
+      "target": "README with Report, Verification, Rebuild and headline figures"
+    }
+  ]
+}

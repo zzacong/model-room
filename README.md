@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Twenty-eight procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Twenty-nine procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -34,6 +34,7 @@ Twenty-eight procedurally built 3D scenes, each in its own top-level folder and 
 | [stadium-seating](stadium-seating) | `/models/stadium-seating` | `model.glb` · 7.6 MB | The Home End: 120° stadium grandstand — 12 concrete tiers × 40 seats as 480 collection instances of one 510-triangle seat, three colour sections via object properties, 250,076 rendered tris |
 | [boulder-lods](boulder-lods) | `/models/boulder-lods` | `model.glb` · 6.0 MB | Fourfold Granite: 2.0 × 1.5 × 1.2 m boulder — 529,200-tri high-poly plus 20,000 / 5,000 / 1,000-tri manifold LODs, zero non-manifold edges, 2048² baked tangent-space normal map on the 5k LOD |
 | [green-screen-composite](green-screen-composite) | `/models/green-screen-composite` | `model.glb` · 576 KB | Key Stage: 1920×1080, 48-frame two-layer VFX shot — rotating Suzanne keyed off a pure-green backdrop with despill, colour balance and an index-mask rim glow over a procedural desert sunset |
+| [sunken-shipwreck](sunken-shipwreck) | `/models/sunken-shipwreck` | `model.glb` · 667 KB | The Sunken Hoard: low-poly underwater diorama on a 2.5 m hex seabed — broken galleon heeled 20°, 72 instanced gold coins, 10 corals, 9 kelp strands and 15 fish looping over 96 frames, one noise-gobo caustic light |
 
 ## Shared project layout
 

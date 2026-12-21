@@ -1,0 +1,24 @@
+{
+  "title": "The Sunken Hoard",
+  "description": "A low-poly underwater diorama on a 2.5 m hex seabed slab: a storm-broken galleon lies heeled at 20 degrees, bow half-buried in sand, ribs bare at the break. An open chest spills 72 gold coins while 10 coral clusters, 9 swaying kelp strands and 15 orange fish loop through caustic light over 96 frames.",
+  "tags": [
+    "Low-poly diorama",
+    "Underwater",
+    "Animated",
+    "Shipwreck"
+  ],
+  "shape": "wide",
+  "accent": "#F2C14E",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.0,
+    "bloom": 0.2,
+    "bloomThreshold": 0.9,
+    "environmentIntensity": 0.85,
+    "heroDirection": [
+      0.33,
+      0.38,
+      0.865
+    ]
+  }
+}

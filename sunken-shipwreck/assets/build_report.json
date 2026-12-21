@@ -1,0 +1,289 @@
+{
+  "blend": "scene.blend",
+  "built_at_local": "2026-12-21 16:57:59",
+  "frames": {
+    "start": 1,
+    "end": 97,
+    "fps": 24,
+    "loop_frames": 96,
+    "duration_s": 4.0
+  },
+  "diorama_census": {
+    "total_triangles": 14250,
+    "by_group": {
+      "chest": 839,
+      "coins": 5184,
+      "corals": 2306,
+      "fish": 1245,
+      "fx": 484,
+      "kelp": 562,
+      "seabed": 806,
+      "treasure_extra": 172,
+      "wreck": 2652
+    },
+    "objects": 130
+  },
+  "slab": {
+    "top_tris": 216,
+    "total_tris": 360
+  },
+  "wreck": {
+    "root": [
+      0.035,
+      0.035,
+      0.208
+    ],
+    "tilt_deg": 20.0,
+    "trim_deg": 12.0,
+    "roll_deg": -16.11925,
+    "yaw_deg": 167.0,
+    "scale": 1.22,
+    "parts": [
+      "Wreck_Hull",
+      "Wreck_Ribs",
+      "Wreck_Deck",
+      "Wreck_Rails",
+      "Wreck_Portholes",
+      "Wreck_Masts",
+      "Wreck_Splinters"
+    ]
+  },
+  "bow_preview": {
+    "buried": 54,
+    "total": 100,
+    "fraction": 0.54
+  },
+  "coins": {
+    "count": 72,
+    "flow_count": 60
+  },
+  "corals": [
+    "Coral_01_Staghorn_Red",
+    "Coral_02_Staghorn_Rose",
+    "Coral_03_Staghorn_Violet",
+    "Coral_04_Brain_Salmon",
+    "Coral_05_Brain_Amber",
+    "Coral_06_Tube_Orange",
+    "Coral_07_Tube_Magenta",
+    "Coral_08_Tube_Purple",
+    "Coral_09_Fan_Orchid",
+    "Coral_10_Fan_Coral"
+  ],
+  "kelp": [
+    "Kelp_01",
+    "Kelp_02",
+    "Kelp_03",
+    "Kelp_04",
+    "Kelp_05",
+    "Kelp_06",
+    "Kelp_07",
+    "Kelp_08",
+    "Kelp_09"
+  ],
+  "fish": [
+    "Fish_01",
+    "Fish_02",
+    "Fish_03",
+    "Fish_04",
+    "Fish_05",
+    "Fish_06",
+    "Fish_07",
+    "Fish_08",
+    "Fish_09",
+    "Fish_10",
+    "Fish_11",
+    "Fish_12",
+    "Fish_13",
+    "Fish_14",
+    "Fish_15"
+  ],
+  "cameras": {
+    "Cam_Hero": {
+      "location": [
+        2.82613,
+        -7.38456,
+        3.56921
+      ],
+      "rotation_euler": [
+        1.180582,
+        -0.0,
+        0.363147
+      ],
+      "lens": 80.0,
+      "ortho_scale": null,
+      "res": [
+        1600,
+        1000
+      ],
+      "frame": 1,
+      "exposure": 0.02,
+      "distance": 8.5419,
+      "worst_point": [
+        0.625,
+        -1.0825,
+        -0.34
+      ]
+    },
+    "Cam_Detail": {
+      "location": [
+        2.21211,
+        -3.95422,
+        1.84106
+      ],
+      "rotation_euler": [
+        1.195864,
+        -0.0,
+        0.463648
+      ],
+      "lens": 58.0,
+      "ortho_scale": null,
+      "res": [
+        1600,
+        1000
+      ],
+      "frame": 1,
+      "exposure": 0.02,
+      "distance": 4.4266,
+      "worst_point": [
+        -0.2922,
+        -0.143,
+        0.9326
+      ]
+    },
+    "Cam_Top": {
+      "location": [
+        0.0,
+        0.0,
+        5.5
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "lens": 50.0,
+      "ortho_scale": 3.72,
+      "res": [
+        1600,
+        1000
+      ],
+      "frame": 1,
+      "exposure": -0.3,
+      "distance": 5.5
+    },
+    "Cam_Caustics": {
+      "location": [
+        1.3396,
+        -3.31501,
+        4.51866
+      ],
+      "rotation_euler": [
+        0.673825,
+        0.0,
+        0.385158
+      ],
+      "lens": 45.0,
+      "ortho_scale": null,
+      "res": [
+        1600,
+        1000
+      ],
+      "frame": 12,
+      "exposure": -0.08,
+      "distance": 5.6289,
+      "worst_point": [
+        -0.96,
+        0.66,
+        0.9119
+      ]
+    }
+  },
+  "materials": [
+    "Chest_Red",
+    "Chest_Wood",
+    "Chest_WoodDark",
+    "Coral_Amber",
+    "Coral_AmberGroove",
+    "Coral_Magenta",
+    "Coral_MagentaRim",
+    "Coral_Orange",
+    "Coral_OrangeRim",
+    "Coral_Orchid",
+    "Coral_OrchidTip",
+    "Coral_Pink",
+    "Coral_PinkTip",
+    "Coral_Purple",
+    "Coral_PurpleRim",
+    "Coral_Red",
+    "Coral_RedTip",
+    "Coral_Rose",
+    "Coral_RoseTip",
+    "Coral_Salmon",
+    "Coral_SalmonGroove",
+    "Coral_TubeInside",
+    "Coral_Violet",
+    "Coral_VioletTip",
+    "Deck_Dark",
+    "Deck_Light",
+    "Deck_Mid",
+    "FX_Bubble",
+    "FX_CausticGlow",
+    "FX_Shaft",
+    "Fish_Belly",
+    "Fish_Body",
+    "Fish_Eye",
+    "Fish_Fin",
+    "Gem_Amethyst",
+    "Gem_Emerald",
+    "Gem_Ruby",
+    "Gem_Sapphire",
+    "Gold_Coin",
+    "Gold_Goblet",
+    "Gold_Trim",
+    "Kelp_Deep",
+    "Kelp_Green",
+    "Kelp_Lime",
+    "Kelp_Olive",
+    "Kelp_Teal",
+    "Lantern_Warm",
+    "Metal_Brass",
+    "Metal_DarkIron",
+    "Metal_Iron",
+    "Metal_Rust",
+    "Ocean_Haze",
+    "Porthole_Glass",
+    "Rim_Deep",
+    "Rim_Plum",
+    "Rim_Sand",
+    "Rim_Slate",
+    "Rim_Teal",
+    "Rim_Terracotta",
+    "Rock_Bottom",
+    "Sail_Canvas",
+    "Sail_Shadow",
+    "Sand_Cream",
+    "Sand_Gold",
+    "Sand_Shade",
+    "Sand_Warm",
+    "Sand_Wet",
+    "Shell_Cream",
+    "Shell_Peach",
+    "Shell_Pink",
+    "Starfish_Coral",
+    "Starfish_Rose",
+    "Window_Glow",
+    "Wood_Barnacle",
+    "Wood_Bleach",
+    "Wood_Dark",
+    "Wood_Gunwale",
+    "Wood_Hold",
+    "Wood_Moss",
+    "Wood_Oak",
+    "Wood_Plank",
+    "Wood_Raw",
+    "Wood_Rib",
+    "Wood_Sun",
+    "Wood_Walnut"
+  ],
+  "build_seconds": 0.08
+}

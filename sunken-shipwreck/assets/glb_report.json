@@ -1,0 +1,1873 @@
+{
+  "file": "model.glb",
+  "bytes": 682988,
+  "megabytes": 0.651,
+  "magic": "glTF",
+  "version": 2,
+  "declared_bytes": 682988,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "extensions_used": [
+    "KHR_materials_emissive_strength"
+  ],
+  "extensions_required": [],
+  "scene_roots": [
+    "Chest_Root",
+    "Coin_01",
+    "Coin_02",
+    "Coin_03",
+    "Coin_04",
+    "Coin_05",
+    "Coin_06",
+    "Coin_07",
+    "Coin_08",
+    "Coin_09",
+    "Coin_10",
+    "Coin_11",
+    "Coin_12",
+    "Coin_13",
+    "Coin_14",
+    "Coin_15",
+    "Coin_16",
+    "Coin_17",
+    "Coin_18",
+    "Coin_19",
+    "Coin_20",
+    "Coin_21",
+    "Coin_22",
+    "Coin_23",
+    "Coin_24",
+    "Coin_25",
+    "Coin_26",
+    "Coin_27",
+    "Coin_28",
+    "Coin_29",
+    "Coin_30",
+    "Coin_31",
+    "Coin_32",
+    "Coin_33",
+    "Coin_34",
+    "Coin_35",
+    "Coin_36",
+    "Coin_37",
+    "Coin_38",
+    "Coin_39",
+    "Coin_40",
+    "Coin_41",
+    "Coin_42",
+    "Coin_43",
+    "Coin_44",
+    "Coin_45",
+    "Coin_46",
+    "Coin_47",
+    "Coin_48",
+    "Coin_49",
+    "Coin_50",
+    "Coin_51",
+    "Coin_52",
+    "Coin_53",
+    "Coin_54",
+    "Coin_55",
+    "Coin_56",
+    "Coin_57",
+    "Coin_58",
+    "Coin_59",
+    "Coin_60",
+    "Coin_61",
+    "Coin_62",
+    "Coin_63",
+    "Coin_64",
+    "Coin_65",
+    "Coin_66",
+    "Coin_67",
+    "Coin_68",
+    "Coin_69",
+    "Coin_70",
+    "Coin_71",
+    "Coin_72",
+    "Coral_01_Staghorn_Red",
+    "Coral_02_Staghorn_Rose",
+    "Coral_03_Staghorn_Violet",
+    "Coral_04_Brain_Salmon",
+    "Coral_05_Brain_Amber",
+    "Coral_06_Tube_Orange",
+    "Coral_07_Tube_Magenta",
+    "Coral_08_Tube_Purple",
+    "Coral_09_Fan_Orchid",
+    "Coral_10_Fan_Coral",
+    "Fish_01",
+    "Fish_02",
+    "Fish_03",
+    "Fish_04",
+    "Fish_05",
+    "Fish_06",
+    "Fish_07",
+    "Fish_08",
+    "Fish_09",
+    "Fish_10",
+    "Fish_11",
+    "Fish_12",
+    "Fish_13",
+    "Fish_14",
+    "Fish_15",
+    "FX_Bubbles",
+    "FX_CausticVeil",
+    "FX_LightShaft_01",
+    "FX_LightShaft_02",
+    "FX_LightShaft_03",
+    "FX_LightShaft_04",
+    "FX_LightShaft_05",
+    "Kelp_01",
+    "Kelp_02",
+    "Kelp_03",
+    "Kelp_04",
+    "Kelp_05",
+    "Kelp_06",
+    "Kelp_07",
+    "Kelp_08",
+    "Kelp_09",
+    "Seabed_Decor",
+    "Seabed_Slab",
+    "Treasure_Gems",
+    "Treasure_Goblet",
+    "Wreck_Anchor",
+    "Wreck_Debris",
+    "Wreck_Root"
+  ],
+  "counts": {
+    "nodes": 132,
+    "meshes": 45,
+    "materials": 84,
+    "textures": 0,
+    "images": 0,
+    "animations": 1,
+    "skins": 0,
+    "cameras": 0
+  },
+  "triangles": {
+    "unique_mesh_triangles": 7976,
+    "rendered_triangles": 14250,
+    "blender_evaluated_triangles": 14250,
+    "budget": 35000,
+    "by_group": {
+      "seabed": 806,
+      "wreck": 2652,
+      "chest": 839,
+      "coins": 5184,
+      "treasure_extra": 172,
+      "corals": 2306,
+      "kelp": 562,
+      "fish": 1245,
+      "fx": 484
+    }
+  },
+  "instancing": {
+    "coins": {
+      "nodes": 72,
+      "unique_meshes": 1,
+      "mesh_index": [
+        4
+      ],
+      "rendered_triangles": 5184,
+      "triangles_per_coin": 72,
+      "mesh_name": "Coin_SourceMesh"
+    },
+    "fish": {
+      "nodes": 15,
+      "unique_meshes": 1,
+      "mesh_index": [
+        15
+      ],
+      "rendered_triangles": 1245,
+      "triangles_per_fish": 83,
+      "mesh_name": "Fish_SourceMesh"
+    }
+  },
+  "wreck_root_tilt_from_glb_deg": 20.0,
+  "bounds_gltf_yup_m": {
+    "min": [
+      -1.2783,
+      -0.34,
+      -1.1272
+    ],
+    "max": [
+      1.2554,
+      1.2458,
+      1.1217
+    ],
+    "size": [
+      2.5337,
+      1.5858,
+      2.2489
+    ]
+  },
+  "materials": [
+    {
+      "name": "Chest_Wood",
+      "base": [
+        0.1981,
+        0.0561,
+        0.0194,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.82,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Chest_WoodDark",
+      "base": [
+        0.0999,
+        0.0273,
+        0.0116,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.86,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Chest_Red",
+      "base": [
+        0.2705,
+        0.0423,
+        0.0273,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.82,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Gold_Coin",
+      "base": [
+        1,
+        0.6867,
+        0.0685,
+        1
+      ],
+      "metallic": 0.62,
+      "roughness": 0.24,
+      "emissive": [
+        0.42,
+        0.1778,
+        0.0055
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Gold_Goblet",
+      "base": [
+        1,
+        0.6445,
+        0.0762,
+        1
+      ],
+      "metallic": 0.68,
+      "roughness": 0.24,
+      "emissive": [
+        0.32,
+        0.1354,
+        0.0056
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Gold_Trim",
+      "base": [
+        1,
+        0.5647,
+        0.0482,
+        1
+      ],
+      "metallic": 0.7,
+      "roughness": 0.3,
+      "emissive": [
+        0.22,
+        0.0828,
+        0.003
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Metal_Iron",
+      "base": [
+        0.0467,
+        0.0595,
+        0.0887,
+        1
+      ],
+      "metallic": 0.6,
+      "roughness": 0.5,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Metal_DarkIron",
+      "base": [
+        0.0212,
+        0.0262,
+        0.0409,
+        1
+      ],
+      "metallic": 0.55,
+      "roughness": 0.55,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_Red",
+      "base": [
+        0.8879,
+        0.0612,
+        0.0423,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0156,
+        0.0006,
+        0.0004
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_RedTip",
+      "base": [
+        1,
+        0.3325,
+        0.2159,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.12,
+        0.0173,
+        0.0082
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_Rose",
+      "base": [
+        1,
+        0.1119,
+        0.2623,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0216,
+        0.0011,
+        0.0048
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_RoseTip",
+      "base": [
+        1,
+        0.5395,
+        0.6584,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.1,
+        0.0246,
+        0.0413
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_Violet",
+      "base": [
+        0.314,
+        0.0999,
+        0.807,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0037,
+        0.001,
+        0.015
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_VioletTip",
+      "base": [
+        0.6939,
+        0.5029,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0397,
+        0.0198,
+        0.1
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_SalmonGroove",
+      "base": [
+        0.6867,
+        0.0319,
+        0.0723,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.66,
+      "emissive": [
+        0.0117,
+        0.0004,
+        0.0013
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_Salmon",
+      "base": [
+        1,
+        0.1022,
+        0.1441,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0152,
+        0.0011,
+        0.0018
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_AmberGroove",
+      "base": [
+        0.8714,
+        0.1746,
+        0.0242,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.66,
+      "emissive": [
+        0.0152,
+        0.0027,
+        0.0003
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_Amber",
+      "base": [
+        1,
+        0.3564,
+        0.0467,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0162,
+        0.0041,
+        0.0003
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_Orange",
+      "base": [
+        1,
+        0.2462,
+        0.0395,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0216,
+        0.0039,
+        0.0004
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_OrangeRim",
+      "base": [
+        1,
+        0.6445,
+        0.2705,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.12,
+        0.0434,
+        0.0082
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_TubeInside",
+      "base": [
+        0.0423,
+        0.0116,
+        0.0423,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.85,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_Magenta",
+      "base": [
+        0.7682,
+        0.0704,
+        0.3916,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0125,
+        0.0006,
+        0.0064
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_MagentaRim",
+      "base": [
+        1,
+        0.3916,
+        0.7157,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.1,
+        0.015,
+        0.0539
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_Purple",
+      "base": [
+        0.2582,
+        0.0723,
+        0.7379,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0028,
+        0.0008,
+        0.0118
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_PurpleRim",
+      "base": [
+        0.5711,
+        0.3613,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.0332,
+        0.0147,
+        0.1
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_Orchid",
+      "base": [
+        0.4564,
+        0.0742,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0061,
+        0.0006,
+        0.0182
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_OrchidTip",
+      "base": [
+        0.8228,
+        0.5776,
+        1,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.0539,
+        0.0202,
+        0.1
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_Pink",
+      "base": [
+        1,
+        0.0762,
+        0.2159,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.6,
+      "emissive": [
+        0.0203,
+        0.0007,
+        0.0041
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Coral_PinkTip",
+      "base": [
+        1,
+        0.4793,
+        0.5776,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.1,
+        0.0212,
+        0.0371
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Fish_Body",
+      "base": [
+        1,
+        0.1274,
+        0.006,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.48,
+      "emissive": [
+        0.0288,
+        0.0041,
+        0.0002
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Fish_Belly",
+      "base": [
+        1,
+        0.807,
+        0.4793,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.45,
+      "emissive": [
+        0.0447,
+        0.0211,
+        0.0051
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Fish_Fin",
+      "base": [
+        1,
+        0.6445,
+        0.0137,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.45,
+      "emissive": [
+        0.1,
+        0.0342,
+        0.0012
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Fish_Eye",
+      "base": [
+        0.011,
+        0.007,
+        0.0176,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.3,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "FX_Bubble",
+      "base": [
+        0.6445,
+        0.9301,
+        1,
+        0.36
+      ],
+      "metallic": 0,
+      "roughness": 0.08,
+      "emissive": [
+        0.104,
+        0.2421,
+        0.3
+      ],
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "FX_CausticGlow",
+      "base": [
+        0.2747,
+        0.9216,
+        0.8714,
+        0.37
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "emissive": [
+        0.1669,
+        0.9323,
+        0.8807
+      ],
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "FX_Shaft",
+      "base": [
+        0.4564,
+        0.9047,
+        1,
+        0.045
+      ],
+      "metallic": 0,
+      "roughness": 0.5,
+      "emissive": [
+        0.1923,
+        0.5649,
+        0.7
+      ],
+      "alphaMode": "BLEND",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Kelp_Deep",
+      "base": [
+        0.006,
+        0.1441,
+        0.063,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.0001,
+        0.0019,
+        0.0009
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Kelp_Green",
+      "base": [
+        0.013,
+        0.3231,
+        0.0887,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.0002,
+        0.0042,
+        0.0012
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Kelp_Lime",
+      "base": [
+        0.1683,
+        0.5776,
+        0.0578,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.0032,
+        0.0136,
+        0.0008
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Kelp_Teal",
+      "base": [
+        0.006,
+        0.2542,
+        0.162,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.0001,
+        0.0042,
+        0.0028
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Kelp_Olive",
+      "base": [
+        0.3372,
+        0.4678,
+        0.0452,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.0065,
+        0.0103,
+        0.0006
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Rim_Slate",
+      "base": [
+        0.0704,
+        0.0908,
+        0.2016,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.95,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Rim_Plum",
+      "base": [
+        0.1812,
+        0.0802,
+        0.15,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.95,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Rim_Teal",
+      "base": [
+        0.0262,
+        0.2423,
+        0.227,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.9,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Rim_Terracotta",
+      "base": [
+        0.3916,
+        0.117,
+        0.0685,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.95,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Rim_Deep",
+      "base": [
+        0.0284,
+        0.0423,
+        0.1119,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.95,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Rim_Sand",
+      "base": [
+        0.5271,
+        0.2789,
+        0.1144,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.95,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Shell_Peach",
+      "base": [
+        1,
+        0.6795,
+        0.5395,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.06,
+        0.0194,
+        0.0113
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Shell_Pink",
+      "base": [
+        1,
+        0.4735,
+        0.5841,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0.06,
+        0.0127,
+        0.0229
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Shell_Cream",
+      "base": [
+        1,
+        0.8796,
+        0.6867,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.55,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Starfish_Coral",
+      "base": [
+        1,
+        0.2542,
+        0.1046,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0239,
+        0.003,
+        0.0008
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Starfish_Rose",
+      "base": [
+        1,
+        0.159,
+        0.3663,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.62,
+      "emissive": [
+        0.0189,
+        0.0011,
+        0.0067
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Sand_Gold",
+      "base": [
+        0.855,
+        0.4793,
+        0.1144,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Sand_Cream",
+      "base": [
+        0.9301,
+        0.6939,
+        0.314,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Sand_Shade",
+      "base": [
+        0.5583,
+        0.2346,
+        0.063,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.94,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Sand_Warm",
+      "base": [
+        0.7379,
+        0.3467,
+        0.0802,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Sand_Wet",
+      "base": [
+        0.3515,
+        0.159,
+        0.0612,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.9,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Rock_Bottom",
+      "base": [
+        0.0168,
+        0.0242,
+        0.0612,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.95,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Gem_Ruby",
+      "base": [
+        1,
+        0.0273,
+        0.1046,
+        1
+      ],
+      "metallic": 0.15,
+      "roughness": 0.12,
+      "emissive": [
+        0.5,
+        0.0069,
+        0.0361
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Gem_Emerald",
+      "base": [
+        0.016,
+        0.7454,
+        0.2542,
+        1
+      ],
+      "metallic": 0.15,
+      "roughness": 0.12,
+      "emissive": [
+        0.0041,
+        0.2824,
+        0.0832
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Gem_Sapphire",
+      "base": [
+        0.0497,
+        0.2051,
+        1,
+        1
+      ],
+      "metallic": 0.15,
+      "roughness": 0.12,
+      "emissive": [
+        0.0119,
+        0.0618,
+        0.42
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Gem_Amethyst",
+      "base": [
+        0.4342,
+        0.107,
+        1,
+        1
+      ],
+      "metallic": 0.15,
+      "roughness": 0.12,
+      "emissive": [
+        0.1357,
+        0.025,
+        0.42
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Metal_Brass",
+      "base": [
+        0.5841,
+        0.3095,
+        0.0497,
+        1
+      ],
+      "metallic": 0.8,
+      "roughness": 0.32,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Metal_Rust",
+      "base": [
+        0.2623,
+        0.1046,
+        0.0467,
+        1
+      ],
+      "metallic": 0.3,
+      "roughness": 0.75,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Sun",
+      "base": [
+        0.4969,
+        0.2346,
+        0.0802,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.8,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Plank",
+      "base": [
+        0.3325,
+        0.1384,
+        0.0437,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.82,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Oak",
+      "base": [
+        0.2086,
+        0.0762,
+        0.0252,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.84,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Raw",
+      "base": [
+        0.8148,
+        0.5271,
+        0.2502,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.78,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Bleach",
+      "base": [
+        0.6445,
+        0.3613,
+        0.15,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.8,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Deck_Light",
+      "base": [
+        0.5333,
+        0.2918,
+        0.1119,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.84,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Deck_Mid",
+      "base": [
+        0.3864,
+        0.1812,
+        0.063,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.84,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Deck_Dark",
+      "base": [
+        0.2502,
+        0.1046,
+        0.0395,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.86,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Walnut",
+      "base": [
+        0.1329,
+        0.0452,
+        0.0194,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.86,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Hold",
+      "base": [
+        0.0331,
+        0.0168,
+        0.0123,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Dark",
+      "base": [
+        0.0704,
+        0.0262,
+        0.0144,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.88,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Barnacle",
+      "base": [
+        0.0284,
+        0.2542,
+        0.2016,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.86,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Moss",
+      "base": [
+        0.0762,
+        0.1946,
+        0.0887,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.9,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Wood_Gunwale",
+      "base": [
+        0.0976,
+        0.0343,
+        0.0168,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.82,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Sail_Canvas",
+      "base": [
+        0.9047,
+        0.7758,
+        0.5395,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0.0646,
+        0.0521,
+        0.0297
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Sail_Shadow",
+      "base": [
+        0.6105,
+        0.4678,
+        0.2582,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.92,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Porthole_Glass",
+      "base": [
+        0.008,
+        0.0242,
+        0.0467,
+        1
+      ],
+      "metallic": 0.25,
+      "roughness": 0.12,
+      "emissive": [
+        0.0007,
+        0.0066,
+        0.0136
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    },
+    {
+      "name": "Window_Glow",
+      "base": [
+        1,
+        0.6939,
+        0.2542,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.45,
+      "emissive": [
+        1,
+        0.4452,
+        0.0685
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Lantern_Warm",
+      "base": [
+        1,
+        0.6514,
+        0.1946,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.4,
+      "emissive": [
+        1,
+        0.4508,
+        0.063
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": [
+        "KHR_materials_emissive_strength"
+      ]
+    },
+    {
+      "name": "Wood_Rib",
+      "base": [
+        0.1529,
+        0.0561,
+        0.0212,
+        1
+      ],
+      "metallic": 0,
+      "roughness": 0.86,
+      "emissive": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": true,
+      "extensions": []
+    }
+  ],
+  "animations": [
+    {
+      "name": "OceanLoop_96f",
+      "channels": 72,
+      "samplers": 72,
+      "channel_paths": {
+        "translation": 24,
+        "rotation": 24,
+        "scale": 24
+      },
+      "keys_per_channel": [
+        97
+      ],
+      "interpolation": [
+        "LINEAR"
+      ],
+      "time_start_s": 0.0,
+      "time_end_s": 4.0,
+      "duration_s": 4.0,
+      "max_first_last_delta": 0.0,
+      "first_last_by_path": {
+        "translation": 0.0,
+        "rotation": 0.0,
+        "scale": 0.0
+      },
+      "moving_channels": {
+        "rotation": 24,
+        "translation": 15,
+        "scale": 0
+      }
+    }
+  ],
+  "animation_targets": {
+    "count": 24,
+    "kelp": [
+      "Kelp_01",
+      "Kelp_02",
+      "Kelp_03",
+      "Kelp_04",
+      "Kelp_05",
+      "Kelp_06",
+      "Kelp_07",
+      "Kelp_08",
+      "Kelp_09"
+    ],
+    "fish": [
+      "Fish_01",
+      "Fish_02",
+      "Fish_03",
+      "Fish_04",
+      "Fish_05",
+      "Fish_06",
+      "Fish_07",
+      "Fish_08",
+      "Fish_09",
+      "Fish_10",
+      "Fish_11",
+      "Fish_12",
+      "Fish_13",
+      "Fish_14",
+      "Fish_15"
+    ]
+  },
+  "verification": {
+    "status": "pass",
+    "problems": [],
+    "clip_name": "OceanLoop_96f"
+  }
+}
