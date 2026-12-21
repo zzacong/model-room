@@ -1,0 +1,105 @@
+{
+  "file": "model.glb",
+  "bytes": 1979260,
+  "magic": "glTF",
+  "version": 2,
+  "declared_bytes": 1979260,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "nodes": 43,
+  "meshes": 43,
+  "materials": 7,
+  "material_names": [
+    "Board_Lacquer",
+    "Board_Inlay_Brass",
+    "Board_Plinth_Graphite",
+    "Domino_Vermilion",
+    "Domino_Brass",
+    "Domino_Ivory",
+    "Domino_Pip"
+  ],
+  "images": 0,
+  "textures": 0,
+  "triangles": 74676,
+  "vertices": 38796,
+  "cameras": 0,
+  "skins": 0,
+  "extensions_used": [
+    "KHR_materials_clearcoat"
+  ],
+  "extensions_required": [],
+  "scene_roots": [
+    "Board_Collision",
+    "Board_Inlay",
+    "Board_Plinth",
+    "Domino_01",
+    "Domino_02",
+    "Domino_03",
+    "Domino_04",
+    "Domino_05",
+    "Domino_06",
+    "Domino_07",
+    "Domino_08",
+    "Domino_09",
+    "Domino_10",
+    "Domino_11",
+    "Domino_12",
+    "Domino_13",
+    "Domino_14",
+    "Domino_15",
+    "Domino_16",
+    "Domino_17",
+    "Domino_18",
+    "Domino_19",
+    "Domino_20",
+    "Domino_21",
+    "Domino_22",
+    "Domino_23",
+    "Domino_24",
+    "Domino_25",
+    "Domino_26",
+    "Domino_27",
+    "Domino_28",
+    "Domino_29",
+    "Domino_30",
+    "Domino_31",
+    "Domino_32",
+    "Domino_33",
+    "Domino_34",
+    "Domino_35",
+    "Domino_36",
+    "Domino_37",
+    "Domino_38",
+    "Domino_39",
+    "Domino_40"
+  ],
+  "animations": [
+    {
+      "name": "DominoCascade_240f",
+      "channels": 80,
+      "channel_paths": {
+        "translation": 40,
+        "rotation": 40
+      },
+      "samplers": 80,
+      "keys_per_channel": [
+        240
+      ],
+      "time_start_s": 0.0,
+      "time_end_s": 9.958333,
+      "duration_s": 9.958333,
+      "interpolation": [
+        "LINEAR"
+      ]
+    }
+  ],
+  "blender_bounds_min_m": [
+    -2.5,
+    -1.5,
+    -0.085
+  ],
+  "blender_bounds_max_m": [
+    2.5,
+    1.5,
+    0.24
+  ]
+}

@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Eighteen procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Nineteen procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -24,6 +24,7 @@ Eighteen procedurally built 3D scenes, each in its own top-level folder and each
 | [neon-sign](neon-sign) | `/models/neon-sign` | `model.glb` · 3.0 MB | Cursive pink OPEN neon sign on a dark brick wall: 24 mm round-bevel glass tubing, 23 black brackets, thin HV cable to a wall power box, pink spill on procedural bricks and bloom |
 | [game-barrel](game-barrel) | `/models/game-barrel` | `model.glb` · 4.0 MB | Game-ready 1,384-triangle oak barrel: 16 grooved staves, 3 riveted rusted-iron hoops, recessed 5-plank lid, baked 1024 px atlas |
 | [spiral-staircase](spiral-staircase) | `/models/spiral-staircase` | `model.glb` · 1.1 MB | Dark steel and oak spiral staircase: 24 identical wedge treads climbing 3 m in 1½ turns around a 20 cm column, with a continuous helical oak handrail on one baluster per step |
+| [domino-cascade](domino-cascade) | `/models/domino-cascade` | `model.glb` · 1.9 MB | Serpentine: 40 rigid-body dominoes on a lacquered 5 × 3 m board, first tile tilted 25° and released, baked 240-frame cascade animation |
 
 ## Shared project layout
 

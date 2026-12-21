@@ -1,0 +1,1227 @@
+{
+  "project": "domino-cascade",
+  "title": "Serpentine",
+  "generator": "scripts/build_domino_cascade.py",
+  "blender_version": "5.3.1",
+  "timeline": {
+    "fps": 24,
+    "frame_start": 1,
+    "frame_end": 240,
+    "frames": 240,
+    "duration_s": 10.0,
+    "glb_clip_duration_s": 9.958333333333334
+  },
+  "dominoes": {
+    "count": 40,
+    "dimensions_m": {
+      "thickness": 0.04,
+      "width": 0.12,
+      "height": 0.24
+    },
+    "mass_kg": 0.15,
+    "friction": 0.5,
+    "restitution": 0.1,
+    "collision_shape": "BOX",
+    "collision_margin_m": 0.001,
+    "spacing_m": 0.14,
+    "linear_damping": 0.02,
+    "angular_damping": 0.05,
+    "deactivation": false
+  },
+  "surface": {
+    "name": "Board_Collision",
+    "size_m": [
+      5.0,
+      3.0
+    ],
+    "thickness_m": 0.06,
+    "top_z_m": 0.0,
+    "rigid_body_type": "PASSIVE",
+    "collision_shape": "BOX",
+    "friction": 0.5,
+    "restitution": 0.1
+  },
+  "rigid_body_world": {
+    "substeps_per_frame": 20,
+    "solver_iterations": 20,
+    "time_scale": 1.0,
+    "use_split_impulse": false,
+    "gravity_m_s2": [
+      0.0,
+      0.0,
+      -9.81
+    ],
+    "point_cache": {
+      "frame_start": 1,
+      "frame_end": 240,
+      "frame_step": 1,
+      "is_baked": true
+    }
+  },
+  "path": {
+    "kind": "ogee S-curve (one full sine period in plan)",
+    "formula": "y = -A * sin(2*pi*x / P)",
+    "amplitude_m": 0.88,
+    "period_m": 4.0,
+    "x_start_m": -1.986898,
+    "x_end_m": 1.986898,
+    "arc_length_m": 5.460000000000001,
+    "centre_spacing_m": 0.14,
+    "endpoints_xy_m": [
+      [
+        -1.986898,
+        0.01811
+      ],
+      [
+        1.986898,
+        -0.01811
+      ]
+    ]
+  },
+  "trigger": {
+    "domino": "Domino_01",
+    "tilt_deg": 25.0,
+    "towards": "Domino_02",
+    "pivot": "bottom-front edge resting on the board (origin lifted 12.0 mm to 117.209 mm)",
+    "origin_z_m": 0.117209,
+    "release": "dynamic rigid body released under gravity at frame 1; no keyframes or constraints"
+  },
+  "results": {
+    "final_frame": 240,
+    "tilt_threshold_deg": 60.0,
+    "toppled_over_60_at_final": 40,
+    "target_min_toppled": 38,
+    "target_met": true,
+    "all_40_over_60": true,
+    "cascade_complete_frame": 77,
+    "min_final_tilt_deg": 72.7572,
+    "max_final_tilt_deg": 90.0,
+    "last_frame_step_gt_0.5mm": 116,
+    "final_frame_max_origin_step_mm": 0.1873,
+    "min_corner_z_all_frames_m": -0.002067,
+    "max_abs_x_all_frames_m": 2.23099,
+    "max_abs_y_all_frames_m": 1.136028
+  },
+  "per_domino": [
+    {
+      "index": 1,
+      "name": "Domino_01",
+      "pip_pair": [
+        6,
+        6
+      ],
+      "slot_arc_m": 0.0,
+      "slot_xy_m": [
+        -1.986898,
+        0.01811
+      ],
+      "yaw_deg": 54.1111,
+      "start_tilt_deg": 25.0,
+      "final_tilt_deg": 90.0,
+      "max_tilt_deg": 90.1203,
+      "first_frame_over_60": 8,
+      "final_origin_m": [
+        -1.993073,
+        0.00882,
+        0.02
+      ],
+      "final_axis_world": [
+        0.58681,
+        0.80973,
+        0.0
+      ]
+    },
+    {
+      "index": 2,
+      "name": "Domino_02",
+      "pip_pair": [
+        5,
+        6
+      ],
+      "slot_arc_m": 0.14,
+      "slot_xy_m": [
+        -1.904606,
+        0.131371
+      ],
+      "yaw_deg": 53.8097,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 74.6217,
+      "max_tilt_deg": 74.6217,
+      "first_frame_over_60": 15,
+      "final_origin_m": [
+        -1.842369,
+        0.207585,
+        0.051107
+      ],
+      "final_axis_world": [
+        0.62251,
+        0.73631,
+        0.26519
+      ]
+    },
+    {
+      "index": 3,
+      "name": "Domino_03",
+      "pip_pair": [
+        1,
+        1
+      ],
+      "slot_arc_m": 0.28,
+      "slot_xy_m": [
+        -1.821251,
+        0.243851
+      ],
+      "yaw_deg": 53.0233,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.6747,
+      "max_tilt_deg": 73.6747,
+      "first_frame_over_60": 17,
+      "final_origin_m": [
+        -1.747287,
+        0.330897,
+        0.052924
+      ],
+      "final_axis_world": [
+        0.61958,
+        0.73288,
+        0.28109
+      ]
+    },
+    {
+      "index": 4,
+      "name": "Domino_04",
+      "pip_pair": [
+        2,
+        6
+      ],
+      "slot_arc_m": 0.42,
+      "slot_xy_m": [
+        -1.735833,
+        0.354769
+      ],
+      "yaw_deg": 51.673,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 72.7625,
+      "max_tilt_deg": 72.7625,
+      "first_frame_over_60": 20,
+      "final_origin_m": [
+        -1.658846,
+        0.448659,
+        0.05466
+      ],
+      "final_axis_world": [
+        0.61682,
+        0.72919,
+        0.29633
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Domino_05",
+      "pip_pair": [
+        3,
+        4
+      ],
+      "slot_arc_m": 0.56,
+      "slot_xy_m": [
+        -1.647182,
+        0.463115
+      ],
+      "yaw_deg": 49.6096,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 72.7572,
+      "max_tilt_deg": 72.7572,
+      "first_frame_over_60": 21,
+      "final_origin_m": [
+        -1.572519,
+        0.553756,
+        0.054672
+      ],
+      "final_axis_world": [
+        0.62842,
+        0.71918,
+        0.29642
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Domino_06",
+      "pip_pair": [
+        4,
+        4
+      ],
+      "slot_arc_m": 0.7,
+      "slot_xy_m": [
+        -1.553857,
+        0.56745
+      ],
+      "yaw_deg": 46.5745,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 72.7578,
+      "max_tilt_deg": 72.7578,
+      "first_frame_over_60": 23,
+      "final_origin_m": [
+        -1.480075,
+        0.652169,
+        0.054669
+      ],
+      "final_axis_world": [
+        0.62844,
+        0.71917,
+        0.29641
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Domino_07",
+      "pip_pair": [
+        0,
+        5
+      ],
+      "slot_arc_m": 0.84,
+      "slot_xy_m": [
+        -1.454014,
+        0.66554
+      ],
+      "yaw_deg": 42.1244,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 72.9028,
+      "max_tilt_deg": 73.1293,
+      "first_frame_over_60": 24,
+      "final_origin_m": [
+        -1.381981,
+        0.745845,
+        0.054395
+      ],
+      "final_axis_world": [
+        0.629,
+        0.71967,
+        0.29399
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Domino_08",
+      "pip_pair": [
+        6,
+        6
+      ],
+      "slot_arc_m": 0.98,
+      "slot_xy_m": [
+        -1.345336,
+        0.753672
+      ],
+      "yaw_deg": 35.5115,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 75.3217,
+      "max_tilt_deg": 75.3217,
+      "first_frame_over_60": 26,
+      "final_origin_m": [
+        -1.27542,
+        0.836168,
+        0.049754
+      ],
+      "final_axis_world": [
+        0.63664,
+        0.72834,
+        0.25339
+      ]
+    },
+    {
+      "index": 9,
+      "name": "Domino_09",
+      "pip_pair": [
+        1,
+        3
+      ],
+      "slot_arc_m": 1.12,
+      "slot_xy_m": [
+        -1.225337,
+        0.825447
+      ],
+      "yaw_deg": 25.6002,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 89.9999,
+      "max_tilt_deg": 90.0289,
+      "first_frame_over_60": 27,
+      "final_origin_m": [
+        -1.173531,
+        0.980599,
+        0.02
+      ],
+      "final_axis_world": [
+        0.27949,
+        0.96015,
+        0.0
+      ]
+    },
+    {
+      "index": 10,
+      "name": "Domino_10",
+      "pip_pair": [
+        3,
+        3
+      ],
+      "slot_arc_m": 1.26,
+      "slot_xy_m": [
+        -1.093194,
+        0.870588
+      ],
+      "yaw_deg": 11.3998,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 76.1962,
+      "max_tilt_deg": 76.1962,
+      "first_frame_over_60": 29,
+      "final_origin_m": [
+        -0.987241,
+        0.927139,
+        0.05659
+      ],
+      "final_axis_world": [
+        0.92931,
+        0.28186,
+        0.2386
+      ]
+    },
+    {
+      "index": 11,
+      "name": "Domino_11",
+      "pip_pair": [
+        1,
+        5
+      ],
+      "slot_arc_m": 1.4,
+      "slot_xy_m": [
+        -0.9539,
+        0.877694
+      ],
+      "yaw_deg": -5.7111,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.7579,
+      "max_tilt_deg": 73.7579,
+      "first_frame_over_60": 30,
+      "final_origin_m": [
+        -0.861144,
+        0.895775,
+        0.052765
+      ],
+      "final_axis_world": [
+        0.9246,
+        -0.25863,
+        0.2797
+      ]
+    },
+    {
+      "index": 12,
+      "name": "Domino_12",
+      "pip_pair": [
+        4,
+        5
+      ],
+      "slot_arc_m": 1.54,
+      "slot_xy_m": [
+        -0.818356,
+        0.844422
+      ],
+      "yaw_deg": -21.2598,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.2994,
+      "max_tilt_deg": 73.2994,
+      "first_frame_over_60": 32,
+      "final_origin_m": [
+        -0.724719,
+        0.815658,
+        0.054196
+      ],
+      "final_axis_world": [
+        0.84837,
+        -0.44462,
+        0.28737
+      ]
+    },
+    {
+      "index": 13,
+      "name": "Domino_13",
+      "pip_pair": [
+        0,
+        6
+      ],
+      "slot_arc_m": 1.68,
+      "slot_xy_m": [
+        -0.694126,
+        0.780366
+      ],
+      "yaw_deg": -32.5741,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.2895,
+      "max_tilt_deg": 73.2895,
+      "first_frame_over_60": 34,
+      "final_origin_m": [
+        -0.613876,
+        0.732635,
+        0.053659
+      ],
+      "final_axis_world": [
+        0.83224,
+        -0.47402,
+        0.28754
+      ]
+    },
+    {
+      "index": 14,
+      "name": "Domino_14",
+      "pip_pair": [
+        0,
+        1
+      ],
+      "slot_arc_m": 1.82,
+      "slot_xy_m": [
+        -0.581852,
+        0.696903
+      ],
+      "yaw_deg": -40.1657,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.1885,
+      "max_tilt_deg": 73.1885,
+      "first_frame_over_60": 35,
+      "final_origin_m": [
+        -0.501983,
+        0.638873,
+        0.053852
+      ],
+      "final_axis_world": [
+        0.77326,
+        -0.56428,
+        0.28922
+      ]
+    },
+    {
+      "index": 15,
+      "name": "Domino_15",
+      "pip_pair": [
+        1,
+        4
+      ],
+      "slot_arc_m": 1.96,
+      "slot_xy_m": [
+        -0.479285,
+        0.601681
+      ],
+      "yaw_deg": -45.2486,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.1515,
+      "max_tilt_deg": 73.1515,
+      "first_frame_over_60": 37,
+      "final_origin_m": [
+        -0.402596,
+        0.535912,
+        0.05392
+      ],
+      "final_axis_world": [
+        0.73261,
+        -0.61585,
+        0.28984
+      ]
+    },
+    {
+      "index": 16,
+      "name": "Domino_16",
+      "pip_pair": [
+        0,
+        2
+      ],
+      "slot_arc_m": 2.1,
+      "slot_xy_m": [
+        -0.383972,
+        0.499165
+      ],
+      "yaw_deg": -48.7032,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.1325,
+      "max_tilt_deg": 73.1642,
+      "first_frame_over_60": 39,
+      "final_origin_m": [
+        -0.308434,
+        0.430052,
+        0.053958
+      ],
+      "final_axis_world": [
+        0.7,
+        -0.65253,
+        0.29016
+      ]
+    },
+    {
+      "index": 17,
+      "name": "Domino_17",
+      "pip_pair": [
+        3,
+        5
+      ],
+      "slot_arc_m": 2.24,
+      "slot_xy_m": [
+        -0.29391,
+        0.391992
+      ],
+      "yaw_deg": -51.0609,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.4738,
+      "max_tilt_deg": 73.4842,
+      "first_frame_over_60": 40,
+      "final_origin_m": [
+        -0.221327,
+        0.317771,
+        0.053308
+      ],
+      "final_axis_world": [
+        0.66651,
+        -0.6891,
+        0.28445
+      ]
+    },
+    {
+      "index": 18,
+      "name": "Domino_18",
+      "pip_pair": [
+        1,
+        6
+      ],
+      "slot_arc_m": 2.38,
+      "slot_xy_m": [
+        -0.207534,
+        0.28182
+      ],
+      "yaw_deg": -52.6328,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.4986,
+      "max_tilt_deg": 73.5001,
+      "first_frame_over_60": 42,
+      "final_origin_m": [
+        -0.137585,
+        0.201176,
+        0.05326
+      ],
+      "final_axis_world": [
+        0.64309,
+        -0.71117,
+        0.28404
+      ]
+    },
+    {
+      "index": 19,
+      "name": "Domino_19",
+      "pip_pair": [
+        0,
+        0
+      ],
+      "slot_arc_m": 2.52,
+      "slot_xy_m": [
+        -0.123596,
+        0.169775
+      ],
+      "yaw_deg": -53.5993,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.6848,
+      "max_tilt_deg": 73.7613,
+      "first_frame_over_60": 44,
+      "final_origin_m": [
+        -0.0545,
+        0.085328,
+        0.052904
+      ],
+      "final_axis_world": [
+        0.63331,
+        -0.72111,
+        0.28092
+      ]
+    },
+    {
+      "index": 20,
+      "name": "Domino_20",
+      "pip_pair": [
+        2,
+        2
+      ],
+      "slot_arc_m": 2.66,
+      "slot_xy_m": [
+        -0.041048,
+        0.056701
+      ],
+      "yaw_deg": -54.0602,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.6853,
+      "max_tilt_deg": 73.8268,
+      "first_frame_over_60": 45,
+      "final_origin_m": [
+        0.032225,
+        -0.028017,
+        0.052904
+      ],
+      "final_axis_world": [
+        0.63336,
+        -0.72107,
+        0.28091
+      ]
+    },
+    {
+      "index": 21,
+      "name": "Domino_21",
+      "pip_pair": [
+        4,
+        6
+      ],
+      "slot_arc_m": 2.8,
+      "slot_xy_m": [
+        0.041048,
+        -0.056701
+      ],
+      "yaw_deg": -54.0602,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.3637,
+      "max_tilt_deg": 73.3651,
+      "first_frame_over_60": 47,
+      "final_origin_m": [
+        0.117384,
+        -0.145039,
+        0.053518
+      ],
+      "final_axis_world": [
+        0.63231,
+        -0.71988,
+        0.2863
+      ]
+    },
+    {
+      "index": 22,
+      "name": "Domino_22",
+      "pip_pair": [
+        2,
+        4
+      ],
+      "slot_arc_m": 2.94,
+      "slot_xy_m": [
+        0.123596,
+        -0.169775
+      ],
+      "yaw_deg": -53.5993,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.362,
+      "max_tilt_deg": 73.8686,
+      "first_frame_over_60": 49,
+      "final_origin_m": [
+        0.201021,
+        -0.257542,
+        0.053522
+      ],
+      "final_axis_world": [
+        0.63239,
+        -0.7198,
+        0.28632
+      ]
+    },
+    {
+      "index": 23,
+      "name": "Domino_23",
+      "pip_pair": [
+        1,
+        5
+      ],
+      "slot_arc_m": 3.08,
+      "slot_xy_m": [
+        0.207534,
+        -0.28182
+      ],
+      "yaw_deg": -52.6328,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 72.8965,
+      "max_tilt_deg": 72.9502,
+      "first_frame_over_60": 51,
+      "final_origin_m": [
+        0.285775,
+        -0.374201,
+        0.054835
+      ],
+      "final_axis_world": [
+        0.61238,
+        -0.73382,
+        0.2941
+      ]
+    },
+    {
+      "index": 24,
+      "name": "Domino_24",
+      "pip_pair": [
+        3,
+        4
+      ],
+      "slot_arc_m": 3.22,
+      "slot_xy_m": [
+        0.29391,
+        -0.391992
+      ],
+      "yaw_deg": -51.0609,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 72.8912,
+      "max_tilt_deg": 73.4719,
+      "first_frame_over_60": 52,
+      "final_origin_m": [
+        0.372009,
+        -0.478083,
+        0.054418
+      ],
+      "final_axis_world": [
+        0.63496,
+        -0.71434,
+        0.29419
+      ]
+    },
+    {
+      "index": 25,
+      "name": "Domino_25",
+      "pip_pair": [
+        3,
+        6
+      ],
+      "slot_arc_m": 3.36,
+      "slot_xy_m": [
+        0.383972,
+        -0.499165
+      ],
+      "yaw_deg": -48.7032,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 72.9437,
+      "max_tilt_deg": 72.9464,
+      "first_frame_over_60": 55,
+      "final_origin_m": [
+        0.460688,
+        -0.588905,
+        0.05593
+      ],
+      "final_axis_world": [
+        0.57464,
+        -0.76404,
+        0.29331
+      ]
+    },
+    {
+      "index": 26,
+      "name": "Domino_26",
+      "pip_pair": [
+        5,
+        5
+      ],
+      "slot_arc_m": 3.5,
+      "slot_xy_m": [
+        0.479285,
+        -0.601681
+      ],
+      "yaw_deg": -45.2486,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 72.8515,
+      "max_tilt_deg": 72.858,
+      "first_frame_over_60": 56,
+      "final_origin_m": [
+        0.552814,
+        -0.682964,
+        0.054492
+      ],
+      "final_axis_world": [
+        0.65214,
+        -0.69841,
+        0.29485
+      ]
+    },
+    {
+      "index": 27,
+      "name": "Domino_27",
+      "pip_pair": [
+        2,
+        5
+      ],
+      "slot_arc_m": 3.64,
+      "slot_xy_m": [
+        0.581852,
+        -0.696903
+      ],
+      "yaw_deg": -40.1657,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.2101,
+      "max_tilt_deg": 73.2101,
+      "first_frame_over_60": 58,
+      "final_origin_m": [
+        0.653563,
+        -0.774956,
+        0.05381
+      ],
+      "final_axis_world": [
+        0.65341,
+        -0.69972,
+        0.28886
+      ]
+    },
+    {
+      "index": 28,
+      "name": "Domino_28",
+      "pip_pair": [
+        3,
+        6
+      ],
+      "slot_arc_m": 3.78,
+      "slot_xy_m": [
+        0.694126,
+        -0.780366
+      ],
+      "yaw_deg": -32.5741,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 75.8905,
+      "max_tilt_deg": 75.9732,
+      "first_frame_over_60": 59,
+      "final_origin_m": [
+        0.760623,
+        -0.867519,
+        0.04865
+      ],
+      "final_axis_world": [
+        0.66194,
+        -0.70881,
+        0.24378
+      ]
+    },
+    {
+      "index": 29,
+      "name": "Domino_29",
+      "pip_pair": [
+        3,
+        5
+      ],
+      "slot_arc_m": 3.92,
+      "slot_xy_m": [
+        0.818356,
+        -0.844422
+      ],
+      "yaw_deg": -21.2598,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 90.0,
+      "max_tilt_deg": 90.0082,
+      "first_frame_over_60": 61,
+      "final_origin_m": [
+        0.881821,
+        -1.002505,
+        0.02
+      ],
+      "final_axis_world": [
+        0.35774,
+        -0.93382,
+        0.0
+      ]
+    },
+    {
+      "index": 30,
+      "name": "Domino_30",
+      "pip_pair": [
+        2,
+        6
+      ],
+      "slot_arc_m": 4.06,
+      "slot_xy_m": [
+        0.9539,
+        -0.877694
+      ],
+      "yaw_deg": -5.7111,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 90.0,
+      "max_tilt_deg": 90.0091,
+      "first_frame_over_60": 62,
+      "final_origin_m": [
+        1.059807,
+        -0.993957,
+        0.038471
+      ],
+      "final_axis_world": [
+        0.72937,
+        -0.68412,
+        0.0
+      ]
+    },
+    {
+      "index": 31,
+      "name": "Domino_31",
+      "pip_pair": [
+        0,
+        6
+      ],
+      "slot_arc_m": 4.2,
+      "slot_xy_m": [
+        1.093194,
+        -0.870588
+      ],
+      "yaw_deg": 11.3998,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 76.416,
+      "max_tilt_deg": 76.416,
+      "first_frame_over_60": 63,
+      "final_origin_m": [
+        1.208127,
+        -0.868849,
+        0.055818
+      ],
+      "final_axis_world": [
+        0.96516,
+        0.11531,
+        0.23487
+      ]
+    },
+    {
+      "index": 32,
+      "name": "Domino_32",
+      "pip_pair": [
+        2,
+        5
+      ],
+      "slot_arc_m": 4.34,
+      "slot_xy_m": [
+        1.225337,
+        -0.825447
+      ],
+      "yaw_deg": 25.6002,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 74.1404,
+      "max_tilt_deg": 74.1429,
+      "first_frame_over_60": 65,
+      "final_origin_m": [
+        1.320746,
+        -0.796681,
+        0.052032
+      ],
+      "final_axis_world": [
+        0.75194,
+        0.59992,
+        0.27328
+      ]
+    },
+    {
+      "index": 33,
+      "name": "Domino_33",
+      "pip_pair": [
+        2,
+        3
+      ],
+      "slot_arc_m": 4.48,
+      "slot_xy_m": [
+        1.345336,
+        -0.753672
+      ],
+      "yaw_deg": 35.5115,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.2877,
+      "max_tilt_deg": 73.2877,
+      "first_frame_over_60": 68,
+      "final_origin_m": [
+        1.429139,
+        -0.689866,
+        0.053663
+      ],
+      "final_axis_world": [
+        0.74022,
+        0.60777,
+        0.28757
+      ]
+    },
+    {
+      "index": 34,
+      "name": "Domino_34",
+      "pip_pair": [
+        1,
+        2
+      ],
+      "slot_arc_m": 4.62,
+      "slot_xy_m": [
+        1.454015,
+        -0.66554
+      ],
+      "yaw_deg": 42.1244,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.2825,
+      "max_tilt_deg": 73.2825,
+      "first_frame_over_60": 69,
+      "final_origin_m": [
+        1.534545,
+        -0.59661,
+        0.053673
+      ],
+      "final_axis_world": [
+        0.72322,
+        0.62786,
+        0.28765
+      ]
+    },
+    {
+      "index": 35,
+      "name": "Domino_35",
+      "pip_pair": [
+        2,
+        4
+      ],
+      "slot_arc_m": 4.76,
+      "slot_xy_m": [
+        1.553857,
+        -0.56745
+      ],
+      "yaw_deg": 46.5745,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.2769,
+      "max_tilt_deg": 73.3009,
+      "first_frame_over_60": 71,
+      "final_origin_m": [
+        1.631993,
+        -0.49495,
+        0.053684
+      ],
+      "final_axis_world": [
+        0.70779,
+        0.64516,
+        0.28775
+      ]
+    },
+    {
+      "index": 36,
+      "name": "Domino_36",
+      "pip_pair": [
+        2,
+        3
+      ],
+      "slot_arc_m": 4.9,
+      "slot_xy_m": [
+        1.647183,
+        -0.463115
+      ],
+      "yaw_deg": 49.6097,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 73.2507,
+      "max_tilt_deg": 73.2703,
+      "first_frame_over_60": 72,
+      "final_origin_m": [
+        1.720932,
+        -0.382797,
+        0.053732
+      ],
+      "final_axis_world": [
+        0.66995,
+        0.68419,
+        0.28819
+      ]
+    },
+    {
+      "index": 37,
+      "name": "Domino_37",
+      "pip_pair": [
+        4,
+        6
+      ],
+      "slot_arc_m": 5.04,
+      "slot_xy_m": [
+        1.735833,
+        -0.354769
+      ],
+      "yaw_deg": 51.673,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 74.1242,
+      "max_tilt_deg": 74.2565,
+      "first_frame_over_60": 74,
+      "final_origin_m": [
+        1.811647,
+        -0.276048,
+        0.052063
+      ],
+      "final_axis_world": [
+        0.671,
+        0.68915,
+        0.27355
+      ]
+    },
+    {
+      "index": 38,
+      "name": "Domino_38",
+      "pip_pair": [
+        1,
+        6
+      ],
+      "slot_arc_m": 5.18,
+      "slot_xy_m": [
+        1.821251,
+        -0.243851
+      ],
+      "yaw_deg": 53.0233,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 74.4636,
+      "max_tilt_deg": 74.4768,
+      "first_frame_over_60": 76,
+      "final_origin_m": [
+        1.902455,
+        -0.159693,
+        0.051411
+      ],
+      "final_axis_world": [
+        0.6693,
+        0.69303,
+        0.26785
+      ]
+    },
+    {
+      "index": 39,
+      "name": "Domino_39",
+      "pip_pair": [
+        1,
+        4
+      ],
+      "slot_arc_m": 5.32,
+      "slot_xy_m": [
+        1.904606,
+        -0.131371
+      ],
+      "yaw_deg": 53.8097,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 77.2431,
+      "max_tilt_deg": 77.2431,
+      "first_frame_over_60": 77,
+      "final_origin_m": [
+        1.992361,
+        -0.03587,
+        0.046004
+      ],
+      "final_axis_world": [
+        0.67755,
+        0.70154,
+        0.22081
+      ]
+    },
+    {
+      "index": 40,
+      "name": "Domino_40",
+      "pip_pair": [
+        0,
+        4
+      ],
+      "slot_arc_m": 5.46,
+      "slot_xy_m": [
+        1.986898,
+        -0.01811
+      ],
+      "yaw_deg": 54.1111,
+      "start_tilt_deg": 0.0,
+      "final_tilt_deg": 90.0,
+      "max_tilt_deg": 90.0028,
+      "first_frame_over_60": 77,
+      "final_origin_m": [
+        2.104472,
+        0.111729,
+        0.02
+      ],
+      "final_axis_world": [
+        0.69465,
+        0.71935,
+        -0.0
+      ]
+    }
+  ]
+}
