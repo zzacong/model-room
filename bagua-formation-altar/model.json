@@ -1,0 +1,25 @@
+{
+  "title": "Bagua Formation Altar",
+  "description": "A xianxia formation altar at night: three celadon-stone tiers with gold trim and four cardinal stairways hold a glowing gold-and-azure taiji ringed by eight King Wen trigrams, while three cyan, gold and violet rune halos counter-rotate above nine jian swords.",
+  "tags": [
+    "Low-poly diorama",
+    "Xianxia",
+    "Bagua altar",
+    "Animated formation",
+    "Night scene"
+  ],
+  "shape": "tall",
+  "accent": "#35E0FF",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.0,
+    "bloom": 0.55,
+    "bloomThreshold": 0.8,
+    "environmentIntensity": 0.95,
+    "heroDirection": [
+      0.3116,
+      0.6428,
+      0.6998
+    ]
+  }
+}

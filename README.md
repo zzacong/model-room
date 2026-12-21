@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Thirty-five procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Thirty-seven procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -41,6 +41,8 @@ Thirty-five procedurally built 3D scenes, each in its own top-level folder and e
 | [goblin-market-stall](goblin-market-stall) | `/models/goblin-market-stall` | `model.glb` · 1.7 MB | Twilight Bazaar: low-poly goblin market on 115 individually beveled cobbles — three striped stalls with 18 collection-instance goods, a 2,880-tri goblin merchant, 10 emissive lanterns on an exact catenary (sag 0.259 m), an animated campfire and one 256² palette atlas, 20,814 tris |
 | [demon-sealing-pagoda](demon-sealing-pagoda) | `/models/demon-sealing-pagoda` | `model.glb` · 1.8 MB | Demon-Sealing Pagoda: 2.4 m seven-storey octagonal pagoda on a cracked 2 m stone base — radii shrink 10% per storey, 56 bronze bells sway on a 60-frame loop, 36 glowing talismans, four catenary iron chains (sag 0.124 m), violet crack energy and a 2.4× bloom-lit night hero, 25,516 tris |
 | [azure-dragon-pillar](azure-dragon-pillar) | `/models/azure-dragon-pillar` | `model.glb` · 1.6 MB | Azure Dragon Pillar: an azure dragon coils 2.5 turns up a 1.8 m red lacquer pillar on a 2 m white-jade octagon — 52 body segments, 20 gold claws, a pearl pulsing on a 72-frame loop, four smoke-trailing bronze censers and 50 seeded yuanbao, 21,930 tris |
+| [nine-bend-lotus-pavilion](nine-bend-lotus-pavilion) | `/models/nine-bend-lotus-pavilion` | `model.glb` · 1.4 MB | Nine-Bend Lotus Pavilion: Jiangnan garden on a 2.5 × 2 m stone tray — nine-slab zigzag bridge with alternating ±45° turns, hexagonal double-eaved pavilion, live-Boolean moon gate (Ø 0.58 m, 0 non-manifold edges), 40 GN lotus leaves + 12 flowers clear of the bridge, 8 koi looping a closed curve over 120 frames, 17,004 tris |
+| [bagua-formation-altar](bagua-formation-altar) | `/models/bagua-formation-altar` | `model.glb` · 1.3 MB | Bagua Formation Altar: xianxia night ritual rig — three celadon tiers (r 1.2 / 0.9 / 0.6 m, 0.15 m each) with four cardinal stairs, a 0.8 m glowing gold-and-azure taiji ringed by eight decoded King Wen trigrams, three counter-rotating rune rings (+1×, −2×, +3× over 120 frames), nine bobbing sword satellites and a two-pass compositor glare, 15,810 tris |
 
 ## Shared project layout
 

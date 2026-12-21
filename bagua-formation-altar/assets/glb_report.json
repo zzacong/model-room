@@ -1,0 +1,1352 @@
+{
+  "file": "model.glb",
+  "bytes": 1308820,
+  "mb": 1.248,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "gltf_version": "2.0",
+  "scene_roots": [
+    "BaguaAltar"
+  ],
+  "root_children": [
+    "Formation_Ring_1",
+    "Formation_Ring_2",
+    "Formation_Ring_3",
+    "Spark_Motes",
+    "Stair_E",
+    "Stair_E_Rail",
+    "Stair_N",
+    "Stair_N_Rail",
+    "Stair_S",
+    "Stair_S_Rail",
+    "Stair_W",
+    "Stair_W_Rail",
+    "Sword_01",
+    "Sword_02",
+    "Sword_03",
+    "Sword_04",
+    "Sword_05",
+    "Sword_06",
+    "Sword_07",
+    "Sword_08",
+    "Sword_09",
+    "Taiji_Inlay",
+    "Taiji_Rim",
+    "Tier_01",
+    "Tier_02",
+    "Tier_03",
+    "Trigram_Ring"
+  ],
+  "nodes": 28,
+  "mesh_nodes": 27,
+  "meshes": 27,
+  "primitives": 129,
+  "attributes": [
+    "NORMAL",
+    "POSITION"
+  ],
+  "triangles": 15810,
+  "triangles_blend_evaluated": 15810,
+  "triangle_budget": 30000,
+  "materials": [
+    {
+      "name": "Rune_Cyan",
+      "baseColorFactor": [
+        0.0356,
+        0.7454,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3,
+      "emissiveFactor": [
+        0.02029,
+        0.71569,
+        1
+      ],
+      "emissiveStrength": 7,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Rune_Gold",
+      "baseColorFactor": [
+        1,
+        0.46208,
+        0.04519,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3,
+      "emissiveFactor": [
+        1,
+        0.39157,
+        0.02122
+      ],
+      "emissiveStrength": 7,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Rune_Violet",
+      "baseColorFactor": [
+        0.46778,
+        0.14703,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3,
+      "emissiveFactor": [
+        0.08438,
+        0.01938,
+        1
+      ],
+      "emissiveStrength": 8,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Mote_Glow",
+      "baseColorFactor": [
+        1,
+        0.7991,
+        0.39157,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.35,
+      "emissiveFactor": [
+        1,
+        0.56471,
+        0.15593
+      ],
+      "emissiveStrength": 3.6,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Altar_Stone_B",
+      "baseColorFactor": [
+        0.27468,
+        0.43415,
+        0.39676,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.62,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Altar_Stone_C",
+      "baseColorFactor": [
+        0.11193,
+        0.22697,
+        0.22323,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.68,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Altar_Stone_Dark",
+      "baseColorFactor": [
+        0.0331,
+        0.06301,
+        0.07227,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.76,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Altar_Gold",
+      "baseColorFactor": [
+        0.84687,
+        0.49693,
+        0.10702,
+        1
+      ],
+      "metallicFactor": 0.92,
+      "roughnessFactor": 0.24,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Altar_Stone_Light",
+      "baseColorFactor": [
+        0.67244,
+        0.80695,
+        0.73791,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.46,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Altar_Gold_Dark",
+      "baseColorFactor": [
+        0.35153,
+        0.17465,
+        0.02843,
+        1
+      ],
+      "metallicFactor": 0.88,
+      "roughnessFactor": 0.38,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Sword_Blade",
+      "baseColorFactor": [
+        0.3467,
+        0.521,
+        0.7913,
+        1
+      ],
+      "metallicFactor": 0.88,
+      "roughnessFactor": 0.24,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Sword_Blade_Light",
+      "baseColorFactor": [
+        0.65837,
+        0.78354,
+        0.95597,
+        1
+      ],
+      "metallicFactor": 0.92,
+      "roughnessFactor": 0.18,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Sword_Rune",
+      "baseColorFactor": [
+        0.39157,
+        0.92158,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3,
+      "emissiveFactor": [
+        0.15896,
+        0.82279,
+        1
+      ],
+      "emissiveStrength": 3.4,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Sword_Gold",
+      "baseColorFactor": [
+        0.88792,
+        0.55834,
+        0.14996,
+        1
+      ],
+      "metallicFactor": 0.92,
+      "roughnessFactor": 0.24,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Sword_Grip",
+      "baseColorFactor": [
+        0.00857,
+        0.09531,
+        0.10462,
+        1
+      ],
+      "metallicFactor": 0.05,
+      "roughnessFactor": 0.55,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Sword_Tassel",
+      "baseColorFactor": [
+        0.68669,
+        0.05613,
+        0.04519,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.6,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Taiji_Gold",
+      "baseColorFactor": [
+        1,
+        0.76815,
+        0.32314,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.35,
+      "emissiveFactor": [
+        1,
+        0.51492,
+        0.0648
+      ],
+      "emissiveStrength": 2,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Taiji_Azure",
+      "baseColorFactor": [
+        0.03955,
+        0.57758,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.35,
+      "emissiveFactor": [
+        0.0137,
+        0.42327,
+        1
+      ],
+      "emissiveStrength": 2.3,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Altar_Stone_A",
+      "baseColorFactor": [
+        0.40198,
+        0.57758,
+        0.51492,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.56,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    },
+    {
+      "name": "Trigram_Glow",
+      "baseColorFactor": [
+        1,
+        0.7454,
+        0.27468,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.35,
+      "emissiveFactor": [
+        1,
+        0.53948,
+        0.07421
+      ],
+      "emissiveStrength": 2.8,
+      "alphaMode": "OPAQUE",
+      "doubleSided": true
+    }
+  ],
+  "material_count": 20,
+  "emissive_materials": {
+    "Mote_Glow": 3.6,
+    "Rune_Cyan": 7,
+    "Rune_Gold": 7,
+    "Rune_Violet": 8,
+    "Sword_Rune": 3.4,
+    "Taiji_Azure": 2.3,
+    "Taiji_Gold": 2,
+    "Trigram_Glow": 2.8
+  },
+  "textures": 0,
+  "images": 0,
+  "animations": [
+    {
+      "name": "Bagua_Formation_120f",
+      "duration_s": 5.0,
+      "channel_count": 36,
+      "sample_counts": [
+        121
+      ],
+      "interpolations": [
+        "LINEAR"
+      ],
+      "paths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "targets": [
+        "Formation_Ring_1",
+        "Formation_Ring_2",
+        "Formation_Ring_3",
+        "Sword_01",
+        "Sword_02",
+        "Sword_03",
+        "Sword_04",
+        "Sword_05",
+        "Sword_06",
+        "Sword_07",
+        "Sword_08",
+        "Sword_09"
+      ],
+      "max_first_last_diff": 2.086162567138672e-07
+    }
+  ],
+  "clip_channel_summary": [
+    {
+      "node": "Formation_Ring_1",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Formation_Ring_1",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 8.742277657347586e-08
+    },
+    {
+      "node": "Formation_Ring_1",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Formation_Ring_2",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Formation_Ring_2",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 1.7484555314695172e-07
+    },
+    {
+      "node": "Formation_Ring_2",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Formation_Ring_3",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Formation_Ring_3",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 2.384976127700611e-08
+    },
+    {
+      "node": "Formation_Ring_3",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_01",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 3.6739402930577075e-16
+    },
+    {
+      "node": "Sword_01",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 8.742277657347586e-08
+    },
+    {
+      "node": "Sword_01",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_02",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_02",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 2.9802322387695312e-08
+    },
+    {
+      "node": "Sword_02",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 5.960464477539063e-08
+    },
+    {
+      "node": "Sword_03",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_03",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 5.960464477539063e-08
+    },
+    {
+      "node": "Sword_03",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 5.960464477539063e-08
+    },
+    {
+      "node": "Sword_04",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_04",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 8.940696716308594e-08
+    },
+    {
+      "node": "Sword_04",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 5.960464477539063e-08
+    },
+    {
+      "node": "Sword_05",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_05",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 1.043081283569336e-07
+    },
+    {
+      "node": "Sword_05",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_06",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_06",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 5.960464477539063e-08
+    },
+    {
+      "node": "Sword_06",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 5.960464477539063e-08
+    },
+    {
+      "node": "Sword_07",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_07",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 1.1920928955078125e-07
+    },
+    {
+      "node": "Sword_07",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_08",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_08",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 1.1920928955078125e-07
+    },
+    {
+      "node": "Sword_08",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_09",
+      "path": "translation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    },
+    {
+      "node": "Sword_09",
+      "path": "rotation",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 2.086162567138672e-07
+    },
+    {
+      "node": "Sword_09",
+      "path": "scale",
+      "keys": 121,
+      "interp": "LINEAR",
+      "t_min": 0.0,
+      "t_max": 5.0,
+      "first_last_abs_diff": 0.0
+    }
+  ],
+  "ring_rotation_readback": [
+    {
+      "name": "Formation_Ring_1",
+      "expected_turns": 1,
+      "total_deg_about_gltf_y": 360.00001,
+      "min_step_deg": 2.99995,
+      "max_step_deg": 3.00003,
+      "first_last_quat_diff": 8.742277657347586e-08,
+      "sample_count": 121,
+      "translation_constant": 0.0,
+      "translation_y": 1.0,
+      "rotation_channel": {
+        "keys": 121,
+        "interp": "LINEAR",
+        "first_last_abs_diff": 8.742277657347586e-08,
+        "span": 1.0
+      }
+    },
+    {
+      "name": "Formation_Ring_2",
+      "expected_turns": -2,
+      "total_deg_about_gltf_y": -720.00002,
+      "min_step_deg": -6.00004,
+      "max_step_deg": -5.99991,
+      "first_last_quat_diff": 1.7484555314695172e-07,
+      "sample_count": 121,
+      "translation_constant": 0.0,
+      "translation_y": 1.14,
+      "rotation_channel": {
+        "keys": 121,
+        "interp": "LINEAR",
+        "first_last_abs_diff": 1.7484555314695172e-07,
+        "span": 1.0
+      }
+    },
+    {
+      "name": "Formation_Ring_3",
+      "expected_turns": 3,
+      "total_deg_about_gltf_y": 1080.0,
+      "min_step_deg": 8.99989,
+      "max_step_deg": 9.00012,
+      "first_last_quat_diff": 2.384976127700611e-08,
+      "sample_count": 121,
+      "translation_constant": 0.0,
+      "translation_y": 1.28,
+      "rotation_channel": {
+        "keys": 121,
+        "interp": "LINEAR",
+        "first_last_abs_diff": 2.384976127700611e-08,
+        "span": 1.0
+      }
+    }
+  ],
+  "sword_orbit_readback": [
+    {
+      "name": "Sword_01",
+      "index": 1,
+      "phase_deg": 0.0,
+      "samples": 121,
+      "radius_min": 1.5,
+      "radius_max": 1.5,
+      "y_min": 0.95,
+      "y_max": 1.15,
+      "y_mean": 1.05,
+      "bob_amplitude": 0.1,
+      "bob_phase_deg": 360.0,
+      "bob_r2": 1.0,
+      "angle_t0_deg": 0.0,
+      "angle_step_deg": 3.0,
+      "total_rotation_deg_about_gltf_y": 360.00001,
+      "min_step_deg": 2.99997,
+      "max_step_deg": 3.00003,
+      "first_last_translation_diff": 3.6739402930577075e-16,
+      "first_last_quat_diff": 8.742277657347586e-08
+    },
+    {
+      "name": "Sword_02",
+      "index": 2,
+      "phase_deg": 40.0,
+      "samples": 121,
+      "radius_min": 1.5,
+      "radius_max": 1.5,
+      "y_min": 0.95002,
+      "y_max": 1.14998,
+      "y_mean": 1.05,
+      "bob_amplitude": 0.1,
+      "bob_phase_deg": 40.0,
+      "bob_r2": 1.0,
+      "angle_t0_deg": 40.0,
+      "angle_step_deg": 3.0,
+      "total_rotation_deg_about_gltf_y": 360.0,
+      "min_step_deg": 2.99997,
+      "max_step_deg": 3.00003,
+      "first_last_translation_diff": 0.0,
+      "first_last_quat_diff": 2.9802322387695312e-08
+    },
+    {
+      "name": "Sword_03",
+      "index": 3,
+      "phase_deg": 80.0,
+      "samples": 121,
+      "radius_min": 1.5,
+      "radius_max": 1.5,
+      "y_min": 0.95002,
+      "y_max": 1.14998,
+      "y_mean": 1.05,
+      "bob_amplitude": 0.1,
+      "bob_phase_deg": 80.0,
+      "bob_r2": 1.0,
+      "angle_t0_deg": 80.0,
+      "angle_step_deg": 3.0,
+      "total_rotation_deg_about_gltf_y": 359.99999,
+      "min_step_deg": 2.99997,
+      "max_step_deg": 3.00003,
+      "first_last_translation_diff": 0.0,
+      "first_last_quat_diff": 5.960464477539063e-08
+    },
+    {
+      "name": "Sword_04",
+      "index": 4,
+      "phase_deg": 120.0,
+      "samples": 121,
+      "radius_min": 1.5,
+      "radius_max": 1.5,
+      "y_min": 0.95,
+      "y_max": 1.15,
+      "y_mean": 1.05,
+      "bob_amplitude": 0.1,
+      "bob_phase_deg": 120.0,
+      "bob_r2": 1.0,
+      "angle_t0_deg": 120.0,
+      "angle_step_deg": 3.0,
+      "total_rotation_deg_about_gltf_y": 360.00001,
+      "min_step_deg": 2.99995,
+      "max_step_deg": 3.00004,
+      "first_last_translation_diff": 0.0,
+      "first_last_quat_diff": 8.940696716308594e-08
+    },
+    {
+      "name": "Sword_05",
+      "index": 5,
+      "phase_deg": 160.0,
+      "samples": 121,
+      "radius_min": 1.5,
+      "radius_max": 1.5,
+      "y_min": 0.95002,
+      "y_max": 1.14998,
+      "y_mean": 1.05,
+      "bob_amplitude": 0.1,
+      "bob_phase_deg": 160.0,
+      "bob_r2": 1.0,
+      "angle_t0_deg": 160.0,
+      "angle_step_deg": 3.0,
+      "total_rotation_deg_about_gltf_y": 360.00001,
+      "min_step_deg": 2.99997,
+      "max_step_deg": 3.00004,
+      "first_last_translation_diff": 0.0,
+      "first_last_quat_diff": 1.043081283569336e-07
+    },
+    {
+      "name": "Sword_06",
+      "index": 6,
+      "phase_deg": 200.0,
+      "samples": 121,
+      "radius_min": 1.5,
+      "radius_max": 1.5,
+      "y_min": 0.95002,
+      "y_max": 1.14998,
+      "y_mean": 1.05,
+      "bob_amplitude": 0.1,
+      "bob_phase_deg": 200.0,
+      "bob_r2": 1.0,
+      "angle_t0_deg": 200.0,
+      "angle_step_deg": 3.0,
+      "total_rotation_deg_about_gltf_y": 359.99999,
+      "min_step_deg": 2.99995,
+      "max_step_deg": 3.00005,
+      "first_last_translation_diff": 0.0,
+      "first_last_quat_diff": 5.960464477539063e-08
+    },
+    {
+      "name": "Sword_07",
+      "index": 7,
+      "phase_deg": 240.0,
+      "samples": 121,
+      "radius_min": 1.5,
+      "radius_max": 1.5,
+      "y_min": 0.95,
+      "y_max": 1.15,
+      "y_mean": 1.05,
+      "bob_amplitude": 0.1,
+      "bob_phase_deg": 240.0,
+      "bob_r2": 1.0,
+      "angle_t0_deg": 240.0,
+      "angle_step_deg": 3.0,
+      "total_rotation_deg_about_gltf_y": 359.99998,
+      "min_step_deg": 2.99995,
+      "max_step_deg": 3.00005,
+      "first_last_translation_diff": 0.0,
+      "first_last_quat_diff": 1.1920928955078125e-07
+    },
+    {
+      "name": "Sword_08",
+      "index": 8,
+      "phase_deg": 280.0,
+      "samples": 121,
+      "radius_min": 1.5,
+      "radius_max": 1.5,
+      "y_min": 0.95002,
+      "y_max": 1.14998,
+      "y_mean": 1.05,
+      "bob_amplitude": 0.1,
+      "bob_phase_deg": 280.0,
+      "bob_r2": 1.0,
+      "angle_t0_deg": 280.0,
+      "angle_step_deg": 3.0,
+      "total_rotation_deg_about_gltf_y": 359.99998,
+      "min_step_deg": 2.99995,
+      "max_step_deg": 3.00006,
+      "first_last_translation_diff": 0.0,
+      "first_last_quat_diff": 1.1920928955078125e-07
+    },
+    {
+      "name": "Sword_09",
+      "index": 9,
+      "phase_deg": 320.0,
+      "samples": 121,
+      "radius_min": 1.5,
+      "radius_max": 1.5,
+      "y_min": 0.95002,
+      "y_max": 1.14998,
+      "y_mean": 1.05,
+      "bob_amplitude": 0.1,
+      "bob_phase_deg": 320.0,
+      "bob_r2": 1.0,
+      "angle_t0_deg": 320.0,
+      "angle_step_deg": 3.0,
+      "total_rotation_deg_about_gltf_y": 359.99998,
+      "min_step_deg": 2.99995,
+      "max_step_deg": 3.00005,
+      "first_last_translation_diff": 0.0,
+      "first_last_quat_diff": 2.086162567138672e-07
+    }
+  ],
+  "sword_angle_spacings_t0_deg": [
+    40.0,
+    40.0,
+    40.0,
+    40.0,
+    40.0,
+    40.0,
+    40.0,
+    40.0,
+    40.0
+  ],
+  "extensionsUsed": [
+    "KHR_materials_emissive_strength"
+  ],
+  "extensionsRequired": [],
+  "alpha_modes": [
+    "OPAQUE"
+  ],
+  "bounds_gltf_y_up_min": [
+    -1.55246,
+    -0.002,
+    -1.53309
+  ],
+  "bounds_gltf_y_up_max": [
+    1.58691,
+    1.60539,
+    1.5939
+  ],
+  "bounds_gltf_blender_z_up_min": [
+    -1.55246,
+    -1.5939,
+    -0.002
+  ],
+  "bounds_gltf_blender_z_up_max": [
+    1.58691,
+    1.53309,
+    1.60539
+  ],
+  "flat_shading": {
+    "triangles_checked": 15810,
+    "normal_vertex_mismatches": 0,
+    "min_normal_dot": 1.0
+  },
+  "node_triangles": {
+    "Formation_Ring_1": 2864,
+    "Formation_Ring_2": 2864,
+    "Formation_Ring_3": 2864,
+    "Spark_Motes": 384,
+    "Stair_E": 126,
+    "Stair_E_Rail": 56,
+    "Stair_N": 126,
+    "Stair_N_Rail": 56,
+    "Stair_S": 126,
+    "Stair_S_Rail": 56,
+    "Stair_W": 126,
+    "Stair_W_Rail": 56,
+    "Sword_01": 210,
+    "Sword_02": 210,
+    "Sword_03": 210,
+    "Sword_04": 210,
+    "Sword_05": 210,
+    "Sword_06": 210,
+    "Sword_07": 210,
+    "Sword_08": 210,
+    "Sword_09": 210,
+    "Taiji_Inlay": 616,
+    "Taiji_Rim": 384,
+    "Tier_01": 960,
+    "Tier_02": 960,
+    "Tier_03": 864,
+    "Trigram_Ring": 432
+  },
+  "node_materials": {
+    "Formation_Ring_1": [
+      "Rune_Cyan"
+    ],
+    "Formation_Ring_2": [
+      "Rune_Gold"
+    ],
+    "Formation_Ring_3": [
+      "Rune_Violet"
+    ],
+    "Spark_Motes": [
+      "Mote_Glow"
+    ],
+    "Stair_E": [
+      "Altar_Gold",
+      "Altar_Stone_B",
+      "Altar_Stone_C",
+      "Altar_Stone_Dark",
+      "Altar_Stone_Light"
+    ],
+    "Stair_E_Rail": [
+      "Altar_Gold",
+      "Altar_Gold_Dark",
+      "Altar_Stone_B",
+      "Altar_Stone_C"
+    ],
+    "Stair_N": [
+      "Altar_Gold",
+      "Altar_Stone_B",
+      "Altar_Stone_C",
+      "Altar_Stone_Dark",
+      "Altar_Stone_Light"
+    ],
+    "Stair_N_Rail": [
+      "Altar_Gold",
+      "Altar_Gold_Dark",
+      "Altar_Stone_B",
+      "Altar_Stone_C"
+    ],
+    "Stair_S": [
+      "Altar_Gold",
+      "Altar_Stone_B",
+      "Altar_Stone_C",
+      "Altar_Stone_Dark",
+      "Altar_Stone_Light"
+    ],
+    "Stair_S_Rail": [
+      "Altar_Gold",
+      "Altar_Gold_Dark",
+      "Altar_Stone_B",
+      "Altar_Stone_C"
+    ],
+    "Stair_W": [
+      "Altar_Gold",
+      "Altar_Stone_B",
+      "Altar_Stone_C",
+      "Altar_Stone_Dark",
+      "Altar_Stone_Light"
+    ],
+    "Stair_W_Rail": [
+      "Altar_Gold",
+      "Altar_Gold_Dark",
+      "Altar_Stone_B",
+      "Altar_Stone_C"
+    ],
+    "Sword_01": [
+      "Altar_Gold_Dark",
+      "Sword_Blade",
+      "Sword_Blade_Light",
+      "Sword_Gold",
+      "Sword_Grip",
+      "Sword_Rune",
+      "Sword_Tassel"
+    ],
+    "Sword_02": [
+      "Altar_Gold_Dark",
+      "Sword_Blade",
+      "Sword_Blade_Light",
+      "Sword_Gold",
+      "Sword_Grip",
+      "Sword_Rune",
+      "Sword_Tassel"
+    ],
+    "Sword_03": [
+      "Altar_Gold_Dark",
+      "Sword_Blade",
+      "Sword_Blade_Light",
+      "Sword_Gold",
+      "Sword_Grip",
+      "Sword_Rune",
+      "Sword_Tassel"
+    ],
+    "Sword_04": [
+      "Altar_Gold_Dark",
+      "Sword_Blade",
+      "Sword_Blade_Light",
+      "Sword_Gold",
+      "Sword_Grip",
+      "Sword_Rune",
+      "Sword_Tassel"
+    ],
+    "Sword_05": [
+      "Altar_Gold_Dark",
+      "Sword_Blade",
+      "Sword_Blade_Light",
+      "Sword_Gold",
+      "Sword_Grip",
+      "Sword_Rune",
+      "Sword_Tassel"
+    ],
+    "Sword_06": [
+      "Altar_Gold_Dark",
+      "Sword_Blade",
+      "Sword_Blade_Light",
+      "Sword_Gold",
+      "Sword_Grip",
+      "Sword_Rune",
+      "Sword_Tassel"
+    ],
+    "Sword_07": [
+      "Altar_Gold_Dark",
+      "Sword_Blade",
+      "Sword_Blade_Light",
+      "Sword_Gold",
+      "Sword_Grip",
+      "Sword_Rune",
+      "Sword_Tassel"
+    ],
+    "Sword_08": [
+      "Altar_Gold_Dark",
+      "Sword_Blade",
+      "Sword_Blade_Light",
+      "Sword_Gold",
+      "Sword_Grip",
+      "Sword_Rune",
+      "Sword_Tassel"
+    ],
+    "Sword_09": [
+      "Altar_Gold_Dark",
+      "Sword_Blade",
+      "Sword_Blade_Light",
+      "Sword_Gold",
+      "Sword_Grip",
+      "Sword_Rune",
+      "Sword_Tassel"
+    ],
+    "Taiji_Inlay": [
+      "Taiji_Azure",
+      "Taiji_Gold"
+    ],
+    "Taiji_Rim": [
+      "Altar_Gold",
+      "Altar_Gold_Dark"
+    ],
+    "Tier_01": [
+      "Altar_Gold",
+      "Altar_Gold_Dark",
+      "Altar_Stone_A",
+      "Altar_Stone_B",
+      "Altar_Stone_C",
+      "Altar_Stone_Dark",
+      "Altar_Stone_Light"
+    ],
+    "Tier_02": [
+      "Altar_Gold",
+      "Altar_Gold_Dark",
+      "Altar_Stone_A",
+      "Altar_Stone_B",
+      "Altar_Stone_C",
+      "Altar_Stone_Dark",
+      "Altar_Stone_Light"
+    ],
+    "Tier_03": [
+      "Altar_Gold",
+      "Altar_Gold_Dark",
+      "Altar_Stone_A",
+      "Altar_Stone_B",
+      "Altar_Stone_C",
+      "Altar_Stone_Dark",
+      "Altar_Stone_Light"
+    ],
+    "Trigram_Ring": [
+      "Trigram_Glow"
+    ]
+  },
+  "notes": [
+    "Only the BaguaAltar collection (root empty + 27 meshes) is exported; Studio lights, cameras, world and backdrop never leave scene.blend.",
+    "Blender's +Z rotation maps to rotation about glTF +Y with the same sign after the Y-up conversion, so the signed per-step quaternion sums are +360, -720 and +1080 degrees for rings 1..3.",
+    "All 12 animated objects carry 121-sample translation, rotation and scale channels in ONE clip because force sampling is on, optimisation is off and the exporter slides time to zero (t = 0..5.0 s).",
+    "The compositor glare (Bloom + Fog Glow) is Cycles-only; Model Room substitutes its own bloom (viewer.bloom / bloomThreshold in model.json)."
+  ],
+  "checks": {
+    "glb_container_v2": true,
+    "single_digit_mb": true,
+    "single_root_bagua_altar": true,
+    "root_children_complete_27": true,
+    "all_mesh_nodes_direct_children_of_root": true,
+    "triangles_match_blend_evaluated": true,
+    "triangles_under_30000": true,
+    "triangles_in_aim_band": true,
+    "all_primitives_triangles": true,
+    "flat_shaded_normals_match_faces": true,
+    "no_textures_images": true,
+    "opaque_materials_only": true,
+    "all_materials_used": true,
+    "material_names_match": true,
+    "emissive_materials_and_strengths": true,
+    "non_emissive_materials_have_no_emission": true,
+    "extensions_only_emissive_strength": true,
+    "no_cameras_skins_lights": true,
+    "one_animation_clip": true,
+    "clip_named_bagua_formation_120f": true,
+    "clip_duration_5p0s_from_t0": true,
+    "clip_36_channels_121_linear_samples": true,
+    "clip_targets_3_rings_9_swords_all_paths": true,
+    "ring_1_plus_360_deg_about_y": true,
+    "ring_2_minus_720_deg_about_y": true,
+    "ring_3_plus_1080_deg_about_y": true,
+    "ring_first_equals_last_sample": true,
+    "rings_stay_centred_on_axis": true,
+    "nine_swords_121_samples": true,
+    "swords_orbit_radius_1p500": true,
+    "swords_height_between_0p95_and_1p15": true,
+    "swords_mean_height_1p050": true,
+    "swords_bob_amplitude_0p100": true,
+    "swords_bob_sine_r2_gt_0p999": true,
+    "swords_staggered_phases_40deg": true,
+    "swords_tangent_rotation_360_deg": true,
+    "swords_evenly_spaced_40deg_at_t0": true,
+    "swords_first_equals_last_sample": true
+  },
+  "all_passed": true
+}

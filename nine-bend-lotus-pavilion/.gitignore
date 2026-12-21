@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Blender autosaves and backups
+*.blend1
+*.blend2
+*.blend@
+*.blend~
+
+# macOS and editors
+.DS_Store
+*.swp
+*.swo
+
+# Scratch and temporary outputs
+scratch/
+tmp/
+*.tmp
+renders/_preview/

@@ -1,0 +1,3240 @@
+{
+  "project": "nine-bend-lotus-pavilion",
+  "title": "Nine-Bend Lotus Pavilion",
+  "generated_by": "scripts/check_scene.py (read-only audit of scene.blend evaluated depsgraph incl. live Boolean + realised GN instances + Follow Path constraints, model.glb read back from disk, model.json, renders)",
+  "blender_version": "5.3.1",
+  "summary": {
+    "checks_total": 90,
+    "passed": 90,
+    "failed": 0,
+    "all_passed": true
+  },
+  "requirements": {
+    "base_2p5_x_2p0_pond_rockery": {
+      "status": "PASS",
+      "checks": [
+        "diorama_bounds_2p5_x_2p0",
+        "base_plinth_and_kerb",
+        "garden_bed_mossy_flagstones",
+        "pond_water_faceted",
+        "water_reflection_glints",
+        "rockery_count_and_pond_edge",
+        "rockery_taihu_palette",
+        "stepping_stones_and_reeds",
+        "stone_lanterns_emissive"
+      ],
+      "passed": 9,
+      "total": 9,
+      "measured": {
+        "base_m": [
+          2.5,
+          2.0
+        ],
+        "pond_area_m2": 2.6567,
+        "rockery_stones": 17,
+        "water_tris": 2206
+      }
+    },
+    "bridge_9_segments_alternating_pm45": {
+      "status": "PASS",
+      "checks": [
+        "bridge_exactly_9_segments",
+        "bridge_slab_geometry",
+        "bridge_turns_alternate_plus_minus_45",
+        "bridge_chain_shared_corners",
+        "bridge_lands_on_pavilion_plinth",
+        "bridge_above_water_with_piers",
+        "bridge_materials_kerbs_and_runners"
+      ],
+      "passed": 7,
+      "total": 7,
+      "measured": {
+        "segments": 9,
+        "headings_deg": [
+          1.937,
+          46.937,
+          1.937,
+          46.937,
+          1.937,
+          46.937,
+          1.937,
+          46.937,
+          1.937
+        ],
+        "turns_deg": [
+          45.0,
+          -45.0,
+          45.0,
+          -45.0,
+          45.0,
+          -45.0,
+          45.0,
+          -45.0
+        ],
+        "net_turn_deg": 0.0,
+        "slab_top_z_m": 0.15,
+        "slab_length_m": 0.1822
+      }
+    },
+    "hexagonal_double_eave_pavilion": {
+      "status": "PASS",
+      "checks": [
+        "pavilion_hexagonal_plinth",
+        "pavilion_six_red_columns",
+        "pavilion_balustrade_and_interior",
+        "pavilion_two_roof_tiers",
+        "pavilion_roofs_hexagonal_6fold",
+        "pavilion_eave_upturn_lower",
+        "pavilion_eave_upturn_upper",
+        "pavilion_gold_hips_6_per_tier",
+        "pavilion_teal_double_roof_palette",
+        "pavilion_height_1p0_to_1p25",
+        "pavilion_gold_finial",
+        "pavilion_within_base"
+      ],
+      "passed": 12,
+      "total": 12,
+      "measured": {
+        "columns": 6,
+        "roof_tiers": 2,
+        "corners_per_tier": [
+          6,
+          6
+        ],
+        "eave_lift_m": [
+          0.066,
+          0.052
+        ],
+        "height_m": 1.241
+      }
+    },
+    "moon_gate_live_boolean_manifold": {
+      "status": "PASS",
+      "checks": [
+        "moongate_live_boolean_exact",
+        "moongate_blank_closed_manifold",
+        "moongate_eval_zero_nonmanifold",
+        "moongate_hole_circular",
+        "moongate_diameter_0p58",
+        "moongate_hole_open_through",
+        "moongate_wall_dimensions",
+        "moongate_whitewash_plaster",
+        "moongate_coping_grey_tiles",
+        "moongate_trim_ring_separate",
+        "moongate_wall_placed_in_base"
+      ],
+      "passed": 11,
+      "total": 11,
+      "measured": {
+        "diameter_horizontal_m": 0.58,
+        "diameter_vertical_m": 0.58,
+        "centre_height_m": 0.607,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "boolean_solver": "EXACT"
+      }
+    },
+    "lotus_gn_40_leaves_12_flowers_zero_overlap": {
+      "status": "PASS",
+      "checks": [
+        "lotus_live_gn_modifiers",
+        "lotus_gn_exposed_inputs",
+        "lotus_gn_graph_chain",
+        "lotus_keepout_proxy",
+        "lotus_exactly_40_leaves_12_flowers",
+        "lotus_proto_variants",
+        "lotus_resting_above_water",
+        "lotus_inside_pond",
+        "lotus_zero_bridge_overlap",
+        "lotus_bridge_clearance_margin",
+        "lotus_origins_honour_keepout",
+        "lotus_gn_seed_fixed_effective",
+        "lotus_gn_count_and_clearance_dynamics",
+        "lotus_gn_modifier_state_restored",
+        "diagnostic_lotus_vs_bridge_pixels"
+      ],
+      "passed": 15,
+      "total": 15,
+      "measured": {
+        "leaves": 40,
+        "flowers": 12,
+        "overlap_bridge": 0,
+        "min_vertex_clearance_m": 0.088,
+        "min_origin_clearance_m": 0.165,
+        "seeds": [
+          2029,
+          2036
+        ],
+        "leaf_triangles": 960,
+        "flower_triangles": 1020
+      }
+    },
+    "koi_8_closed_curve_120f_loop": {
+      "status": "PASS",
+      "checks": [
+        "koi_path_closed_curve",
+        "koi_path_within_pond",
+        "koi_eight_instances_shared_mesh",
+        "koi_follow_path_constraints_cyclic_phases",
+        "koi_centres_on_path",
+        "koi_evenly_phased",
+        "koi_face_tangent",
+        "koi_in_pond_clear_of_obstacles",
+        "koi_loop_closure_frame1_121",
+        "koi_non_trivial_movement"
+      ],
+      "passed": 10,
+      "total": 10,
+      "measured": {
+        "koi": 8,
+        "path_length_m": 1.86184,
+        "closed": true,
+        "loop_frames": 120,
+        "fps": 24,
+        "loop_closure_max_diff": 0.0,
+        "lap_travel_m": 1.862
+      }
+    },
+    "triangles_under_35000_and_glb": {
+      "status": "PASS",
+      "checks": [
+        "triangles_blend_under_35000",
+        "glb_valid_container",
+        "glb_triangles_match_blend_under_35k",
+        "glb_single_root_structure",
+        "glb_no_studio_guides_cameras_lights",
+        "glb_opaque_materials_emissive_extension",
+        "glb_lotus_realised",
+        "glb_koi_share_one_mesh",
+        "glb_clip_koi_swim_120f",
+        "glb_clip_loop_closure_and_motion",
+        "glb_moongate_boolean_mesh",
+        "glb_bounds_and_flat_normals",
+        "glb_size_and_exporter_report"
+      ],
+      "passed": 13,
+      "total": 13,
+      "measured": {
+        "blend_triangles": 17004,
+        "glb_triangles": 17004,
+        "glb_bytes": 1356092,
+        "glb_mb": 1.293,
+        "clip": "Koi_Swim_120f",
+        "nodes": 77,
+        "meshes": 69,
+        "materials": 95,
+        "keyframes_per_channel": [
+          121
+        ]
+      }
+    },
+    "hero_render_camera_manifest_docs": {
+      "status": "PASS",
+      "checks": [
+        "camera_hero_orthographic",
+        "camera_hero_direction_three_quarter",
+        "camera_hero_framing",
+        "camera_supporting_views",
+        "studio_backdrop_gradient",
+        "studio_sun_and_fills",
+        "texture_free_procedural_palette",
+        "render_hero_png",
+        "render_hero_pixel_margins",
+        "thumbnail_wide_card",
+        "render_supporting_stills",
+        "manifest_fields_and_viewer",
+        "docs_readme_gitignore_clean"
+      ],
+      "passed": 13,
+      "total": 13,
+      "measured": {
+        "hero": {
+          "present": true,
+          "width": 1600,
+          "height": 1000,
+          "bytes": 1746797,
+          "mean_luminance": 0.2234,
+          "mean_saturation": 0.1515,
+          "corner_luminance_max": 0.0424,
+          "corner_luminance_mean": 0.0317,
+          "bright_pixel_fraction": 0.0559,
+          "warm_pixel_fraction": 0.1549,
+          "subject_pixel_fraction": 0.1172,
+          "pixel_margins": {
+            "left": 0.1819,
+            "right": 0.2231,
+            "bottom": 0.087,
+            "top": 0.061
+          },
+          "pixel_fill_max": 0.852
+        },
+        "thumbnail": {
+          "bytes": 108618,
+          "width": 1600,
+          "height": 1000,
+          "aspect": 1.6
+        },
+        "camera": {
+          "type": "ORTHO",
+          "ortho_scale_m": 4.93822,
+          "elevation_deg": 36.0,
+          "azimuth_deg": -62.0
+        },
+        "fill_height": 0.8772,
+        "manifest_accent": "#3FA9A0",
+        "hero_direction": [
+          0.3798,
+          0.5878,
+          0.7143
+        ]
+      }
+    }
+  },
+  "report": {
+    "bounds": {
+      "x": [
+        -1.25,
+        1.25
+      ],
+      "y": [
+        -1.0,
+        1.0
+      ],
+      "z": [
+        0.0,
+        1.4314
+      ],
+      "width_x": 2.5,
+      "depth_y": 2.0,
+      "points": 11393
+    },
+    "base": {
+      "plinth_tris": 20,
+      "kerb_tris": 32,
+      "kerb_top_z": 0.108,
+      "plinth_mats": [
+        "Base_Dark",
+        "Base_Stone"
+      ],
+      "kerb_mats": [
+        "Kerb_Dark",
+        "Kerb_Light",
+        "Kerb_Stone"
+      ]
+    },
+    "garden_bed": {
+      "tris": 240,
+      "area_m2": 2.4173,
+      "materials": {
+        "Flagstone_A": 0.6379,
+        "Flagstone_B": 0.3327,
+        "Flagstone_C": 0.0599,
+        "Flagstone_Dark": 0.1583,
+        "Moss_Deep": 0.3653,
+        "Moss_Light": 0.1804,
+        "Moss_Mid": 0.3466,
+        "Soil_Warm": 0.0966,
+        "Stone_Wet": 0.2395
+      },
+      "z_max": 0.1
+    },
+    "water": {
+      "tris": 2206,
+      "area_m2": 2.6567,
+      "z_range": [
+        0.0573,
+        0.0665
+      ],
+      "z_span": 0.0092,
+      "materials": {
+        "Water_Deep": 0.759,
+        "Water_Light": 0.736,
+        "Water_Mid": 1.162
+      }
+    },
+    "glints": {
+      "tris": 54,
+      "materials": [
+        "Water_Glint"
+      ],
+      "verts_above_water": 72,
+      "verts": 72,
+      "colour_hex": "#D6F6EA"
+    },
+    "rockery": {
+      "count": 17,
+      "near_pond_edge": 14,
+      "total_tris": 3860,
+      "materials": {
+        "Rock_A": 0.4167,
+        "Rock_B": 0.1905,
+        "Rock_C": 0.1888,
+        "Rock_Dark": 0.5979,
+        "Rock_Moss": 0.2433,
+        "Rock_Moss_Light": 0.1593,
+        "Rock_Warm": 0.2052
+      },
+      "stones": [
+        {
+          "name": "Rock_01",
+          "tris": 520,
+          "centre": [
+            -0.7436,
+            0.5752
+          ],
+          "z": [
+            0.0318,
+            0.624
+          ],
+          "shore_dist_m": 0.0692
+        },
+        {
+          "name": "Rock_02",
+          "tris": 80,
+          "centre": [
+            -0.9006,
+            0.5206
+          ],
+          "z": [
+            0.0699,
+            0.2052
+          ],
+          "shore_dist_m": 0.0791
+        },
+        {
+          "name": "Rock_03",
+          "tris": 520,
+          "centre": [
+            -0.614,
+            0.635
+          ],
+          "z": [
+            0.0464,
+            0.4494
+          ],
+          "shore_dist_m": 0.0754
+        },
+        {
+          "name": "Rock_04",
+          "tris": 80,
+          "centre": [
+            -0.9556,
+            0.3794
+          ],
+          "z": [
+            0.0723,
+            0.1858
+          ],
+          "shore_dist_m": 0.0287
+        },
+        {
+          "name": "Rock_05",
+          "tris": 520,
+          "centre": [
+            0.3315,
+            0.6402
+          ],
+          "z": [
+            0.0444,
+            0.4717
+          ],
+          "shore_dist_m": 0.0802
+        },
+        {
+          "name": "Rock_06",
+          "tris": 80,
+          "centre": [
+            0.4546,
+            0.6202
+          ],
+          "z": [
+            0.0746,
+            0.1841
+          ],
+          "shore_dist_m": 0.0651
+        },
+        {
+          "name": "Rock_07",
+          "tris": 20,
+          "centre": [
+            0.566,
+            0.6389
+          ],
+          "z": [
+            0.0803,
+            0.1526
+          ],
+          "shore_dist_m": 0.1177
+        },
+        {
+          "name": "Rock_08",
+          "tris": 320,
+          "centre": [
+            0.8596,
+            -0.6395
+          ],
+          "z": [
+            0.0104,
+            0.2977
+          ],
+          "shore_dist_m": 0.0409
+        },
+        {
+          "name": "Rock_09",
+          "tris": 80,
+          "centre": [
+            1.0206,
+            -0.4699
+          ],
+          "z": [
+            0.0243,
+            0.2012
+          ],
+          "shore_dist_m": 0.0128
+        },
+        {
+          "name": "Rock_10",
+          "tris": 80,
+          "centre": [
+            0.7295,
+            -0.7898
+          ],
+          "z": [
+            0.068,
+            0.1764
+          ],
+          "shore_dist_m": 0.0832
+        },
+        {
+          "name": "Rock_11",
+          "tris": 20,
+          "centre": [
+            1.0764,
+            -0.2901
+          ],
+          "z": [
+            0.0735,
+            0.1644
+          ],
+          "shore_dist_m": 0.0374
+        },
+        {
+          "name": "Rock_12",
+          "tris": 320,
+          "centre": [
+            -0.9552,
+            -0.8198
+          ],
+          "z": [
+            0.0533,
+            0.2751
+          ],
+          "shore_dist_m": 0.1973
+        },
+        {
+          "name": "Rock_13",
+          "tris": 80,
+          "centre": [
+            -0.8002,
+            -0.8651
+          ],
+          "z": [
+            0.0726,
+            0.1766
+          ],
+          "shore_dist_m": 0.1475
+        },
+        {
+          "name": "Rock_14",
+          "tris": 20,
+          "centre": [
+            -1.085,
+            -0.4546
+          ],
+          "z": [
+            0.0792,
+            0.1784
+          ],
+          "shore_dist_m": 0.0546
+        },
+        {
+          "name": "Rock_15",
+          "tris": 520,
+          "centre": [
+            -1.034,
+            0.2351
+          ],
+          "z": [
+            0.0524,
+            0.3571
+          ],
+          "shore_dist_m": 0.0135
+        },
+        {
+          "name": "Rock_16",
+          "tris": 80,
+          "centre": [
+            0.5594,
+            -0.69
+          ],
+          "z": [
+            0.0289,
+            0.1917
+          ],
+          "shore_dist_m": 0.0678
+        },
+        {
+          "name": "Rock_17",
+          "tris": 520,
+          "centre": [
+            -0.304,
+            0.9181
+          ],
+          "z": [
+            0.0371,
+            0.5236
+          ],
+          "shore_dist_m": 0.3581
+        }
+      ],
+      "area_share": {
+        "grey": 0.5,
+        "moss": 0.201,
+        "dark": 0.299
+      }
+    },
+    "garden_details": {
+      "stepping_stones_tris": 180,
+      "reeds_tris": 240,
+      "reeds_top_z": 0.2428
+    },
+    "lanterns": {
+      "objects": [
+        {
+          "name": "Lantern_A",
+          "tris": 200,
+          "glow_area_m2": 0.02408,
+          "top_z": 0.474
+        },
+        {
+          "name": "Lantern_B",
+          "tris": 200,
+          "glow_area_m2": 0.02408,
+          "top_z": 0.474
+        }
+      ],
+      "point_lights": [
+        {
+          "name": "Light_Lantern_A",
+          "energy_w": 6.5
+        },
+        {
+          "name": "Light_Lantern_B",
+          "energy_w": 6.5
+        }
+      ],
+      "glow_material": {
+        "name": "Lantern_Glow",
+        "emission_hex": "#FFB54D",
+        "strength": 4.2
+      }
+    },
+    "bridge": {
+      "segments": 9,
+      "length_m": 0.1822,
+      "width_m": 0.105,
+      "headings_deg": [
+        1.937,
+        46.937,
+        1.937,
+        46.937,
+        1.937,
+        46.937,
+        1.937,
+        46.937,
+        1.937
+      ],
+      "turns_deg": [
+        45.0,
+        -45.0,
+        45.0,
+        -45.0,
+        45.0,
+        -45.0,
+        45.0,
+        -45.0
+      ],
+      "net_turn_deg": 0.0,
+      "top_z_m": 0.15,
+      "bottom_z_m": 0.105,
+      "slab_tris": 74,
+      "corner_gaps_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "piers": 9,
+      "pier_z": [
+        0.035,
+        0.105
+      ],
+      "materials": [
+        "Bridge_Bevel",
+        "Bridge_Kerb",
+        "Bridge_Runner",
+        "Bridge_Side",
+        "Bridge_Side_Dark",
+        "Bridge_Top_A",
+        "Bridge_Top_B",
+        "Kerb_Light"
+      ]
+    },
+    "pavilion": {
+      "plinth": {
+        "centre": [
+          0.68,
+          0.07
+        ],
+        "corners": 6,
+        "radius_m": [
+          0.425,
+          0.425,
+          0.425,
+          0.425,
+          0.425,
+          0.425
+        ],
+        "landing_point": [
+          0.3383,
+          -0.0667
+        ],
+        "landing_to_plinth_edge_m": 0.0
+      },
+      "centre_xy": [
+        0.68,
+        0.07
+      ],
+      "columns": [
+        {
+          "centre": [
+            0.5038,
+            -0.154
+          ],
+          "radius": 0.285,
+          "angle": -128.199,
+          "top_z": 0.737,
+          "red_share": 0.805,
+          "islands": 4,
+          "tris": 68,
+          "materials": [
+            "Gold_Warm",
+            "Plinth_Light",
+            "Plinth_Top",
+            "Vermilion",
+            "Vermilion_Dark",
+            "Vermilion_Deep",
+            "Wood_Dark"
+          ]
+        },
+        {
+          "centre": [
+            0.7858,
+            -0.1946
+          ],
+          "radius": 0.285,
+          "angle": -68.199,
+          "top_z": 0.737,
+          "red_share": 0.805,
+          "islands": 4,
+          "tris": 68,
+          "materials": [
+            "Gold_Warm",
+            "Plinth_Light",
+            "Plinth_Top",
+            "Vermilion",
+            "Vermilion_Dark",
+            "Vermilion_Deep",
+            "Wood_Dark"
+          ]
+        },
+        {
+          "centre": [
+            0.9621,
+            0.0294
+          ],
+          "radius": 0.285,
+          "angle": -8.199,
+          "top_z": 0.737,
+          "red_share": 0.805,
+          "islands": 4,
+          "tris": 68,
+          "materials": [
+            "Gold_Warm",
+            "Plinth_Light",
+            "Plinth_Top",
+            "Vermilion",
+            "Vermilion_Dark",
+            "Vermilion_Deep",
+            "Wood_Dark"
+          ]
+        },
+        {
+          "centre": [
+            0.8562,
+            0.294
+          ],
+          "radius": 0.285,
+          "angle": 51.801,
+          "top_z": 0.737,
+          "red_share": 0.805,
+          "islands": 4,
+          "tris": 68,
+          "materials": [
+            "Gold_Warm",
+            "Plinth_Light",
+            "Plinth_Top",
+            "Vermilion",
+            "Vermilion_Dark",
+            "Vermilion_Deep",
+            "Wood_Dark"
+          ]
+        },
+        {
+          "centre": [
+            0.5742,
+            0.3346
+          ],
+          "radius": 0.285,
+          "angle": 111.801,
+          "top_z": 0.737,
+          "red_share": 0.805,
+          "islands": 4,
+          "tris": 68,
+          "materials": [
+            "Gold_Warm",
+            "Plinth_Light",
+            "Plinth_Top",
+            "Vermilion",
+            "Vermilion_Dark",
+            "Vermilion_Deep",
+            "Wood_Dark"
+          ]
+        },
+        {
+          "centre": [
+            0.3979,
+            0.1106
+          ],
+          "radius": 0.285,
+          "angle": 171.801,
+          "top_z": 0.737,
+          "red_share": 0.805,
+          "islands": 4,
+          "tris": 68,
+          "materials": [
+            "Gold_Warm",
+            "Plinth_Light",
+            "Plinth_Top",
+            "Vermilion",
+            "Vermilion_Dark",
+            "Vermilion_Deep",
+            "Wood_Dark"
+          ]
+        }
+      ],
+      "columns_summary": {
+        "count": 6,
+        "radius_m": [
+          0.285,
+          0.285,
+          0.285,
+          0.285,
+          0.285,
+          0.285
+        ],
+        "angular_gaps_deg": [
+          60.0,
+          60.0,
+          60.0,
+          60.0,
+          60.0,
+          60.0
+        ],
+        "red_area_share": [
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805,
+          0.805
+        ]
+      },
+      "balustrade_components": 30,
+      "base_components": 34,
+      "roofs": {
+        "lower": {
+          "object": "Pavilion_Roof_Lower",
+          "tris": 576,
+          "eave_ring_vertices": 24,
+          "eave_corners": 6,
+          "eave_corner_radius_m": 0.53,
+          "eave_mid_radius_m": 0.459,
+          "eave_mid_z_m": 0.8,
+          "eave_corner_z_m": 0.866,
+          "eave_lift_m": 0.066,
+          "top_z_m": 0.9489,
+          "symmetry_6fold_fraction": 1.0,
+          "gold_ridge_components": 6,
+          "gold_ridge_top_z_m": 0.9489,
+          "corner_dirs_deg": [
+            51.8,
+            111.8,
+            171.8,
+            231.8,
+            291.8,
+            351.8
+          ],
+          "materials": [
+            "Gold_Bright",
+            "Roof_Eave",
+            "Roof_Fascia",
+            "Roof_Jade",
+            "Roof_Light",
+            "Roof_Mid",
+            "Roof_Soffit"
+          ],
+          "teal_area_share": 0.911
+        },
+        "upper": {
+          "object": "Pavilion_Roof_Upper",
+          "tris": 576,
+          "eave_ring_vertices": 24,
+          "eave_corners": 6,
+          "eave_corner_radius_m": 0.335,
+          "eave_mid_radius_m": 0.2901,
+          "eave_mid_z_m": 1.086,
+          "eave_corner_z_m": 1.138,
+          "eave_lift_m": 0.052,
+          "top_z_m": 1.2102,
+          "symmetry_6fold_fraction": 1.0,
+          "gold_ridge_components": 6,
+          "gold_ridge_top_z_m": 1.2102,
+          "corner_dirs_deg": [
+            51.8,
+            111.8,
+            171.8,
+            231.8,
+            291.8,
+            351.8
+          ],
+          "materials": [
+            "Gold_Bright",
+            "Roof_Eave",
+            "Roof_Fascia",
+            "Roof_Jade",
+            "Roof_Light",
+            "Roof_Mid",
+            "Roof_Soffit"
+          ],
+          "teal_area_share": 0.877
+        }
+      },
+      "height": {
+        "deck_z_m": 0.094,
+        "top_z_m": 1.335,
+        "height_above_deck_m": 1.241,
+        "column_capital_top_z_m": 0.737
+      },
+      "within_base": true,
+      "bounds": {
+        "x": [
+          0.1287,
+          1.2313
+        ],
+        "y": [
+          -0.45,
+          0.59
+        ]
+      }
+    },
+    "moongate": {
+      "modifier": {
+        "name": "Moon Gate Cut (Exact Boolean)",
+        "type": "BOOLEAN",
+        "operation": "DIFFERENCE",
+        "solver": "EXACT",
+        "operand_type": "OBJECT",
+        "object": "MoonGate_Cutter",
+        "show_viewport": true,
+        "show_render": true
+      },
+      "blank": {
+        "faces": 12,
+        "edge_face_histogram": {
+          "2": 18
+        },
+        "non_manifold_edges": 0,
+        "volume_m3": 0.19152
+      },
+      "evaluated_topology": {
+        "verts": 268,
+        "edges": 408,
+        "faces": 140,
+        "edge_face_histogram": {
+          "2": 408
+        },
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "edges_gt_2_faces": 0,
+        "non_manifold_edges": 0,
+        "non_manifold_vertices": 0,
+        "inconsistent_orientation_edges": 0,
+        "components": 1,
+        "volume_m3": 0.15987
+      },
+      "evaluated_triangles": 536,
+      "hole": {
+        "rim_vertices": 260,
+        "centre_xz": [
+          -0.24,
+          0.607
+        ],
+        "centre_height_m": 0.607,
+        "diameter_horizontal_m": 0.58,
+        "diameter_vertical_m": 0.58,
+        "diameter_mean_m": 0.57974,
+        "radius_max_deviation_m": 0.00017,
+        "rim_y_range": [
+          0.7,
+          0.82
+        ]
+      },
+      "hole_open_test": {
+        "ray_samples": 137,
+        "rays_blocked_by_wall": 0,
+        "inner_radius_test_m": 0.28687,
+        "expected_open_volume_m3": 0.15989,
+        "measured_wall_volume_m3": 0.15987
+      },
+      "wall_dimensions": {
+        "width_x_m": 1.52,
+        "height_z_m": 1.05,
+        "thickness_y_m": 0.12,
+        "x": [
+          -0.86,
+          0.66
+        ],
+        "y": [
+          0.7,
+          0.82
+        ],
+        "z": [
+          0.082,
+          1.132
+        ]
+      },
+      "whitewash": {
+        "plaster_white_area_share_all": 0.8958,
+        "vertical_face_white_share": 1.0,
+        "colour_hex": "#F8F5EC",
+        "lightness": 0.9132
+      },
+      "coping": {
+        "tris": 636,
+        "length_x_m": 1.6842,
+        "width_y_m": 0.256,
+        "top_z_m": 1.3369,
+        "ridge_upturn_m": 0.0209,
+        "materials": {
+          "Tile_Dark": 1.02,
+          "Tile_Light": 0.068,
+          "Tile_Mid": 0.8602,
+          "Tile_Ridge": 0.3924
+        }
+      },
+      "trim": {
+        "tris": 324,
+        "inner_radius_from_hole_centre_m": 0.294,
+        "outer_radius_m": 0.3762,
+        "ring_vertex_fraction": 0.929,
+        "mirror_symmetry_fraction": 1.0,
+        "y_range": [
+          0.669,
+          0.851
+        ],
+        "materials": [
+          "Gate_Trim_A",
+          "Gate_Trim_B",
+          "Gate_Trim_C"
+        ]
+      },
+      "clear_of_pavilion_m": 0.11
+    },
+    "lotus": {
+      "gn": {
+        "Lotus_Leaves": {
+          "object": "Lotus_Leaves",
+          "modifiers": [
+            {
+              "name": "Lotus Leaves (GN)",
+              "type": "NODES"
+            }
+          ],
+          "group": "GN_Lotus_Leaves",
+          "node_count": 28,
+          "node_types": {
+            "FunctionNodeCompare": 2,
+            "FunctionNodeEulerToRotation": 1,
+            "FunctionNodeIntegerMath": 6,
+            "FunctionNodeRandomValue": 6,
+            "GeometryNodeCollectionInfo": 1,
+            "GeometryNodeDeleteGeometry": 1,
+            "GeometryNodeDistributePointsOnFaces": 1,
+            "GeometryNodeInputIndex": 1,
+            "GeometryNodeInstanceOnPoints": 1,
+            "GeometryNodeObjectInfo": 1,
+            "GeometryNodeProximity": 1,
+            "GeometryNodeSetPosition": 1,
+            "GeometryNodeSortElements": 1,
+            "NodeGroupInput": 1,
+            "NodeGroupOutput": 1,
+            "ShaderNodeCombineXYZ": 2
+          },
+          "exposed_inputs": {
+            "Geometry": {
+              "identifier": "Socket_0",
+              "socket_type": "NodeSocketGeometry",
+              "default": null
+            },
+            "Density": {
+              "identifier": "Socket_1",
+              "socket_type": "NodeSocketFloat",
+              "default": 210.0
+            },
+            "Seed": {
+              "identifier": "Socket_2",
+              "socket_type": "NodeSocketInt",
+              "default": 2029
+            },
+            "Count": {
+              "identifier": "Socket_3",
+              "socket_type": "NodeSocketInt",
+              "default": 40
+            },
+            "Clearance": {
+              "identifier": "Socket_4",
+              "socket_type": "NodeSocketFloat",
+              "default": 0.07
+            }
+          },
+          "modifier_values": {
+            "Geometry": null,
+            "Density": 210.0,
+            "Seed": 2029,
+            "Count": 40,
+            "Clearance": 0.07
+          },
+          "distribute_method": "RANDOM",
+          "proximity_target": "FACES",
+          "proximity_object": "Lotus_Keepout",
+          "collection": "LotusLeaf_Protos",
+          "pick_instance": true,
+          "graph_ops": {
+            "distribute_on_faces": true,
+            "distribute_inputs_linked": true,
+            "object_info_keepout": true,
+            "proximity_faces_on_keepout": true,
+            "compare_float_clearance": true,
+            "delete_geometry_points": true,
+            "sort_elements_shuffle": true,
+            "set_position_3d_lift": true,
+            "instance_on_points_pick": true,
+            "count_cap_index_lt_count": true,
+            "collection_info_protos": true,
+            "output_from_instance": true
+          }
+        },
+        "Lotus_Flowers": {
+          "object": "Lotus_Flowers",
+          "modifiers": [
+            {
+              "name": "Lotus Flowers (GN)",
+              "type": "NODES"
+            }
+          ],
+          "group": "GN_Lotus_Flowers",
+          "node_count": 28,
+          "node_types": {
+            "FunctionNodeCompare": 2,
+            "FunctionNodeEulerToRotation": 1,
+            "FunctionNodeIntegerMath": 6,
+            "FunctionNodeRandomValue": 6,
+            "GeometryNodeCollectionInfo": 1,
+            "GeometryNodeDeleteGeometry": 1,
+            "GeometryNodeDistributePointsOnFaces": 1,
+            "GeometryNodeInputIndex": 1,
+            "GeometryNodeInstanceOnPoints": 1,
+            "GeometryNodeObjectInfo": 1,
+            "GeometryNodeProximity": 1,
+            "GeometryNodeSetPosition": 1,
+            "GeometryNodeSortElements": 1,
+            "NodeGroupInput": 1,
+            "NodeGroupOutput": 1,
+            "ShaderNodeCombineXYZ": 2
+          },
+          "exposed_inputs": {
+            "Geometry": {
+              "identifier": "Socket_0",
+              "socket_type": "NodeSocketGeometry",
+              "default": null
+            },
+            "Density": {
+              "identifier": "Socket_1",
+              "socket_type": "NodeSocketFloat",
+              "default": 85.0
+            },
+            "Seed": {
+              "identifier": "Socket_2",
+              "socket_type": "NodeSocketInt",
+              "default": 2036
+            },
+            "Count": {
+              "identifier": "Socket_3",
+              "socket_type": "NodeSocketInt",
+              "default": 12
+            },
+            "Clearance": {
+              "identifier": "Socket_4",
+              "socket_type": "NodeSocketFloat",
+              "default": 0.07
+            }
+          },
+          "modifier_values": {
+            "Geometry": null,
+            "Density": 85.0,
+            "Seed": 2036,
+            "Count": 12,
+            "Clearance": 0.07
+          },
+          "distribute_method": "RANDOM",
+          "proximity_target": "FACES",
+          "proximity_object": "Lotus_Keepout",
+          "collection": "LotusFlower_Protos",
+          "pick_instance": true,
+          "graph_ops": {
+            "distribute_on_faces": true,
+            "distribute_inputs_linked": true,
+            "object_info_keepout": true,
+            "proximity_faces_on_keepout": true,
+            "compare_float_clearance": true,
+            "delete_geometry_points": true,
+            "sort_elements_shuffle": true,
+            "set_position_3d_lift": true,
+            "instance_on_points_pick": true,
+            "count_cap_index_lt_count": true,
+            "collection_info_protos": true,
+            "output_from_instance": true
+          }
+        }
+      },
+      "inputs_summary": {
+        "Lotus_Leaves": {
+          "exposed": {
+            "Geometry": null,
+            "Density": 210.0,
+            "Seed": 2029,
+            "Count": 40,
+            "Clearance": 0.07
+          },
+          "modifier": {
+            "Geometry": null,
+            "Density": 210.0,
+            "Seed": 2029,
+            "Count": 40,
+            "Clearance": 0.07
+          }
+        },
+        "Lotus_Flowers": {
+          "exposed": {
+            "Geometry": null,
+            "Density": 85.0,
+            "Seed": 2036,
+            "Count": 12,
+            "Clearance": 0.07
+          },
+          "modifier": {
+            "Geometry": null,
+            "Density": 85.0,
+            "Seed": 2036,
+            "Count": 12,
+            "Clearance": 0.07
+          }
+        }
+      },
+      "keepout": {
+        "object": "Lotus_Keepout",
+        "tris": 868,
+        "verts": 702,
+        "hidden_in_guides": true
+      },
+      "realised": {
+        "leaves": 40,
+        "flowers": 12,
+        "leaf_tris": 960,
+        "flower_tris": 1020,
+        "leaf_tris_each": 24,
+        "flower_tris_each": 85,
+        "leaf_protos": {
+          "LotusLeaf_Proto_A": 17,
+          "LotusLeaf_Proto_B": 10,
+          "LotusLeaf_Proto_C": 13
+        },
+        "flower_protos": {
+          "LotusFlower_Proto_A": 8,
+          "LotusFlower_Proto_B": 4
+        }
+      },
+      "prototypes": {
+        "LotusLeaf_Protos": [
+          {
+            "name": "LotusLeaf_Proto_A",
+            "tris": 24,
+            "materials": [
+              "Leaf_Vein_A",
+              "Leaf_A"
+            ],
+            "verts": 19
+          },
+          {
+            "name": "LotusLeaf_Proto_B",
+            "tris": 24,
+            "materials": [
+              "Leaf_Vein_B",
+              "Leaf_B"
+            ],
+            "verts": 19
+          },
+          {
+            "name": "LotusLeaf_Proto_C",
+            "tris": 24,
+            "materials": [
+              "Leaf_Vein_C",
+              "Leaf_C"
+            ],
+            "verts": 19
+          }
+        ],
+        "LotusFlower_Protos": [
+          {
+            "name": "LotusFlower_Proto_A",
+            "tris": 85,
+            "materials": [
+              "Lotus_Stem",
+              "Leaf_Vein_B",
+              "Lotus_Calyx",
+              "Petal_Blush",
+              "Petal_Rose",
+              "Petal_Pink",
+              "Petal_Gold",
+              "Gold_Warm"
+            ],
+            "verts": 99
+          },
+          {
+            "name": "LotusFlower_Proto_B",
+            "tris": 85,
+            "materials": [
+              "Lotus_Stem",
+              "Leaf_B",
+              "Lotus_Calyx",
+              "Petal_Pale",
+              "Petal_White",
+              "Petal_Blush",
+              "Petal_Gold",
+              "Gold_Warm"
+            ],
+            "verts": 99
+          }
+        ]
+      },
+      "placement": {
+        "origin_z_minus_water_min_m": 0.004,
+        "origin_z_minus_water_max_m": 0.004,
+        "origin_over_water": 52,
+        "instances": 52,
+        "min_shore_distance_m": 0.1272
+      },
+      "bridge_intersection": {
+        "instances_tested": 52,
+        "lotus_triangles_tested": 1980,
+        "slabs_tested": 9,
+        "slab_triangles": 666,
+        "instances_intersecting_bridge": 0,
+        "intersecting_indices": [],
+        "min_lotus_vertex_to_slab_m": 0.088,
+        "closest": [
+          40,
+          "flower",
+          "Bridge_Seg_2"
+        ],
+        "min_origin_to_slab_surface_m": 0.165,
+        "min_lotus_vertex_to_joint_pad_m": 0.0789
+      },
+      "min_origin_to_keepout_m": 0.06905,
+      "modifier_tests": {
+        "seed_perturbed": [
+          2042,
+          2049
+        ],
+        "leaf_seed_instances": 40,
+        "flower_seed_instances": 12,
+        "leaf_origins_unchanged_after_seed_change": 0,
+        "flower_origins_unchanged_after_seed_change": 0,
+        "restored_counts": [
+          40,
+          12
+        ],
+        "restored_origins_exact_match": true,
+        "leaf_density_900_count_100000_clearance_0": 2389,
+        "leaf_density_900_count_100000_clearance_0p07": 504,
+        "leaf_final_instances": 40,
+        "leaf_final_exact_match": true
+      }
+    },
+    "koi": {
+      "path": {
+        "name": "Koi_Path",
+        "type": "CURVE",
+        "spline_type": "BEZIER",
+        "cyclic": true,
+        "control_points": 8,
+        "use_path": true,
+        "path_duration": 120,
+        "length_m": 1.86184,
+        "z_range": [
+          0.071,
+          0.071
+        ],
+        "in_guides_hidden": true
+      },
+      "mesh": {
+        "shared_by": [
+          "Koi_1",
+          "Koi_2",
+          "Koi_3",
+          "Koi_4",
+          "Koi_5",
+          "Koi_6",
+          "Koi_7",
+          "Koi_8"
+        ],
+        "mesh_name": "Koi_Mesh",
+        "triangles": 114,
+        "verts": 80,
+        "materials": [
+          "Koi_White",
+          "Koi_Orange",
+          "Koi_Red",
+          "Koi_Fin",
+          "Koi_Eye"
+        ],
+        "length_m": 0.196,
+        "z_range_local": [
+          -0.0125,
+          0.042
+        ]
+      },
+      "constraints": [
+        {
+          "koi": "Koi_1",
+          "constraints": [
+            [
+              "Follow Koi_Path",
+              "FOLLOW_PATH"
+            ]
+          ],
+          "target": "Koi_Path",
+          "use_curve_follow": true,
+          "forward_axis": "FORWARD_Y",
+          "up_axis": "UP_Z",
+          "use_fixed_location": true,
+          "fcurves": 1,
+          "keys": [
+            [
+              1.0,
+              0.0,
+              "LINEAR"
+            ],
+            [
+              121.0,
+              1.0,
+              "LINEAR"
+            ]
+          ],
+          "modifiers": [
+            "CYCLES"
+          ],
+          "data_path": "constraints[\"Follow Koi_Path\"].offset_factor",
+          "passed": true
+        },
+        {
+          "koi": "Koi_2",
+          "constraints": [
+            [
+              "Follow Koi_Path",
+              "FOLLOW_PATH"
+            ]
+          ],
+          "target": "Koi_Path",
+          "use_curve_follow": true,
+          "forward_axis": "FORWARD_Y",
+          "up_axis": "UP_Z",
+          "use_fixed_location": true,
+          "fcurves": 1,
+          "keys": [
+            [
+              1.0,
+              0.125,
+              "LINEAR"
+            ],
+            [
+              121.0,
+              1.125,
+              "LINEAR"
+            ]
+          ],
+          "modifiers": [
+            "CYCLES"
+          ],
+          "data_path": "constraints[\"Follow Koi_Path\"].offset_factor",
+          "passed": true
+        },
+        {
+          "koi": "Koi_3",
+          "constraints": [
+            [
+              "Follow Koi_Path",
+              "FOLLOW_PATH"
+            ]
+          ],
+          "target": "Koi_Path",
+          "use_curve_follow": true,
+          "forward_axis": "FORWARD_Y",
+          "up_axis": "UP_Z",
+          "use_fixed_location": true,
+          "fcurves": 1,
+          "keys": [
+            [
+              1.0,
+              0.25,
+              "LINEAR"
+            ],
+            [
+              121.0,
+              1.25,
+              "LINEAR"
+            ]
+          ],
+          "modifiers": [
+            "CYCLES"
+          ],
+          "data_path": "constraints[\"Follow Koi_Path\"].offset_factor",
+          "passed": true
+        },
+        {
+          "koi": "Koi_4",
+          "constraints": [
+            [
+              "Follow Koi_Path",
+              "FOLLOW_PATH"
+            ]
+          ],
+          "target": "Koi_Path",
+          "use_curve_follow": true,
+          "forward_axis": "FORWARD_Y",
+          "up_axis": "UP_Z",
+          "use_fixed_location": true,
+          "fcurves": 1,
+          "keys": [
+            [
+              1.0,
+              0.375,
+              "LINEAR"
+            ],
+            [
+              121.0,
+              1.375,
+              "LINEAR"
+            ]
+          ],
+          "modifiers": [
+            "CYCLES"
+          ],
+          "data_path": "constraints[\"Follow Koi_Path\"].offset_factor",
+          "passed": true
+        },
+        {
+          "koi": "Koi_5",
+          "constraints": [
+            [
+              "Follow Koi_Path",
+              "FOLLOW_PATH"
+            ]
+          ],
+          "target": "Koi_Path",
+          "use_curve_follow": true,
+          "forward_axis": "FORWARD_Y",
+          "up_axis": "UP_Z",
+          "use_fixed_location": true,
+          "fcurves": 1,
+          "keys": [
+            [
+              1.0,
+              0.5,
+              "LINEAR"
+            ],
+            [
+              121.0,
+              1.5,
+              "LINEAR"
+            ]
+          ],
+          "modifiers": [
+            "CYCLES"
+          ],
+          "data_path": "constraints[\"Follow Koi_Path\"].offset_factor",
+          "passed": true
+        },
+        {
+          "koi": "Koi_6",
+          "constraints": [
+            [
+              "Follow Koi_Path",
+              "FOLLOW_PATH"
+            ]
+          ],
+          "target": "Koi_Path",
+          "use_curve_follow": true,
+          "forward_axis": "FORWARD_Y",
+          "up_axis": "UP_Z",
+          "use_fixed_location": true,
+          "fcurves": 1,
+          "keys": [
+            [
+              1.0,
+              0.625,
+              "LINEAR"
+            ],
+            [
+              121.0,
+              1.625,
+              "LINEAR"
+            ]
+          ],
+          "modifiers": [
+            "CYCLES"
+          ],
+          "data_path": "constraints[\"Follow Koi_Path\"].offset_factor",
+          "passed": true
+        },
+        {
+          "koi": "Koi_7",
+          "constraints": [
+            [
+              "Follow Koi_Path",
+              "FOLLOW_PATH"
+            ]
+          ],
+          "target": "Koi_Path",
+          "use_curve_follow": true,
+          "forward_axis": "FORWARD_Y",
+          "up_axis": "UP_Z",
+          "use_fixed_location": true,
+          "fcurves": 1,
+          "keys": [
+            [
+              1.0,
+              0.75,
+              "LINEAR"
+            ],
+            [
+              121.0,
+              1.75,
+              "LINEAR"
+            ]
+          ],
+          "modifiers": [
+            "CYCLES"
+          ],
+          "data_path": "constraints[\"Follow Koi_Path\"].offset_factor",
+          "passed": true
+        },
+        {
+          "koi": "Koi_8",
+          "constraints": [
+            [
+              "Follow Koi_Path",
+              "FOLLOW_PATH"
+            ]
+          ],
+          "target": "Koi_Path",
+          "use_curve_follow": true,
+          "forward_axis": "FORWARD_Y",
+          "up_axis": "UP_Z",
+          "use_fixed_location": true,
+          "fcurves": 1,
+          "keys": [
+            [
+              1.0,
+              0.875,
+              "LINEAR"
+            ],
+            [
+              121.0,
+              1.875,
+              "LINEAR"
+            ]
+          ],
+          "modifiers": [
+            "CYCLES"
+          ],
+          "data_path": "constraints[\"Follow Koi_Path\"].offset_factor",
+          "passed": true
+        }
+      ],
+      "path_following": {
+        "frames_tested": [
+          1,
+          16,
+          31,
+          61,
+          91,
+          121
+        ],
+        "max_centre_to_path_m": 0.000109,
+        "min_heading_dot_tangent": 0.99998,
+        "frame1_arc_fractions": [
+          0.9057,
+          0.0301,
+          0.1552,
+          0.2802,
+          0.4053,
+          0.5304,
+          0.6555,
+          0.7806
+        ],
+        "phase_offsets_rel_koi1": [
+          0.0,
+          0.1244,
+          0.2495,
+          0.3745,
+          0.4996,
+          0.6248,
+          0.7498,
+          0.8749
+        ],
+        "max_phase_error": 0.00061,
+        "arc_separation_min_max": [
+          0.1244,
+          0.1251
+        ]
+      },
+      "placement": {
+        "min_shore_distance_m": 0.1346,
+        "min_distance_to_bridge_surface_m": 0.0939,
+        "max_z_deviation_from_water_plus_9mm_m": 0.00302,
+        "origin_z_m": 0.071,
+        "water_mean_z_m": 0.062
+      },
+      "loop": {
+        "frame_1_vs_121_max_matrix_diff": 0.0,
+        "frame_1_vs_241_max_matrix_diff": 0.0,
+        "movement_f1_to_f16_m": [
+          0.1963,
+          0.2278,
+          0.2327,
+          0.2309,
+          0.2,
+          0.2298,
+          0.2315,
+          0.2324
+        ],
+        "travel_per_koi_per_loop_m": [
+          1.862,
+          1.862,
+          1.862,
+          1.862,
+          1.862,
+          1.862,
+          1.862,
+          1.862
+        ],
+        "scene_fps": 24.0,
+        "frame_range": [
+          1,
+          121
+        ]
+      }
+    },
+    "triangles": {
+      "blend_evaluated_total": 17004,
+      "limit": 35000,
+      "gn_instances": {
+        "Lotus_Leaves": [
+          40,
+          960
+        ],
+        "Lotus_Flowers": [
+          12,
+          1020
+        ]
+      },
+      "breakdown": {
+        "Water": 2206,
+        "Lotus_Flowers": 1020,
+        "Lotus_Leaves": 960,
+        "Pavilion_Beams": 798,
+        "MoonGate_Coping": 636,
+        "Pavilion_Roof_Lower": 576,
+        "Pavilion_Roof_Upper": 576,
+        "MoonGate_Wall": 536,
+        "Rock_01": 520,
+        "Rock_03": 520,
+        "Rock_05": 520,
+        "Rock_15": 520,
+        "Rock_17": 520,
+        "Tree_Peach": 468,
+        "Pavilion_Base": 446,
+        "Tree_Willow": 426,
+        "Pavilion_Columns": 408,
+        "MoonGate_Trim": 324,
+        "Rock_08": 320,
+        "Rock_12": 320,
+        "Bamboo_Grove": 312,
+        "Garden_Bed": 240,
+        "Reeds": 240,
+        "Lantern_A": 200,
+        "Lantern_B": 200,
+        "Pavilion_Drum": 192,
+        "Stepping_Stones": 180,
+        "Koi_1": 114,
+        "Koi_2": 114,
+        "Koi_3": 114,
+        "Koi_4": 114,
+        "Koi_5": 114,
+        "Koi_6": 114,
+        "Koi_7": 114,
+        "Koi_8": 114,
+        "Pavilion_Finial": 108,
+        "Rock_02": 80,
+        "Rock_04": 80,
+        "Rock_06": 80,
+        "Rock_09": 80,
+        "Rock_10": 80,
+        "Rock_13": 80,
+        "Rock_16": 80,
+        "Bridge_Seg_1": 74,
+        "Bridge_Seg_2": 74,
+        "Bridge_Seg_3": 74,
+        "Bridge_Seg_4": 74,
+        "Bridge_Seg_5": 74,
+        "Bridge_Seg_6": 74,
+        "Bridge_Seg_7": 74,
+        "Bridge_Seg_8": 74,
+        "Bridge_Seg_9": 74,
+        "Water_Glints": 54,
+        "Base_Kerb": 32,
+        "Bridge_Joint_1": 28,
+        "Bridge_Joint_2": 28,
+        "Bridge_Joint_3": 28,
+        "Bridge_Joint_4": 28,
+        "Bridge_Joint_5": 28,
+        "Bridge_Joint_6": 28,
+        "Bridge_Joint_7": 28,
+        "Bridge_Joint_8": 28,
+        "Base_Plinth": 20,
+        "Rock_07": 20,
+        "Rock_11": 20,
+        "Rock_14": 20,
+        "Bridge_Pier_1": 20,
+        "Bridge_Pier_2": 20,
+        "Bridge_Pier_3": 20,
+        "Bridge_Pier_4": 20,
+        "Bridge_Pier_5": 20,
+        "Bridge_Pier_6": 20,
+        "Bridge_Pier_7": 20,
+        "Bridge_Pier_8": 20,
+        "Wall_Plinth": 12,
+        "Bridge_Abutment": 12
+      }
+    },
+    "glb": {
+      "present": true,
+      "magic": "glTF",
+      "version": 2,
+      "declared_length": 1356092,
+      "bytes": 1356092,
+      "mb": 1.293,
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "gltf_version": "2.0",
+      "scene_roots": [
+        "LotusPavilion"
+      ],
+      "root_children": [
+        "Bamboo_Grove",
+        "Base_Kerb",
+        "Base_Plinth",
+        "Bridge_Abutment",
+        "Bridge_Joint_1",
+        "Bridge_Joint_2",
+        "Bridge_Joint_3",
+        "Bridge_Joint_4",
+        "Bridge_Joint_5",
+        "Bridge_Joint_6",
+        "Bridge_Joint_7",
+        "Bridge_Joint_8",
+        "Bridge_Pier_1",
+        "Bridge_Pier_2",
+        "Bridge_Pier_3",
+        "Bridge_Pier_4",
+        "Bridge_Pier_5",
+        "Bridge_Pier_6",
+        "Bridge_Pier_7",
+        "Bridge_Pier_8",
+        "Bridge_Seg_1",
+        "Bridge_Seg_2",
+        "Bridge_Seg_3",
+        "Bridge_Seg_4",
+        "Bridge_Seg_5",
+        "Bridge_Seg_6",
+        "Bridge_Seg_7",
+        "Bridge_Seg_8",
+        "Bridge_Seg_9",
+        "Garden_Bed",
+        "Koi_1",
+        "Koi_2",
+        "Koi_3",
+        "Koi_4",
+        "Koi_5",
+        "Koi_6",
+        "Koi_7",
+        "Koi_8",
+        "Lantern_A",
+        "Lantern_B",
+        "Lotus_Flowers",
+        "Lotus_Leaves",
+        "MoonGate_Coping",
+        "MoonGate_Trim",
+        "MoonGate_Wall",
+        "Pavilion_Base",
+        "Pavilion_Beams",
+        "Pavilion_Columns",
+        "Pavilion_Drum",
+        "Pavilion_Finial",
+        "Pavilion_Roof_Lower",
+        "Pavilion_Roof_Upper",
+        "Reeds",
+        "Rock_01",
+        "Rock_02",
+        "Rock_03",
+        "Rock_04",
+        "Rock_05",
+        "Rock_06",
+        "Rock_07",
+        "Rock_08",
+        "Rock_09",
+        "Rock_10",
+        "Rock_11",
+        "Rock_12",
+        "Rock_13",
+        "Rock_14",
+        "Rock_15",
+        "Rock_16",
+        "Rock_17",
+        "Stepping_Stones",
+        "Tree_Peach",
+        "Tree_Willow",
+        "Wall_Plinth",
+        "Water",
+        "Water_Glints"
+      ],
+      "nodes": 77,
+      "mesh_nodes": 76,
+      "meshes": 69,
+      "primitives": 380,
+      "triangles": 17004,
+      "unique_mesh_triangles": 16206,
+      "materials": 95,
+      "materials_used": 95,
+      "material_names": [
+        "Bamboo_Leaf",
+        "Bamboo_Stalk",
+        "Bark_Dark",
+        "Bark_Mid",
+        "Base_Dark",
+        "Base_Stone",
+        "Bridge_Bevel",
+        "Bridge_Kerb",
+        "Bridge_Pier",
+        "Bridge_Pier_Moss",
+        "Bridge_Runner",
+        "Bridge_Side",
+        "Bridge_Side_Dark",
+        "Bridge_Top_A",
+        "Bridge_Top_B",
+        "Flagstone_A",
+        "Flagstone_B",
+        "Flagstone_C",
+        "Flagstone_Dark",
+        "Gate_Trim_A",
+        "Gate_Trim_B",
+        "Gate_Trim_C",
+        "Gold_Bright",
+        "Gold_Deep",
+        "Gold_Warm",
+        "Kerb_Dark",
+        "Kerb_Light",
+        "Kerb_Stone",
+        "Koi_Eye",
+        "Koi_Fin",
+        "Koi_Orange",
+        "Koi_Red",
+        "Koi_White",
+        "Lantern_Glow",
+        "Leaf_A",
+        "Leaf_B",
+        "Leaf_C",
+        "Leaf_Vein_A",
+        "Leaf_Vein_B",
+        "Leaf_Vein_C",
+        "Lotus_Calyx",
+        "Lotus_Stem",
+        "Moss_Deep",
+        "Moss_Light",
+        "Moss_Mid",
+        "Peach_Deep",
+        "Peach_Light",
+        "Peach_Pink",
+        "Petal_Blush",
+        "Petal_Gold",
+        "Petal_Pale",
+        "Petal_Pink",
+        "Petal_Rose",
+        "Petal_White",
+        "Plaster_Shade",
+        "Plaster_White",
+        "Plinth_Dark",
+        "Plinth_Light",
+        "Plinth_Mid",
+        "Plinth_Top",
+        "Reed_Dry",
+        "Reed_Green",
+        "Reed_Light",
+        "Rock_A",
+        "Rock_B",
+        "Rock_C",
+        "Rock_Dark",
+        "Rock_Moss",
+        "Rock_Moss_Light",
+        "Rock_Warm",
+        "Roof_Eave",
+        "Roof_Fascia",
+        "Roof_Jade",
+        "Roof_Light",
+        "Roof_Mid",
+        "Roof_Soffit",
+        "Soil_Warm",
+        "Stone_Wet",
+        "Tile_Dark",
+        "Tile_Light",
+        "Tile_Mid",
+        "Tile_Ridge",
+        "Vermilion",
+        "Vermilion_Dark",
+        "Vermilion_Deep",
+        "Water_Deep",
+        "Water_Glint",
+        "Water_Light",
+        "Water_Mid",
+        "Willow_A",
+        "Willow_B",
+        "Willow_C",
+        "Wood_Dark",
+        "Wood_Mid",
+        "Wood_Red"
+      ],
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "emissive_materials": [
+        [
+          "Lantern_Glow",
+          4.2
+        ]
+      ],
+      "extensionsUsed": [
+        "KHR_materials_emissive_strength"
+      ],
+      "extensionsRequired": [],
+      "textures": 0,
+      "images": 0,
+      "animations": 1,
+      "cameras": 0,
+      "skins": 0,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "primitive_modes": [
+        4
+      ],
+      "bounds_blender_z_up_min": [
+        -1.25,
+        -1.0,
+        0.0
+      ],
+      "bounds_blender_z_up_max": [
+        1.25,
+        1.0,
+        1.4314
+      ],
+      "flat_shading": {
+        "triangles_checked": 16992,
+        "mismatches": 0,
+        "min_normal_dot": 1.0
+      },
+      "node_triangles": {
+        "Bamboo_Grove": 312,
+        "Base_Kerb": 32,
+        "Base_Plinth": 20,
+        "Bridge_Abutment": 12,
+        "Bridge_Joint_1": 28,
+        "Bridge_Joint_2": 28,
+        "Bridge_Joint_3": 28,
+        "Bridge_Joint_4": 28,
+        "Bridge_Joint_5": 28,
+        "Bridge_Joint_6": 28,
+        "Bridge_Joint_7": 28,
+        "Bridge_Joint_8": 28,
+        "Bridge_Pier_1": 20,
+        "Bridge_Pier_2": 20,
+        "Bridge_Pier_3": 20,
+        "Bridge_Pier_4": 20,
+        "Bridge_Pier_5": 20,
+        "Bridge_Pier_6": 20,
+        "Bridge_Pier_7": 20,
+        "Bridge_Pier_8": 20,
+        "Bridge_Seg_1": 74,
+        "Bridge_Seg_2": 74,
+        "Bridge_Seg_3": 74,
+        "Bridge_Seg_4": 74,
+        "Bridge_Seg_5": 74,
+        "Bridge_Seg_6": 74,
+        "Bridge_Seg_7": 74,
+        "Bridge_Seg_8": 74,
+        "Bridge_Seg_9": 74,
+        "Garden_Bed": 240,
+        "Koi_1": 114,
+        "Koi_2": 114,
+        "Koi_3": 114,
+        "Koi_4": 114,
+        "Koi_5": 114,
+        "Koi_6": 114,
+        "Koi_7": 114,
+        "Koi_8": 114,
+        "Lantern_A": 200,
+        "Lantern_B": 200,
+        "Lotus_Flowers": 1020,
+        "Lotus_Leaves": 960,
+        "MoonGate_Coping": 636,
+        "MoonGate_Trim": 324,
+        "MoonGate_Wall": 536,
+        "Pavilion_Base": 446,
+        "Pavilion_Beams": 798,
+        "Pavilion_Columns": 408,
+        "Pavilion_Drum": 192,
+        "Pavilion_Finial": 108,
+        "Pavilion_Roof_Lower": 576,
+        "Pavilion_Roof_Upper": 576,
+        "Reeds": 240,
+        "Rock_01": 520,
+        "Rock_02": 80,
+        "Rock_03": 520,
+        "Rock_04": 80,
+        "Rock_05": 520,
+        "Rock_06": 80,
+        "Rock_07": 20,
+        "Rock_08": 320,
+        "Rock_09": 80,
+        "Rock_10": 80,
+        "Rock_11": 20,
+        "Rock_12": 320,
+        "Rock_13": 80,
+        "Rock_14": 20,
+        "Rock_15": 520,
+        "Rock_16": 80,
+        "Rock_17": 520,
+        "Stepping_Stones": 180,
+        "Tree_Peach": 468,
+        "Tree_Willow": 426,
+        "Wall_Plinth": 12,
+        "Water": 2206,
+        "Water_Glints": 54
+      },
+      "clip": {
+        "name": "Koi_Swim_120f",
+        "channels": 24,
+        "keys_per_channel": [
+          121
+        ],
+        "interpolation": [
+          "LINEAR"
+        ],
+        "time_start_s": 0.0,
+        "time_end_s": 5.0,
+        "duration_s": 5.0,
+        "paths_by_node": {
+          "Koi_1": [
+            "rotation",
+            "scale",
+            "translation"
+          ],
+          "Koi_2": [
+            "rotation",
+            "scale",
+            "translation"
+          ],
+          "Koi_3": [
+            "rotation",
+            "scale",
+            "translation"
+          ],
+          "Koi_4": [
+            "rotation",
+            "scale",
+            "translation"
+          ],
+          "Koi_5": [
+            "rotation",
+            "scale",
+            "translation"
+          ],
+          "Koi_6": [
+            "rotation",
+            "scale",
+            "translation"
+          ],
+          "Koi_7": [
+            "rotation",
+            "scale",
+            "translation"
+          ],
+          "Koi_8": [
+            "rotation",
+            "scale",
+            "translation"
+          ]
+        },
+        "max_translation_loop_error_m": 0.0,
+        "max_rotation_loop_error_1_minus_abs_dot": 7.3e-08,
+        "max_scale_deviation": 3.6e-07,
+        "max_quaternion_step_deg": 16.967,
+        "max_step_m": 0.01552,
+        "travel_m": {
+          "Koi_1": 1.862,
+          "Koi_2": 1.862,
+          "Koi_3": 1.862,
+          "Koi_4": 1.862,
+          "Koi_5": 1.862,
+          "Koi_6": 1.862,
+          "Koi_7": 1.862,
+          "Koi_8": 1.862
+        },
+        "koi_first_positions_y_up": {
+          "Koi_1": [
+            0.2292,
+            0.071,
+            0.7104
+          ],
+          "Koi_2": [
+            0.3462,
+            0.071,
+            0.5528
+          ],
+          "Koi_3": [
+            0.134,
+            0.071,
+            0.4699
+          ],
+          "Koi_4": [
+            -0.0978,
+            0.071,
+            0.4486
+          ],
+          "Koi_5": [
+            -0.3254,
+            0.071,
+            0.4871
+          ],
+          "Koi_6": [
+            -0.4342,
+            0.071,
+            0.6549
+          ],
+          "Koi_7": [
+            -0.2278,
+            0.071,
+            0.7559
+          ],
+          "Koi_8": [
+            0.0035,
+            0.071,
+            0.7661
+          ]
+        }
+      },
+      "node_mesh": {
+        "Bamboo_Grove": 0,
+        "Base_Kerb": 1,
+        "Base_Plinth": 2,
+        "Bridge_Abutment": 3,
+        "Bridge_Joint_1": 4,
+        "Bridge_Joint_2": 5,
+        "Bridge_Joint_3": 6,
+        "Bridge_Joint_4": 7,
+        "Bridge_Joint_5": 8,
+        "Bridge_Joint_6": 9,
+        "Bridge_Joint_7": 10,
+        "Bridge_Joint_8": 11,
+        "Bridge_Pier_1": 12,
+        "Bridge_Pier_2": 13,
+        "Bridge_Pier_3": 14,
+        "Bridge_Pier_4": 15,
+        "Bridge_Pier_5": 16,
+        "Bridge_Pier_6": 17,
+        "Bridge_Pier_7": 18,
+        "Bridge_Pier_8": 19,
+        "Bridge_Seg_1": 20,
+        "Bridge_Seg_2": 21,
+        "Bridge_Seg_3": 22,
+        "Bridge_Seg_4": 23,
+        "Bridge_Seg_5": 24,
+        "Bridge_Seg_6": 25,
+        "Bridge_Seg_7": 26,
+        "Bridge_Seg_8": 27,
+        "Bridge_Seg_9": 28,
+        "Garden_Bed": 29,
+        "Koi_1": 30,
+        "Koi_2": 30,
+        "Koi_3": 30,
+        "Koi_4": 30,
+        "Koi_5": 30,
+        "Koi_6": 30,
+        "Koi_7": 30,
+        "Koi_8": 30,
+        "Lantern_A": 31,
+        "Lantern_B": 32,
+        "Lotus_Flowers": 33,
+        "Lotus_Leaves": 34,
+        "MoonGate_Coping": 35,
+        "MoonGate_Trim": 36,
+        "MoonGate_Wall": 37,
+        "Pavilion_Base": 38,
+        "Pavilion_Beams": 39,
+        "Pavilion_Columns": 40,
+        "Pavilion_Drum": 41,
+        "Pavilion_Finial": 42,
+        "Pavilion_Roof_Lower": 43,
+        "Pavilion_Roof_Upper": 44,
+        "Reeds": 45,
+        "Rock_01": 46,
+        "Rock_02": 47,
+        "Rock_03": 48,
+        "Rock_04": 49,
+        "Rock_05": 50,
+        "Rock_06": 51,
+        "Rock_07": 52,
+        "Rock_08": 53,
+        "Rock_09": 54,
+        "Rock_10": 55,
+        "Rock_11": 56,
+        "Rock_12": 57,
+        "Rock_13": 58,
+        "Rock_14": 59,
+        "Rock_15": 60,
+        "Rock_16": 61,
+        "Rock_17": 62,
+        "Stepping_Stones": 63,
+        "Tree_Peach": 64,
+        "Tree_Willow": 65,
+        "Wall_Plinth": 66,
+        "Water": 67,
+        "Water_Glints": 68
+      }
+    },
+    "glb_report": {
+      "bytes": 1356092,
+      "triangles": 17004,
+      "checks_passed": 26,
+      "checks_total": 26,
+      "all_passed": true
+    },
+    "camera": {
+      "name": "Cam_Hero",
+      "type": "ORTHO",
+      "ortho_scale_m": 4.93822,
+      "sensor_fit": "AUTO",
+      "lens_mm": 50.0,
+      "res": [
+        1600,
+        1000
+      ],
+      "direction_world_blender": [
+        0.37981,
+        -0.71432,
+        0.58779
+      ],
+      "elevation_deg": 36.0,
+      "azimuth_deg": -62.0,
+      "azimuth_convention": "atan2(y, x) of the target->camera vector, degrees from +X toward +Y",
+      "rotation_euler_deg": [
+        54.0,
+        0.0,
+        28.0
+      ],
+      "exposure": 0.16,
+      "hero_direction_three_y_up": [
+        0.37981,
+        0.58779,
+        0.71432
+      ],
+      "framing": {
+        "content_width_m": 3.1463,
+        "content_height_m": 2.7074,
+        "frame_width_m": 4.9382,
+        "frame_height_m": 3.0864,
+        "fill_width": 0.6371,
+        "fill_height": 0.8772,
+        "margins": {
+          "left": 0.1814,
+          "right": 0.1814,
+          "bottom": 0.0614,
+          "top": 0.0614
+        },
+        "margin_factor": 1.14
+      },
+      "supporting": {
+        "Cam_Gate": {
+          "present": true,
+          "type": "PERSP",
+          "lens_mm": 46.0,
+          "ortho_scale": 6.0,
+          "res": [
+            1400,
+            1000
+          ],
+          "exposure": 0.14
+        },
+        "Cam_Pavilion": {
+          "present": true,
+          "type": "PERSP",
+          "lens_mm": 52.0,
+          "ortho_scale": 6.0,
+          "res": [
+            1400,
+            1000
+          ],
+          "exposure": 0.14
+        },
+        "Cam_Bridge": {
+          "present": true,
+          "type": "PERSP",
+          "lens_mm": 58.0,
+          "ortho_scale": 6.0,
+          "res": [
+            1400,
+            1000
+          ],
+          "exposure": 0.14
+        },
+        "Cam_Lotus": {
+          "present": true,
+          "type": "ORTHO",
+          "lens_mm": 50.0,
+          "ortho_scale": 2.42,
+          "res": [
+            1500,
+            1000
+          ],
+          "exposure": 0.0
+        }
+      }
+    },
+    "studio": {
+      "backdrop": {
+        "name": "Studio_Backdrop",
+        "emission": true,
+        "ramps": 2,
+        "ramp_stops": 9,
+        "verts": 4
+      },
+      "world": {
+        "name": "Pavilion_Dusk_World",
+        "colour": [
+          0.03,
+          0.06,
+          0.078
+        ],
+        "strength": 0.38
+      }
+    },
+    "lights": {
+      "sun": {
+        "name": "Light_Sun_Golden",
+        "energy_w_m2": 4.7,
+        "angle_deg": 2.2,
+        "elevation_deg": 33.0,
+        "azimuth_deg": -138.0,
+        "colour_hex": "#FFD49A",
+        "colour_linear": [
+          1.0,
+          0.6584,
+          0.3231
+        ]
+      },
+      "area_lights": [
+        {
+          "name": "Light_Sky_Fill",
+          "role": "cool_fill",
+          "energy_w": 112.0,
+          "colour_hex": "#9FD6E8",
+          "size_m": 5.0
+        },
+        {
+          "name": "Light_Warm_Rim",
+          "role": "warm_rim",
+          "energy_w": 205.0,
+          "colour_hex": "#FFC27E",
+          "size_m": 3.2
+        },
+        {
+          "name": "Light_Soft_Bounce",
+          "role": "warm_bounce",
+          "energy_w": 38.0,
+          "colour_hex": "#FFE7C8",
+          "size_m": 3.4
+        }
+      ],
+      "point_lights": [
+        {
+          "name": "Light_Lantern_A",
+          "energy_w": 6.5,
+          "colour_hex": "#FFB45A"
+        },
+        {
+          "name": "Light_Lantern_B",
+          "energy_w": 6.5,
+          "colour_hex": "#FFB45A"
+        }
+      ],
+      "all_lights_in_studio": true,
+      "total_lights": 6
+    },
+    "texture_free": {
+      "images_in_blend": [],
+      "image_texture_nodes": 0,
+      "libraries": 0
+    },
+    "renders": {
+      "hero": {
+        "present": true,
+        "width": 1600,
+        "height": 1000,
+        "bytes": 1746797,
+        "mean_luminance": 0.2234,
+        "mean_saturation": 0.1515,
+        "corner_luminance_max": 0.0424,
+        "corner_luminance_mean": 0.0317,
+        "bright_pixel_fraction": 0.0559,
+        "warm_pixel_fraction": 0.1549,
+        "subject_pixel_fraction": 0.1172,
+        "pixel_margins": {
+          "left": 0.1819,
+          "right": 0.2231,
+          "bottom": 0.087,
+          "top": 0.061
+        },
+        "pixel_fill_max": 0.852
+      },
+      "thumbnail": {
+        "bytes": 108618,
+        "width": 1600,
+        "height": 1000,
+        "aspect": 1.6
+      },
+      "supporting": {
+        "gate.png": {
+          "present": true,
+          "size": [
+            1400,
+            1000
+          ],
+          "bytes": 1634156,
+          "mean_luminance": 0.4287,
+          "lit_fraction": 0.3593
+        },
+        "pavilion.png": {
+          "present": true,
+          "size": [
+            1400,
+            1000
+          ],
+          "bytes": 1734513,
+          "mean_luminance": 0.3118,
+          "lit_fraction": 0.1999
+        },
+        "bridge_koi.png": {
+          "present": true,
+          "size": [
+            1400,
+            1000
+          ],
+          "bytes": 1740605,
+          "mean_luminance": 0.4787,
+          "lit_fraction": 0.3921
+        },
+        "lotus_diagnostic.png": {
+          "present": true,
+          "size": [
+            1500,
+            1000
+          ],
+          "bytes": 771192,
+          "mean_luminance": 0.2083,
+          "lit_fraction": 0.156
+        }
+      },
+      "diagnostic_pixels": {
+        "size": [
+          1500,
+          1000
+        ],
+        "cyan_bridge_fraction": 0.04698,
+        "pink_leaf_fraction": 0.08092,
+        "yellow_flower_fraction": 0.02505,
+        "lotus_pixels_within_2px_of_bridge": 0
+      }
+    },
+    "manifest": {
+      "title": "Nine-Bend Lotus Pavilion",
+      "description": "A low-poly Jiangnan garden diorama on a 2.5 x 2 m stone tray: a nine-slab zigzag bridge with alternating 45-degree turns crosses a faceted jade pond of lotus leaves and blooms to a vermilion-columned hexagonal pavilion with a teal double roof, beside a whitewashed wall with a circular moon gate.",
+      "tags": [
+        "Low-poly diorama",
+        "Jiangnan garden",
+        "Lotus pavilion",
+        "Moon gate",
+        "Zigzag bridge"
+      ],
+      "shape": "wide",
+      "accent": "#3FA9A0",
+      "viewer": {
+        "defaultView": "hero",
+        "exposure": 1.02,
+        "bloom": 0.26,
+        "bloomThreshold": 0.86,
+        "environmentIntensity": 0.84,
+        "heroDirection": [
+          0.3798,
+          0.5878,
+          0.7143
+        ]
+      }
+    },
+    "manifest_summary": {
+      "keys": [
+        "accent",
+        "description",
+        "shape",
+        "tags",
+        "title",
+        "viewer"
+      ],
+      "title": "Nine-Bend Lotus Pavilion",
+      "description_chars": 296,
+      "tags": [
+        "Low-poly diorama",
+        "Jiangnan garden",
+        "Lotus pavilion",
+        "Moon gate",
+        "Zigzag bridge"
+      ],
+      "shape": "wide",
+      "accent": "#3FA9A0",
+      "viewer": {
+        "defaultView": "hero",
+        "exposure": 1.02,
+        "bloom": 0.26,
+        "bloomThreshold": 0.86,
+        "environmentIntensity": 0.84,
+        "heroDirection": [
+          0.3798,
+          0.5878,
+          0.7143
+        ]
+      },
+      "hero_direction_from_camera": [
+        0.37981,
+        0.58779,
+        0.71432
+      ],
+      "hero_direction_max_error": 2e-05
+    }
+  },
+  "checks": [
+    {
+      "id": "diorama_bounds_2p5_x_2p0",
+      "label": "Whole evaluated diorama (realised GN instances and constrained koi included) spans 2.50 m in X and 2.00 m in Y (+/- 0.01), centred on the origin and resting on z = 0",
+      "passed": true,
+      "measured": "X -1.2500..1.2500 (2.5000 m), Y -1.0000..1.0000 (2.0000 m), Z 0.0000..1.4314 m"
+    },
+    {
+      "id": "base_plinth_and_kerb",
+      "label": "Low stone tray: Base_Plinth (dark two-tone slab) sits under a chamfered Base_Kerb frame whose outer edge is exactly 2.50 x 2.00 m and whose top (0.108 m) stands above the garden bed",
+      "passed": true,
+      "measured": "plinth 20 tris mats ['Base_Dark', 'Base_Stone']; kerb 32 tris top z 0.1080 outer 2.5000 x 2.0000 m"
+    },
+    {
+      "id": "garden_bed_mossy_flagstones",
+      "label": "Faceted moss/flagstone bank ring surrounds the pond (>= 200 tris) in >= 5 garden materials (flagstone greys, three moss greens, soil) and stays below the kerb top",
+      "passed": true,
+      "measured": "240 tris, area 2.417 m2, z max 0.1000, mats ['Flagstone_A', 'Flagstone_B', 'Flagstone_C', 'Flagstone_Dark', 'Moss_Deep', 'Moss_Light', 'Moss_Mid', 'Soil_Warm', 'Stone_Wet']"
+    },
+    {
+      "id": "pond_water_faceted",
+      "label": "Faceted jade pond: Water sheet has >= 1200 flat-shaded triangles, 2.0-2.8 m2, ripples with >= 0.004 m relief, and three teal water shades (deep / mid / light crest facets)",
+      "passed": true,
+      "measured": "2206 tris, 2.657 m2, z 0.0573..0.0665 (relief 0.0092 m), facet area {'Water_Deep': 0.76, 'Water_Mid': 1.16, 'Water_Light': 0.74}"
+    },
+    {
+      "id": "water_reflection_glints",
+      "label": "Pale reflection streaks float 0.5-20 mm above the open water: Water_Glints (>= 30 tris, material Water_Glint, light mint-jade colour) with every vertex over the pond",
+      "passed": true,
+      "measured": "54 tris in 1 material (#D6F6EA), 72/72 verts rest 0.5-20 mm above the water facet"
+    },
+    {
+      "id": "rockery_count_and_pond_edge",
+      "label": "10-18 faceted rockery stones; at least 12 sit on the bank within 14 cm of the measured pond boundary (in-water feature stones also allowed)",
+      "passed": true,
+      "measured": "17 stones (3860 tris), 14 within 0.14 m of the shore: Rock_01@0.069, Rock_02@0.079, Rock_03@0.075, Rock_04@0.029, Rock_05@0.080, Rock_06@0.065, Rock_07@0.118, Rock_08@0.041, Rock_09@0.013, Rock_10@0.083, Rock_11@0.037, Rock_14@0.055, Rock_15@0.013, Rock_16@0.068"
+    },
+    {
+      "id": "rockery_taihu_palette",
+      "label": "Taihu-style palette on the stones: grey rock materials dominate, with dark crevice faces and moss accents on up-facing tops",
+      "passed": true,
+      "measured": "area share grey 50.0 %, moss 20.1 %, dark 29.9 %; materials ['Rock_A', 'Rock_B', 'Rock_C', 'Rock_Dark', 'Rock_Moss', 'Rock_Moss_Light', 'Rock_Warm']"
+    },
+    {
+      "id": "stepping_stones_and_reeds",
+      "label": "Garden dressing: Stepping_Stones (flat faceted flagstones on the bank) and Reeds (grass/reed tufts along the shore, absent from the bridge corridor)",
+      "passed": true,
+      "measured": "Stepping_Stones 180 tris; Reeds 240 tris, tops 0.243 m"
+    },
+    {
+      "id": "stone_lanterns_emissive",
+      "label": "Two hexagonal stone lanterns stand on the banks, each with Lantern_Glow emissive facets (Principled emission strength > 1) and a matching warm POINT light",
+      "passed": true,
+      "measured": "[('Lantern_A', 200, 0.02408), ('Lantern_B', 200, 0.02408)]; Lantern_Glow #FFB54D strength 4.2; 2 point lights [6.5, 6.5] W"
+    },
+    {
+      "id": "bridge_exactly_9_segments",
+      "label": "Exactly nine bridge segment objects Bridge_Seg_1..Bridge_Seg_9 exist in the LotusPavilion collection (no other Bridge_Seg_* objects); each holds four mesh islands: the chamfered slab, two low kerbs and the centre runner",
+      "passed": true,
+      "measured": "objects ['Bridge_Seg_1', 'Bridge_Seg_2', 'Bridge_Seg_3', 'Bridge_Seg_4', 'Bridge_Seg_5', 'Bridge_Seg_6', 'Bridge_Seg_7', 'Bridge_Seg_8', 'Bridge_Seg_9']; islands per object [4, 4, 4, 4, 4, 4, 4, 4, 4] (slab + 2 kerbs + runner)"
+    },
+    {
+      "id": "bridge_slab_geometry",
+      "label": "Each slab is a chamfered rectangular stone (8 top corner vertices, length ~0.18 m, width ~0.105 m, top z between 0.10 and 0.16 m, ~0.045 m thick) with a raised paving runner and two low kerbs",
+      "passed": true,
+      "measured": "lengths [0.1822, 0.1822, 0.1822, 0.1822, 0.1822, 0.1822, 0.1822, 0.1822, 0.1822], widths [0.105, 0.105, 0.105, 0.105, 0.105, 0.105, 0.105, 0.105, 0.105], top z [0.15, 0.15, 0.15]..., thickness 0.0450 m"
+    },
+    {
+      "id": "bridge_turns_alternate_plus_minus_45",
+      "label": "Headings measured from slab vertex PCA: the 8 consecutive turns alternate +45.00 deg (odd turns) and -45.00 deg (even turns), each within +/-0.5 deg, net turn 0 deg",
+      "passed": true,
+      "measured": "headings [1.937, 46.937, 1.937, 46.937, 1.937, 46.937, 1.937, 46.937, 1.937] deg; turns [45.0, -45.0, 45.0, -45.0, 45.0, -45.0, 45.0, -45.0] deg; net -0.000 deg"
+    },
+    {
+      "id": "bridge_chain_shared_corners",
+      "label": "Segment k+1 starts where segment k ends: measured end/start corner centres coincide within 3 mm at all 8 joints (corner pads cover the mitre)",
+      "passed": true,
+      "measured": "corner gaps (m) [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]"
+    },
+    {
+      "id": "bridge_lands_on_pavilion_plinth",
+      "label": "Segment 9 terminates at the hexagonal pavilion: its measured end corner lies at the lower plinth edge (within 3.5 cm of the hexagon boundary, outside the plinth), with a landing step flush with the slab top",
+      "passed": true,
+      "measured": "seg 9 end (0.3383, -0.0667) is 0.0000 m from the measured plinth edge (hexagon centre 0.6800, 0.070, circumradius 0.4250 m)"
+    },
+    {
+      "id": "bridge_above_water_with_piers",
+      "label": "Slabs clear the water by a visible air gap (slab underside > highest ripple + 0.02 m); 8 joint pads plus a bank abutment and 8 piers carry them, every pier rooted below the waterline and reaching the slab underside",
+      "passed": true,
+      "measured": "slab underside 0.1050 m vs water top 0.0665 m; 9 piers (z 0.035..0.105); 8 joint pads at z [0.1452, 0.1452, 0.1452]..."
+    },
+    {
+      "id": "bridge_materials_kerbs_and_runners",
+      "label": "Stone bridge palette: pale slab tops (Bridge_Top_A/B alternating), bevelled edges, kerbs, pale centre runners and dark sides",
+      "passed": true,
+      "measured": "materials ['Bridge_Bevel', 'Bridge_Kerb', 'Bridge_Runner', 'Bridge_Side', 'Bridge_Side_Dark', 'Bridge_Top_A', 'Bridge_Top_B', 'Kerb_Light']; slab 1 mats ['Bridge_Bevel', 'Bridge_Kerb', 'Bridge_Runner', 'Bridge_Side', 'Bridge_Side_Dark', 'Bridge_Top_A', 'Kerb_Light']"
+    },
+    {
+      "id": "pavilion_hexagonal_plinth",
+      "label": "Two-tier hexagonal stone plinth: 6 equal-radius corners (R = 0.425 m), 6-fold symmetric around the pavilion centre, supporting the columns and an approach landing step",
+      "passed": true,
+      "measured": "6 plinth corners R = 0.4250 m around (0.6800, 0.0700); plinth base z 0.0550"
+    },
+    {
+      "id": "pavilion_six_red_columns",
+      "label": "Six separate columns at radius 0.285 m spaced 60 deg apart (each a cluster of 4 stacked islands: stone drum, vermilion shaft, gold collar, capital), each dominated by vermilion lacquer",
+      "passed": true,
+      "measured": "6 columns (24 islands), radius [0.285, 0.285, 0.285, 0.285, 0.285, 0.285] m, gaps [60.0, 60.0, 60.0, 60.0, 60.0, 60.0] deg, red area share [0.805, 0.805, 0.805, 0.805, 0.805, 0.805], column tris [68, 68, 68, 68, 68, 68]"
+    },
+    {
+      "id": "pavilion_balustrade_and_interior",
+      "label": "Stone balustrade panels (rails + balusters, z 0.20-0.36 m) guard the five non-approach sides of the open hexagonal floor; a stone table and gold censer stand inside",
+      "passed": true,
+      "measured": "30 balustrade components between z 0.20 and 0.37 m; 34 islands in Pavilion_Base"
+    },
+    {
+      "id": "pavilion_two_roof_tiers",
+      "label": "Double-eaved roof: two separate roof shells, Pavilion_Roof_Lower and Pavilion_Roof_Upper, stacked with the upper eave at least 0.2 m above the lower eave",
+      "passed": true,
+      "measured": "lower eave z 0.8000 (R 0.530 m, 576 tris), upper eave z 1.0860 (R 0.335 m, 576 tris), gap 0.2860 m"
+    },
+    {
+      "id": "pavilion_roofs_hexagonal_6fold",
+      "label": "Both roof shells are 6-fold rotationally symmetric about the pavilion axis (every vertex maps onto a vertex under a 60 deg rotation) with 6 eave corners at 60 deg spacing",
+      "passed": true,
+      "measured": "6-fold matched fraction lower 1.0 / upper 1.0; lower corners [51.8, 111.8, 171.8, 231.8, 291.8, 351.8]; upper corners [51.8, 111.8, 171.8, 231.8, 291.8, 351.8]"
+    },
+    {
+      "id": "pavilion_eave_upturn_lower",
+      "label": "Lower roof: the six eave corners curl upward more than 0.02 m above the mid-edge eave line (measured from eave-ring vertices)",
+      "passed": true,
+      "measured": "corner lift 0.0660 m (mid-edge z 0.8000, corner z 0.8660)"
+    },
+    {
+      "id": "pavilion_eave_upturn_upper",
+      "label": "Upper roof: the six eave corners curl upward more than 0.02 m above the mid-edge eave line",
+      "passed": true,
+      "measured": "corner lift 0.0520 m (mid-edge z 1.0860, corner z 1.1380)"
+    },
+    {
+      "id": "pavilion_gold_hips_6_per_tier",
+      "label": "Each roof tier carries six separate gold hip ridges running from the finial side down to an upturned tip beyond the eave corner",
+      "passed": true,
+      "measured": "lower 6 gold tubes (top z 0.9489 vs corner 0.8660); upper 6 (top z 1.2102 vs corner 1.1380)"
+    },
+    {
+      "id": "pavilion_teal_double_roof_palette",
+      "label": "Teal double roof palette: both tiers use the four teal band materials (Roof_Eave, Roof_Mid, Roof_Jade, Roof_Light) plus dark fascia and soffit, with the roof materials covering > 85 % of each shell's area",
+      "passed": true,
+      "measured": "lower area share 0.911, upper 0.877; lower mats ['Gold_Bright', 'Roof_Eave', 'Roof_Fascia', 'Roof_Jade', 'Roof_Light', 'Roof_Mid', 'Roof_Soffit']"
+    },
+    {
+      "id": "pavilion_height_1p0_to_1p25",
+      "label": "Pavilion anchors the composition at 1.00-1.25 m measured from the garden-bed deck to the finial tip",
+      "passed": true,
+      "measured": "finial tip z 1.3350 m - deck z 0.0940 m = 1.2410 m (columns reach z 0.7370 m)"
+    },
+    {
+      "id": "pavilion_gold_finial",
+      "label": "Gold finial crowns the upper roof (100 % Gold_* materials, a single highest apex vertex, 80-130 tris): lotus base rings, faceted gem and spire",
+      "passed": true,
+      "measured": "108 tris, materials ['Gold_Bright', 'Gold_Deep', 'Gold_Warm'], 7 apex verts within 2.00 mm of the pavilion axis at z 1.3350 m, gold area share 1.000"
+    },
+    {
+      "id": "pavilion_within_base",
+      "label": "The whole pavilion (plinth, columns, beams, drum, both roofs, finial) stays inside the 2.50 x 2.00 m base footprint and clear of the moon-gate wall",
+      "passed": true,
+      "measured": "pavilion bounds X [0.1287, 1.2313], Y [-0.45, 0.59]"
+    },
+    {
+      "id": "moongate_live_boolean_exact",
+      "label": "MoonGate_Wall carries exactly one live Boolean modifier (DIFFERENCE, solver EXACT, operand OBJECT) cutting with the hidden 64-sided cylinder MoonGate_Cutter in the Guides collection; the unmodified wall blank is a closed manifold box",
+      "passed": true,
+      "measured": "modifier {'name': 'Moon Gate Cut (Exact Boolean)', 'type': 'BOOLEAN', 'operation': 'DIFFERENCE', 'solver': 'EXACT', 'operand_type': 'OBJECT', 'object': 'MoonGate_Cutter', 'show_viewport': True, 'show_render': True}; cutter 256 tris hidden in Guides (hide_render=True); blank faces 12, non-manifold edges 0"
+    },
+    {
+      "id": "moongate_blank_closed_manifold",
+      "label": "Pre-Boolean whitewashed wall blank is one closed watertight triangulated box: every one of its 18 edges has exactly 2 incident faces (12 triangles), positive volume",
+      "passed": true,
+      "measured": "edge-face histogram {'2': 18}, volume 0.19152 m3"
+    },
+    {
+      "id": "moongate_eval_zero_nonmanifold",
+      "label": "Evaluated Boolean wall has ZERO non-manifold edges: BMesh edge-face incidence shows every edge has exactly 2 incident faces, 0 boundary edges, 0 wire edges, 0 edges with >2 faces, 0 non-manifold vertices, consistent orientation and 1 closed shell",
+      "passed": true,
+      "measured": "histogram {'2': 408} over 408 edges; non-manifold edges 0, vertices 0, shells 1, volume 0.15987 m3, 536 tris"
+    },
+    {
+      "id": "moongate_hole_circular",
+      "label": "The Boolean hole rim vertices (all evaluated wall vertices not on the outer box planes) lie on one circle in the wall plane (least-squares circle fit): at least 32 rim vertices, radius deviation < 1 mm, rim spanning both wall faces",
+      "passed": true,
+      "measured": "260 rim vertices (130 front + 130 back), fitted centre (-0.2400, 0.6070) height 0.6070 m, mean radius 0.28987 m, max radial deviation 0.17019 mm"
+    },
+    {
+      "id": "moongate_diameter_0p58",
+      "label": "Moon gate diameter measured from the evaluated Boolean hole rim is 0.58 m: horizontal and vertical diameters agree within 6 mm of 0.580 m and of each other",
+      "passed": true,
+      "measured": "horizontal 0.58000 m, vertical 0.58000 m, mean 0.57974 m; centre height 0.60700 m"
+    },
+    {
+      "id": "moongate_hole_open_through",
+      "label": "The gate is a real open through-hole: rays cast front-to-back across a grid inside the rim never hit the wall (0 of 137 blocked), and the evaluated wall volume equals the blank minus a through-cylinder of the measured diameter",
+      "passed": true,
+      "measured": "137 rays across the opening, 0 blocked; wall volume 0.15987 m3 vs expected 0.15989 m3 (blank 0.19152 - through-hole 0.03163)"
+    },
+    {
+      "id": "moongate_wall_dimensions",
+      "label": "Whitewashed wall blank is about 1.5 m long, about 1.05 m tall and 0.12 m thick (measured bounds 1.52 x 0.12 x 1.05 m)",
+      "passed": true,
+      "measured": "1.5200 m (X) x 0.1200 m (Y) x 1.0500 m (Z); x [-0.86, 0.66], y [0.7, 0.82], z [0.082, 1.132]"
+    },
+    {
+      "id": "moongate_whitewash_plaster",
+      "label": "The wall is whitewashed: every vertical face of the evaluated Boolean wall (front, back and the hole barrel) uses Plaster_White, a very light warm white (roughness 0.92); only the hidden top and bottom caps use Plaster_Shade",
+      "passed": true,
+      "measured": "vertical faces 100.00 % Plaster_White, overall area share 89.58 %; base colour #F8F5EC, linear lightness 0.913, materials ['Plaster_Shade', 'Plaster_White']"
+    },
+    {
+      "id": "moongate_coping_grey_tiles",
+      "label": "Grey clay-tile coping caps the wall: Tile_* materials (dark, mid, light, ridge), overhanging the wall by >= 3 cm at both ends and faces, capped by a 6-sided ridge with upturned ends (>= 0.015 m above the ridge centre)",
+      "passed": true,
+      "measured": "636 tris, 1.684 x 0.256 m, top z 1.3369 m, ridge end upturn 0.0209 m, tile areas {'Tile_Dark': 1.02, 'Tile_Mid': 0.86, 'Tile_Light': 0.068, 'Tile_Ridge': 0.392}"
+    },
+    {
+      "id": "moongate_trim_ring_separate",
+      "label": "A separate grey stone trim ring frames the gate on both wall faces (protruding 2.2 cm), axisymmetric about the measured hole centre (mirror symmetry 100 %, ring vertices at R+0.004..R+0.048) and never intruding into the opening (inner radius >= hole radius)",
+      "passed": true,
+      "measured": "324 tris, inner R 0.2940 m vs fitted hole R 0.2899 m, outer R 0.3762 m, annulus vertex fraction 0.929, mirror symmetry 1.0000, y 0.669..0.851"
+    },
+    {
+      "id": "moongate_wall_placed_in_base",
+      "label": "The moon-gate wall stands upright near the back edge of the base (y 0.70..0.82 m), inside the footprint, footed at garden-bed level and clear of the pavilion behind it",
+      "passed": true,
+      "measured": "wall y 0.700..0.820 m, foot z 0.0820 m; pavilion rear extent y 0.590 m (gap 0.110 m)"
+    },
+    {
+      "id": "lotus_live_gn_modifiers",
+      "label": "Lotus_Leaves and Lotus_Flowers each carry exactly one live Geometry Nodes modifier (enabled for viewport and render) referencing their own node group (GN_Lotus_Leaves / GN_Lotus_Flowers)",
+      "passed": true,
+      "measured": "[{'name': 'Lotus Leaves (GN)', 'type': 'NODES'}] -> GN_Lotus_Leaves (28 nodes); [{'name': 'Lotus Flowers (GN)', 'type': 'NODES'}] -> GN_Lotus_Flowers (28 nodes)"
+    },
+    {
+      "id": "lotus_gn_exposed_inputs",
+      "label": "Both node groups expose Seed (INT), Count (INT), Density (FLOAT) and Clearance (FLOAT); saved values: leaves Seed 2029 / Count 40 / Density 210 / Clearance 0.07, flowers Seed 2036 / Count 12 / Density 85 / Clearance 0.07",
+      "passed": true,
+      "measured": "{'Lotus_Leaves': {'exposed': {'Geometry': None, 'Density': 210.0, 'Seed': 2029, 'Count': 40, 'Clearance': 0.07}, 'modifier': {'Geometry': None, 'Density': 210.0, 'Seed': 2029, 'Count': 40, 'Clearance': 0.07}}, 'Lotus_Flowers': {'exposed': {'Geometry': None, 'Density': 85.0, 'Seed': 2036, 'Count': 12, 'Clearance': 0.07}, 'modifier': {'Geometry': None, 'Density': 85.0, 'Seed': 2036, 'Count': 12, 'Clearance': 0.07}}}"
+    },
+    {
+      "id": "lotus_gn_graph_chain",
+      "label": "Both graphs form the required live chain: Distribute Points on Faces (Random) -> Geometry Proximity (Faces) on Lotus_Keepout -> Compare (< Clearance) -> Delete Geometry (POINT) -> seeded Sort Elements -> Set Position (+4 mm Z) -> Instance on Points (Pick Instance, Euler rotation, random scale) with Selection = Index < Count and Collection Info prototypes",
+      "passed": true,
+      "measured": "Lotus_Leaves: all 12 ops; Lotus_Flowers: all 12 ops"
+    },
+    {
+      "id": "lotus_keepout_proxy",
+      "label": "Lotus_Keepout is a hidden proxy object in the Guides collection: one combined mesh of the 9 bridge slabs + 8 joint pads inflated by 5.8 cm, the inflated pavilion plinth, landing step, rockery and lantern blobs, the koi lane and a 14 cm shore strip",
+      "passed": true,
+      "measured": "868 tris / 702 verts, hide_render=True, Guides.hide_render=True, materials ['Scatter_Guide']"
+    },
+    {
+      "id": "lotus_exactly_40_leaves_12_flowers",
+      "label": "The evaluated depsgraph realises exactly 40 leaf instances (24 triangles each, 960 tris) and 12 flower instances (85 triangles each, 1020 tris) from the two live modifiers",
+      "passed": true,
+      "measured": "leaves 40 x 24 tris = 960 ({'LotusLeaf_Proto_A': 17, 'LotusLeaf_Proto_B': 10, 'LotusLeaf_Proto_C': 13}); flowers 12 x 85 tris = 1020 ({'LotusFlower_Proto_A': 8, 'LotusFlower_Proto_B': 4})"
+    },
+    {
+      "id": "lotus_proto_variants",
+      "label": "Prototypes in the hidden Guides sub-collections: 3 notched floating-leaf variants (24 tris each, Leaf_A/B/C green shades with lighter vein facets) and 2 lotus blooms (85 tris each: 12 two-layer petals in pink/rose and white/blush, yellow seed pod, green stem and calyx, base pad)",
+      "passed": true,
+      "measured": "leaves [('LotusLeaf_Proto_A', 24, ['Leaf_Vein_A', 'Leaf_A']), ('LotusLeaf_Proto_B', 24, ['Leaf_Vein_B', 'Leaf_B']), ('LotusLeaf_Proto_C', 24, ['Leaf_Vein_C', 'Leaf_C'])]; flowers [('LotusFlower_Proto_A', 85, ['Lotus_Stem', 'Leaf_Vein_B', 'Lotus_Calyx', 'Petal_Blush', 'Petal_Rose', 'Petal_Pink', 'Petal_Gold', 'Gold_Warm']), ('LotusFlower_Proto_B', 85, ['Lotus_Stem', 'Leaf_B', 'Lotus_Calyx', 'Petal_Pale', 'Petal_White', 'Petal_Blush', 'Petal_Gold', 'Gold_Warm'])]"
+    },
+    {
+      "id": "lotus_resting_above_water",
+      "label": "Every realised lotus instance origin floats 3-6 mm above the water facet directly beneath it (measured against the rippled Water mesh: origin z - local water z = 0.004 m for all 52)",
+      "passed": true,
+      "measured": "origin-minus-water 4.00..4.00 mm over 52/52 instances (max deviation from 4 mm: 0.000 mm)"
+    },
+    {
+      "id": "lotus_inside_pond",
+      "label": "All 52 lotus instance origins lie over the pond water sheet, at least 3 cm inside its boundary (keep-out shore strip honoured)",
+      "passed": true,
+      "measured": "52/52 origins over the water; nearest origin is 0.1272 m from the measured water-sheet boundary"
+    },
+    {
+      "id": "lotus_zero_bridge_overlap",
+      "label": "Per-instance triangle-BVH overlap test of every realised lotus instance (40 leaves + 12 flowers, 1,980 triangles) against all 9 bridge slabs (9 x 74 triangles) returns ZERO intersections",
+      "passed": true,
+      "measured": "0 / 52 lotus instances intersect any of the 9 bridge slabs; 1980 lotus tris vs 666 slab tris"
+    },
+    {
+      "id": "lotus_bridge_clearance_margin",
+      "label": "Lotus keeps a clear margin from the bridge: nearest realised lotus vertex is at least 0.05 m from every slab surface and every instance origin at least 0.10 m from the slab surface; also clear of the joint pads",
+      "passed": true,
+      "measured": "min lotus vertex -> slab 0.0880 m (instance (40, 'flower', 'Bridge_Seg_2')), min origin -> slab surface 0.1650 m, min lotus vertex -> joint pad 0.0789 m"
+    },
+    {
+      "id": "lotus_origins_honour_keepout",
+      "label": "The Geometry Proximity keep-out is really applied: distance from every realised instance origin to the Lotus_Keepout proxy is at least the 0.07 m Clearance input",
+      "passed": true,
+      "measured": "minimum origin -> Lotus_Keepout distance 0.06905 m (Clearance input 0.070 m)"
+    },
+    {
+      "id": "lotus_gn_seed_fixed_effective",
+      "label": "Seed is a real fixed input: changing leaves 2029 -> 2042 and flowers 2036 -> 2049 relocates every surviving instance while keeping 40 + 12; restoring the original seeds reproduces all 52 origins exactly (in memory, never saved)",
+      "passed": true,
+      "measured": "perturbed: 40 + 12 instances, unchanged origins 0 + 0; restored: 40 + 12, exact origin match True"
+    },
+    {
+      "id": "lotus_gn_count_and_clearance_dynamics",
+      "label": "In-memory test (restored): with Density 900, Count 100000 and Clearance 0 the leaf graph yields >= 300 raw candidates; Clearance 0.07 removes well over half of them; restoring Density 210 / Count 40 reproduces the exact 40 original leaves",
+      "passed": true,
+      "measured": "raw candidates 2389, after 0.07 m keep-out 504, capped at Count 40 -> 40 (restored exact: True)"
+    },
+    {
+      "id": "lotus_gn_modifier_state_restored",
+      "label": "After the in-memory perturbations both modifiers are back at their saved values (leaves Seed 2029 / Density 210 / Count 40 / Clearance 0.07; flowers Seed 2036 / Density 85 / Count 12 / Clearance 0.07)",
+      "passed": true,
+      "measured": "leaves Seed 2029 / Density 210 / Count 40 / Clearance 0.07; flowers Seed 2036 / Density 85 / Count 12 / Clearance 0.07"
+    },
+    {
+      "id": "koi_path_closed_curve",
+      "label": "Koi_Path is a real closed cyclic Bezier Curve object (3D, use_path on, 8 free-handle control points, path_duration 120) hidden in Guides, looping through the front pond at z = 0.071 m with a measured length of 1.86 m",
+      "passed": true,
+      "measured": "{'name': 'Koi_Path', 'type': 'CURVE', 'spline_type': 'BEZIER', 'cyclic': True, 'control_points': 8, 'use_path': True, 'path_duration': 120, 'length_m': 1.86184, 'z_range': [0.071, 0.071], 'in_guides_hidden': True}"
+    },
+    {
+      "id": "koi_path_within_pond",
+      "label": "The whole closed koi path stays over the open pond water: every sampled path point is over the Water sheet, at least 5 cm inside the shore and at least 5 cm clear (in plan) of the bridge slab footprint",
+      "passed": true,
+      "measured": "768 path samples; min shore distance 0.1334 m; z 0.0710..0.0710 m"
+    },
+    {
+      "id": "koi_eight_instances_shared_mesh",
+      "label": "Exactly eight koi objects Koi_1..Koi_8 in the diorama collection, all referencing ONE shared low-poly koi mesh (90-150 triangles: tapered faceted body, forked tail, pectoral and dorsal fins, eyes, orange/white/red patches)",
+      "passed": true,
+      "measured": "8 koi share mesh 'Koi_Mesh' with 114 tris (80 verts), length 0.1960 m, materials ['Koi_White', 'Koi_Orange', 'Koi_Red', 'Koi_Fin', 'Koi_Eye']"
+    },
+    {
+      "id": "koi_follow_path_constraints_cyclic_phases",
+      "label": "Each Koi_i carries one Follow Path constraint on Koi_Path with Follow Curve (FORWARD_Y, UP_Z, fixed location); its offset_factor fcurve runs linearly from phase (k-1)/8 to phase + 1 over frames 1..121 with a CYCLES modifier",
+      "passed": true,
+      "measured": "Koi_1: target Koi_Path, follow True, keys [(1.0, 0.0, 'LINEAR'), (121.0, 1.0, 'LINEAR')], fcurve mods ['CYCLES']; Koi_2: target Koi_Path, follow True, keys [(1.0, 0.125, 'LINEAR'), (121.0, 1.125, 'LINEAR')], fcurve mods ['CYCLES']; all 8 ok: True"
+    },
+    {
+      "id": "koi_centres_on_path",
+      "label": "Evaluated koi origins at frames 1, 16, 31, 61, 91 and 121 all lie on Koi_Path: maximum centre-to-curve distance < 1 cm",
+      "passed": true,
+      "measured": "max centre-to-path distance 0.1085 mm over 8 koi x 6 frames"
+    },
+    {
+      "id": "koi_evenly_phased",
+      "label": "Fixed per-koi phase offsets: at frame 1 Koi_k sits at arc fraction (k-1)/8 of the loop; all eight arc separations between neighbours are 1/8 (0.125) within 0.005",
+      "passed": true,
+      "measured": "phase offsets relative to Koi_1 [0.0, 0.1244, 0.2495, 0.3745, 0.4996, 0.6248, 0.7498, 0.8749] (max error 0.00061); neighbour arc separations [0.1244, 0.1251]"
+    },
+    {
+      "id": "koi_face_tangent",
+      "label": "Follow Curve orientation: each koi's local +Y forward axis aligns with the path tangent at its position (dot >= 0.99) on every tested frame",
+      "passed": true,
+      "measured": "minimum heading dot tangent 0.99998"
+    },
+    {
+      "id": "koi_in_pond_clear_of_obstacles",
+      "label": "All koi swim inside the open pond: every sampled origin is over the water, >= 0.05 m from the shore and >= 0.04 m from any bridge surface; body (z 0.058-0.090 m, mesh z -0.012..+0.028) rides half-submerged at the water surface",
+      "passed": true,
+      "measured": "min shore distance 0.1346 m, min distance to bridge surface 0.0939 m, origin z 0.0710 m vs mean water z 0.0620 m"
+    },
+    {
+      "id": "koi_loop_closure_frame1_121",
+      "label": "Kinematic loop closes exactly: evaluated world matrices of all 8 koi at frame 121 equal frame 1 (max element difference < 1e-5) and frame 241 equals frame 1 again through the cyclic fcurve modifiers",
+      "passed": true,
+      "measured": "max |M(1) - M(121)| = 0.000e+00, max |M(1) - M(241)| = 0.000e+00 over 8 x 16 matrix elements"
+    },
+    {
+      "id": "koi_non_trivial_movement",
+      "label": "The loop is really animated: every koi moves at least 0.03 m between frames 1 and 16 and travels a full lap (~1.7 m) over frames 1..121 at 24 fps",
+      "passed": true,
+      "measured": "movement frame 1->16 0.1963..0.2327 m; lap travel 1.8620..1.8620 m; 24 fps, frames 1..121"
+    },
+    {
+      "id": "triangles_blend_under_35000",
+      "label": "Total evaluated .blend triangles (every diorama mesh incl. the live Boolean wall, 40 realised leaves, 12 realised flowers and 8 constrained koi) are under 35,000",
+      "passed": true,
+      "measured": "17004 triangles (20,000 budget target range: 20k-32k); leaves 960, flowers 1020, koi 8 x 114"
+    },
+    {
+      "id": "glb_valid_container",
+      "label": "model.glb parses back from disk as a valid binary glTF 2.0 container (magic glTF, version 2, declared length == file size, JSON + BIN chunks)",
+      "passed": true,
+      "measured": "1356092 bytes (1.293 MB), generator Khronos glTF Blender I/O v5.3.43, glTF 2.0"
+    },
+    {
+      "id": "glb_triangles_match_blend_under_35k",
+      "label": "GLB triangle total (node-instanced, koi sharing one mesh counted per node) equals the evaluated .blend total and stays under 35,000",
+      "passed": true,
+      "measured": "GLB 17004 tris vs blend 17004 tris; 16206 unique mesh tris; 69 meshes / 380 primitives"
+    },
+    {
+      "id": "glb_single_root_structure",
+      "label": "GLB has one scene root 'LotusPavilion' whose children are exactly the diorama objects (same names as the LotusPavilion collection incl. realised GN snapshots), Y-up, triangles only",
+      "passed": true,
+      "measured": "root ['LotusPavilion'], 76 children, 77 nodes, 69 meshes, attributes ['NORMAL', 'POSITION'], modes [4]"
+    },
+    {
+      "id": "glb_no_studio_guides_cameras_lights",
+      "label": "GLB contains no studio objects, no curve (Koi_Path), keep-out or cutter proxies, no cameras, lights, skins, textures or images",
+      "passed": true,
+      "measured": "forbidden nodes present []; cameras 0, skins 0, textures 0, images 0, animations 1"
+    },
+    {
+      "id": "glb_opaque_materials_emissive_extension",
+      "label": "All GLB materials are OPAQUE PBR materials and all are used; the only extension is KHR_materials_emissive_strength, backing Lantern_Glow with strength > 1 and a sensible base colour",
+      "passed": true,
+      "measured": "95 materials (95 used), alpha modes ['OPAQUE'], extensions ['KHR_materials_emissive_strength'], emissive [('Lantern_Glow', 4.2)]"
+    },
+    {
+      "id": "glb_lotus_realised",
+      "label": "GLB realises the live GN scatters: node Lotus_Leaves carries 40 x 24 = 960 leaf triangles and Lotus_Flowers 12 x 85 = 1020 flower triangles, with the leaf and petal materials present",
+      "passed": true,
+      "measured": "Lotus_Leaves node 960 tris (mats ok), Lotus_Flowers node 1020 tris; leaf mats ['Leaf_A', 'Leaf_B', 'Leaf_C', 'Leaf_Vein_A', 'Leaf_Vein_B', 'Leaf_Vein_C']"
+    },
+    {
+      "id": "glb_koi_share_one_mesh",
+      "label": "The 8 GLB koi nodes Koi_1..Koi_8 all reference ONE shared glTF mesh (114 triangles), matching the evaluated koi mesh",
+      "passed": true,
+      "measured": "koi nodes ['Koi_1', 'Koi_2', 'Koi_3', 'Koi_4', 'Koi_5', 'Koi_6', 'Koi_7', 'Koi_8'] -> mesh indices [30], triangles each 114"
+    },
+    {
+      "id": "glb_clip_koi_swim_120f",
+      "label": "GLB contains exactly one animation clip named Koi_Swim_120f: 24 channels (8 koi x location + quaternion rotation + constant scale), 121 LINEAR keys per channel, t = 0..5.0 s (120 intervals at 24 fps)",
+      "passed": true,
+      "measured": "clip Koi_Swim_120f, 24 channels, nodes ['Koi_1', 'Koi_2', 'Koi_3', 'Koi_4', 'Koi_5', 'Koi_6', 'Koi_7', 'Koi_8'], keys [121], ['LINEAR'], t 0.0..5.0 s"
+    },
+    {
+      "id": "glb_clip_loop_closure_and_motion",
+      "label": "Parsed GLB clip loops seamlessly: first sample equals last sample for every koi (translation exact, quaternion identical orientation |dot| = 1), quaternion steps stay <= 30 deg/frame and every koi completes a full ~1.6 m lap",
+      "passed": true,
+      "measured": "loop error translation 0.0 m, rotation 1-|dot| 7.3e-08; max quat step 16.967 deg, max step 0.01552 m/frame, travel 1.862..1.862 m"
+    },
+    {
+      "id": "glb_moongate_boolean_mesh",
+      "label": "GLB exports the realised evaluated Boolean wall (MoonGate_Wall node triangle count equals the evaluated .blend wall, far more than the 12-triangle blank) plus its trim ring and tile coping",
+      "passed": true,
+      "measured": "MoonGate_Wall 536 tris (blend 536), trim 324, coping 636"
+    },
+    {
+      "id": "glb_bounds_and_flat_normals",
+      "label": "GLB world bounds (koi at their frame-1 samples, converted from Y-up back to Z-up) match the evaluated .blend bounds; every exported triangle has flat normals matching its face (0 mismatches)",
+      "passed": true,
+      "measured": "GLB bounds [-1.25, -1.0, 0.0]..[1.25, 1.0, 1.4314] vs blend [-1.25, -1.0, 0.0]..[1.25, 1.0, 1.4314]; flat normals {'triangles_checked': 16992, 'mismatches': 0, 'min_normal_dot': 1.0}"
+    },
+    {
+      "id": "glb_size_and_exporter_report",
+      "label": "Canonical web export is single-digit MB; assets/glb_report.json (written by scripts/export_glb.py from the same file) reports all exporter checks passing and the same byte size",
+      "passed": true,
+      "measured": "1356092 bytes = 1.293 MB; exporter report 26/26 checks, all_passed True, triangles 17004"
+    },
+    {
+      "id": "camera_hero_orthographic",
+      "label": "Cam_Hero is an orthographic three-quarter camera in the Studio collection, framed for the 1600 x 1000 wide card with sensor_fit AUTO",
+      "passed": true,
+      "measured": "type ORTHO, ortho_scale 4.9382 m, res [1600, 1000], clip 0.10000000149011612..200.0"
+    },
+    {
+      "id": "camera_hero_direction_three_quarter",
+      "label": "Measured from the evaluated camera matrix, Cam_Hero looks from azimuth -62.0 deg (front-right) at elevation 36.0 deg, showing pond, zigzag bridge, pavilion, moon gate and lotus together",
+      "passed": true,
+      "measured": "elevation 36.0000 deg, azimuth -62.0000 deg, view axis [0.37981, -0.71432, 0.58779]"
+    },
+    {
+      "id": "camera_hero_framing",
+      "label": "Hero framing: the orthographic frame fits every evaluated diorama vertex (realised lotus and koi included) with nothing clipped, the subject fills 80-90 % of the constraining frame dimension and keeps >= 4 % margins on all four sides",
+      "passed": true,
+      "measured": "content 3.146 x 2.707 m in frame 4.938 x 3.086 m -> fill 63.7 % wide x 87.7 % tall (max 87.7 %); margins L/R/T/B 18.1/18.1/6.1/6.1 %"
+    },
+    {
+      "id": "camera_supporting_views",
+      "label": "Supporting Studio cameras exist for the moon gate (Cam_Gate), pavilion (Cam_Pavilion), bridge/koi (Cam_Bridge) close-ups and the orthographic lotus diagnostic (Cam_Lotus), each with its own resolution",
+      "passed": true,
+      "measured": "Cam_Gate: PERSP [1400, 1000] lens 46.0 ortho 6.0; Cam_Pavilion: PERSP [1400, 1000] lens 52.0 ortho 6.0; Cam_Bridge: PERSP [1400, 1000] lens 58.0 ortho 6.0; Cam_Lotus: ORTHO [1500, 1000] lens 50.0 ortho 2.42"
+    },
+    {
+      "id": "studio_backdrop_gradient",
+      "label": "Dark atmospheric studio backdrop: Studio_Backdrop emission plane with an ink-teal vertical ramp (>= 8 colour stops) and a radial warm mist halo, square to the hero camera; dark teal world ambient",
+      "passed": true,
+      "measured": "backdrop {'name': 'Studio_Backdrop', 'emission': True, 'ramps': 2, 'ramp_stops': 9, 'verts': 4}; world {'name': 'Pavilion_Dusk_World', 'colour': [0.03, 0.06, 0.078], 'strength': 0.38}"
+    },
+    {
+      "id": "studio_sun_and_fills",
+      "label": "Warm golden-hour key: one SUN at measured elevation 33 deg from the front-left (golden colour R > G > B, 3-6 W/m2) plus three AREA fills (cool sky fill, warm rim, soft warm bounce) and two lantern POINT lights, all inside the render-only Studio collection",
+      "passed": true,
+      "measured": "sun #FFD49A 4.699999809265137 W/m2 at el 33.00 deg az -138.0 deg; areas [('Light_Sky_Fill', 112, '#9FD6E8'), ('Light_Warm_Rim', 205, '#FFC27E'), ('Light_Soft_Bounce', 38, '#FFE7C8')]; points [('Light_Lantern_A', 6), ('Light_Lantern_B', 6)]"
+    },
+    {
+      "id": "texture_free_procedural_palette",
+      "label": "No image textures, packed images or linked libraries: the whole look is flat-colour Principled materials (procedural palette); render PNGs are the only images and the studio backdrop is procedural nodes",
+      "passed": true,
+      "measured": "images [], image texture nodes 0, libraries 0"
+    },
+    {
+      "id": "render_hero_png",
+      "label": "renders/hero.png exists as a 1600 x 1000 RGB Cycles still: bright, colourful diorama on a dark stage (corners darker than 0.12, mean luminance 0.16-0.40, mean saturation >= 0.10, bright pixels >= 4 %, warm pixels >= 8 %, nothing clipped at the borders)",
+      "passed": true,
+      "measured": "1600x1000, 1746797 bytes, mean luminance 0.2234, saturation 0.1515, corner luminance max 0.0424, bright 5.6 %, warm 15.5 %"
+    },
+    {
+      "id": "render_hero_pixel_margins",
+      "label": "Measured from the hero PNG pixels, the rendered diorama clears every border by >= 3 % (subject pixels stay inside the frame, no clipping), fills >= 78 % of the frame height, and its pixel margins agree with the projected framing within 5 %",
+      "passed": true,
+      "measured": "pixel margins L/R/T/B 18.2/22.3/6.1/8.7 % vs projected 18.1/18.1/6.1/6.1 %"
+    },
+    {
+      "id": "thumbnail_wide_card",
+      "label": "thumbnail.webp is a decodable WebP card in 16:10 wide format (1600 x 1000, compressed from renders/hero.png at q90) and a sensible file size",
+      "passed": true,
+      "measured": "1600x1000 WebP, 108618 bytes (106.1 KB)"
+    },
+    {
+      "id": "render_supporting_stills",
+      "label": "Supporting stills exist with the right sizes and real content: renders/gate.png (1400x1000), renders/pavilion.png (1400x1000), renders/bridge_koi.png (1400x1000) and renders/lotus_diagnostic.png (1500x1000)",
+      "passed": true,
+      "measured": "gate.png: [1400, 1000] 1634156 B, mean lum 0.4287; pavilion.png: [1400, 1000] 1734513 B, mean lum 0.3118; bridge_koi.png: [1400, 1000] 1740605 B, mean lum 0.4787; lotus_diagnostic.png: [1500, 1000] 771192 B, mean lum 0.2083"
+    },
+    {
+      "id": "diagnostic_lotus_vs_bridge_pixels",
+      "label": "Emission-only lotus diagnostic (renders/lotus_diagnostic.png): navy water, cyan bridge, neon-pink leaves and neon-yellow flowers; cyan bridge pixels and pink/yellow lotus pixels do not touch even after dilating the bridge mask by 2 px",
+      "passed": true,
+      "measured": "cyan 4.70 % of pixels, pink 8.09 %, yellow 2.50 %; lotus pixels within 2 px of the bridge mask: 0"
+    },
+    {
+      "id": "manifest_fields_and_viewer",
+      "label": "model.json has exactly the allowed keys: title 'Nine-Bend Lotus Pavilion', description 200-320 chars, 4-6 tags, shape wide, #RRGGBB accent, viewer with only the allowed keys, heroDirection equal to the measured hero camera axis converted to Three.js Y-up (x, z, -y)",
+      "passed": true,
+      "measured": "keys ['accent', 'description', 'shape', 'tags', 'title', 'viewer']; description 296 chars; tags 5; shape wide; accent #3FA9A0; viewer {'defaultView': 'hero', 'exposure': 1.02, 'bloom': 0.26, 'bloomThreshold': 0.86, 'environmentIntensity': 0.84, 'heroDirection': [0.3798, 0.5878, 0.7143]}; camera->three [0.37981, 0.58779, 0.71432] (max error 0.00002)"
+    },
+    {
+      "id": "docs_readme_gitignore_clean",
+      "label": "README.md documents overview, files, measured build, report table, verification, rebuild commands and layout; .gitignore lists __pycache__/, *.pyc, *.blend1, *.blend2, scratch/ and tmp/; all four scripts exist and no scratch/__pycache__ directories remain",
+      "passed": true,
+      "measured": "README 31297 chars; .gitignore 17 entries; scripts ['build_pavilion.py', 'check_scene.py', 'export_glb.py', 'render_views.py']; stray dirs []"
+    }
+  ]
+}

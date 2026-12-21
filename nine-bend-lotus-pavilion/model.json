@@ -1,0 +1,25 @@
+{
+  "title": "Nine-Bend Lotus Pavilion",
+  "description": "A low-poly Jiangnan garden diorama on a 2.5 x 2 m stone tray: a nine-slab zigzag bridge with alternating 45-degree turns crosses a faceted jade pond of lotus leaves and blooms to a vermilion-columned hexagonal pavilion with a teal double roof, beside a whitewashed wall with a circular moon gate.",
+  "tags": [
+    "Low-poly diorama",
+    "Jiangnan garden",
+    "Lotus pavilion",
+    "Moon gate",
+    "Zigzag bridge"
+  ],
+  "shape": "wide",
+  "accent": "#3FA9A0",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.02,
+    "bloom": 0.26,
+    "bloomThreshold": 0.86,
+    "environmentIntensity": 0.84,
+    "heroDirection": [
+      0.3798,
+      0.5878,
+      0.7143
+    ]
+  }
+}
