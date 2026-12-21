@@ -1,0 +1,360 @@
+{
+  "file": "model.glb",
+  "bytes": 888976,
+  "mb": 0.848,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "gltf_version": "2.0",
+  "scene_roots": [
+    "AlchemistsWorkshop"
+  ],
+  "nodes": 73,
+  "mesh_nodes": 72,
+  "meshes": 72,
+  "primitives": 305,
+  "primitive_modes": [
+    4
+  ],
+  "attributes": [
+    "NORMAL",
+    "POSITION"
+  ],
+  "triangles": 12390,
+  "triangles_blend": 12390,
+  "props_subtotal_triangles": 11394,
+  "non_prop_triangles": 996,
+  "largest_prop": {
+    "name": "Prop_Cauldron",
+    "triangles": 640
+  },
+  "prop_count": 69,
+  "max_prop_triangles": 640,
+  "materials": 102,
+  "materials_used_by_primitives": 102,
+  "emissive_materials": [
+    {
+      "name": "Emit_Embers",
+      "emissiveFactor": [
+        1,
+        0.1441,
+        0.016
+      ],
+      "strength": 3,
+      "baseColor": [
+        0.3231,
+        0.0343,
+        0.0052,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Candle",
+      "emissiveFactor": [
+        1,
+        0.6939,
+        0.2542
+      ],
+      "strength": 4.199999809265137,
+      "baseColor": [
+        1,
+        0.6445,
+        0.1946,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Elixir",
+      "emissiveFactor": [
+        0.0995,
+        1,
+        0.2285
+      ],
+      "strength": 1.8261972665786743,
+      "baseColor": [
+        0.0437,
+        0.8228,
+        0.147,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Bubble",
+      "emissiveFactor": [
+        0.3278,
+        1,
+        0.5029
+      ],
+      "strength": 2,
+      "baseColor": [
+        0.159,
+        0.9131,
+        0.3231,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Cobweb",
+      "emissiveFactor": [
+        0.0267,
+        0.0344,
+        0.04
+      ],
+      "strength": 1.0,
+      "baseColor": [
+        0.2918,
+        0.3864,
+        0.4621,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Orb",
+      "emissiveFactor": [
+        0.2122,
+        0.8714,
+        1
+      ],
+      "strength": 1.0499999523162842,
+      "baseColor": [
+        0.1144,
+        0.807,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Crystal_Violet",
+      "emissiveFactor": [
+        0.4621,
+        0.2623,
+        1
+      ],
+      "strength": 1.149999976158142,
+      "baseColor": [
+        0.3968,
+        0.1981,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Crystal",
+      "emissiveFactor": [
+        0.2747,
+        0.8228,
+        1
+      ],
+      "strength": 1.25,
+      "baseColor": [
+        0.2122,
+        0.7913,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Lantern_Glass",
+      "emissiveFactor": [
+        1,
+        0.4969,
+        0.0908
+      ],
+      "strength": 3,
+      "baseColor": [
+        0.807,
+        0.3763,
+        0.0595,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Flame_Lantern",
+      "emissiveFactor": [
+        1,
+        0.7454,
+        0.2623
+      ],
+      "strength": 7,
+      "baseColor": [
+        1,
+        0.6939,
+        0.1946,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Mushroom",
+      "emissiveFactor": [
+        0.1741,
+        1,
+        0.8666
+      ],
+      "strength": 1.0044085183882387,
+      "baseColor": [
+        0.0953,
+        0.807,
+        0.7011,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Rune",
+      "emissiveFactor": [
+        0.1288,
+        1,
+        0.9525
+      ],
+      "strength": 1.2461548447608948,
+      "baseColor": [
+        0.0452,
+        0.624,
+        0.5972,
+        1
+      ]
+    },
+    {
+      "name": "Emit_Steam",
+      "emissiveFactor": [
+        0.2605,
+        0.4565,
+        0.3086
+      ],
+      "strength": 1.0,
+      "baseColor": [
+        0.3968,
+        0.807,
+        0.5029,
+        1
+      ]
+    }
+  ],
+  "emissive_material_count": 13,
+  "alpha_modes": [
+    "OPAQUE"
+  ],
+  "textures": 0,
+  "images": 0,
+  "animations": 0,
+  "cameras": 0,
+  "skins": 0,
+  "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_emissive_strength"
+  ],
+  "extensionsRequired": [],
+  "bounds_gltf_y_up_min": [
+    -1.0,
+    0.0,
+    -1.0
+  ],
+  "bounds_gltf_y_up_max": [
+    1.0,
+    1.75,
+    1.0
+  ],
+  "bounds_blender_z_up_min": [
+    -1.0,
+    -1.0,
+    0.0
+  ],
+  "bounds_blender_z_up_max": [
+    1.0,
+    1.0,
+    1.75
+  ],
+  "flat_shading": {
+    "triangles_checked": 12388,
+    "normal_vertex_mismatches": 0,
+    "min_normal_dot": 1.0
+  },
+  "nodes_with_transform": 71,
+  "root_children": 72,
+  "node_triangles": {
+    "Base_Plinth": 684,
+    "Prop_Alembic": 458,
+    "Prop_Barrel": 314,
+    "Prop_Book_01": 48,
+    "Prop_Book_02": 72,
+    "Prop_Book_03": 48,
+    "Prop_Book_04": 72,
+    "Prop_Book_05": 48,
+    "Prop_Book_06": 72,
+    "Prop_Book_07": 48,
+    "Prop_Book_08": 48,
+    "Prop_Book_09": 48,
+    "Prop_Book_10": 48,
+    "Prop_Book_11": 72,
+    "Prop_Book_12": 72,
+    "Prop_Book_13": 48,
+    "Prop_Book_14": 48,
+    "Prop_Book_15": 72,
+    "Prop_Book_16": 48,
+    "Prop_Book_17": 48,
+    "Prop_Book_18": 72,
+    "Prop_Book_19": 48,
+    "Prop_Book_20": 48,
+    "Prop_Book_21": 48,
+    "Prop_Book_22": 72,
+    "Prop_Book_23": 48,
+    "Prop_Book_24": 48,
+    "Prop_Book_25": 48,
+    "Prop_Book_26": 72,
+    "Prop_Bookshelf": 288,
+    "Prop_Brass_Scales": 232,
+    "Prop_Broom": 150,
+    "Prop_Candles": 272,
+    "Prop_Cauldron": 640,
+    "Prop_Cobweb": 168,
+    "Prop_Crates": 456,
+    "Prop_Crystal_Ball": 192,
+    "Prop_Crystal_Cluster": 260,
+    "Prop_Firewood_Stack": 120,
+    "Prop_Hanging_Herbs": 286,
+    "Prop_Hanging_Lantern": 374,
+    "Prop_Hearth": 288,
+    "Prop_Ingredient_Sacks": 428,
+    "Prop_Ladder": 84,
+    "Prop_Mortar_Pestle": 166,
+    "Prop_PotionBottle_01": 144,
+    "Prop_PotionBottle_02": 116,
+    "Prop_PotionBottle_03": 126,
+    "Prop_PotionBottle_04": 72,
+    "Prop_PotionBottle_05": 166,
+    "Prop_PotionBottle_06": 144,
+    "Prop_PotionBottle_07": 126,
+    "Prop_PotionBottle_08": 72,
+    "Prop_PotionBottle_09": 144,
+    "Prop_PotionBottle_10": 166,
+    "Prop_PotionBottle_11": 126,
+    "Prop_PotionBottle_12": 116,
+    "Prop_Potted_Mushrooms": 562,
+    "Prop_Rug": 60,
+    "Prop_Rune_Sigil": 208,
+    "Prop_Scrolls": 84,
+    "Prop_Skull_Candle": 318,
+    "Prop_Small_Chest": 176,
+    "Prop_Steam_Wisps": 320,
+    "Prop_Stool": 108,
+    "Prop_Tongs": 56,
+    "Prop_Wall_Banner": 154,
+    "Prop_Wall_Shelf_Jars": 494,
+    "Prop_Wall_ToolRack": 338,
+    "Prop_Workbench": 358,
+    "Wall_Left": 156,
+    "Wall_Right": 156
+  },
+  "checks": {
+    "glb_magic_v2": true,
+    "single_digit_mb": true,
+    "triangles_match_blend": true,
+    "under_40k": true,
+    "every_prop_under_800": true,
+    "flat_shaded_all_triangles": true,
+    "no_textures_images": true,
+    "no_animations_cameras_skins_lights": true,
+    "opaque_materials_only": true,
+    "no_transmission_extension": true,
+    "single_root": true,
+    "root_holds_all_meshes": true
+  },
+  "all_passed": true
+}

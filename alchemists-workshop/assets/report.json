@@ -1,0 +1,5248 @@
+{
+  "project": "alchemists-workshop",
+  "title": "The Verdant Crucible",
+  "generated_by": "scripts/check_scene.py (read-only audit of scene.blend evaluated meshes + model.glb read-back + model.json + renders)",
+  "blender_version": "5.3.1",
+  "summary": {
+    "checks_total": 61,
+    "passed": 61,
+    "failed": 0,
+    "all_passed": true
+  },
+  "requirements": {
+    "base_2m_x_2m_x_0.15m_chamfered": {
+      "value": {
+        "scope": "diorama object Base_Plinth (role=base); Studio excluded",
+        "bounds_min": [
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        "bounds_max": [
+          1.0,
+          1.0,
+          0.15
+        ],
+        "size_m": [
+          2.0,
+          2.0,
+          0.15
+        ],
+        "chamfer": {
+          "edge_bevel_bands": 8,
+          "edge_bevel_normal_tilt_deg": [
+            45.0
+          ],
+          "vertical_corner_chamfers": 4,
+          "corner_facets": 8,
+          "outer_half_extent_m": 1.0,
+          "bed_top_half_extent_m": 0.978,
+          "chamfer_m": 0.022,
+          "bed_top_z_m": 0.138
+        },
+        "tiles": {
+          "count": 64,
+          "tones": [
+            "Stone_Tile_Blue",
+            "Stone_Tile_Dark",
+            "Stone_Tile_Light",
+            "Stone_Tile_Mauve",
+            "Stone_Tile_Slate"
+          ],
+          "side_materials": [
+            "Stone_Grout"
+          ],
+          "top_z_min": 0.145,
+          "top_z_max": 0.15000000596046448
+        },
+        "triangles": 684,
+        "polygons": 346,
+        "vertices": 3184
+      },
+      "checks": [
+        "base_bounds",
+        "base_chamfer_geometry",
+        "base_stone_tiles"
+      ],
+      "status": "PASS"
+    },
+    "two_perpendicular_plank_walls_1.6m": {
+      "value": {
+        "walls": {
+          "Wall_Left": {
+            "bounds_min": [
+              -0.978,
+              -1.0,
+              0.15
+            ],
+            "bounds_max": [
+              -0.853,
+              1.0,
+              1.75
+            ],
+            "size_m": [
+              0.125,
+              2.0,
+              1.6
+            ],
+            "height_m": 1.6,
+            "bottom_z": 0.15,
+            "top_z": 1.75,
+            "along_wall_dir": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "inward_normal": [
+              1.0,
+              -0.0,
+              0.0
+            ],
+            "plank_boards": 6,
+            "plank_widths_m": [
+              0.281,
+              0.351,
+              0.311,
+              0.341,
+              0.321,
+              0.341
+            ],
+            "plank_tones": [
+              "Wood_Plank_A",
+              "Wood_Plank_B",
+              "Wood_Plank_C",
+              "Wood_Plank_D"
+            ],
+            "plank_faces": 24,
+            "triangles": 156,
+            "polygons": 78
+          },
+          "Wall_Right": {
+            "bounds_min": [
+              -1.0,
+              0.853,
+              0.15
+            ],
+            "bounds_max": [
+              1.0,
+              0.978,
+              1.75
+            ],
+            "size_m": [
+              2.0,
+              0.125,
+              1.6
+            ],
+            "height_m": 1.6,
+            "bottom_z": 0.15,
+            "top_z": 1.75,
+            "along_wall_dir": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "inward_normal": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "plank_boards": 6,
+            "plank_widths_m": [
+              0.331,
+              0.301,
+              0.351,
+              0.291,
+              0.331,
+              0.341
+            ],
+            "plank_tones": [
+              "Wood_Plank_A",
+              "Wood_Plank_B",
+              "Wood_Plank_C",
+              "Wood_Plank_D"
+            ],
+            "plank_faces": 24,
+            "triangles": 156,
+            "polygons": 78
+          }
+        },
+        "along_wall_angle_deg": 90.0,
+        "inward_normal_angle_deg": 90.0,
+        "corner_overlap_m": [
+          0.125,
+          0.125
+        ],
+        "triangles": 312
+      },
+      "checks": [
+        "wall_heights",
+        "wall_perpendicular",
+        "wall_corner_enclosure",
+        "wall_plank_geometry"
+      ],
+      "status": "PASS"
+    },
+    "at_least_25_props_each_under_800_tris": {
+      "value": {
+        "count": 69,
+        "largest": {
+          "name": "Prop_Cauldron",
+          "triangles": 640
+        },
+        "groups": {
+          "bench_clutter": 6,
+          "decor": 18,
+          "book": 26,
+          "core": 7,
+          "potion_bottle": 12
+        }
+      },
+      "checks": [
+        "props_count",
+        "prop_triangle_limit",
+        "props_declared",
+        "triangle_totals"
+      ],
+      "status": "PASS"
+    },
+    "cauldron_emissive_green_bubbling_liquid": {
+      "value": {
+        "prop": "Prop_Cauldron",
+        "triangles": 640,
+        "elixir_material": "Emit_Elixir",
+        "elixir_faces": 42,
+        "liquid_world_z": 0.5386,
+        "bubble_shells": 12,
+        "bubble_faces": 240,
+        "bubble_materials": [
+          "Emit_Bubble"
+        ],
+        "steam_faces": 320,
+        "steam_top_world_z": 1.1803,
+        "hearth_prop": "Prop_Hearth",
+        "hearth_triangles": 288
+      },
+      "checks": [
+        "required_cauldron_elixir",
+        "required_cauldron_bubbles",
+        "required_cauldron_steam"
+      ],
+      "status": "PASS"
+    },
+    "cluttered_workbench": {
+      "value": {
+        "prop": "Prop_Workbench",
+        "triangles": 358,
+        "top_world_z": 0.69,
+        "top_rect_xy": [
+          -0.8505,
+          -0.418,
+          -0.71,
+          0.03
+        ],
+        "clutter_props": [
+          "Prop_Alembic",
+          "Prop_Candles",
+          "Prop_Brass_Scales",
+          "Prop_Mortar_Pestle",
+          "Prop_Tongs",
+          "Prop_Scrolls"
+        ],
+        "bottles_on_bench": [
+          "Prop_PotionBottle_01",
+          "Prop_PotionBottle_02",
+          "Prop_PotionBottle_03",
+          "Prop_PotionBottle_04"
+        ],
+        "clutter_count": 6,
+        "clutter_categories": 6
+      },
+      "checks": [
+        "required_workbench_clutter"
+      ],
+      "status": "PASS"
+    },
+    "twelve_glass_potion_bottles_min_four_colours": {
+      "value": {
+        "count": 12,
+        "distinct_colours": 5,
+        "colour_materials": [
+          "Potion_Amber",
+          "Potion_Cyan",
+          "Potion_Green",
+          "Potion_Magenta",
+          "Potion_Violet"
+        ]
+      },
+      "checks": [
+        "required_twelve_bottles",
+        "bottle_colours",
+        "bottles_are_glossy_glass_pbr",
+        "bottles_seated_on_supports"
+      ],
+      "status": "PASS"
+    },
+    "bookshelf_of_tilted_books": {
+      "value": {
+        "books": 26,
+        "leaning": 8,
+        "tilts_deg": [
+          15.0,
+          17.0,
+          18.0,
+          19.0,
+          20.0,
+          21.0,
+          22.0,
+          23.0
+        ]
+      },
+      "checks": [
+        "bookshelf_books",
+        "books_tilted",
+        "books_seated_on_shelves",
+        "leaning_books_rest"
+      ],
+      "status": "PASS"
+    },
+    "hanging_lantern_warm_point_light": {
+      "value": {
+        "lantern": {
+          "prop": "Prop_Hanging_Lantern",
+          "triangles": 374,
+          "bounds_min": [
+            -0.888,
+            -0.394,
+            1.131
+          ],
+          "bounds_max": [
+            -0.459,
+            -0.206,
+            1.6864
+          ],
+          "flame_faces": 12,
+          "glass_faces": 4,
+          "flame_world": [
+            -0.553,
+            -0.3,
+            1.249
+          ],
+          "bracket_attach": "left wall (x=-0.888 m) via plate, arm, brace and 6-link chain"
+        },
+        "light": {
+          "name": "Light_Lantern_Warm",
+          "type": "POINT",
+          "energy_w": 26.0,
+          "in_studio": true,
+          "color_linear": [
+            1.0,
+            0.3613,
+            0.0685
+          ],
+          "color_srgb_hex": "#FFA24A",
+          "linear_values_as_srgb": "#FF5C11",
+          "role": "practical_lantern",
+          "r_over_b": 14.603,
+          "b_over_r": 0.068,
+          "tone": "warm",
+          "location": [
+            -0.553,
+            -0.3,
+            1.24
+          ],
+          "radius_m": 0.035
+        }
+      },
+      "checks": [
+        "required_lantern_mesh",
+        "required_lantern_point_light"
+      ],
+      "status": "PASS"
+    },
+    "cool_fill_light_contrast": {
+      "value": {
+        "lantern": {
+          "name": "Light_Lantern_Warm",
+          "type": "POINT",
+          "energy_w": 26.0,
+          "in_studio": true,
+          "color_linear": [
+            1.0,
+            0.3613,
+            0.0685
+          ],
+          "color_srgb_hex": "#FFA24A",
+          "linear_values_as_srgb": "#FF5C11",
+          "role": "practical_lantern",
+          "r_over_b": 14.603,
+          "b_over_r": 0.068,
+          "tone": "warm",
+          "location": [
+            -0.553,
+            -0.3,
+            1.24
+          ],
+          "radius_m": 0.035
+        },
+        "fill": {
+          "name": "Light_Fill_Cool",
+          "type": "AREA",
+          "energy_w": 155.0,
+          "in_studio": true,
+          "color_linear": [
+            0.2384,
+            0.4233,
+            1.0
+          ],
+          "color_srgb_hex": "#86AEFF",
+          "linear_values_as_srgb": "#3D6CFF",
+          "role": "cool_fill",
+          "r_over_b": 0.238,
+          "b_over_r": 4.195,
+          "tone": "cool",
+          "location": [
+            3.0,
+            -2.2,
+            3.2
+          ],
+          "size_m": 3.0
+        }
+      },
+      "checks": [
+        "cool_fill_contrast",
+        "light_rig_inventory"
+      ],
+      "status": "PASS"
+    },
+    "flat_shading_zero_smooth_faces": {
+      "value": {
+        "diorama_meshes": 72,
+        "polygons": 6869,
+        "smooth_polygons": 0,
+        "flat_polygons": 6869
+      },
+      "checks": [
+        "flat_shading_blend",
+        "glb_flat_shading"
+      ],
+      "status": "PASS"
+    },
+    "whole_scene_under_40000_tris": {
+      "value": {
+        "diorama_total": 12390,
+        "base": 684,
+        "walls": 312,
+        "props_subtotal": 11394,
+        "props_count": 69,
+        "largest_prop": {
+          "name": "Prop_Cauldron",
+          "triangles": 640
+        },
+        "studio_geometry": 0
+      },
+      "checks": [
+        "triangle_totals",
+        "glb_triangles"
+      ],
+      "status": "PASS"
+    },
+    "ortho_camera_elev_35.264_azimuth_45": {
+      "value": {
+        "name": "Cam_Hero",
+        "type": "ORTHO",
+        "ortho_scale": 3.70644,
+        "sensor_fit": "AUTO",
+        "fit_axis": "height",
+        "resolution": [
+          1200,
+          1500
+        ],
+        "aspect": 0.8,
+        "clip_start": 0.10000000149011612,
+        "clip_end": 200.0,
+        "location": [
+          17.027,
+          -17.02701,
+          17.90751
+        ],
+        "distance_to_origin_m": 30.0086,
+        "target_to_camera_dir": [
+          0.57735,
+          -0.57735,
+          0.57735
+        ],
+        "elevation_deg": 35.26439,
+        "azimuth_deg": 45.0,
+        "azimuth_convention": "azimuth measured in the XY plane from -Y toward +X (camera at +X, -Y, +Z looking at the back corner x=-1, y=+1)",
+        "rotation_mode": "XYZ",
+        "rotation_euler_xyz_deg": [
+          54.73561,
+          -1e-05,
+          45.0
+        ],
+        "rotation_convention": "Blender XYZ Euler on the camera in radians stored, reported in degrees: R = Rz(z) @ Ry(y) @ Rx(x); camera looks down local -Z, so Rx = 90 deg - elevation = 54.7356 deg (atan sqrt 2), Rz = azimuth = 45 deg, Ry = 0",
+        "rotation_maps_to": {
+          "elevation_deg": 35.26439,
+          "azimuth_deg": 45.0
+        },
+        "frame_ndc": {
+          "min_x": -0.9434,
+          "max_x": 0.9434,
+          "min_y": -0.81882,
+          "max_y": 0.81882
+        },
+        "frame_margins_pct": {
+          "left": 2.83,
+          "right": 2.83,
+          "bottom": 9.059,
+          "top": 9.059
+        },
+        "frame_width_m": 2.96515,
+        "frame_height_m": 3.70644
+      },
+      "checks": [
+        "hero_camera_type",
+        "hero_camera_angles",
+        "hero_camera_rotation_euler",
+        "hero_camera_framing"
+      ],
+      "status": "PASS"
+    },
+    "black_world_background": {
+      "value": {
+        "name": "Workshop_Black_World",
+        "background_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "background_strength": 0.0,
+        "world_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "film_transparent": false,
+        "engine": "CYCLES",
+        "view_transform": "Standard",
+        "exposure": 0.0,
+        "render_resolution": [
+          1200,
+          1500
+        ],
+        "samples": 96
+      },
+      "checks": [
+        "world_black_background",
+        "hero_renders_on_black"
+      ],
+      "status": "PASS"
+    },
+    "emissive_material_count": {
+      "value": 13,
+      "checks": [
+        "emissive_materials",
+        "glb_emissive_materials"
+      ],
+      "status": "PASS"
+    },
+    "viewer_friendly_glb": {
+      "value": {
+        "bytes": 888976,
+        "mb": 0.848,
+        "triangles": 12390
+      },
+      "checks": [
+        "glb_container",
+        "glb_node_names",
+        "glb_triangles",
+        "glb_materials_opaque_pbr",
+        "glb_emissive_materials",
+        "glb_no_animation_or_studio",
+        "glb_bounds"
+      ],
+      "status": "PASS"
+    },
+    "model_json_manifest_and_card": {
+      "value": {
+        "title": "The Verdant Crucible",
+        "description": "A low-poly isometric diorama of an alchemist's workshop on a chamfered stone-tile plinth: two plank walls enclose a bubbling green cauldron, a cluttered workbench, a bookcase of tilted books, twelve glossy potion bottles in five colours, and a hanging lantern pooling warm light against a cool blue fill.",
+        "tags": [
+          "Low-poly diorama",
+          "Alchemist",
+          "Isometric",
+          "Emissive",
+          "Procedural"
+        ],
+        "shape": "tall",
+        "accent": "#7CF2A0",
+        "viewer": {
+          "defaultView": "hero",
+          "exposure": 1.08,
+          "bloom": 0.45,
+          "bloomThreshold": 0.8,
+          "environmentIntensity": 0.6,
+          "heroDirection": [
+            0.5774,
+            0.5774,
+            0.5774
+          ]
+        }
+      },
+      "checks": [
+        "manifest_core_fields",
+        "manifest_viewer_keys",
+        "manifest_hero_direction",
+        "thumbnail_card"
+      ],
+      "status": "PASS"
+    }
+  },
+  "report": {
+    "manifest": {
+      "title": "The Verdant Crucible",
+      "description": "A low-poly isometric diorama of an alchemist's workshop on a chamfered stone-tile plinth: two plank walls enclose a bubbling green cauldron, a cluttered workbench, a bookcase of tilted books, twelve glossy potion bottles in five colours, and a hanging lantern pooling warm light against a cool blue fill.",
+      "tags": [
+        "Low-poly diorama",
+        "Alchemist",
+        "Isometric",
+        "Emissive",
+        "Procedural"
+      ],
+      "shape": "tall",
+      "accent": "#7CF2A0",
+      "viewer": {
+        "defaultView": "hero",
+        "exposure": 1.08,
+        "bloom": 0.45,
+        "bloomThreshold": 0.8,
+        "environmentIntensity": 0.6,
+        "heroDirection": [
+          0.5774,
+          0.5774,
+          0.5774
+        ]
+      }
+    },
+    "base": {
+      "scope": "diorama object Base_Plinth (role=base); Studio excluded",
+      "bounds_min": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_max": [
+        1.0,
+        1.0,
+        0.15
+      ],
+      "size_m": [
+        2.0,
+        2.0,
+        0.15
+      ],
+      "chamfer": {
+        "edge_bevel_bands": 8,
+        "edge_bevel_normal_tilt_deg": [
+          45.0
+        ],
+        "vertical_corner_chamfers": 4,
+        "corner_facets": 8,
+        "outer_half_extent_m": 1.0,
+        "bed_top_half_extent_m": 0.978,
+        "chamfer_m": 0.022,
+        "bed_top_z_m": 0.138
+      },
+      "tiles": {
+        "count": 64,
+        "tones": [
+          "Stone_Tile_Blue",
+          "Stone_Tile_Dark",
+          "Stone_Tile_Light",
+          "Stone_Tile_Mauve",
+          "Stone_Tile_Slate"
+        ],
+        "side_materials": [
+          "Stone_Grout"
+        ],
+        "top_z_min": 0.145,
+        "top_z_max": 0.15000000596046448
+      },
+      "triangles": 684,
+      "polygons": 346,
+      "vertices": 3184
+    },
+    "walls": {
+      "walls": {
+        "Wall_Left": {
+          "bounds_min": [
+            -0.978,
+            -1.0,
+            0.15
+          ],
+          "bounds_max": [
+            -0.853,
+            1.0,
+            1.75
+          ],
+          "size_m": [
+            0.125,
+            2.0,
+            1.6
+          ],
+          "height_m": 1.6,
+          "bottom_z": 0.15,
+          "top_z": 1.75,
+          "along_wall_dir": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "inward_normal": [
+            1.0,
+            -0.0,
+            0.0
+          ],
+          "plank_boards": 6,
+          "plank_widths_m": [
+            0.281,
+            0.351,
+            0.311,
+            0.341,
+            0.321,
+            0.341
+          ],
+          "plank_tones": [
+            "Wood_Plank_A",
+            "Wood_Plank_B",
+            "Wood_Plank_C",
+            "Wood_Plank_D"
+          ],
+          "plank_faces": 24,
+          "triangles": 156,
+          "polygons": 78
+        },
+        "Wall_Right": {
+          "bounds_min": [
+            -1.0,
+            0.853,
+            0.15
+          ],
+          "bounds_max": [
+            1.0,
+            0.978,
+            1.75
+          ],
+          "size_m": [
+            2.0,
+            0.125,
+            1.6
+          ],
+          "height_m": 1.6,
+          "bottom_z": 0.15,
+          "top_z": 1.75,
+          "along_wall_dir": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "inward_normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "plank_boards": 6,
+          "plank_widths_m": [
+            0.331,
+            0.301,
+            0.351,
+            0.291,
+            0.331,
+            0.341
+          ],
+          "plank_tones": [
+            "Wood_Plank_A",
+            "Wood_Plank_B",
+            "Wood_Plank_C",
+            "Wood_Plank_D"
+          ],
+          "plank_faces": 24,
+          "triangles": 156,
+          "polygons": 78
+        }
+      },
+      "along_wall_angle_deg": 90.0,
+      "inward_normal_angle_deg": 90.0,
+      "corner_overlap_m": [
+        0.125,
+        0.125
+      ],
+      "triangles": 312
+    },
+    "props": {
+      "count": 69,
+      "groups": {
+        "bench_clutter": 6,
+        "decor": 18,
+        "book": 26,
+        "core": 7,
+        "potion_bottle": 12
+      },
+      "largest": {
+        "name": "Prop_Cauldron",
+        "triangles": 640
+      },
+      "table": [
+        {
+          "name": "Prop_Alembic",
+          "group": "bench_clutter",
+          "label": "Glass alembic still on tripod",
+          "triangles": 458,
+          "polygons": 225,
+          "vertices": 2994,
+          "material_count": 8,
+          "materials": [
+            "Copper",
+            "Emit_Candle",
+            "Emit_Embers",
+            "Glass_Alembic",
+            "Glass_Pale",
+            "Iron_Dark",
+            "Iron_Hi",
+            "Iron_Mid"
+          ],
+          "bounds_min": [
+            -0.782,
+            -0.216,
+            0.69
+          ],
+          "bounds_max": [
+            -0.657,
+            0.022,
+            0.9789
+          ],
+          "size_m": [
+            0.125,
+            0.238,
+            0.2889
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Barrel",
+          "group": "decor",
+          "label": "Oak barrel with three iron hoops and corked bung",
+          "triangles": 314,
+          "polygons": 155,
+          "vertices": 3480,
+          "material_count": 10,
+          "materials": [
+            "Cork",
+            "Iron_Hi",
+            "Iron_Mid",
+            "Wood_Dark",
+            "Wood_Light",
+            "Wood_Light_B",
+            "Wood_Plank_A",
+            "Wood_Plank_B",
+            "Wood_Plank_C",
+            "Wood_Plank_D"
+          ],
+          "bounds_min": [
+            0.6381,
+            -0.8119,
+            0.15
+          ],
+          "bounds_max": [
+            0.9419,
+            -0.5081,
+            0.582
+          ],
+          "size_m": [
+            0.3039,
+            0.3039,
+            0.432
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_01",
+          "group": "book",
+          "label": "Upright book, Navy cover, shelf 1",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Navy",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.465,
+            0.691,
+            0.22
+          ],
+          "bounds_max": [
+            -0.421,
+            0.849,
+            0.458
+          ],
+          "size_m": [
+            0.044,
+            0.158,
+            0.238
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_02",
+          "group": "book",
+          "label": "Upright book, Ochre cover, shelf 1",
+          "triangles": 72,
+          "polygons": 36,
+          "vertices": 288,
+          "material_count": 3,
+          "materials": [
+            "Book_Ochre",
+            "Gold_Trim",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.4182,
+            0.682,
+            0.22
+          ],
+          "bounds_max": [
+            -0.3838,
+            0.841,
+            0.434
+          ],
+          "size_m": [
+            0.0344,
+            0.159,
+            0.214
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_03",
+          "group": "book",
+          "label": "Upright book, Red cover, shelf 1",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Red",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.381,
+            0.691,
+            0.22
+          ],
+          "bounds_max": [
+            -0.331,
+            0.851,
+            0.464
+          ],
+          "size_m": [
+            0.05,
+            0.16,
+            0.244
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_04",
+          "group": "book",
+          "label": "Leaning book, Plum cover, shelf 1, tilt 22.0 deg, rests on next upright book",
+          "triangles": 72,
+          "polygons": 36,
+          "vertices": 288,
+          "material_count": 3,
+          "materials": [
+            "Book_Plum",
+            "Gold_Trim",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.3249,
+            0.682,
+            0.22
+          ],
+          "bounds_max": [
+            -0.205,
+            0.847,
+            0.4438
+          ],
+          "size_m": [
+            0.1199,
+            0.165,
+            0.2238
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_05",
+          "group": "book",
+          "label": "Upright book, Teal cover, shelf 1",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Teal",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.205,
+            0.691,
+            0.22
+          ],
+          "bounds_max": [
+            -0.159,
+            0.849,
+            0.452
+          ],
+          "size_m": [
+            0.046,
+            0.158,
+            0.232
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_06",
+          "group": "book",
+          "label": "Upright book, Ochre cover, shelf 1",
+          "triangles": 72,
+          "polygons": 36,
+          "vertices": 288,
+          "material_count": 3,
+          "materials": [
+            "Book_Ochre",
+            "Gold_Trim",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.1562,
+            0.682,
+            0.22
+          ],
+          "bounds_max": [
+            -0.1158,
+            0.843,
+            0.442
+          ],
+          "size_m": [
+            0.0404,
+            0.161,
+            0.222
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_07",
+          "group": "book",
+          "label": "Leaning book, Sky cover, shelf 1, tilt 15.0 deg, rests on bookcase side panel",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Sky",
+            "Pages"
+          ],
+          "bounds_min": [
+            0.0115,
+            0.691,
+            0.22
+          ],
+          "bounds_max": [
+            0.105,
+            0.845,
+            0.4351
+          ],
+          "size_m": [
+            0.0935,
+            0.154,
+            0.2151
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_08",
+          "group": "book",
+          "label": "Upright book, Red cover, shelf 2",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Red",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.465,
+            0.691,
+            0.538
+          ],
+          "bounds_max": [
+            -0.419,
+            0.847,
+            0.764
+          ],
+          "size_m": [
+            0.046,
+            0.156,
+            0.226
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_09",
+          "group": "book",
+          "label": "Upright book, Cream cover, shelf 2",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Cream",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.416,
+            0.691,
+            0.538
+          ],
+          "bounds_max": [
+            -0.384,
+            0.839,
+            0.74
+          ],
+          "size_m": [
+            0.032,
+            0.148,
+            0.202
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_10",
+          "group": "book",
+          "label": "Leaning book, Rust cover, shelf 2, tilt 19.0 deg, rests on next upright book",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Rust",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.3517,
+            0.691,
+            0.538
+          ],
+          "bounds_max": [
+            -0.248,
+            0.843,
+            0.7521
+          ],
+          "size_m": [
+            0.1037,
+            0.152,
+            0.2141
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_11",
+          "group": "book",
+          "label": "Upright book, Navy cover, shelf 2",
+          "triangles": 72,
+          "polygons": 36,
+          "vertices": 288,
+          "material_count": 3,
+          "materials": [
+            "Book_Navy",
+            "Gold_Trim",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.2482,
+            0.682,
+            0.538
+          ],
+          "bounds_max": [
+            -0.1998,
+            0.849,
+            0.768
+          ],
+          "size_m": [
+            0.0484,
+            0.167,
+            0.23
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_12",
+          "group": "book",
+          "label": "Upright book, Ochre cover, shelf 2",
+          "triangles": 72,
+          "polygons": 36,
+          "vertices": 288,
+          "material_count": 3,
+          "materials": [
+            "Book_Ochre",
+            "Gold_Trim",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.1972,
+            0.682,
+            0.538
+          ],
+          "bounds_max": [
+            -0.1448,
+            0.849,
+            0.766
+          ],
+          "size_m": [
+            0.0524,
+            0.167,
+            0.228
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_13",
+          "group": "book",
+          "label": "Upright book, Teal cover, shelf 2",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Teal",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.142,
+            0.691,
+            0.538
+          ],
+          "bounds_max": [
+            -0.102,
+            0.845,
+            0.77
+          ],
+          "size_m": [
+            0.04,
+            0.154,
+            0.232
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_14",
+          "group": "book",
+          "label": "Leaning book, Plum cover, shelf 2, tilt 17.0 deg, rests on bookcase side panel",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Plum",
+            "Pages"
+          ],
+          "bounds_min": [
+            0.0096,
+            0.691,
+            0.538
+          ],
+          "bounds_max": [
+            0.105,
+            0.841,
+            0.7423
+          ],
+          "size_m": [
+            0.0954,
+            0.15,
+            0.2043
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_15",
+          "group": "book",
+          "label": "Upright book, Forest cover, shelf 3",
+          "triangles": 72,
+          "polygons": 36,
+          "vertices": 288,
+          "material_count": 3,
+          "materials": [
+            "Book_Forest",
+            "Gold_Trim",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.4652,
+            0.682,
+            0.818
+          ],
+          "bounds_max": [
+            -0.4148,
+            0.847,
+            1.046
+          ],
+          "size_m": [
+            0.0504,
+            0.165,
+            0.228
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_16",
+          "group": "book",
+          "label": "Upright book, Plum cover, shelf 3",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Plum",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.412,
+            0.691,
+            0.818
+          ],
+          "bounds_max": [
+            -0.37,
+            0.841,
+            1.028
+          ],
+          "size_m": [
+            0.042,
+            0.15,
+            0.21
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_17",
+          "group": "book",
+          "label": "Upright book, Cream cover, shelf 3",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Cream",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.367,
+            0.691,
+            0.818
+          ],
+          "bounds_max": [
+            -0.333,
+            0.837,
+            1.018
+          ],
+          "size_m": [
+            0.034,
+            0.146,
+            0.2
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_18",
+          "group": "book",
+          "label": "Leaning book, Ochre cover, shelf 3, tilt 20.0 deg, rests on next upright book",
+          "triangles": 72,
+          "polygons": 36,
+          "vertices": 288,
+          "material_count": 3,
+          "materials": [
+            "Book_Ochre",
+            "Gold_Trim",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.2692,
+            0.682,
+            0.818
+          ],
+          "bounds_max": [
+            -0.163,
+            0.843,
+            1.0246
+          ],
+          "size_m": [
+            0.1062,
+            0.161,
+            0.2066
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_19",
+          "group": "book",
+          "label": "Upright book, Red cover, shelf 3",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Red",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.163,
+            0.691,
+            0.818
+          ],
+          "bounds_max": [
+            -0.117,
+            0.849,
+            1.044
+          ],
+          "size_m": [
+            0.046,
+            0.158,
+            0.226
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_20",
+          "group": "book",
+          "label": "Leaning book, Teal cover, shelf 3, tilt 21.0 deg, rests on bookcase side panel",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Teal",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.0026,
+            0.691,
+            0.818
+          ],
+          "bounds_max": [
+            0.105,
+            0.841,
+            1.0153
+          ],
+          "size_m": [
+            0.1076,
+            0.15,
+            0.1973
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_21",
+          "group": "book",
+          "label": "Upright book, Teal cover, shelf 4",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Teal",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.465,
+            0.691,
+            1.098
+          ],
+          "bounds_max": [
+            -0.419,
+            0.841,
+            1.304
+          ],
+          "size_m": [
+            0.046,
+            0.15,
+            0.206
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_22",
+          "group": "book",
+          "label": "Upright book, Ochre cover, shelf 4",
+          "triangles": 72,
+          "polygons": 36,
+          "vertices": 288,
+          "material_count": 3,
+          "materials": [
+            "Book_Ochre",
+            "Gold_Trim",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.4162,
+            0.682,
+            1.098
+          ],
+          "bounds_max": [
+            -0.3758,
+            0.837,
+            1.294
+          ],
+          "size_m": [
+            0.0404,
+            0.155,
+            0.196
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_23",
+          "group": "book",
+          "label": "Upright book, Red cover, shelf 4",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Red",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.373,
+            0.691,
+            1.098
+          ],
+          "bounds_max": [
+            -0.323,
+            0.847,
+            1.308
+          ],
+          "size_m": [
+            0.05,
+            0.156,
+            0.21
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_24",
+          "group": "book",
+          "label": "Leaning book, Cream cover, shelf 4, tilt 23.0 deg, rests on next upright book",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Cream",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.3207,
+            0.691,
+            1.098
+          ],
+          "bounds_max": [
+            -0.211,
+            0.839,
+            1.2925
+          ],
+          "size_m": [
+            0.1097,
+            0.148,
+            0.1945
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_25",
+          "group": "book",
+          "label": "Upright book, Navy cover, shelf 4",
+          "triangles": 48,
+          "polygons": 24,
+          "vertices": 192,
+          "material_count": 2,
+          "materials": [
+            "Book_Navy",
+            "Pages"
+          ],
+          "bounds_min": [
+            -0.211,
+            0.691,
+            1.098
+          ],
+          "bounds_max": [
+            -0.167,
+            0.839,
+            1.298
+          ],
+          "size_m": [
+            0.044,
+            0.148,
+            0.2
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Book_26",
+          "group": "book",
+          "label": "Leaning book, Sky cover, shelf 4, tilt 18.0 deg, rests on bookcase side panel",
+          "triangles": 72,
+          "polygons": 36,
+          "vertices": 288,
+          "material_count": 3,
+          "materials": [
+            "Book_Sky",
+            "Gold_Trim",
+            "Pages"
+          ],
+          "bounds_min": [
+            0.0101,
+            0.682,
+            1.098
+          ],
+          "bounds_max": [
+            0.105,
+            0.837,
+            1.2904
+          ],
+          "size_m": [
+            0.0949,
+            0.155,
+            0.1924
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Bookshelf",
+          "group": "core",
+          "label": "Timber bookcase with teal back boards and shelf ornaments",
+          "triangles": 288,
+          "polygons": 148,
+          "vertices": 1712,
+          "material_count": 9,
+          "materials": [
+            "Cork",
+            "Jar_Ochre",
+            "Jar_Plum",
+            "Paint_Teal_Deep",
+            "Paint_Teal_Mid",
+            "Wood_Dark",
+            "Wood_Light_B",
+            "Wood_Mid",
+            "Wood_Post_Hi"
+          ],
+          "bounds_min": [
+            -0.54,
+            0.618,
+            0.15
+          ],
+          "bounds_max": [
+            0.18,
+            0.888,
+            1.403
+          ],
+          "size_m": [
+            0.72,
+            0.27,
+            1.253
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Brass_Scales",
+          "group": "bench_clutter",
+          "label": "Brass balance scales with weights",
+          "triangles": 232,
+          "polygons": 127,
+          "vertices": 1248,
+          "material_count": 5,
+          "materials": [
+            "Brass",
+            "Gold_Trim",
+            "Iron_Dark",
+            "Wood_Dark",
+            "Wood_Mid"
+          ],
+          "bounds_min": [
+            -0.774,
+            -0.754,
+            0.69
+          ],
+          "bounds_max": [
+            -0.702,
+            -0.466,
+            0.8984
+          ],
+          "size_m": [
+            0.072,
+            0.288,
+            0.2084
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Broom",
+          "group": "decor",
+          "label": "Straw broom leaning into the right corner",
+          "triangles": 150,
+          "polygons": 72,
+          "vertices": 1110,
+          "material_count": 5,
+          "materials": [
+            "Rope",
+            "Straw",
+            "Straw_Dark",
+            "Wood_End",
+            "Wood_Mid"
+          ],
+          "bounds_min": [
+            0.7154,
+            0.4977,
+            0.1517
+          ],
+          "bounds_max": [
+            0.8846,
+            0.8516,
+            1.186
+          ],
+          "size_m": [
+            0.1692,
+            0.3539,
+            1.0344
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Candles",
+          "group": "bench_clutter",
+          "label": "Three candles on a brass dish",
+          "triangles": 272,
+          "polygons": 145,
+          "vertices": 2026,
+          "material_count": 6,
+          "materials": [
+            "Brass",
+            "Candle_Red",
+            "Candle_Wax",
+            "Copper",
+            "Emit_Candle",
+            "Wax_Seal"
+          ],
+          "bounds_min": [
+            -0.626,
+            -0.15,
+            0.69
+          ],
+          "bounds_max": [
+            -0.47,
+            0.014,
+            0.861
+          ],
+          "size_m": [
+            0.156,
+            0.164,
+            0.171
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Cauldron",
+          "group": "core",
+          "label": "Iron cauldron with emissive green elixir",
+          "triangles": 640,
+          "polygons": 442,
+          "vertices": 3540,
+          "material_count": 5,
+          "materials": [
+            "Emit_Bubble",
+            "Emit_Elixir",
+            "Iron_Dark",
+            "Iron_Hi",
+            "Iron_Mid"
+          ],
+          "bounds_min": [
+            -0.4999,
+            0.0801,
+            0.215
+          ],
+          "bounds_max": [
+            -0.1001,
+            0.4799,
+            0.682
+          ],
+          "size_m": [
+            0.3999,
+            0.3999,
+            0.467
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Cobweb",
+          "group": "decor",
+          "label": "Corner cobweb spanning both plank walls",
+          "triangles": 168,
+          "polygons": 84,
+          "vertices": 336,
+          "material_count": 1,
+          "materials": [
+            "Emit_Cobweb"
+          ],
+          "bounds_min": [
+            -0.8903,
+            0.6112,
+            1.5788
+          ],
+          "bounds_max": [
+            -0.6111,
+            0.8903,
+            1.65
+          ],
+          "size_m": [
+            0.2792,
+            0.279,
+            0.0712
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Crates",
+          "group": "decor",
+          "label": "Two stacked slatted wooden crates",
+          "triangles": 456,
+          "polygons": 228,
+          "vertices": 1824,
+          "material_count": 5,
+          "materials": [
+            "Wood_Dark",
+            "Wood_Light",
+            "Wood_Light_B",
+            "Wood_Mid",
+            "Wood_Plank_B"
+          ],
+          "bounds_min": [
+            -0.126,
+            -0.786,
+            0.15
+          ],
+          "bounds_max": [
+            0.211,
+            -0.499,
+            0.55
+          ],
+          "size_m": [
+            0.337,
+            0.287,
+            0.4
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Crystal_Ball",
+          "group": "decor",
+          "label": "Glowing crystal ball on a brass tripod",
+          "triangles": 192,
+          "polygons": 132,
+          "vertices": 714,
+          "material_count": 3,
+          "materials": [
+            "Brass",
+            "Emit_Orb",
+            "Gold_Trim"
+          ],
+          "bounds_min": [
+            0.5465,
+            0.6985,
+            0.3215
+          ],
+          "bounds_max": [
+            0.6535,
+            0.813,
+            0.4871
+          ],
+          "size_m": [
+            0.107,
+            0.1145,
+            0.1656
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Crystal_Cluster",
+          "group": "decor",
+          "label": "Six glowing aqua and violet crystals on a slate base",
+          "triangles": 260,
+          "polygons": 188,
+          "vertices": 1158,
+          "material_count": 4,
+          "materials": [
+            "Emit_Crystal",
+            "Emit_Crystal_Violet",
+            "Slate_Rock",
+            "Slate_Rock_Dark"
+          ],
+          "bounds_min": [
+            0.3874,
+            0.0686,
+            0.1579
+          ],
+          "bounds_max": [
+            0.6185,
+            0.2827,
+            0.4167
+          ],
+          "size_m": [
+            0.2312,
+            0.2142,
+            0.2588
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Firewood_Stack",
+          "group": "decor",
+          "label": "Stack of five firewood logs",
+          "triangles": 120,
+          "polygons": 45,
+          "vertices": 560,
+          "material_count": 2,
+          "materials": [
+            "Bark",
+            "Wood_End"
+          ],
+          "bounds_min": [
+            -0.8301,
+            0.195,
+            0.1534
+          ],
+          "bounds_max": [
+            -0.5702,
+            0.5465,
+            0.3139
+          ],
+          "size_m": [
+            0.2599,
+            0.3515,
+            0.1605
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Hanging_Herbs",
+          "group": "decor",
+          "label": "Three dried-herb bundles hanging from a wall bar",
+          "triangles": 286,
+          "polygons": 235,
+          "vertices": 648,
+          "material_count": 10,
+          "materials": [
+            "Brass",
+            "Herb_Deep",
+            "Herb_Dry",
+            "Herb_Green",
+            "Herb_Lavender",
+            "Rope",
+            "Straw_Dark",
+            "Wood_Dark",
+            "Wood_Mid",
+            "Wood_Post"
+          ],
+          "bounds_min": [
+            -0.855,
+            0.7776,
+            1.2955
+          ],
+          "bounds_max": [
+            -0.5307,
+            0.8975,
+            1.617
+          ],
+          "size_m": [
+            0.3243,
+            0.1199,
+            0.3215
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Hanging_Lantern",
+          "group": "core",
+          "label": "Iron hanging lantern on a wall bracket and chain",
+          "triangles": 374,
+          "polygons": 199,
+          "vertices": 1504,
+          "material_count": 6,
+          "materials": [
+            "Candle_Wax",
+            "Emit_Flame_Lantern",
+            "Emit_Lantern_Glass",
+            "Iron_Dark",
+            "Iron_Hi",
+            "Iron_Mid"
+          ],
+          "bounds_min": [
+            -0.888,
+            -0.394,
+            1.131
+          ],
+          "bounds_max": [
+            -0.459,
+            -0.206,
+            1.6864
+          ],
+          "size_m": [
+            0.429,
+            0.188,
+            0.5554
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Hearth",
+          "group": "core",
+          "label": "Hearth with firewood and embers",
+          "triangles": 288,
+          "polygons": 173,
+          "vertices": 1084,
+          "material_count": 7,
+          "materials": [
+            "Bark",
+            "Emit_Embers",
+            "Iron_Dark",
+            "Slate_Rock_Dark",
+            "Stone_Pot",
+            "Stone_Pot_Dark",
+            "Wood_End"
+          ],
+          "bounds_min": [
+            -0.5638,
+            0.026,
+            0.15
+          ],
+          "bounds_max": [
+            -0.0362,
+            0.534,
+            0.316
+          ],
+          "size_m": [
+            0.5277,
+            0.508,
+            0.166
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Ingredient_Sacks",
+          "group": "decor",
+          "label": "Three burlap ingredient sacks, one open with green herbs",
+          "triangles": 428,
+          "polygons": 256,
+          "vertices": 2662,
+          "material_count": 5,
+          "materials": [
+            "Burlap",
+            "Burlap_Dark",
+            "Herb_Green",
+            "Herb_Light",
+            "Rope"
+          ],
+          "bounds_min": [
+            0.2691,
+            0.3075,
+            0.15
+          ],
+          "bounds_max": [
+            0.6713,
+            0.606,
+            0.318
+          ],
+          "size_m": [
+            0.4022,
+            0.2985,
+            0.168
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Ladder",
+          "group": "decor",
+          "label": "Five-rung wooden ladder leaning on the right wall",
+          "triangles": 84,
+          "polygons": 42,
+          "vertices": 336,
+          "material_count": 2,
+          "materials": [
+            "Wood_Light_B",
+            "Wood_Mid"
+          ],
+          "bounds_min": [
+            0.127,
+            0.638,
+            0.15
+          ],
+          "bounds_max": [
+            0.393,
+            0.858,
+            1.189
+          ],
+          "size_m": [
+            0.266,
+            0.22,
+            1.039
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Mortar_Pestle",
+          "group": "bench_clutter",
+          "label": "Stone mortar and pestle with crushed herbs",
+          "triangles": 166,
+          "polygons": 87,
+          "vertices": 1204,
+          "material_count": 6,
+          "materials": [
+            "Herb_Green",
+            "Herb_Light",
+            "Stone_Pot",
+            "Stone_Pot_Dark",
+            "Wood_Light",
+            "Wood_Light_B"
+          ],
+          "bounds_min": [
+            -0.633,
+            -0.39,
+            0.69
+          ],
+          "bounds_max": [
+            -0.493,
+            -0.2428,
+            0.886
+          ],
+          "size_m": [
+            0.14,
+            0.1472,
+            0.196
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_01",
+          "group": "potion_bottle",
+          "label": "Round potion bottle, green elixir",
+          "triangles": 144,
+          "polygons": 72,
+          "vertices": 1032,
+          "material_count": 4,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Green"
+          ],
+          "bounds_min": [
+            -0.6642,
+            -0.6962,
+            0.69
+          ],
+          "bounds_max": [
+            -0.5655,
+            -0.6038,
+            0.842
+          ],
+          "size_m": [
+            0.0987,
+            0.0924,
+            0.152
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_02",
+          "group": "potion_bottle",
+          "label": "Conical potion bottle, cyan elixir",
+          "triangles": 116,
+          "polygons": 58,
+          "vertices": 856,
+          "material_count": 3,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Potion_Cyan"
+          ],
+          "bounds_min": [
+            -0.5442,
+            -0.5862,
+            0.69
+          ],
+          "bounds_max": [
+            -0.4518,
+            -0.4938,
+            0.845
+          ],
+          "size_m": [
+            0.0924,
+            0.0924,
+            0.155
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_03",
+          "group": "potion_bottle",
+          "label": "Vial potion bottle, amber elixir",
+          "triangles": 126,
+          "polygons": 75,
+          "vertices": 780,
+          "material_count": 4,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Amber"
+          ],
+          "bounds_min": [
+            -0.6439,
+            -0.5659,
+            0.69
+          ],
+          "bounds_max": [
+            -0.5875,
+            -0.5141,
+            0.8564
+          ],
+          "size_m": [
+            0.0564,
+            0.0517,
+            0.1664
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_04",
+          "group": "potion_bottle",
+          "label": "Square potion bottle, magenta elixir",
+          "triangles": 72,
+          "polygons": 36,
+          "vertices": 288,
+          "material_count": 4,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Magenta"
+          ],
+          "bounds_min": [
+            -0.639,
+            -0.461,
+            0.69
+          ],
+          "bounds_max": [
+            -0.573,
+            -0.399,
+            0.855
+          ],
+          "size_m": [
+            0.066,
+            0.062,
+            0.165
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_05",
+          "group": "potion_bottle",
+          "label": "Teardrop potion bottle, violet elixir",
+          "triangles": 166,
+          "polygons": 81,
+          "vertices": 1168,
+          "material_count": 4,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Violet"
+          ],
+          "bounds_min": [
+            -0.0681,
+            -0.6765,
+            0.55
+          ],
+          "bounds_max": [
+            0.0283,
+            -0.5745,
+            0.706
+          ],
+          "size_m": [
+            0.0964,
+            0.102,
+            0.156
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_06",
+          "group": "potion_bottle",
+          "label": "Round potion bottle, amber elixir",
+          "triangles": 144,
+          "polygons": 72,
+          "vertices": 1032,
+          "material_count": 4,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Amber"
+          ],
+          "bounds_min": [
+            0.0273,
+            -0.7152,
+            0.55
+          ],
+          "bounds_max": [
+            0.1237,
+            -0.6132,
+            0.702
+          ],
+          "size_m": [
+            0.0964,
+            0.102,
+            0.152
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_07",
+          "group": "potion_bottle",
+          "label": "Vial potion bottle, green elixir",
+          "triangles": 126,
+          "polygons": 75,
+          "vertices": 780,
+          "material_count": 4,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Green"
+          ],
+          "bounds_min": [
+            0.1002,
+            -0.621,
+            0.55
+          ],
+          "bounds_max": [
+            0.1541,
+            -0.5625,
+            0.7164
+          ],
+          "size_m": [
+            0.054,
+            0.0585,
+            0.1664
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_08",
+          "group": "potion_bottle",
+          "label": "Square potion bottle, cyan elixir",
+          "triangles": 72,
+          "polygons": 36,
+          "vertices": 288,
+          "material_count": 4,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Cyan"
+          ],
+          "bounds_min": [
+            0.717,
+            -0.655,
+            0.568
+          ],
+          "bounds_max": [
+            0.779,
+            -0.589,
+            0.733
+          ],
+          "size_m": [
+            0.062,
+            0.066,
+            0.165
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_09",
+          "group": "potion_bottle",
+          "label": "Round potion bottle, magenta elixir",
+          "triangles": 144,
+          "polygons": 72,
+          "vertices": 1032,
+          "material_count": 4,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Magenta"
+          ],
+          "bounds_min": [
+            0.7918,
+            -0.7425,
+            0.568
+          ],
+          "bounds_max": [
+            0.8842,
+            -0.6438,
+            0.72
+          ],
+          "size_m": [
+            0.0924,
+            0.0987,
+            0.152
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_10",
+          "group": "potion_bottle",
+          "label": "Teardrop potion bottle, amber elixir",
+          "triangles": 166,
+          "polygons": 81,
+          "vertices": 1168,
+          "material_count": 4,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Amber"
+          ],
+          "bounds_min": [
+            -0.8562,
+            0.2118,
+            1.17
+          ],
+          "bounds_max": [
+            -0.7575,
+            0.3042,
+            1.326
+          ],
+          "size_m": [
+            0.0987,
+            0.0924,
+            0.156
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_11",
+          "group": "potion_bottle",
+          "label": "Vial potion bottle, violet elixir",
+          "triangles": 126,
+          "polygons": 75,
+          "vertices": 780,
+          "material_count": 4,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Violet"
+          ],
+          "bounds_min": [
+            -0.8359,
+            0.5091,
+            1.17
+          ],
+          "bounds_max": [
+            -0.7795,
+            0.5609,
+            1.3364
+          ],
+          "size_m": [
+            0.0564,
+            0.0517,
+            0.1664
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_PotionBottle_12",
+          "group": "potion_bottle",
+          "label": "Conical potion bottle, green elixir",
+          "triangles": 116,
+          "polygons": 58,
+          "vertices": 856,
+          "material_count": 3,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Potion_Green"
+          ],
+          "bounds_min": [
+            0.1238,
+            0.3738,
+            0.455
+          ],
+          "bounds_max": [
+            0.2162,
+            0.4662,
+            0.61
+          ],
+          "size_m": [
+            0.0924,
+            0.0924,
+            0.155
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Potted_Mushrooms",
+          "group": "decor",
+          "label": "Terracotta pot with three red-capped mushrooms and two glowing sprouts",
+          "triangles": 562,
+          "polygons": 337,
+          "vertices": 4018,
+          "material_count": 8,
+          "materials": [
+            "Bark",
+            "Emit_Mushroom",
+            "Mushroom_Red",
+            "Mushroom_Spot",
+            "Mushroom_Stem",
+            "Soil",
+            "Terracotta",
+            "Terracotta_Dark"
+          ],
+          "bounds_min": [
+            0.3392,
+            -0.946,
+            0.15
+          ],
+          "bounds_max": [
+            0.5408,
+            -0.734,
+            0.469
+          ],
+          "size_m": [
+            0.2016,
+            0.212,
+            0.319
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Rug",
+          "group": "decor",
+          "label": "Woven strip rug with cream, teal and gold bands and fringe",
+          "triangles": 60,
+          "polygons": 30,
+          "vertices": 144,
+          "material_count": 5,
+          "materials": [
+            "Cloth_Cream",
+            "Cloth_Gold",
+            "Cloth_Red",
+            "Cloth_Red_Deep",
+            "Cloth_Teal"
+          ],
+          "bounds_min": [
+            -0.42,
+            -0.574,
+            0.15
+          ],
+          "bounds_max": [
+            -0.12,
+            -0.016,
+            0.1588
+          ],
+          "size_m": [
+            0.3,
+            0.558,
+            0.0088
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Rune_Sigil",
+          "group": "decor",
+          "label": "Rune-engraved floor sigil with pentagram and glowing glyphs",
+          "triangles": 208,
+          "polygons": 100,
+          "vertices": 1380,
+          "material_count": 3,
+          "materials": [
+            "Emit_Rune",
+            "Rune_Inlay",
+            "Rune_Inlay_Mid"
+          ],
+          "bounds_min": [
+            -0.0627,
+            -0.4627,
+            0.15
+          ],
+          "bounds_max": [
+            0.4627,
+            0.0627,
+            0.162
+          ],
+          "size_m": [
+            0.5255,
+            0.5255,
+            0.012
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Scrolls",
+          "group": "bench_clutter",
+          "label": "Rolled parchment scrolls with wax seals",
+          "triangles": 84,
+          "polygons": 36,
+          "vertices": 348,
+          "material_count": 3,
+          "materials": [
+            "Paper",
+            "Paper_Shade",
+            "Wax_Seal"
+          ],
+          "bounds_min": [
+            -0.7999,
+            -0.502,
+            0.6885
+          ],
+          "bounds_max": [
+            -0.7285,
+            -0.354,
+            0.7565
+          ],
+          "size_m": [
+            0.0714,
+            0.148,
+            0.068
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Skull_Candle",
+          "group": "decor",
+          "label": "Skull candle on the bookcase cornice",
+          "triangles": 318,
+          "polygons": 199,
+          "vertices": 1052,
+          "material_count": 4,
+          "materials": [
+            "Bone",
+            "Candle_Wax",
+            "Emit_Candle",
+            "Void"
+          ],
+          "bounds_min": [
+            -0.3553,
+            0.7,
+            1.367
+          ],
+          "bounds_max": [
+            -0.2636,
+            0.8182,
+            1.571
+          ],
+          "size_m": [
+            0.0918,
+            0.1182,
+            0.204
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Small_Chest",
+          "group": "decor",
+          "label": "Small banded wooden chest with brass lock",
+          "triangles": 176,
+          "polygons": 86,
+          "vertices": 636,
+          "material_count": 7,
+          "materials": [
+            "Brass",
+            "Iron_Dark",
+            "Void",
+            "Wood_Dark",
+            "Wood_Light",
+            "Wood_Light_B",
+            "Wood_Mid"
+          ],
+          "bounds_min": [
+            0.453,
+            0.641,
+            0.15
+          ],
+          "bounds_max": [
+            0.747,
+            0.875,
+            0.331
+          ],
+          "size_m": [
+            0.294,
+            0.234,
+            0.181
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Steam_Wisps",
+          "group": "core",
+          "label": "Elixir steam puffs",
+          "triangles": 320,
+          "polygons": 320,
+          "vertices": 174,
+          "material_count": 1,
+          "materials": [
+            "Emit_Steam"
+          ],
+          "bounds_min": [
+            -0.3806,
+            0.2093,
+            0.593
+          ],
+          "bounds_max": [
+            -0.2141,
+            0.3377,
+            1.1803
+          ],
+          "size_m": [
+            0.1665,
+            0.1284,
+            0.5873
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Stool",
+          "group": "decor",
+          "label": "Three-legged oak stool with stretchers",
+          "triangles": 108,
+          "polygons": 48,
+          "vertices": 528,
+          "material_count": 3,
+          "materials": [
+            "Wood_Dark",
+            "Wood_Light",
+            "Wood_Mid"
+          ],
+          "bounds_min": [
+            0.0576,
+            0.315,
+            0.1502
+          ],
+          "bounds_max": [
+            0.2824,
+            0.5388,
+            0.455
+          ],
+          "size_m": [
+            0.2248,
+            0.2238,
+            0.3048
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Tongs",
+          "group": "bench_clutter",
+          "label": "Iron crucible tongs",
+          "triangles": 56,
+          "polygons": 32,
+          "vertices": 198,
+          "material_count": 3,
+          "materials": [
+            "Brass",
+            "Iron_Dark",
+            "Iron_Mid"
+          ],
+          "bounds_min": [
+            -0.4938,
+            -0.4391,
+            0.692
+          ],
+          "bounds_max": [
+            -0.4422,
+            -0.2805,
+            0.7154
+          ],
+          "size_m": [
+            0.0516,
+            0.1586,
+            0.0234
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Wall_Banner",
+          "group": "decor",
+          "label": "Plum wall banner with gold border and elixir-flask crest",
+          "triangles": 154,
+          "polygons": 83,
+          "vertices": 380,
+          "material_count": 8,
+          "materials": [
+            "Brass",
+            "Cloth_Gold",
+            "Cloth_Green",
+            "Cloth_Plum",
+            "Cloth_Plum_Deep",
+            "Iron_Dark",
+            "Wood_Dark",
+            "Wood_Mid"
+          ],
+          "bounds_min": [
+            0.387,
+            0.823,
+            0.845
+          ],
+          "bounds_max": [
+            0.873,
+            0.891,
+            1.5451
+          ],
+          "size_m": [
+            0.486,
+            0.068,
+            0.7001
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Wall_Shelf_Jars",
+          "group": "core",
+          "label": "Wall shelf with four ingredient jars and brackets",
+          "triangles": 494,
+          "polygons": 259,
+          "vertices": 3172,
+          "material_count": 11,
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Jar_Ochre",
+            "Jar_Olive",
+            "Jar_Plum",
+            "Jar_Teal",
+            "Paper",
+            "Wood_Dark",
+            "Wood_Light",
+            "Wood_Light_B",
+            "Wood_Mid"
+          ],
+          "bounds_min": [
+            -0.893,
+            0.185,
+            1.01
+          ],
+          "bounds_max": [
+            -0.73,
+            0.755,
+            1.304
+          ],
+          "size_m": [
+            0.163,
+            0.57,
+            0.294
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Wall_ToolRack",
+          "group": "decor",
+          "label": "Wall tool rack with copper ladle, iron skillet and brass keys",
+          "triangles": 338,
+          "polygons": 158,
+          "vertices": 1884,
+          "material_count": 7,
+          "materials": [
+            "Brass",
+            "Copper",
+            "Iron_Dark",
+            "Iron_Hi",
+            "Iron_Mid",
+            "Wood_Light_B",
+            "Wood_Mid"
+          ],
+          "bounds_min": [
+            -0.8949,
+            -0.881,
+            1.065
+          ],
+          "bounds_max": [
+            -0.7731,
+            -0.6092,
+            1.3525
+          ],
+          "size_m": [
+            0.1217,
+            0.2718,
+            0.2875
+          ],
+          "declared_prop": true
+        },
+        {
+          "name": "Prop_Workbench",
+          "group": "core",
+          "label": "Workbench with drawer, lower shelf and stored clutter",
+          "triangles": 358,
+          "polygons": 173,
+          "vertices": 1832,
+          "material_count": 10,
+          "materials": [
+            "Book_Ochre",
+            "Book_Plum",
+            "Brass",
+            "Terracotta",
+            "Terracotta_Dark",
+            "Wood_Dark",
+            "Wood_Light",
+            "Wood_Light_B",
+            "Wood_Mid",
+            "Wood_Post"
+          ],
+          "bounds_min": [
+            -0.8505,
+            -0.71,
+            0.15
+          ],
+          "bounds_max": [
+            -0.418,
+            0.03,
+            0.69
+          ],
+          "size_m": [
+            0.4325,
+            0.74,
+            0.54
+          ],
+          "declared_prop": true
+        }
+      ]
+    },
+    "cauldron": {
+      "prop": "Prop_Cauldron",
+      "triangles": 640,
+      "elixir_material": "Emit_Elixir",
+      "elixir_faces": 42,
+      "liquid_world_z": 0.5386,
+      "bubble_shells": 12,
+      "bubble_faces": 240,
+      "bubble_materials": [
+        "Emit_Bubble"
+      ],
+      "steam_faces": 320,
+      "steam_top_world_z": 1.1803,
+      "hearth_prop": "Prop_Hearth",
+      "hearth_triangles": 288
+    },
+    "workbench": {
+      "prop": "Prop_Workbench",
+      "triangles": 358,
+      "top_world_z": 0.69,
+      "top_rect_xy": [
+        -0.8505,
+        -0.418,
+        -0.71,
+        0.03
+      ],
+      "clutter_props": [
+        "Prop_Alembic",
+        "Prop_Candles",
+        "Prop_Brass_Scales",
+        "Prop_Mortar_Pestle",
+        "Prop_Tongs",
+        "Prop_Scrolls"
+      ],
+      "bottles_on_bench": [
+        "Prop_PotionBottle_01",
+        "Prop_PotionBottle_02",
+        "Prop_PotionBottle_03",
+        "Prop_PotionBottle_04"
+      ],
+      "clutter_count": 6,
+      "clutter_categories": 6
+    },
+    "bottles": {
+      "count": 12,
+      "distinct_colours": 5,
+      "colour_materials": [
+        "Potion_Amber",
+        "Potion_Cyan",
+        "Potion_Green",
+        "Potion_Magenta",
+        "Potion_Violet"
+      ],
+      "colours": {
+        "Potion_Amber": {
+          "hex": "#FF9F1C",
+          "count": 3,
+          "bottles": [
+            "Prop_PotionBottle_03",
+            "Prop_PotionBottle_06",
+            "Prop_PotionBottle_10"
+          ]
+        },
+        "Potion_Cyan": {
+          "hex": "#1FC9E8",
+          "count": 2,
+          "bottles": [
+            "Prop_PotionBottle_02",
+            "Prop_PotionBottle_08"
+          ]
+        },
+        "Potion_Green": {
+          "hex": "#36D96A",
+          "count": 3,
+          "bottles": [
+            "Prop_PotionBottle_01",
+            "Prop_PotionBottle_07",
+            "Prop_PotionBottle_12"
+          ]
+        },
+        "Potion_Magenta": {
+          "hex": "#EE3FB4",
+          "count": 2,
+          "bottles": [
+            "Prop_PotionBottle_04",
+            "Prop_PotionBottle_09"
+          ]
+        },
+        "Potion_Violet": {
+          "hex": "#9760FF",
+          "count": 2,
+          "bottles": [
+            "Prop_PotionBottle_05",
+            "Prop_PotionBottle_11"
+          ]
+        }
+      },
+      "rows": [
+        {
+          "index": 1,
+          "name": "Prop_PotionBottle_01",
+          "triangles": 144,
+          "shape": "round",
+          "colour_name": "Green",
+          "liquid_material": "Potion_Green",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Green"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#36D96A",
+          "support": "Prop_Workbench",
+          "support_top_z": 0.69,
+          "contact_z": 0.69,
+          "seated_on_support": true,
+          "height_m": 0.152
+        },
+        {
+          "index": 2,
+          "name": "Prop_PotionBottle_02",
+          "triangles": 116,
+          "shape": "conical",
+          "colour_name": "Cyan",
+          "liquid_material": "Potion_Cyan",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Potion_Cyan"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#1FC9E8",
+          "support": "Prop_Workbench",
+          "support_top_z": 0.69,
+          "contact_z": 0.69,
+          "seated_on_support": true,
+          "height_m": 0.155
+        },
+        {
+          "index": 3,
+          "name": "Prop_PotionBottle_03",
+          "triangles": 126,
+          "shape": "vial",
+          "colour_name": "Amber",
+          "liquid_material": "Potion_Amber",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Amber"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#FF9F1C",
+          "support": "Prop_Workbench",
+          "support_top_z": 0.69,
+          "contact_z": 0.69,
+          "seated_on_support": true,
+          "height_m": 0.1664
+        },
+        {
+          "index": 4,
+          "name": "Prop_PotionBottle_04",
+          "triangles": 72,
+          "shape": "square",
+          "colour_name": "Magenta",
+          "liquid_material": "Potion_Magenta",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Magenta"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#EE3FB4",
+          "support": "Prop_Workbench",
+          "support_top_z": 0.69,
+          "contact_z": 0.69,
+          "seated_on_support": true,
+          "height_m": 0.165
+        },
+        {
+          "index": 5,
+          "name": "Prop_PotionBottle_05",
+          "triangles": 166,
+          "shape": "teardrop",
+          "colour_name": "Violet",
+          "liquid_material": "Potion_Violet",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Violet"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#9760FF",
+          "support": "Prop_Crates",
+          "support_top_z": 0.55,
+          "contact_z": 0.55,
+          "seated_on_support": true,
+          "height_m": 0.156
+        },
+        {
+          "index": 6,
+          "name": "Prop_PotionBottle_06",
+          "triangles": 144,
+          "shape": "round",
+          "colour_name": "Amber",
+          "liquid_material": "Potion_Amber",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Amber"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#FF9F1C",
+          "support": "Prop_Crates",
+          "support_top_z": 0.55,
+          "contact_z": 0.55,
+          "seated_on_support": true,
+          "height_m": 0.152
+        },
+        {
+          "index": 7,
+          "name": "Prop_PotionBottle_07",
+          "triangles": 126,
+          "shape": "vial",
+          "colour_name": "Green",
+          "liquid_material": "Potion_Green",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Green"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#36D96A",
+          "support": "Prop_Crates",
+          "support_top_z": 0.55,
+          "contact_z": 0.55,
+          "seated_on_support": true,
+          "height_m": 0.1664
+        },
+        {
+          "index": 8,
+          "name": "Prop_PotionBottle_08",
+          "triangles": 72,
+          "shape": "square",
+          "colour_name": "Cyan",
+          "liquid_material": "Potion_Cyan",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Cyan"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#1FC9E8",
+          "support": "Prop_Barrel",
+          "support_top_z": 0.568,
+          "contact_z": 0.568,
+          "seated_on_support": true,
+          "height_m": 0.165
+        },
+        {
+          "index": 9,
+          "name": "Prop_PotionBottle_09",
+          "triangles": 144,
+          "shape": "round",
+          "colour_name": "Magenta",
+          "liquid_material": "Potion_Magenta",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Magenta"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#EE3FB4",
+          "support": "Prop_Barrel",
+          "support_top_z": 0.568,
+          "contact_z": 0.568,
+          "seated_on_support": true,
+          "height_m": 0.152
+        },
+        {
+          "index": 10,
+          "name": "Prop_PotionBottle_10",
+          "triangles": 166,
+          "shape": "teardrop",
+          "colour_name": "Amber",
+          "liquid_material": "Potion_Amber",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Amber"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#FF9F1C",
+          "support": "Prop_Wall_Shelf_Jars",
+          "support_top_z": 1.17,
+          "contact_z": 1.17,
+          "seated_on_support": true,
+          "height_m": 0.156
+        },
+        {
+          "index": 11,
+          "name": "Prop_PotionBottle_11",
+          "triangles": 126,
+          "shape": "vial",
+          "colour_name": "Violet",
+          "liquid_material": "Potion_Violet",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Paper",
+            "Potion_Violet"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#9760FF",
+          "support": "Prop_Wall_Shelf_Jars",
+          "support_top_z": 1.17,
+          "contact_z": 1.17,
+          "seated_on_support": true,
+          "height_m": 0.1664
+        },
+        {
+          "index": 12,
+          "name": "Prop_PotionBottle_12",
+          "triangles": 116,
+          "shape": "conical",
+          "colour_name": "Green",
+          "liquid_material": "Potion_Green",
+          "materials": [
+            "Cork",
+            "Glass_Pale",
+            "Potion_Green"
+          ],
+          "has_glass_material": true,
+          "has_cork": true,
+          "liquid_roughness": 0.1,
+          "liquid_coat": 0.8,
+          "liquid_alpha": 1.0,
+          "liquid_transmission": 0.0,
+          "liquid_base_hex": "#36D96A",
+          "support": "Prop_Stool",
+          "support_top_z": 0.455,
+          "contact_z": 0.455,
+          "seated_on_support": true,
+          "height_m": 0.155
+        }
+      ]
+    },
+    "books": {
+      "bookshelf_prop": "Prop_Bookshelf",
+      "bookshelf_triangles": 288,
+      "count": 26,
+      "upright_count": 18,
+      "leaning_count": 8,
+      "leaning_tilts_deg": [
+        15.0,
+        17.0,
+        18.0,
+        19.0,
+        20.0,
+        21.0,
+        22.0,
+        23.0
+      ],
+      "max_tilt_deg": 23.0,
+      "min_leaning_tilt_deg": 15.0,
+      "rows": [
+        {
+          "index": 1,
+          "name": "Prop_Book_01",
+          "shelf": 1,
+          "cover": "Book_Navy",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.285,
+          "x_right": -0.241,
+          "x_top_right": -0.241,
+          "x_min": -0.285,
+          "x_max": -0.241,
+          "y_min": -0.197,
+          "y_max": -0.039,
+          "base_world_z": 0.22,
+          "shelf_world_z": 0.22,
+          "top_above_shelf_m": 0.238,
+          "clear_height_m": 0.318,
+          "leans_right": false,
+          "height_m": 0.238,
+          "thickness_m": 0.044
+        },
+        {
+          "index": 2,
+          "name": "Prop_Book_02",
+          "shelf": 1,
+          "cover": "Book_Ochre",
+          "triangles": 72,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.238,
+          "x_right": -0.204,
+          "x_top_right": -0.204,
+          "x_min": -0.2382,
+          "x_max": -0.2038,
+          "y_min": -0.206,
+          "y_max": -0.047,
+          "base_world_z": 0.22,
+          "shelf_world_z": 0.22,
+          "top_above_shelf_m": 0.214,
+          "clear_height_m": 0.318,
+          "leans_right": false,
+          "height_m": 0.214,
+          "thickness_m": 0.0344
+        },
+        {
+          "index": 3,
+          "name": "Prop_Book_03",
+          "shelf": 1,
+          "cover": "Book_Red",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.201,
+          "x_right": -0.151,
+          "x_top_right": -0.151,
+          "x_min": -0.201,
+          "x_max": -0.151,
+          "y_min": -0.197,
+          "y_max": -0.037,
+          "base_world_z": 0.22,
+          "shelf_world_z": 0.22,
+          "top_above_shelf_m": 0.244,
+          "clear_height_m": 0.318,
+          "leans_right": false,
+          "height_m": 0.244,
+          "thickness_m": 0.05
+        },
+        {
+          "index": 4,
+          "name": "Prop_Book_04",
+          "shelf": 1,
+          "cover": "Book_Plum",
+          "triangles": 72,
+          "tilt_design_deg": 22.0,
+          "tilt_matrix_deg": 22.0,
+          "tilt_geometry_deg": 22.0,
+          "rest": "book",
+          "x_left": -0.14489,
+          "x_right": -0.10966,
+          "x_top_right": -0.025,
+          "x_min": -0.14489,
+          "x_max": -0.025,
+          "y_min": -0.206,
+          "y_max": -0.041,
+          "base_world_z": 0.22,
+          "shelf_world_z": 0.22,
+          "top_above_shelf_m": 0.2238,
+          "clear_height_m": 0.318,
+          "leans_right": true,
+          "height_m": 0.226,
+          "thickness_m": 0.0384
+        },
+        {
+          "index": 5,
+          "name": "Prop_Book_05",
+          "shelf": 1,
+          "cover": "Book_Teal",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.025,
+          "x_right": 0.021,
+          "x_top_right": 0.021,
+          "x_min": -0.025,
+          "x_max": 0.021,
+          "y_min": -0.197,
+          "y_max": -0.039,
+          "base_world_z": 0.22,
+          "shelf_world_z": 0.22,
+          "top_above_shelf_m": 0.232,
+          "clear_height_m": 0.318,
+          "leans_right": false,
+          "height_m": 0.232,
+          "thickness_m": 0.046
+        },
+        {
+          "index": 6,
+          "name": "Prop_Book_06",
+          "shelf": 1,
+          "cover": "Book_Ochre",
+          "triangles": 72,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": 0.024,
+          "x_right": 0.064,
+          "x_top_right": 0.064,
+          "x_min": 0.0238,
+          "x_max": 0.0642,
+          "y_min": -0.206,
+          "y_max": -0.045,
+          "base_world_z": 0.22,
+          "shelf_world_z": 0.22,
+          "top_above_shelf_m": 0.222,
+          "clear_height_m": 0.318,
+          "leans_right": false,
+          "height_m": 0.222,
+          "thickness_m": 0.0404
+        },
+        {
+          "index": 7,
+          "name": "Prop_Book_07",
+          "shelf": 1,
+          "cover": "Book_Sky",
+          "triangles": 48,
+          "tilt_design_deg": 15.0,
+          "tilt_matrix_deg": 15.0,
+          "tilt_geometry_deg": 15.0,
+          "rest": "panel",
+          "x_left": 0.19149,
+          "x_right": 0.23013,
+          "x_top_right": 0.285,
+          "x_min": 0.19149,
+          "x_max": 0.285,
+          "y_min": -0.197,
+          "y_max": -0.043,
+          "base_world_z": 0.22,
+          "shelf_world_z": 0.22,
+          "top_above_shelf_m": 0.2151,
+          "clear_height_m": 0.318,
+          "leans_right": true,
+          "height_m": 0.212,
+          "thickness_m": 0.04
+        },
+        {
+          "index": 8,
+          "name": "Prop_Book_08",
+          "shelf": 2,
+          "cover": "Book_Red",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.285,
+          "x_right": -0.239,
+          "x_top_right": -0.239,
+          "x_min": -0.285,
+          "x_max": -0.239,
+          "y_min": -0.197,
+          "y_max": -0.041,
+          "base_world_z": 0.538,
+          "shelf_world_z": 0.538,
+          "top_above_shelf_m": 0.226,
+          "clear_height_m": 0.258,
+          "leans_right": false,
+          "height_m": 0.226,
+          "thickness_m": 0.046
+        },
+        {
+          "index": 9,
+          "name": "Prop_Book_09",
+          "shelf": 2,
+          "cover": "Book_Cream",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.236,
+          "x_right": -0.204,
+          "x_top_right": -0.204,
+          "x_min": -0.236,
+          "x_max": -0.204,
+          "y_min": -0.197,
+          "y_max": -0.049,
+          "base_world_z": 0.538,
+          "shelf_world_z": 0.538,
+          "top_above_shelf_m": 0.202,
+          "clear_height_m": 0.258,
+          "leans_right": false,
+          "height_m": 0.202,
+          "thickness_m": 0.032
+        },
+        {
+          "index": 10,
+          "name": "Prop_Book_10",
+          "shelf": 2,
+          "cover": "Book_Rust",
+          "triangles": 48,
+          "tilt_design_deg": 19.0,
+          "tilt_matrix_deg": 19.0,
+          "tilt_geometry_deg": 19.0,
+          "rest": "book",
+          "x_left": -0.17171,
+          "x_right": -0.13767,
+          "x_top_right": -0.068,
+          "x_min": -0.17171,
+          "x_max": -0.068,
+          "y_min": -0.197,
+          "y_max": -0.045,
+          "base_world_z": 0.538,
+          "shelf_world_z": 0.538,
+          "top_above_shelf_m": 0.2141,
+          "clear_height_m": 0.258,
+          "leans_right": true,
+          "height_m": 0.214,
+          "thickness_m": 0.036
+        },
+        {
+          "index": 11,
+          "name": "Prop_Book_11",
+          "shelf": 2,
+          "cover": "Book_Navy",
+          "triangles": 72,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.068,
+          "x_right": -0.02,
+          "x_top_right": -0.02,
+          "x_min": -0.0682,
+          "x_max": -0.0198,
+          "y_min": -0.206,
+          "y_max": -0.039,
+          "base_world_z": 0.538,
+          "shelf_world_z": 0.538,
+          "top_above_shelf_m": 0.23,
+          "clear_height_m": 0.258,
+          "leans_right": false,
+          "height_m": 0.23,
+          "thickness_m": 0.0484
+        },
+        {
+          "index": 12,
+          "name": "Prop_Book_12",
+          "shelf": 2,
+          "cover": "Book_Ochre",
+          "triangles": 72,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.017,
+          "x_right": 0.035,
+          "x_top_right": 0.035,
+          "x_min": -0.0172,
+          "x_max": 0.0352,
+          "y_min": -0.206,
+          "y_max": -0.039,
+          "base_world_z": 0.538,
+          "shelf_world_z": 0.538,
+          "top_above_shelf_m": 0.228,
+          "clear_height_m": 0.258,
+          "leans_right": false,
+          "height_m": 0.228,
+          "thickness_m": 0.0524
+        },
+        {
+          "index": 13,
+          "name": "Prop_Book_13",
+          "shelf": 2,
+          "cover": "Book_Teal",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": 0.038,
+          "x_right": 0.078,
+          "x_top_right": 0.078,
+          "x_min": 0.038,
+          "x_max": 0.078,
+          "y_min": -0.197,
+          "y_max": -0.043,
+          "base_world_z": 0.538,
+          "shelf_world_z": 0.538,
+          "top_above_shelf_m": 0.232,
+          "clear_height_m": 0.258,
+          "leans_right": false,
+          "height_m": 0.232,
+          "thickness_m": 0.04
+        },
+        {
+          "index": 14,
+          "name": "Prop_Book_14",
+          "shelf": 2,
+          "cover": "Book_Plum",
+          "triangles": 48,
+          "tilt_design_deg": 17.0,
+          "tilt_matrix_deg": 17.0,
+          "tilt_geometry_deg": 17.0,
+          "rest": "panel",
+          "x_left": 0.1896,
+          "x_right": 0.22594,
+          "x_top_right": 0.285,
+          "x_min": 0.1896,
+          "x_max": 0.285,
+          "y_min": -0.197,
+          "y_max": -0.047,
+          "base_world_z": 0.538,
+          "shelf_world_z": 0.538,
+          "top_above_shelf_m": 0.2043,
+          "clear_height_m": 0.258,
+          "leans_right": true,
+          "height_m": 0.202,
+          "thickness_m": 0.038
+        },
+        {
+          "index": 15,
+          "name": "Prop_Book_15",
+          "shelf": 3,
+          "cover": "Book_Forest",
+          "triangles": 72,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.285,
+          "x_right": -0.235,
+          "x_top_right": -0.235,
+          "x_min": -0.2852,
+          "x_max": -0.2348,
+          "y_min": -0.206,
+          "y_max": -0.041,
+          "base_world_z": 0.818,
+          "shelf_world_z": 0.818,
+          "top_above_shelf_m": 0.228,
+          "clear_height_m": 0.254,
+          "leans_right": false,
+          "height_m": 0.228,
+          "thickness_m": 0.0504
+        },
+        {
+          "index": 16,
+          "name": "Prop_Book_16",
+          "shelf": 3,
+          "cover": "Book_Plum",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.232,
+          "x_right": -0.19,
+          "x_top_right": -0.19,
+          "x_min": -0.232,
+          "x_max": -0.19,
+          "y_min": -0.197,
+          "y_max": -0.047,
+          "base_world_z": 0.818,
+          "shelf_world_z": 0.818,
+          "top_above_shelf_m": 0.21,
+          "clear_height_m": 0.254,
+          "leans_right": false,
+          "height_m": 0.21,
+          "thickness_m": 0.042
+        },
+        {
+          "index": 17,
+          "name": "Prop_Book_17",
+          "shelf": 3,
+          "cover": "Book_Cream",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.187,
+          "x_right": -0.153,
+          "x_top_right": -0.153,
+          "x_min": -0.187,
+          "x_max": -0.153,
+          "y_min": -0.197,
+          "y_max": -0.051,
+          "base_world_z": 0.818,
+          "shelf_world_z": 0.818,
+          "top_above_shelf_m": 0.2,
+          "clear_height_m": 0.254,
+          "leans_right": false,
+          "height_m": 0.2,
+          "thickness_m": 0.034
+        },
+        {
+          "index": 18,
+          "name": "Prop_Book_18",
+          "shelf": 3,
+          "cover": "Book_Ochre",
+          "triangles": 72,
+          "tilt_design_deg": 20.0,
+          "tilt_matrix_deg": 20.0,
+          "tilt_geometry_deg": 20.0,
+          "rest": "book",
+          "x_left": -0.08916,
+          "x_right": -0.05346,
+          "x_top_right": 0.017,
+          "x_min": -0.08916,
+          "x_max": 0.017,
+          "y_min": -0.206,
+          "y_max": -0.045,
+          "base_world_z": 0.818,
+          "shelf_world_z": 0.818,
+          "top_above_shelf_m": 0.2066,
+          "clear_height_m": 0.254,
+          "leans_right": true,
+          "height_m": 0.206,
+          "thickness_m": 0.0384
+        },
+        {
+          "index": 19,
+          "name": "Prop_Book_19",
+          "shelf": 3,
+          "cover": "Book_Red",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": 0.017,
+          "x_right": 0.063,
+          "x_top_right": 0.063,
+          "x_min": 0.017,
+          "x_max": 0.063,
+          "y_min": -0.197,
+          "y_max": -0.039,
+          "base_world_z": 0.818,
+          "shelf_world_z": 0.818,
+          "top_above_shelf_m": 0.226,
+          "clear_height_m": 0.254,
+          "leans_right": false,
+          "height_m": 0.226,
+          "thickness_m": 0.046
+        },
+        {
+          "index": 20,
+          "name": "Prop_Book_20",
+          "shelf": 3,
+          "cover": "Book_Teal",
+          "triangles": 48,
+          "tilt_design_deg": 21.0,
+          "tilt_matrix_deg": 21.0,
+          "tilt_geometry_deg": 21.0,
+          "rest": "panel",
+          "x_left": 0.17742,
+          "x_right": 0.21476,
+          "x_top_right": 0.285,
+          "x_min": 0.17742,
+          "x_max": 0.285,
+          "y_min": -0.197,
+          "y_max": -0.047,
+          "base_world_z": 0.818,
+          "shelf_world_z": 0.818,
+          "top_above_shelf_m": 0.1973,
+          "clear_height_m": 0.254,
+          "leans_right": true,
+          "height_m": 0.196,
+          "thickness_m": 0.04
+        },
+        {
+          "index": 21,
+          "name": "Prop_Book_21",
+          "shelf": 4,
+          "cover": "Book_Teal",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.285,
+          "x_right": -0.239,
+          "x_top_right": -0.239,
+          "x_min": -0.285,
+          "x_max": -0.239,
+          "y_min": -0.197,
+          "y_max": -0.047,
+          "base_world_z": 1.098,
+          "shelf_world_z": 1.098,
+          "top_above_shelf_m": 0.206,
+          "clear_height_m": 0.227,
+          "leans_right": false,
+          "height_m": 0.206,
+          "thickness_m": 0.046
+        },
+        {
+          "index": 22,
+          "name": "Prop_Book_22",
+          "shelf": 4,
+          "cover": "Book_Ochre",
+          "triangles": 72,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.236,
+          "x_right": -0.196,
+          "x_top_right": -0.196,
+          "x_min": -0.2362,
+          "x_max": -0.1958,
+          "y_min": -0.206,
+          "y_max": -0.051,
+          "base_world_z": 1.098,
+          "shelf_world_z": 1.098,
+          "top_above_shelf_m": 0.196,
+          "clear_height_m": 0.227,
+          "leans_right": false,
+          "height_m": 0.196,
+          "thickness_m": 0.0404
+        },
+        {
+          "index": 23,
+          "name": "Prop_Book_23",
+          "shelf": 4,
+          "cover": "Book_Red",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.193,
+          "x_right": -0.143,
+          "x_top_right": -0.143,
+          "x_min": -0.193,
+          "x_max": -0.143,
+          "y_min": -0.197,
+          "y_max": -0.041,
+          "base_world_z": 1.098,
+          "shelf_world_z": 1.098,
+          "top_above_shelf_m": 0.21,
+          "clear_height_m": 0.227,
+          "leans_right": false,
+          "height_m": 0.21,
+          "thickness_m": 0.05
+        },
+        {
+          "index": 24,
+          "name": "Prop_Book_24",
+          "shelf": 4,
+          "cover": "Book_Cream",
+          "triangles": 48,
+          "tilt_design_deg": 23.0,
+          "tilt_matrix_deg": 23.0,
+          "tilt_geometry_deg": 23.0,
+          "rest": "book",
+          "x_left": -0.14072,
+          "x_right": -0.10758,
+          "x_top_right": -0.031,
+          "x_min": -0.14072,
+          "x_max": -0.031,
+          "y_min": -0.197,
+          "y_max": -0.049,
+          "base_world_z": 1.098,
+          "shelf_world_z": 1.098,
+          "top_above_shelf_m": 0.1945,
+          "clear_height_m": 0.227,
+          "leans_right": true,
+          "height_m": 0.196,
+          "thickness_m": 0.036
+        },
+        {
+          "index": 25,
+          "name": "Prop_Book_25",
+          "shelf": 4,
+          "cover": "Book_Navy",
+          "triangles": 48,
+          "tilt_design_deg": 0.0,
+          "tilt_matrix_deg": 0.0,
+          "tilt_geometry_deg": 0.0,
+          "rest": "shelf",
+          "x_left": -0.031,
+          "x_right": 0.013,
+          "x_top_right": 0.013,
+          "x_min": -0.031,
+          "x_max": 0.013,
+          "y_min": -0.197,
+          "y_max": -0.049,
+          "base_world_z": 1.098,
+          "shelf_world_z": 1.098,
+          "top_above_shelf_m": 0.2,
+          "clear_height_m": 0.227,
+          "leans_right": false,
+          "height_m": 0.2,
+          "thickness_m": 0.044
+        },
+        {
+          "index": 26,
+          "name": "Prop_Book_26",
+          "shelf": 4,
+          "cover": "Book_Sky",
+          "triangles": 72,
+          "tilt_design_deg": 18.0,
+          "tilt_matrix_deg": 18.0,
+          "tilt_geometry_deg": 18.0,
+          "rest": "panel",
+          "x_left": 0.19015,
+          "x_right": 0.22629,
+          "x_top_right": 0.285,
+          "x_min": 0.19015,
+          "x_max": 0.285,
+          "y_min": -0.206,
+          "y_max": -0.051,
+          "base_world_z": 1.098,
+          "shelf_world_z": 1.098,
+          "top_above_shelf_m": 0.1924,
+          "clear_height_m": 0.227,
+          "leans_right": true,
+          "height_m": 0.19,
+          "thickness_m": 0.0384
+        }
+      ]
+    },
+    "lights": {
+      "count": 8,
+      "rows": [
+        {
+          "name": "Light_Candles_Warm",
+          "type": "POINT",
+          "energy_w": 2.2,
+          "in_studio": true,
+          "color_linear": [
+            1.0,
+            0.552,
+            0.147
+          ],
+          "color_srgb_hex": "#FFC46B",
+          "linear_values_as_srgb": "#FF8D25",
+          "role": "practical_candles",
+          "r_over_b": 6.801,
+          "b_over_r": 0.147,
+          "tone": "warm",
+          "location": [
+            -0.56,
+            -0.096,
+            0.862
+          ],
+          "radius_m": 0.03
+        },
+        {
+          "name": "Light_Cauldron_Elixir",
+          "type": "POINT",
+          "energy_w": 8.0,
+          "in_studio": true,
+          "color_linear": [
+            0.0976,
+            0.8714,
+            0.2016
+          ],
+          "color_srgb_hex": "#58F07C",
+          "linear_values_as_srgb": "#19DE33",
+          "role": "practical_elixir",
+          "r_over_b": 0.484,
+          "b_over_r": 2.065,
+          "tone": "cool",
+          "location": [
+            -0.28,
+            0.26,
+            0.79
+          ],
+          "radius_m": 0.1
+        },
+        {
+          "name": "Light_Fill_Cool",
+          "type": "AREA",
+          "energy_w": 155.0,
+          "in_studio": true,
+          "color_linear": [
+            0.2384,
+            0.4233,
+            1.0
+          ],
+          "color_srgb_hex": "#86AEFF",
+          "linear_values_as_srgb": "#3D6CFF",
+          "role": "cool_fill",
+          "r_over_b": 0.238,
+          "b_over_r": 4.195,
+          "tone": "cool",
+          "location": [
+            3.0,
+            -2.2,
+            3.2
+          ],
+          "size_m": 3.0
+        },
+        {
+          "name": "Light_Hearth_Embers",
+          "type": "POINT",
+          "energy_w": 6.0,
+          "in_studio": true,
+          "color_linear": [
+            1.0,
+            0.1441,
+            0.0232
+          ],
+          "color_srgb_hex": "#FF6A2A",
+          "linear_values_as_srgb": "#FF2506",
+          "role": "practical_hearth",
+          "r_over_b": 43.19,
+          "b_over_r": 0.023,
+          "tone": "warm",
+          "location": [
+            -0.15,
+            0.13,
+            0.285
+          ],
+          "radius_m": 0.055
+        },
+        {
+          "name": "Light_Lantern_Warm",
+          "type": "POINT",
+          "energy_w": 26.0,
+          "in_studio": true,
+          "color_linear": [
+            1.0,
+            0.3613,
+            0.0685
+          ],
+          "color_srgb_hex": "#FFA24A",
+          "linear_values_as_srgb": "#FF5C11",
+          "role": "practical_lantern",
+          "r_over_b": 14.603,
+          "b_over_r": 0.068,
+          "tone": "warm",
+          "location": [
+            -0.553,
+            -0.3,
+            1.24
+          ],
+          "radius_m": 0.035
+        },
+        {
+          "name": "Light_Orb_Glow",
+          "type": "POINT",
+          "energy_w": 1.4,
+          "in_studio": true,
+          "color_linear": [
+            0.159,
+            0.8148,
+            1.0
+          ],
+          "color_srgb_hex": "#6FE9FF",
+          "linear_values_as_srgb": "#29D0FF",
+          "role": "practical_orb",
+          "r_over_b": 0.159,
+          "b_over_r": 6.291,
+          "tone": "cool",
+          "location": [
+            0.6,
+            0.715,
+            0.448
+          ],
+          "radius_m": 0.05
+        },
+        {
+          "name": "Light_Rim_Cool",
+          "type": "AREA",
+          "energy_w": 72.0,
+          "in_studio": true,
+          "color_linear": [
+            0.159,
+            0.3278,
+            1.0
+          ],
+          "color_srgb_hex": "#6F9BFF",
+          "linear_values_as_srgb": "#2954FF",
+          "role": "cool_fill",
+          "r_over_b": 0.159,
+          "b_over_r": 6.291,
+          "tone": "cool",
+          "location": [
+            -1.6,
+            -3.4,
+            2.9
+          ],
+          "size_m": 2.4
+        },
+        {
+          "name": "Light_Top_Frost",
+          "type": "AREA",
+          "energy_w": 55.0,
+          "in_studio": true,
+          "color_linear": [
+            0.552,
+            0.6584,
+            1.0
+          ],
+          "color_srgb_hex": "#C4D4FF",
+          "linear_values_as_srgb": "#8DA8FF",
+          "role": "cool_fill",
+          "r_over_b": 0.552,
+          "b_over_r": 1.812,
+          "tone": "cool",
+          "location": [
+            0.6,
+            -0.6,
+            4.2
+          ],
+          "size_m": 1.8
+        }
+      ],
+      "lantern_light": "Light_Lantern_Warm",
+      "lantern_flame_centre_world": [
+        -0.553,
+        -0.3,
+        1.249
+      ],
+      "lantern_light_to_flame_m": 0.009,
+      "warm_lights": [
+        "Light_Candles_Warm",
+        "Light_Hearth_Embers",
+        "Light_Lantern_Warm"
+      ],
+      "cool_lights": [
+        "Light_Cauldron_Elixir",
+        "Light_Fill_Cool",
+        "Light_Orb_Glow",
+        "Light_Rim_Cool",
+        "Light_Top_Frost"
+      ]
+    },
+    "lantern": {
+      "prop": "Prop_Hanging_Lantern",
+      "triangles": 374,
+      "bounds_min": [
+        -0.888,
+        -0.394,
+        1.131
+      ],
+      "bounds_max": [
+        -0.459,
+        -0.206,
+        1.6864
+      ],
+      "flame_faces": 12,
+      "glass_faces": 4,
+      "flame_world": [
+        -0.553,
+        -0.3,
+        1.249
+      ],
+      "bracket_attach": "left wall (x=-0.888 m) via plate, arm, brace and 6-link chain"
+    },
+    "shading": {
+      "diorama_meshes": 72,
+      "polygons": 6869,
+      "smooth_polygons": 0,
+      "flat_polygons": 6869
+    },
+    "triangles": {
+      "diorama_total": 12390,
+      "base": 684,
+      "walls": 312,
+      "props_subtotal": 11394,
+      "props_count": 69,
+      "largest_prop": {
+        "name": "Prop_Cauldron",
+        "triangles": 640
+      },
+      "studio_geometry": 0
+    },
+    "emissive_materials": {
+      "count": 13,
+      "rows": [
+        {
+          "name": "Emit_Bubble",
+          "base_hex": "#6FF59A",
+          "emission_hex": "#9BFFBC",
+          "emission_linear": [
+            0.32778,
+            1.0,
+            0.50289
+          ],
+          "strength": 2.0,
+          "faces": 240,
+          "meshes": [
+            "Prop_Cauldron"
+          ]
+        },
+        {
+          "name": "Emit_Candle",
+          "base_hex": "#FFD27A",
+          "emission_hex": "#FFD98A",
+          "emission_linear": [
+            1.0,
+            0.69387,
+            0.25415
+          ],
+          "strength": 4.2,
+          "faces": 40,
+          "meshes": [
+            "Prop_Alembic",
+            "Prop_Candles",
+            "Prop_Skull_Candle"
+          ]
+        },
+        {
+          "name": "Emit_Cobweb",
+          "base_hex": "#93A7B5",
+          "emission_hex": "#A6BAC7",
+          "emission_linear": [
+            0.38133,
+            0.49102,
+            0.57112
+          ],
+          "strength": 0.07,
+          "faces": 84,
+          "meshes": [
+            "Prop_Cobweb"
+          ]
+        },
+        {
+          "name": "Emit_Crystal",
+          "base_hex": "#7FE6FF",
+          "emission_hex": "#8FEAFF",
+          "emission_linear": [
+            0.27468,
+            0.82279,
+            1.0
+          ],
+          "strength": 1.25,
+          "faces": 54,
+          "meshes": [
+            "Prop_Crystal_Cluster"
+          ]
+        },
+        {
+          "name": "Emit_Crystal_Violet",
+          "base_hex": "#A97BFF",
+          "emission_hex": "#B58CFF",
+          "emission_linear": [
+            0.46208,
+            0.26225,
+            1.0
+          ],
+          "strength": 1.15,
+          "faces": 54,
+          "meshes": [
+            "Prop_Crystal_Cluster"
+          ]
+        },
+        {
+          "name": "Emit_Elixir",
+          "base_hex": "#3BEA6B",
+          "emission_hex": "#55F57E",
+          "emission_linear": [
+            0.09084,
+            0.9131,
+            0.20864
+          ],
+          "strength": 2.0,
+          "faces": 42,
+          "meshes": [
+            "Prop_Cauldron"
+          ]
+        },
+        {
+          "name": "Emit_Embers",
+          "base_hex": "#9A3410",
+          "emission_hex": "#FF6A22",
+          "emission_linear": [
+            1.0,
+            0.14413,
+            0.016
+          ],
+          "strength": 3.0,
+          "faces": 76,
+          "meshes": [
+            "Prop_Alembic",
+            "Prop_Hearth"
+          ]
+        },
+        {
+          "name": "Emit_Flame_Lantern",
+          "base_hex": "#FFD97A",
+          "emission_hex": "#FFE08C",
+          "emission_linear": [
+            1.0,
+            0.7454,
+            0.26225
+          ],
+          "strength": 7.0,
+          "faces": 12,
+          "meshes": [
+            "Prop_Hanging_Lantern"
+          ]
+        },
+        {
+          "name": "Emit_Lantern_Glass",
+          "base_hex": "#E8A545",
+          "emission_hex": "#FFBB55",
+          "emission_linear": [
+            1.0,
+            0.49693,
+            0.09084
+          ],
+          "strength": 3.0,
+          "faces": 4,
+          "meshes": [
+            "Prop_Hanging_Lantern"
+          ]
+        },
+        {
+          "name": "Emit_Mushroom",
+          "base_hex": "#57E8DA",
+          "emission_hex": "#6FF5E6",
+          "emission_linear": [
+            0.15896,
+            0.9131,
+            0.7913
+          ],
+          "strength": 1.1,
+          "faces": 36,
+          "meshes": [
+            "Prop_Potted_Mushrooms"
+          ]
+        },
+        {
+          "name": "Emit_Orb",
+          "base_hex": "#5FE8FF",
+          "emission_hex": "#7FF0FF",
+          "emission_linear": [
+            0.21223,
+            0.87137,
+            1.0
+          ],
+          "strength": 1.05,
+          "faces": 80,
+          "meshes": [
+            "Prop_Crystal_Ball"
+          ]
+        },
+        {
+          "name": "Emit_Rune",
+          "base_hex": "#3CCFCB",
+          "emission_hex": "#5CEBE6",
+          "emission_linear": [
+            0.10702,
+            0.83077,
+            0.7913
+          ],
+          "strength": 1.5,
+          "faces": 51,
+          "meshes": [
+            "Prop_Rune_Sigil"
+          ]
+        },
+        {
+          "name": "Emit_Steam",
+          "base_hex": "#A9E8BC",
+          "emission_hex": "#BFF5CE",
+          "emission_linear": [
+            0.521,
+            0.9131,
+            0.61721
+          ],
+          "strength": 0.5,
+          "faces": 320,
+          "meshes": [
+            "Prop_Steam_Wisps"
+          ]
+        }
+      ],
+      "non_emissive_with_emission": [],
+      "unused_materials": []
+    },
+    "camera": {
+      "name": "Cam_Hero",
+      "type": "ORTHO",
+      "ortho_scale": 3.70644,
+      "sensor_fit": "AUTO",
+      "fit_axis": "height",
+      "resolution": [
+        1200,
+        1500
+      ],
+      "aspect": 0.8,
+      "clip_start": 0.10000000149011612,
+      "clip_end": 200.0,
+      "location": [
+        17.027,
+        -17.02701,
+        17.90751
+      ],
+      "distance_to_origin_m": 30.0086,
+      "target_to_camera_dir": [
+        0.57735,
+        -0.57735,
+        0.57735
+      ],
+      "elevation_deg": 35.26439,
+      "azimuth_deg": 45.0,
+      "azimuth_convention": "azimuth measured in the XY plane from -Y toward +X (camera at +X, -Y, +Z looking at the back corner x=-1, y=+1)",
+      "rotation_mode": "XYZ",
+      "rotation_euler_xyz_deg": [
+        54.73561,
+        -1e-05,
+        45.0
+      ],
+      "rotation_convention": "Blender XYZ Euler on the camera in radians stored, reported in degrees: R = Rz(z) @ Ry(y) @ Rx(x); camera looks down local -Z, so Rx = 90 deg - elevation = 54.7356 deg (atan sqrt 2), Rz = azimuth = 45 deg, Ry = 0",
+      "rotation_maps_to": {
+        "elevation_deg": 35.26439,
+        "azimuth_deg": 45.0
+      },
+      "frame_ndc": {
+        "min_x": -0.9434,
+        "max_x": 0.9434,
+        "min_y": -0.81882,
+        "max_y": 0.81882
+      },
+      "frame_margins_pct": {
+        "left": 2.83,
+        "right": 2.83,
+        "bottom": 9.059,
+        "top": 9.059
+      },
+      "frame_width_m": 2.96515,
+      "frame_height_m": 3.70644
+    },
+    "world": {
+      "name": "Workshop_Black_World",
+      "background_color": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "background_strength": 0.0,
+      "world_color": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "film_transparent": false,
+      "engine": "CYCLES",
+      "view_transform": "Standard",
+      "exposure": 0.0,
+      "render_resolution": [
+        1200,
+        1500
+      ],
+      "samples": 96
+    },
+    "glb": {
+      "bytes": 888976,
+      "mb": 0.848,
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "gltf_version": "2.0",
+      "scene_roots": [
+        "AlchemistsWorkshop"
+      ],
+      "nodes": 73,
+      "mesh_nodes": 72,
+      "meshes": 72,
+      "primitives": 305,
+      "modes": [
+        4
+      ],
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "triangles": 12390,
+      "materials": 102,
+      "images": 0,
+      "textures": 0,
+      "animations": 0,
+      "cameras": 0,
+      "skins": 0,
+      "extensionsUsed": [
+        "KHR_materials_clearcoat",
+        "KHR_materials_emissive_strength"
+      ],
+      "extensionsRequired": [],
+      "alpha_modes": [
+        "OPAQUE"
+      ],
+      "bounds_gltf_min": [
+        -1.0,
+        0.0,
+        -1.0
+      ],
+      "bounds_gltf_max": [
+        1.0,
+        1.75,
+        1.0
+      ],
+      "bounds_blender_min": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_blender_max": [
+        1.0,
+        1.0,
+        1.75
+      ],
+      "flat_triangles_checked": 12388,
+      "flat_mismatches": 0,
+      "flat_min_dot": 1.0,
+      "emissive_materials": [
+        {
+          "name": "Emit_Bubble",
+          "emissiveFactor": [
+            0.3278,
+            1.0,
+            0.5029
+          ],
+          "strength": 2.0,
+          "baseColorFactor": [
+            0.159,
+            0.9131,
+            0.3231,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Candle",
+          "emissiveFactor": [
+            1.0,
+            0.6939,
+            0.2542
+          ],
+          "strength": 4.2,
+          "baseColorFactor": [
+            1.0,
+            0.6445,
+            0.1946,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Cobweb",
+          "emissiveFactor": [
+            0.0267,
+            0.0344,
+            0.04
+          ],
+          "strength": 1.0,
+          "baseColorFactor": [
+            0.2918,
+            0.3864,
+            0.4621,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Crystal",
+          "emissiveFactor": [
+            0.2747,
+            0.8228,
+            1.0
+          ],
+          "strength": 1.25,
+          "baseColorFactor": [
+            0.2122,
+            0.7913,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Crystal_Violet",
+          "emissiveFactor": [
+            0.4621,
+            0.2623,
+            1.0
+          ],
+          "strength": 1.15,
+          "baseColorFactor": [
+            0.3968,
+            0.1981,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Elixir",
+          "emissiveFactor": [
+            0.0995,
+            1.0,
+            0.2285
+          ],
+          "strength": 1.826,
+          "baseColorFactor": [
+            0.0437,
+            0.8228,
+            0.147,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Embers",
+          "emissiveFactor": [
+            1.0,
+            0.1441,
+            0.016
+          ],
+          "strength": 3.0,
+          "baseColorFactor": [
+            0.3231,
+            0.0343,
+            0.0052,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Flame_Lantern",
+          "emissiveFactor": [
+            1.0,
+            0.7454,
+            0.2623
+          ],
+          "strength": 7.0,
+          "baseColorFactor": [
+            1.0,
+            0.6939,
+            0.1946,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Lantern_Glass",
+          "emissiveFactor": [
+            1.0,
+            0.4969,
+            0.0908
+          ],
+          "strength": 3.0,
+          "baseColorFactor": [
+            0.807,
+            0.3763,
+            0.0595,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Mushroom",
+          "emissiveFactor": [
+            0.1741,
+            1.0,
+            0.8666
+          ],
+          "strength": 1.004,
+          "baseColorFactor": [
+            0.0953,
+            0.807,
+            0.7011,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Orb",
+          "emissiveFactor": [
+            0.2122,
+            0.8714,
+            1.0
+          ],
+          "strength": 1.05,
+          "baseColorFactor": [
+            0.1144,
+            0.807,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Rune",
+          "emissiveFactor": [
+            0.1288,
+            1.0,
+            0.9525
+          ],
+          "strength": 1.246,
+          "baseColorFactor": [
+            0.0452,
+            0.624,
+            0.5972,
+            1.0
+          ]
+        },
+        {
+          "name": "Emit_Steam",
+          "emissiveFactor": [
+            0.2605,
+            0.4565,
+            0.3086
+          ],
+          "strength": 1.0,
+          "baseColorFactor": [
+            0.3968,
+            0.807,
+            0.5029,
+            1.0
+          ]
+        }
+      ],
+      "emissive_material_count": 13,
+      "props_subtotal_triangles": 11394,
+      "largest_prop_node": {
+        "name": "Prop_Cauldron",
+        "triangles": 640
+      }
+    },
+    "renders": {
+      "hero": {
+        "file": "renders/hero.png",
+        "exists": true,
+        "pixels": [
+          1200,
+          1500
+        ],
+        "bytes": 1531157,
+        "measured": {
+          "pixels": [
+            1200,
+            1500
+          ],
+          "corner_max": 0.0,
+          "content_fraction": 0.566,
+          "margins_px": {
+            "left": 33,
+            "right": 33,
+            "top": 136,
+            "bottom": 136
+          },
+          "margins_pct": {
+            "left": 2.75,
+            "right": 2.75,
+            "top": 9.07,
+            "bottom": 9.07
+          },
+          "mean_brightness_inside": 0.3465
+        }
+      },
+      "detail": {
+        "file": "renders/detail.png",
+        "exists": true,
+        "pixels": [
+          1600,
+          1000
+        ],
+        "bytes": 1791117
+      },
+      "top": {
+        "file": "renders/top.png",
+        "exists": true,
+        "pixels": [
+          1200,
+          1200
+        ],
+        "bytes": 1396357
+      },
+      "wireframe": {
+        "file": "renders/wireframe.png",
+        "exists": true,
+        "pixels": [
+          1600,
+          1000
+        ],
+        "bytes": 2643335
+      },
+      "thumbnail": {
+        "file": "thumbnail.webp",
+        "exists": true,
+        "pixels": [
+          1200,
+          1500
+        ],
+        "bytes": 112904
+      }
+    }
+  },
+  "checks": [
+    {
+      "id": "collections",
+      "label": "scene holds AlchemistsWorkshop and Studio; Props nests inside AlchemistsWorkshop",
+      "passed": true,
+      "measured": "scene children ['AlchemistsWorkshop', 'Studio']; AlchemistsWorkshop children ['Props']"
+    },
+    {
+      "id": "hierarchy",
+      "label": "root empty AlchemistsWorkshop parents Base_Plinth, Wall_Left, Wall_Right and all Prop_* meshes",
+      "passed": true,
+      "measured": "72 diorama meshes: 1 base, 2 walls, 69 props; all parented to root"
+    },
+    {
+      "id": "no_non_diorama_objects_in_export_tree",
+      "label": "AlchemistsWorkshop tree contains only diorama meshes and the root empty",
+      "passed": true,
+      "measured": "extra objects: []"
+    },
+    {
+      "id": "no_image_texture_or_library_dependencies",
+      "label": "no image files, no linked libraries, no image-texture nodes in any material",
+      "passed": true,
+      "measured": "image files [], libraries 0, texture nodes 0"
+    },
+    {
+      "id": "manifest_core_fields",
+      "label": "model.json has title, 200-320 char description, >=3 tags, shape 'tall', #RRGGBB accent",
+      "passed": true,
+      "measured": "title 'The Verdant Crucible', description 304 chars, tags ['Low-poly diorama', 'Alchemist', 'Isometric', 'Emissive', 'Procedural'], shape tall, accent #7CF2A0"
+    },
+    {
+      "id": "manifest_viewer_keys",
+      "label": "viewer overrides use only allowed keys with sane values",
+      "passed": true,
+      "measured": "keys ['bloom', 'bloomThreshold', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection']"
+    },
+    {
+      "id": "manifest_hero_direction",
+      "label": "heroDirection reproduces the isometric view (elevation 35.264 deg, azimuth 45 deg) in Model Room",
+      "passed": true,
+      "measured": "three.js [0.5774, 0.5774, 0.5774] -> Blender [0.5774, -0.5774, 0.5774]: elevation 35.2644 deg, azimuth 45.0000 deg"
+    },
+    {
+      "id": "base_bounds",
+      "label": "Base_Plinth measures 2.000 x 2.000 x 0.150 m (x,y in [-1,1], z in [0,0.15])",
+      "passed": true,
+      "measured": "min [-1.0, -1.0, 0.0] max [1.0, 1.0, 0.15] size [2.0, 2.0, 0.15] m"
+    },
+    {
+      "id": "base_chamfer_geometry",
+      "label": "all 12 slab edges are chamfered: 8 sloped edge bands at 45 deg, 4 vertical corner chamfers, 8 corner facets, chamfer 0.022 m",
+      "passed": true,
+      "measured": "edge bevel bands 8 (normal tilt [45.0] deg), vertical corner chamfers 4, corner facets 8; outer half-extent 1.0000, bed top half-extent 0.9780 -> chamfer 0.0220 m; bed top z 0.1380"
+    },
+    {
+      "id": "base_stone_tiles",
+      "label": "top is an 8x8 field of 64 raised stone tiles in >=4 tones, topping out at exactly 0.150 m",
+      "passed": true,
+      "measured": "64 tiles, tones ['Stone_Tile_Blue', 'Stone_Tile_Dark', 'Stone_Tile_Light', 'Stone_Tile_Mauve', 'Stone_Tile_Slate'], top z range 0.1450..0.1500 (max vertex 0.1500)"
+    },
+    {
+      "id": "wall_heights",
+      "label": "Wall_Left and Wall_Right are each 1.600 m tall, standing on the base top (z 0.150 -> 1.750)",
+      "passed": true,
+      "measured": "Wall_Left: z 0.1500..1.7500 height 1.6000 m; Wall_Right: z 0.1500..1.7500 height 1.6000 m"
+    },
+    {
+      "id": "wall_perpendicular",
+      "label": "the two walls are perpendicular: wall directions meet at 90.000 deg and inward normals at 90.000 deg",
+      "passed": true,
+      "measured": "along-wall angle 90.00000 deg (dot 0.000000), inward-normal angle 90.00000 deg"
+    },
+    {
+      "id": "wall_corner_enclosure",
+      "label": "walls sit on the base's back-left (outer x = -1.0) and back-right (outer y = +1.0) edges, overlap in the back corner and leave the front open",
+      "passed": true,
+      "measured": "Wall_Left x -0.978..-0.853 y -1.000..1.000; Wall_Right x -1.000..1.000 y 0.853..0.978; corner overlap 0.125 x 0.125 m"
+    },
+    {
+      "id": "wall_plank_geometry",
+      "label": "both walls show six vertical plank boards each with varied timber tones and proud relief",
+      "passed": true,
+      "measured": "Wall_Left: 6 boards, widths [0.281, 0.351, 0.311, 0.341, 0.321, 0.341] m, tones ['Wood_Plank_A', 'Wood_Plank_B', 'Wood_Plank_C', 'Wood_Plank_D']; Wall_Right: 6 boards, widths [0.331, 0.301, 0.351, 0.291, 0.331, 0.341] m, tones ['Wood_Plank_A', 'Wood_Plank_B', 'Wood_Plank_C', 'Wood_Plank_D']"
+    },
+    {
+      "id": "props_declared",
+      "label": "every mesh in Props is a declared prop with a known group; nothing else lives in Props",
+      "passed": true,
+      "measured": "bench_clutter: 6, book: 26, core: 7, decor: 18, potion_bottle: 12"
+    },
+    {
+      "id": "props_count",
+      "label": "at least 25 distinct props (distinct named mesh objects)",
+      "passed": true,
+      "measured": "69 props"
+    },
+    {
+      "id": "prop_triangle_limit",
+      "label": "every prop is under 800 triangles",
+      "passed": true,
+      "measured": "largest prop Prop_Cauldron = 640 tris; smallest = 48 tris; props over limit []"
+    },
+    {
+      "id": "props_inside_room",
+      "label": "every prop sits within the 2 m base footprint, inside the wall planes and below the 1.75 m wall top",
+      "passed": true,
+      "measured": "offending props: []; prop z range 0.1500..1.6864 m"
+    },
+    {
+      "id": "required_cauldron_elixir",
+      "label": "Prop_Cauldron holds an emissive green liquid surface (Emit_Elixir: G-dominant emission, emissive material)",
+      "passed": true,
+      "measured": "Emit_Elixir 42 faces at mean z 0.5386 m; emission #55F57E linear [0.09084, 0.9131, 0.20864] x 2.0; G/R = 10.05"
+    },
+    {
+      "id": "required_cauldron_bubbles",
+      "label": "the elixir is bubbling: >= 8 distinct emissive bubble shells (Emit_Bubble) on/above the liquid surface",
+      "passed": true,
+      "measured": "12 bubble shells, 240 faces; centres +0.012..+0.133 m relative to liquid; Emit_Bubble #9BFFBC x 2.0"
+    },
+    {
+      "id": "required_cauldron_steam",
+      "label": "Prop_Steam_Wisps adds low-poly emissive steam puffs rising from the liquid",
+      "passed": true,
+      "measured": "320 Emit_Steam faces, top at z 1.180 m = +0.642 m above the elixir"
+    },
+    {
+      "id": "required_workbench_clutter",
+      "label": "Prop_Workbench is cluttered: >= 5 separate tools/vessels and >= 3 bottles stand on its 0.74 x 0.41 m top",
+      "passed": true,
+      "measured": "bench top z 0.690 m, rect x -0.851..-0.418 y -0.710..0.030; clutter ['Prop_Alembic', 'Prop_Candles', 'Prop_Brass_Scales', 'Prop_Mortar_Pestle', 'Prop_Tongs', 'Prop_Scrolls']; bottles ['Prop_PotionBottle_01', 'Prop_PotionBottle_02', 'Prop_PotionBottle_03', 'Prop_PotionBottle_04']"
+    },
+    {
+      "id": "required_twelve_bottles",
+      "label": "exactly 12 glass potion bottles (prop_group potion_bottle, indices 1..12, no other Potion_* users)",
+      "passed": true,
+      "measured": "12 bottles, indices 1..12; non-bottle props using Potion_* materials: []"
+    },
+    {
+      "id": "bottle_colours",
+      "label": "bottles come in >= 4 distinct colours (five PBR liquid materials, all five used)",
+      "passed": true,
+      "measured": "Potion_Amber (#FF9F1C) x3; Potion_Cyan (#1FC9E8) x2; Potion_Green (#36D96A) x3; Potion_Magenta (#EE3FB4) x2; Potion_Violet (#9760FF) x2"
+    },
+    {
+      "id": "bottles_are_glossy_glass_pbr",
+      "label": "each bottle pairs its liquid colour with opaque coat-gloss glass (Glass_Pale), cork and alpha 1.0 with zero transmission",
+      "passed": true,
+      "measured": "liquid roughness [0.1], coat [0.8], alpha [1.0], transmission [0.0]; Glass_Pale roughness 0.08 coat 1.0"
+    },
+    {
+      "id": "bottles_seated_on_supports",
+      "label": "all twelve bottles stand on a measured support top: workbench, top crate lid, barrel lid, wall shelf or stool",
+      "passed": true,
+      "measured": "supports: Prop_Barrel x2, Prop_Crates x3, Prop_Stool x1, Prop_Wall_Shelf_Jars x2, Prop_Workbench x4"
+    },
+    {
+      "id": "bookshelf_books",
+      "label": "Prop_Bookshelf holds >= 20 books; every tilt measured from the object matrix equals the tilt measured from geometry (centroid axis) and the stored design value",
+      "passed": true,
+      "measured": "26 books: 18 upright, 8 leaning; matrix/geometry/design tilts agree within 0.01 deg"
+    },
+    {
+      "id": "books_tilted",
+      "label": ">= 8 books are genuinely tilted (5-30 deg) and lean to the right",
+      "passed": true,
+      "measured": "8 leaning at 15.00, 17.00, 18.00, 19.00, 20.00, 21.00, 22.00, 23.00 deg; upright books at [0.0] deg"
+    },
+    {
+      "id": "books_seated_on_shelves",
+      "label": "every book rests on its shelf board (lowest point = shelf top within 1.5 mm)",
+      "passed": true,
+      "measured": "max |base - shelf| = 0.000 mm"
+    },
+    {
+      "id": "books_inside_bookcase",
+      "label": "every book stays inside the 0.57 m clear shelf width and between shelf front and back panel",
+      "passed": true,
+      "measured": "bookshelf-local x extent -0.2852..0.2850 (limit +/-0.285); y extent -0.2060..-0.0370"
+    },
+    {
+      "id": "leaning_books_rest",
+      "label": "each leaning book's top-right edge touches either the bookcase side panel (x=0.285) or the next upright book",
+      "passed": true,
+      "measured": "#04 tilt 22.0 deg rests on book at x=-0.0250; #07 tilt 15.0 deg rests on panel at x=0.2850; #10 tilt 19.0 deg rests on book at x=-0.0680; #14 tilt 17.0 deg rests on panel at x=0.2850; #18 tilt 20.0 deg rests on book at x=0.0170; #20 tilt 21.0 deg rests on panel at x=0.2850; #24 tilt 23.0 deg rests on book at x=-0.0310; #26 tilt 18.0 deg rests on panel at x=0.2850"
+    },
+    {
+      "id": "books_do_not_overlap",
+      "label": "bottoms of neighbouring books on each shelf never intersect",
+      "passed": true,
+      "measured": "overlaps: []; per-shelf counts [7, 7, 6, 6]"
+    },
+    {
+      "id": "books_fit_under_shelf_boards",
+      "label": "every book (including the leaning tops) fits inside its compartment's clear height",
+      "passed": true,
+      "measured": "max top above shelf 0.2440 m vs compartment heights [0.318, 0.258, 0.254, 0.227]"
+    },
+    {
+      "id": "required_lantern_mesh",
+      "label": "Prop_Hanging_Lantern has an emissive warm flame (Emit_Flame_Lantern) inside emissive amber glass (Emit_Lantern_Glass) and hangs well above the floor",
+      "passed": true,
+      "measured": "flame faces 12 (#FFE08C x 7.0), glass faces 4 (#FFBB55 x 3.0); lantern z 1.131..1.686 m, flame centre (-0.5530, -0.3000, 1.2490)"
+    },
+    {
+      "id": "required_lantern_point_light",
+      "label": "Light_Lantern_Warm is a real POINT light, warm (R/B >= 2), with positive energy, sitting at the lantern flame inside the lantern",
+      "passed": true,
+      "measured": "POINT 26.0 W, colour #FFA24A (linear [1.0, 0.3613, 0.0685]), R/B 14.603, distance to flame centre 9.00 mm"
+    },
+    {
+      "id": "cool_fill_contrast",
+      "label": "a cool blue AREA fill light (Light_Fill_Cool) contrasts with the warm lantern: cool B/R >= 1.5 and lantern R/B at least 2x that",
+      "passed": true,
+      "measured": "Light_Fill_Cool: AREA 155.0 W, colour #86AEFF (linear [0.2384, 0.4233, 1.0]), B/R 4.195; lantern R/B 14.603 vs fill B/R 4.195 (contrast ratio 3.48)"
+    },
+    {
+      "id": "light_rig_inventory",
+      "label": "all lamps live in Studio (none inside the diorama tree): warm practicals + cool fill rig",
+      "passed": true,
+      "measured": "8 lamps: warm ['Light_Candles_Warm', 'Light_Hearth_Embers', 'Light_Lantern_Warm']; cool ['Light_Cauldron_Elixir', 'Light_Fill_Cool', 'Light_Orb_Glow', 'Light_Rim_Cool', 'Light_Top_Frost']; neutral []"
+    },
+    {
+      "id": "flat_shading_blend",
+      "label": "zero smooth polygons across all 72 diorama meshes (base, walls, props); all faces flat shaded",
+      "passed": true,
+      "measured": "6869 polygons across 72 meshes; smooth polygons 0; meshes with smooth faces []"
+    },
+    {
+      "id": "triangle_totals",
+      "label": "whole diorama < 40000 triangles (base + walls + props, Studio excluded) and props subtotal also under 40000",
+      "passed": true,
+      "measured": "diorama total 12390 = base 684 + walls 312 + 69 props 11394; Studio geometry 0"
+    },
+    {
+      "id": "emissive_materials",
+      "label": "emissive materials (non-black emission, strength > 0) are the only self-lit materials and every one is used in the diorama",
+      "passed": true,
+      "measured": "13 emissive materials: Emit_Bubble, Emit_Candle, Emit_Cobweb, Emit_Crystal, Emit_Crystal_Violet, Emit_Elixir, Emit_Embers, Emit_Flame_Lantern, Emit_Lantern_Glass, Emit_Mushroom, Emit_Orb, Emit_Rune, Emit_Steam; unused emissive []; non-emissive with emission []; unused materials []"
+    },
+    {
+      "id": "hero_camera_type",
+      "label": "scene camera is Cam_Hero, type ORTHO, 1200 x 1500 (4:5 portrait), 30 m back on its axis",
+      "passed": true,
+      "measured": "camera Cam_Hero, type ORTHO, ortho_scale 3.7064, resolution 1200 x 1500, distance 30.01 m, clip 0.10000000149011612-200.0"
+    },
+    {
+      "id": "hero_camera_angles",
+      "label": "evaluated camera matrix gives elevation 35.264 deg (atan 1/sqrt 2) and azimuth 45.000 deg (azimuth from -Y toward +X)",
+      "passed": true,
+      "measured": "direction target->camera (0.577350, -0.577350, 0.577350); elevation 35.26439 deg (target 35.26439), azimuth 45.00000 deg"
+    },
+    {
+      "id": "hero_camera_rotation_euler",
+      "label": "rotation_euler (mode XYZ) = (54.7356, 0.0000, 45.0000) deg: Rx(54.7356) tilts down from straight-down to 35.2644 deg elevation, Rz(45) sets azimuth 45 deg",
+      "passed": true,
+      "measured": "mode XYZ: X 54.7356 deg, Y -0.0000 deg, Z 45.0000 deg; Rx..Rz of (0,0,-1) = (-0.577350, 0.577350, -0.577350); elevation = 90 - X = 35.2644 deg, azimuth = Z = 45.0000 deg"
+    },
+    {
+      "id": "hero_camera_framing",
+      "label": "ortho frame contains the whole diorama with modest, symmetric margins (left/right 1.5-6 %, top/bottom 5-14 %)",
+      "passed": true,
+      "measured": "ortho_scale 3.7064 (sensor fit AUTO, portrait -> height); NDC x [-0.9434, 0.9434] y [-0.8188, 0.8188]; margins L 2.83% R 2.83% T 9.06% B 9.06%"
+    },
+    {
+      "id": "world_black_background",
+      "label": "world background colour is exactly (0, 0, 0) at strength 0.0, world.color (0,0,0), opaque film, Cycles + Standard view: black comes from the world, lamps do all the lighting",
+      "passed": true,
+      "measured": "world 'Workshop_Black_World' background RGB [0.0, 0.0, 0.0] strength 0.0; world.color [0.0, 0.0, 0.0]; film_transparent False; engine CYCLES; view Standard"
+    },
+    {
+      "id": "supporting_cameras",
+      "label": "Studio holds Cam_Detail (PERSP 50 mm, 1600 x 1000) and Cam_Top (ORTHO top plan, 1200 x 1200) alongside Cam_Hero",
+      "passed": true,
+      "measured": "Cam_Detail PERSP 50 mm 1600x1000; Cam_Top ORTHO scale 2.24 1200x1200"
+    },
+    {
+      "id": "glb_container",
+      "label": "model.glb is a valid glTF 2.0 binary, single-digit MB, one root 'AlchemistsWorkshop' with 73 nodes / 72 meshes",
+      "passed": true,
+      "measured": "888,976 bytes (0.848 MB), nodes 73, mesh nodes 72, meshes 72, root ['AlchemistsWorkshop']"
+    },
+    {
+      "id": "glb_node_names",
+      "label": "GLB nodes are exactly the root, base, two walls and 69 Prop_* meshes (no studio lights, cameras or backdrop)",
+      "passed": true,
+      "measured": "missing []; extra []"
+    },
+    {
+      "id": "glb_triangles",
+      "label": "GLB triangles = 12,390, matching scene.blend; props subtotal and every prop node match the blend audit; largest prop node under 800",
+      "passed": true,
+      "measured": "GLB total 12390 tris, props subtotal 11394, largest prop node Prop_Cauldron 640 tris; blend total 12390"
+    },
+    {
+      "id": "glb_materials_opaque_pbr",
+      "label": "GLB materials are opaque PBR (alphaMode OPAQUE, no transmission), no textures/images, 102 materials all used",
+      "passed": true,
+      "measured": "102 materials (102 used), alphaModes ['OPAQUE'], textures 0, images 0, primitives 305, attributes ['NORMAL', 'POSITION']"
+    },
+    {
+      "id": "glb_emissive_materials",
+      "label": "GLB carries the same 13 emissive materials as the blend (emissiveFactor + KHR_materials_emissive_strength)",
+      "passed": true,
+      "measured": "13 emissive GLB materials: Emit_Bubble, Emit_Candle, Emit_Cobweb, Emit_Crystal, Emit_Crystal_Violet, Emit_Elixir, Emit_Embers, Emit_Flame_Lantern, Emit_Lantern_Glass, Emit_Mushroom, Emit_Orb, Emit_Rune, Emit_Steam"
+    },
+    {
+      "id": "glb_flat_shading",
+      "label": "every non-degenerate GLB triangle has its three vertex normals equal to the geometric face normal (flat shaded after export)",
+      "passed": true,
+      "measured": "12388 triangles checked, mismatches 0, min dot 1.0"
+    },
+    {
+      "id": "glb_no_animation_or_studio",
+      "label": "GLB has no animations, skins, cameras, punctual lights; extensions limited to clearcoat + emissive strength",
+      "passed": true,
+      "measured": "animations 0, cameras 0, skins 0, extensionsUsed ['KHR_materials_clearcoat', 'KHR_materials_emissive_strength'], extensionsRequired []"
+    },
+    {
+      "id": "glb_bounds",
+      "label": "GLB world bounds (Y-up, converted back to Blender Z-up) match the diorama: x,y in [-1, 1], z in [0, 1.75] m, metres",
+      "passed": true,
+      "measured": "Blender-space bounds [-1.0, -1.0, 0.0] .. [1.0, 1.0, 1.75]; glTF Y-up bounds [-1.0, 0.0, -1.0] .. [1.0, 1.75, 1.0]"
+    },
+    {
+      "id": "render_hero",
+      "label": "renders/hero.png exists as a 1200 x 1500 PNG",
+      "passed": true,
+      "measured": "(1200, 1500), 1,531,157 bytes"
+    },
+    {
+      "id": "render_detail",
+      "label": "renders/detail.png exists as a 1600 x 1000 PNG",
+      "passed": true,
+      "measured": "(1600, 1000), 1,791,117 bytes"
+    },
+    {
+      "id": "render_top",
+      "label": "renders/top.png exists as a 1200 x 1200 PNG",
+      "passed": true,
+      "measured": "(1200, 1200), 1,396,357 bytes"
+    },
+    {
+      "id": "render_wireframe",
+      "label": "renders/wireframe.png exists as a 1600 x 1000 PNG",
+      "passed": true,
+      "measured": "(1600, 1000), 2,643,335 bytes"
+    },
+    {
+      "id": "thumbnail_card",
+      "label": "thumbnail.webp is a 1200 x 1500 (4:5 tall card) WebP compressed from renders/hero.png",
+      "passed": true,
+      "measured": "(1200, 1500), 112,904 bytes"
+    },
+    {
+      "id": "hero_renders_on_black",
+      "label": "renders/hero.png background is pure black in all four corners and the diorama fills about half the frame",
+      "passed": true,
+      "measured": "corner max 0.0000; lit content fraction 56.6%; mean brightness inside content 0.346"
+    },
+    {
+      "id": "hero_pixel_margins",
+      "label": "measured hero.png pixel margins are modest and symmetric: left/right 1.5-6 %, top/bottom 5-14 %, matching the camera projection within 1.5 %",
+      "passed": true,
+      "measured": "pixel margins L 2.75% R 2.75% T 9.07% B 9.07% ({'left': 33, 'right': 33, 'top': 136, 'bottom': 136} px); camera projection margins L 2.83% R 2.83% T 9.06% B 9.06%"
+    }
+  ]
+}

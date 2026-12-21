@@ -1,0 +1,25 @@
+{
+  "title": "The Verdant Crucible",
+  "description": "A low-poly isometric diorama of an alchemist's workshop on a chamfered stone-tile plinth: two plank walls enclose a bubbling green cauldron, a cluttered workbench, a bookcase of tilted books, twelve glossy potion bottles in five colours, and a hanging lantern pooling warm light against a cool blue fill.",
+  "tags": [
+    "Low-poly diorama",
+    "Alchemist",
+    "Isometric",
+    "Emissive",
+    "Procedural"
+  ],
+  "shape": "tall",
+  "accent": "#7CF2A0",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.08,
+    "bloom": 0.45,
+    "bloomThreshold": 0.8,
+    "environmentIntensity": 0.6,
+    "heroDirection": [
+      0.5774,
+      0.5774,
+      0.5774
+    ]
+  }
+}

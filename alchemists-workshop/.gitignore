@@ -1,0 +1,11 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Blender autosaves and temp files
+*.blend1
+*.blend2
+*.blend@
+scratch/
+tmp/
+*.tmp
