@@ -1,0 +1,81 @@
+{
+  "mp4": {
+    "file": "renders/broadcast-countdown.mp4",
+    "bytes": 334967,
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_s": 12.0,
+    "size": [
+      1920,
+      1080
+    ],
+    "fps": 30.0,
+    "frame_rate_rational": "30/1",
+    "frame_count": 360,
+    "video_codec": "h264",
+    "pix_fmt": "yuv420p",
+    "video_duration_s": 12.0,
+    "video_bit_rate": 184262,
+    "audio_codec": "aac",
+    "audio_sample_rate_hz": 48000,
+    "audio_channels": 1,
+    "audio_duration_s": 12.0,
+    "audio_bit_rate": 29219
+  },
+  "sequence_frames": {
+    "count": 360,
+    "render_seconds": 22.28,
+    "seconds_per_frame": 0.062,
+    "file_pattern": "frame_%04d.png"
+  },
+  "stills": [
+    {
+      "file": "renders/sequence_10_pop.png",
+      "frame": 1,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "note": "10 at 130% on its first frame"
+    },
+    {
+      "file": "renders/sequence_07.png",
+      "frame": 100,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "note": "7 settled, four seconds lit"
+    },
+    {
+      "file": "renders/sequence_03.png",
+      "frame": 220,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "note": "3 settled, eight seconds lit"
+    },
+    {
+      "file": "renders/sequence_launch.png",
+      "frame": 320,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "note": "LAUNCH title with LIFTOFF status"
+    },
+    {
+      "file": "renders/sequence_fade.png",
+      "frame": 358,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "note": "fade to black, four of six frames in"
+    }
+  ],
+  "encode": {
+    "video": "libx264 crf 14 high profile yuv420p bt709",
+    "audio": "aac 192k 48 kHz mono from assets/audio/soundtrack.wav"
+  }
+}

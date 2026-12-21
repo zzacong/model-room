@@ -1,0 +1,1778 @@
+{
+  "file": "model.glb",
+  "bytes": 1983840,
+  "magic": "glTF",
+  "version": 2,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "node_count": 102,
+  "mesh_count": 71,
+  "mesh_node_count": 101,
+  "primitive_count": 71,
+  "triangle_count": 35590,
+  "unique_mesh_triangles": 31182,
+  "vertex_count": 21394,
+  "blender_triangle_count": 35590,
+  "material_count": 40,
+  "double_sided_materials": [],
+  "image_count": 40,
+  "texture_count": 40,
+  "texture_bytes": 878045,
+  "image_types": [
+    "image/png"
+  ],
+  "images": [
+    {
+      "name": "fade_355",
+      "mimeType": "image/png",
+      "bytes": 49995
+    },
+    {
+      "name": "fade_356",
+      "mimeType": "image/png",
+      "bytes": 47278
+    },
+    {
+      "name": "fade_357",
+      "mimeType": "image/png",
+      "bytes": 44451
+    },
+    {
+      "name": "fade_358",
+      "mimeType": "image/png",
+      "bytes": 39162
+    },
+    {
+      "name": "fade_359",
+      "mimeType": "image/png",
+      "bytes": 33219
+    },
+    {
+      "name": "fade_360",
+      "mimeType": "image/png",
+      "bytes": 4553
+    },
+    {
+      "name": "num_1",
+      "mimeType": "image/png",
+      "bytes": 6572
+    },
+    {
+      "name": "num_1",
+      "mimeType": "image/png",
+      "bytes": 20473
+    },
+    {
+      "name": "num_2",
+      "mimeType": "image/png",
+      "bytes": 9579
+    },
+    {
+      "name": "num_2",
+      "mimeType": "image/png",
+      "bytes": 26585
+    },
+    {
+      "name": "num_3",
+      "mimeType": "image/png",
+      "bytes": 9914
+    },
+    {
+      "name": "num_3",
+      "mimeType": "image/png",
+      "bytes": 26686
+    },
+    {
+      "name": "num_4",
+      "mimeType": "image/png",
+      "bytes": 7941
+    },
+    {
+      "name": "num_4",
+      "mimeType": "image/png",
+      "bytes": 23715
+    },
+    {
+      "name": "num_5",
+      "mimeType": "image/png",
+      "bytes": 9032
+    },
+    {
+      "name": "num_5",
+      "mimeType": "image/png",
+      "bytes": 24969
+    },
+    {
+      "name": "num_6",
+      "mimeType": "image/png",
+      "bytes": 11047
+    },
+    {
+      "name": "num_6",
+      "mimeType": "image/png",
+      "bytes": 27669
+    },
+    {
+      "name": "num_7",
+      "mimeType": "image/png",
+      "bytes": 8543
+    },
+    {
+      "name": "num_7",
+      "mimeType": "image/png",
+      "bytes": 24717
+    },
+    {
+      "name": "num_8",
+      "mimeType": "image/png",
+      "bytes": 11634
+    },
+    {
+      "name": "num_8",
+      "mimeType": "image/png",
+      "bytes": 29122
+    },
+    {
+      "name": "num_9",
+      "mimeType": "image/png",
+      "bytes": 10952
+    },
+    {
+      "name": "num_9",
+      "mimeType": "image/png",
+      "bytes": 27312
+    },
+    {
+      "name": "num_10",
+      "mimeType": "image/png",
+      "bytes": 11396
+    },
+    {
+      "name": "num_10",
+      "mimeType": "image/png",
+      "bytes": 26151
+    },
+    {
+      "name": "plate_00",
+      "mimeType": "image/png",
+      "bytes": 20862
+    },
+    {
+      "name": "plate_01",
+      "mimeType": "image/png",
+      "bytes": 20878
+    },
+    {
+      "name": "plate_02",
+      "mimeType": "image/png",
+      "bytes": 20906
+    },
+    {
+      "name": "plate_03",
+      "mimeType": "image/png",
+      "bytes": 20879
+    },
+    {
+      "name": "plate_04",
+      "mimeType": "image/png",
+      "bytes": 20904
+    },
+    {
+      "name": "plate_05",
+      "mimeType": "image/png",
+      "bytes": 20895
+    },
+    {
+      "name": "plate_06",
+      "mimeType": "image/png",
+      "bytes": 20910
+    },
+    {
+      "name": "plate_07",
+      "mimeType": "image/png",
+      "bytes": 20890
+    },
+    {
+      "name": "plate_08",
+      "mimeType": "image/png",
+      "bytes": 20923
+    },
+    {
+      "name": "plate_09",
+      "mimeType": "image/png",
+      "bytes": 20902
+    },
+    {
+      "name": "plate_10",
+      "mimeType": "image/png",
+      "bytes": 20208
+    },
+    {
+      "name": "plate_11",
+      "mimeType": "image/png",
+      "bytes": 20104
+    },
+    {
+      "name": "title_launch",
+      "mimeType": "image/png",
+      "bytes": 20651
+    },
+    {
+      "name": "title_launch",
+      "mimeType": "image/png",
+      "bytes": 35466
+    }
+  ],
+  "materials": [
+    {
+      "name": "Badge_Aluminium",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": false,
+      "emissiveFactor": null,
+      "metallicFactor": 0.30000001192092896,
+      "roughnessFactor": 0.36000001430511475,
+      "extensions": []
+    },
+    {
+      "name": "Accent_Orange",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": false,
+      "emissiveFactor": null,
+      "metallicFactor": 0.550000011920929,
+      "roughnessFactor": 0.2800000011920929,
+      "extensions": [
+        "KHR_materials_clearcoat"
+      ]
+    },
+    {
+      "name": "Monitor_Titanium",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": false,
+      "emissiveFactor": null,
+      "metallicFactor": 0.8199999928474426,
+      "roughnessFactor": 0.30000001192092896,
+      "extensions": [
+        "KHR_materials_clearcoat"
+      ]
+    },
+    {
+      "name": "Rubber_Black",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": false,
+      "emissiveFactor": null,
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8199999928474426,
+      "extensions": []
+    },
+    {
+      "name": "Monitor_Graphite",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": false,
+      "emissiveFactor": null,
+      "metallicFactor": 0.7799999713897705,
+      "roughnessFactor": 0.36000001430511475,
+      "extensions": []
+    },
+    {
+      "name": "Trim_Dark",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": false,
+      "emissiveFactor": null,
+      "metallicFactor": 0.44999998807907104,
+      "roughnessFactor": 0.4000000059604645,
+      "extensions": []
+    },
+    {
+      "name": "Steel_Dark",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": false,
+      "emissiveFactor": null,
+      "metallicFactor": null,
+      "roughnessFactor": 0.3400000035762787,
+      "extensions": []
+    },
+    {
+      "name": "Chin_Led",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": false,
+      "emissiveFactor": [
+        1,
+        0.1946178376674652,
+        0.013702083379030228
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.25,
+      "extensions": []
+    },
+    {
+      "name": "Steel_Brushed",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": false,
+      "emissiveFactor": null,
+      "metallicFactor": null,
+      "roughnessFactor": 0.25999999046325684,
+      "extensions": []
+    },
+    {
+      "name": "Screen_Fade_355",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Fade_356",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Fade_357",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Fade_358",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Fade_359",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Fade_360",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Num_01",
+      "alphaMode": "BLEND",
+      "doubleSided": false,
+      "hasBaseColorTexture": true,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Num_02",
+      "alphaMode": "BLEND",
+      "doubleSided": false,
+      "hasBaseColorTexture": true,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Num_03",
+      "alphaMode": "BLEND",
+      "doubleSided": false,
+      "hasBaseColorTexture": true,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Num_04",
+      "alphaMode": "BLEND",
+      "doubleSided": false,
+      "hasBaseColorTexture": true,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Num_05",
+      "alphaMode": "BLEND",
+      "doubleSided": false,
+      "hasBaseColorTexture": true,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Num_06",
+      "alphaMode": "BLEND",
+      "doubleSided": false,
+      "hasBaseColorTexture": true,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Num_07",
+      "alphaMode": "BLEND",
+      "doubleSided": false,
+      "hasBaseColorTexture": true,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Num_08",
+      "alphaMode": "BLEND",
+      "doubleSided": false,
+      "hasBaseColorTexture": true,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Num_09",
+      "alphaMode": "BLEND",
+      "doubleSided": false,
+      "hasBaseColorTexture": true,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Num_10",
+      "alphaMode": "BLEND",
+      "doubleSided": false,
+      "hasBaseColorTexture": true,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_00",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_01",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_02",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_03",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_04",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_05",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_06",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_07",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_08",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_09",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_10",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Plate_11",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Screen_Title_Launch",
+      "alphaMode": "BLEND",
+      "doubleSided": false,
+      "hasBaseColorTexture": true,
+      "hasEmissiveTexture": true,
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.3499999940395355,
+      "extensions": [
+        "KHR_materials_specular"
+      ]
+    },
+    {
+      "name": "Tally_Amber",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": false,
+      "emissiveFactor": [
+        1,
+        0.1441284716129303,
+        0.01032982300966978
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.2199999988079071,
+      "extensions": []
+    },
+    {
+      "name": "Tally_Gold",
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "hasBaseColorTexture": false,
+      "hasEmissiveTexture": false,
+      "emissiveFactor": [
+        1,
+        0.6444796919822693,
+        0.1946178376674652
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.2199999988079071,
+      "extensions": []
+    }
+  ],
+  "extensionsUsed": [
+    "KHR_materials_clearcoat",
+    "KHR_materials_specular"
+  ],
+  "cameras": 0,
+  "skins": 0,
+  "lights": false,
+  "scene_roots": [
+    "Monitor_Rig",
+    "Stand_Base",
+    "Stand_BaseInlay",
+    "Stand_Collar",
+    "Stand_Foot_01",
+    "Stand_Foot_02",
+    "Stand_Foot_03",
+    "Stand_Foot_04",
+    "Stand_Hinge",
+    "Stand_HingeCap_L",
+    "Stand_HingeCap_R",
+    "Stand_Neck"
+  ],
+  "nodes": [
+    "Badge_Brand",
+    "Badge_Model",
+    "Badge_Pip",
+    "Bezel_Accent",
+    "Bezel_Frame",
+    "Bezel_Gasket",
+    "Body_RearPack",
+    "Body_Shell",
+    "Chin_Button_Dim",
+    "Chin_Button_Input",
+    "Chin_Button_Menu",
+    "Chin_Button_Power",
+    "Chin_Knob",
+    "Chin_KnobInlay",
+    "Chin_Led",
+    "Chin_Speaker_01",
+    "Chin_Speaker_02",
+    "Chin_Speaker_03",
+    "Chin_Speaker_04",
+    "Chin_Speaker_05",
+    "Rear_Badge",
+    "Rear_Coax_01",
+    "Rear_Coax_02",
+    "Rear_Coax_03",
+    "Rear_ConnectorPlate",
+    "Rear_LabelPlate",
+    "Rear_PowerInlet",
+    "Rear_Screw_01",
+    "Rear_Screw_02",
+    "Rear_Screw_03",
+    "Rear_Screw_04",
+    "Rear_SDI_Plate",
+    "Rear_Vent_01",
+    "Rear_Vent_02",
+    "Rear_Vent_03",
+    "Rear_Vent_04",
+    "Rear_Vent_05",
+    "Rear_Vent_06",
+    "Rear_Vent_07",
+    "Rear_Vent_08",
+    "Rear_VesaPlate",
+    "Screen_Fade_355",
+    "Screen_Fade_356",
+    "Screen_Fade_357",
+    "Screen_Fade_358",
+    "Screen_Fade_359",
+    "Screen_Fade_360",
+    "Screen_Liner",
+    "Screen_Num_01",
+    "Screen_Num_02",
+    "Screen_Num_03",
+    "Screen_Num_04",
+    "Screen_Num_05",
+    "Screen_Num_06",
+    "Screen_Num_07",
+    "Screen_Num_08",
+    "Screen_Num_09",
+    "Screen_Num_10",
+    "Screen_Plate_00",
+    "Screen_Plate_01",
+    "Screen_Plate_02",
+    "Screen_Plate_03",
+    "Screen_Plate_04",
+    "Screen_Plate_05",
+    "Screen_Plate_06",
+    "Screen_Plate_07",
+    "Screen_Plate_08",
+    "Screen_Plate_09",
+    "Screen_Plate_10",
+    "Screen_Plate_11",
+    "Screen_Title_Launch",
+    "Tally_Cap_L",
+    "Tally_Cap_R",
+    "Tally_Foot",
+    "Tally_Housing",
+    "Tally_Lens_Amber",
+    "Tally_Lens_Gold",
+    "Top_Vent_01",
+    "Top_Vent_02",
+    "Top_Vent_03",
+    "Top_Vent_04",
+    "Top_Vent_05",
+    "Top_Vent_06",
+    "Top_Vent_07",
+    "Top_Vent_08",
+    "Top_Vent_09",
+    "Top_Vent_10",
+    "Top_Vent_11",
+    "Top_Vent_12",
+    "Top_Vent_13",
+    "Monitor_Rig",
+    "Stand_Base",
+    "Stand_BaseInlay",
+    "Stand_Collar",
+    "Stand_Foot_01",
+    "Stand_Foot_02",
+    "Stand_Foot_03",
+    "Stand_Foot_04",
+    "Stand_Hinge",
+    "Stand_HingeCap_L",
+    "Stand_HingeCap_R",
+    "Stand_Neck"
+  ],
+  "animated_nodes": [
+    "Screen_Fade_355",
+    "Screen_Fade_356",
+    "Screen_Fade_357",
+    "Screen_Fade_358",
+    "Screen_Fade_359",
+    "Screen_Fade_360",
+    "Screen_Num_01",
+    "Screen_Num_02",
+    "Screen_Num_03",
+    "Screen_Num_04",
+    "Screen_Num_05",
+    "Screen_Num_06",
+    "Screen_Num_07",
+    "Screen_Num_08",
+    "Screen_Num_09",
+    "Screen_Num_10",
+    "Screen_Plate_00",
+    "Screen_Plate_01",
+    "Screen_Plate_02",
+    "Screen_Plate_03",
+    "Screen_Plate_04",
+    "Screen_Plate_05",
+    "Screen_Plate_06",
+    "Screen_Plate_07",
+    "Screen_Plate_08",
+    "Screen_Plate_09",
+    "Screen_Plate_10",
+    "Screen_Plate_11",
+    "Screen_Title_Launch",
+    "Tally_Lens_Amber",
+    "Tally_Lens_Gold"
+  ],
+  "animations": {
+    "clips": [
+      {
+        "name": "BroadcastCountdown_360f",
+        "channels": 62,
+        "key_counts": [
+          361
+        ],
+        "t_start_s": 0.0,
+        "t_end_s": 12.0,
+        "duration_s": 12.0,
+        "interpolation": [
+          "STEP"
+        ],
+        "irregular_intervals": 0,
+        "paths": {
+          "translation": 31,
+          "scale": 31
+        }
+      }
+    ],
+    "key_counts_by_channel": {
+      "Screen_Fade_355": 361,
+      "Screen_Fade_356": 361,
+      "Screen_Fade_357": 361,
+      "Screen_Fade_358": 361,
+      "Screen_Fade_359": 361,
+      "Screen_Fade_360": 361,
+      "Screen_Num_01": 361,
+      "Screen_Num_02": 361,
+      "Screen_Num_03": 361,
+      "Screen_Num_04": 361,
+      "Screen_Num_05": 361,
+      "Screen_Num_06": 361,
+      "Screen_Num_07": 361,
+      "Screen_Num_08": 361,
+      "Screen_Num_09": 361,
+      "Screen_Num_10": 361,
+      "Screen_Plate_00": 361,
+      "Screen_Plate_01": 361,
+      "Screen_Plate_02": 361,
+      "Screen_Plate_03": 361,
+      "Screen_Plate_04": 361,
+      "Screen_Plate_05": 361,
+      "Screen_Plate_06": 361,
+      "Screen_Plate_07": 361,
+      "Screen_Plate_08": 361,
+      "Screen_Plate_09": 361,
+      "Screen_Plate_10": 361,
+      "Screen_Plate_11": 361,
+      "Screen_Title_Launch": 361,
+      "Tally_Lens_Amber": 361,
+      "Tally_Lens_Gold": 361
+    },
+    "paths": {
+      "translation": 31,
+      "scale": 31
+    }
+  },
+  "depth_stack": {
+    "space": "Monitor_Rig local, metres; glTF +Z points out of the screen toward the viewer (Blender front = -Y)",
+    "gltf_z_m": {
+      "body_shell_front": 0.03,
+      "liner_front": 0.033,
+      "plates": 0.036,
+      "numerals_title": 0.039,
+      "fades": 0.042,
+      "gasket_front": 0.0435,
+      "bezel_front": 0.046,
+      "tally_amber_front": 0.0355,
+      "tally_gold_front": 0.0362,
+      "parked_hidden": -0.01
+    },
+    "separations_mm": {
+      "shell_to_liner": 3.0,
+      "liner_to_plate": 3.0,
+      "plate_to_numeral": 3.0,
+      "numeral_to_fade": 3.0,
+      "plate_to_fade": 6.0,
+      "shell_to_plate": 6.0,
+      "fade_to_gasket_front": 1.5,
+      "gasket_front_to_bezel_front": 2.5,
+      "plate_to_parking": 46.0
+    },
+    "hidden_parking": {
+      "z_gltf": -0.01,
+      "scale": 0.0001,
+      "depth_behind_shell_front_mm": 40.0,
+      "depth_behind_plate_plane_mm": 46.0
+    },
+    "interpolation": "STEP",
+    "active_z_by_kind": {
+      "plates": 0.036,
+      "numerals_title": 0.039,
+      "fades": 0.042,
+      "tally_amber_front": 0.0355,
+      "tally_gold_front": 0.0362
+    },
+    "min_neighbour_gap_mm": 3.0
+  },
+  "sample_states": {
+    "1": {
+      "visible": [
+        {
+          "node": "Screen_Num_10",
+          "z_gltf": 0.039,
+          "scale": 1.3
+        },
+        {
+          "node": "Screen_Plate_00",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Amber",
+          "z_gltf": 0.0355,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "8": {
+      "visible": [
+        {
+          "node": "Screen_Num_10",
+          "z_gltf": 0.039,
+          "scale": 1.0
+        },
+        {
+          "node": "Screen_Plate_00",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Amber",
+          "z_gltf": 0.0355,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "13": {
+      "visible": [
+        {
+          "node": "Screen_Num_10",
+          "z_gltf": 0.039,
+          "scale": 1.0
+        },
+        {
+          "node": "Screen_Plate_00",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Amber",
+          "z_gltf": 0.0355,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "30": {
+      "visible": [
+        {
+          "node": "Screen_Num_10",
+          "z_gltf": 0.039,
+          "scale": 1.0
+        },
+        {
+          "node": "Screen_Plate_00",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Amber",
+          "z_gltf": 0.0355,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "31": {
+      "visible": [
+        {
+          "node": "Screen_Num_09",
+          "z_gltf": 0.039,
+          "scale": 1.3
+        },
+        {
+          "node": "Screen_Plate_01",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Amber",
+          "z_gltf": 0.0355,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "100": {
+      "visible": [
+        {
+          "node": "Screen_Num_07",
+          "z_gltf": 0.039,
+          "scale": 1.0
+        },
+        {
+          "node": "Screen_Plate_03",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Amber",
+          "z_gltf": 0.0355,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "300": {
+      "visible": [
+        {
+          "node": "Screen_Num_01",
+          "z_gltf": 0.039,
+          "scale": 1.0
+        },
+        {
+          "node": "Screen_Plate_09",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Amber",
+          "z_gltf": 0.0355,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "301": {
+      "visible": [
+        {
+          "node": "Screen_Plate_10",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Screen_Title_Launch",
+          "z_gltf": 0.039,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Gold",
+          "z_gltf": 0.0362,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "322": {
+      "visible": [
+        {
+          "node": "Screen_Plate_10",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Screen_Title_Launch",
+          "z_gltf": 0.039,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Gold",
+          "z_gltf": 0.0362,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "354": {
+      "visible": [
+        {
+          "node": "Screen_Plate_11",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Screen_Title_Launch",
+          "z_gltf": 0.039,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Gold",
+          "z_gltf": 0.0362,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "355": {
+      "visible": [
+        {
+          "node": "Screen_Fade_355",
+          "z_gltf": 0.042,
+          "scale": 1.0
+        },
+        {
+          "node": "Screen_Plate_11",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Gold",
+          "z_gltf": 0.0362,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "356": {
+      "visible": [
+        {
+          "node": "Screen_Fade_356",
+          "z_gltf": 0.042,
+          "scale": 1.0
+        },
+        {
+          "node": "Screen_Plate_11",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Gold",
+          "z_gltf": 0.0362,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "360": {
+      "visible": [
+        {
+          "node": "Screen_Fade_360",
+          "z_gltf": 0.042,
+          "scale": 1.0
+        },
+        {
+          "node": "Screen_Plate_11",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Gold",
+          "z_gltf": 0.0362,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    },
+    "361": {
+      "visible": [
+        {
+          "node": "Screen_Num_10",
+          "z_gltf": 0.039,
+          "scale": 1.3
+        },
+        {
+          "node": "Screen_Plate_00",
+          "z_gltf": 0.036,
+          "scale": 1.0
+        },
+        {
+          "node": "Tally_Lens_Amber",
+          "z_gltf": 0.0355,
+          "scale": 1.0
+        }
+      ],
+      "hidden_parked_count": 28
+    }
+  },
+  "pop_curves": [
+    {
+      "text": "10",
+      "node": "Screen_Num_10",
+      "start_frame": 1,
+      "z_gltf": 0.039,
+      "scales": [
+        1.3,
+        1.207295,
+        1.123664,
+        1.057295,
+        1.014683,
+        1.0
+      ],
+      "error_vs_sine_ease_out": 5.610646103271222e-08
+    },
+    {
+      "text": "9",
+      "node": "Screen_Num_09",
+      "start_frame": 31,
+      "z_gltf": 0.039,
+      "scales": [
+        1.3,
+        1.207295,
+        1.123664,
+        1.057295,
+        1.014683,
+        1.0
+      ],
+      "error_vs_sine_ease_out": 5.610646103271222e-08
+    },
+    {
+      "text": "8",
+      "node": "Screen_Num_08",
+      "start_frame": 61,
+      "z_gltf": 0.039,
+      "scales": [
+        1.3,
+        1.207295,
+        1.123664,
+        1.057295,
+        1.014683,
+        1.0
+      ],
+      "error_vs_sine_ease_out": 5.610646103271222e-08
+    },
+    {
+      "text": "7",
+      "node": "Screen_Num_07",
+      "start_frame": 91,
+      "z_gltf": 0.039,
+      "scales": [
+        1.3,
+        1.207295,
+        1.123664,
+        1.057295,
+        1.014683,
+        1.0
+      ],
+      "error_vs_sine_ease_out": 5.610646103271222e-08
+    },
+    {
+      "text": "6",
+      "node": "Screen_Num_06",
+      "start_frame": 121,
+      "z_gltf": 0.039,
+      "scales": [
+        1.3,
+        1.207295,
+        1.123664,
+        1.057295,
+        1.014683,
+        1.0
+      ],
+      "error_vs_sine_ease_out": 5.610646103271222e-08
+    },
+    {
+      "text": "5",
+      "node": "Screen_Num_05",
+      "start_frame": 151,
+      "z_gltf": 0.039,
+      "scales": [
+        1.3,
+        1.207295,
+        1.123664,
+        1.057295,
+        1.014683,
+        1.0
+      ],
+      "error_vs_sine_ease_out": 5.610646103271222e-08
+    },
+    {
+      "text": "4",
+      "node": "Screen_Num_04",
+      "start_frame": 181,
+      "z_gltf": 0.039,
+      "scales": [
+        1.3,
+        1.207295,
+        1.123664,
+        1.057295,
+        1.014683,
+        1.0
+      ],
+      "error_vs_sine_ease_out": 5.610646103271222e-08
+    },
+    {
+      "text": "3",
+      "node": "Screen_Num_03",
+      "start_frame": 211,
+      "z_gltf": 0.039,
+      "scales": [
+        1.3,
+        1.207295,
+        1.123664,
+        1.057295,
+        1.014683,
+        1.0
+      ],
+      "error_vs_sine_ease_out": 5.610646103271222e-08
+    },
+    {
+      "text": "2",
+      "node": "Screen_Num_02",
+      "start_frame": 241,
+      "z_gltf": 0.039,
+      "scales": [
+        1.3,
+        1.207295,
+        1.123664,
+        1.057295,
+        1.014683,
+        1.0
+      ],
+      "error_vs_sine_ease_out": 5.610646103271222e-08
+    },
+    {
+      "text": "1",
+      "node": "Screen_Num_01",
+      "start_frame": 271,
+      "z_gltf": 0.039,
+      "scales": [
+        1.3,
+        1.207295,
+        1.123664,
+        1.057295,
+        1.014683,
+        1.0
+      ],
+      "error_vs_sine_ease_out": 5.610646103271222e-08
+    }
+  ],
+  "pop_reference": [
+    1.3,
+    1.207295,
+    1.123664,
+    1.057295,
+    1.014683,
+    1.0
+  ],
+  "export_checks": [
+    {
+      "label": "clip carries translation + scale for all 31 animated layers (62 channels, 361 keys each)",
+      "ok": true,
+      "detail": "channels {'translation': 31, 'scale': 31}, keys [361]"
+    },
+    {
+      "label": "depth stack is strictly ordered toward the viewer: shell < liner < plates < numerals < fades",
+      "ok": true,
+      "detail": "body_shell_front +0.0300 < liner_front +0.0330 < plates +0.0360 < numerals_title +0.0390 < fades +0.0420 m"
+    },
+    {
+      "label": "every neighbouring gap in the screen stack is 3.0 mm (well above the 2 mm depth guard)",
+      "ok": true,
+      "detail": "gaps mm [3.0, 3.0, 3.0, 3.0]; shell->plate 6.0 mm; plate->fade 6.0 mm; parked -0.0100 m (46.0 mm behind plates)"
+    },
+    {
+      "label": "all 31 layers follow the cue sheet on every frame 1-361 (translation + scale agree)",
+      "ok": true,
+      "detail": "0 mismatches"
+    },
+    {
+      "label": "inactive layers are never left on a screen plane: every hidden key is parked at z=-0.0100 inside the shell with scale 0.0001",
+      "ok": true,
+      "detail": "0 failures"
+    },
+    {
+      "label": "every active plate sits at z=+0.0360, numeral/title at +0.0390, fade at +0.0420, tally lenses at +0.0355/+0.0362",
+      "ok": true,
+      "detail": "plate f13 z=+0.03600, numeral f13 z=+0.03900, title f312 z=+0.03900, fade f356 z=+0.04200, parked f1 plate01 z=-0.01000"
+    },
+    {
+      "label": "animated layers stay anchored: screen quads at local x=0, y=0 and tally lenses at local x=0, y=+0.362 on every key",
+      "ok": true,
+      "detail": "0 off-anchor keys; gold lens f301 local translation (0.0, 0.362, 0.0362)"
+    },
+    {
+      "label": "Screen_Plate_00 visible at z=+0.0360 for frames 1-30 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f1: z=+0.0360 s=1.0000; f31: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Plate_01 visible at z=+0.0360 for frames 31-60 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f31: z=+0.0360 s=1.0000; f61: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Plate_02 visible at z=+0.0360 for frames 61-90 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f61: z=+0.0360 s=1.0000; f91: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Plate_03 visible at z=+0.0360 for frames 91-120 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f91: z=+0.0360 s=1.0000; f121: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Plate_04 visible at z=+0.0360 for frames 121-150 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f121: z=+0.0360 s=1.0000; f151: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Plate_05 visible at z=+0.0360 for frames 151-180 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f151: z=+0.0360 s=1.0000; f181: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Plate_06 visible at z=+0.0360 for frames 181-210 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f181: z=+0.0360 s=1.0000; f211: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Plate_07 visible at z=+0.0360 for frames 211-240 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f211: z=+0.0360 s=1.0000; f241: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Plate_08 visible at z=+0.0360 for frames 241-270 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f241: z=+0.0360 s=1.0000; f271: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Plate_09 visible at z=+0.0360 for frames 271-300 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f271: z=+0.0360 s=1.0000; f301: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Plate_10 visible at z=+0.0360 for frames 301-330 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f301: z=+0.0360 s=1.0000; f331: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Plate_11 visible at z=+0.0360 for frames 331-360 (+loop key 361), parked otherwise",
+      "ok": true,
+      "detail": "f331: z=+0.0360 s=1.0000; f361: z=-0.0100 s=0.0001"
+    },
+    {
+      "label": "Screen_Num_10 pops 1.30 -> 1.00 over frames 1-6 at z=+0.0390 and holds 1.00 to frame 30",
+      "ok": true,
+      "detail": "scales [1.3, 1.2073, 1.1237, 1.0573, 1.0147, 1.0], max |\u0394| vs analytic 5.61e-08, z +0.0390"
+    },
+    {
+      "label": "Screen_Num_09 pops 1.30 -> 1.00 over frames 31-36 at z=+0.0390 and holds 1.00 to frame 60",
+      "ok": true,
+      "detail": "scales [1.3, 1.2073, 1.1237, 1.0573, 1.0147, 1.0], max |\u0394| vs analytic 5.61e-08, z +0.0390"
+    },
+    {
+      "label": "Screen_Num_08 pops 1.30 -> 1.00 over frames 61-66 at z=+0.0390 and holds 1.00 to frame 90",
+      "ok": true,
+      "detail": "scales [1.3, 1.2073, 1.1237, 1.0573, 1.0147, 1.0], max |\u0394| vs analytic 5.61e-08, z +0.0390"
+    },
+    {
+      "label": "Screen_Num_07 pops 1.30 -> 1.00 over frames 91-96 at z=+0.0390 and holds 1.00 to frame 120",
+      "ok": true,
+      "detail": "scales [1.3, 1.2073, 1.1237, 1.0573, 1.0147, 1.0], max |\u0394| vs analytic 5.61e-08, z +0.0390"
+    },
+    {
+      "label": "Screen_Num_06 pops 1.30 -> 1.00 over frames 121-126 at z=+0.0390 and holds 1.00 to frame 150",
+      "ok": true,
+      "detail": "scales [1.3, 1.2073, 1.1237, 1.0573, 1.0147, 1.0], max |\u0394| vs analytic 5.61e-08, z +0.0390"
+    },
+    {
+      "label": "Screen_Num_05 pops 1.30 -> 1.00 over frames 151-156 at z=+0.0390 and holds 1.00 to frame 180",
+      "ok": true,
+      "detail": "scales [1.3, 1.2073, 1.1237, 1.0573, 1.0147, 1.0], max |\u0394| vs analytic 5.61e-08, z +0.0390"
+    },
+    {
+      "label": "Screen_Num_04 pops 1.30 -> 1.00 over frames 181-186 at z=+0.0390 and holds 1.00 to frame 210",
+      "ok": true,
+      "detail": "scales [1.3, 1.2073, 1.1237, 1.0573, 1.0147, 1.0], max |\u0394| vs analytic 5.61e-08, z +0.0390"
+    },
+    {
+      "label": "Screen_Num_03 pops 1.30 -> 1.00 over frames 211-216 at z=+0.0390 and holds 1.00 to frame 240",
+      "ok": true,
+      "detail": "scales [1.3, 1.2073, 1.1237, 1.0573, 1.0147, 1.0], max |\u0394| vs analytic 5.61e-08, z +0.0390"
+    },
+    {
+      "label": "Screen_Num_02 pops 1.30 -> 1.00 over frames 241-246 at z=+0.0390 and holds 1.00 to frame 270",
+      "ok": true,
+      "detail": "scales [1.3, 1.2073, 1.1237, 1.0573, 1.0147, 1.0], max |\u0394| vs analytic 5.61e-08, z +0.0390"
+    },
+    {
+      "label": "Screen_Num_01 pops 1.30 -> 1.00 over frames 271-276 at z=+0.0390 and holds 1.00 to frame 300",
+      "ok": true,
+      "detail": "scales [1.3, 1.2073, 1.1237, 1.0573, 1.0147, 1.0], max |\u0394| vs analytic 5.61e-08, z +0.0390"
+    },
+    {
+      "label": "Screen_Title_Launch visible at z=+0.0390 for frames 301-354, parked inside the shell for fade 355-360 and at the loop key",
+      "ok": true,
+      "detail": "f301 z=+0.0390 s=1.000; f354 z=+0.0390; f355 z=-0.0100 s=0.00010; f360 z=-0.0100; f361 z=-0.0100"
+    },
+    {
+      "label": "Screen_Fade_355 visible only on frame 355 at z=+0.0420 (in front of plates +0.0360 and numerals +0.0390)",
+      "ok": true,
+      "detail": "f355: z=+0.0420 s=1.0000; f354: z=-0.0100 s=0.00010"
+    },
+    {
+      "label": "Screen_Fade_356 visible only on frame 356 at z=+0.0420 (in front of plates +0.0360 and numerals +0.0390)",
+      "ok": true,
+      "detail": "f356: z=+0.0420 s=1.0000; f355: z=-0.0100 s=0.00010"
+    },
+    {
+      "label": "Screen_Fade_357 visible only on frame 357 at z=+0.0420 (in front of plates +0.0360 and numerals +0.0390)",
+      "ok": true,
+      "detail": "f357: z=+0.0420 s=1.0000; f356: z=-0.0100 s=0.00010"
+    },
+    {
+      "label": "Screen_Fade_358 visible only on frame 358 at z=+0.0420 (in front of plates +0.0360 and numerals +0.0390)",
+      "ok": true,
+      "detail": "f358: z=+0.0420 s=1.0000; f357: z=-0.0100 s=0.00010"
+    },
+    {
+      "label": "Screen_Fade_359 visible only on frame 359 at z=+0.0420 (in front of plates +0.0360 and numerals +0.0390)",
+      "ok": true,
+      "detail": "f359: z=+0.0420 s=1.0000; f358: z=-0.0100 s=0.00010"
+    },
+    {
+      "label": "Screen_Fade_360 visible only on frame 360 at z=+0.0420 (in front of plates +0.0360 and numerals +0.0390)",
+      "ok": true,
+      "detail": "f360: z=+0.0420 s=1.0000; f359: z=-0.0100 s=0.00010"
+    },
+    {
+      "label": "Tally lamp amber at z=+0.0355 for frames 1-300, gold at z=+0.0362 for LAUNCH 301-360, amber again at loop key 361",
+      "ok": true,
+      "detail": "amber f300 z=+0.0355 f301 z=-0.0100 f361 z=+0.0355; gold f301 z=+0.0362 f360 z=+0.0362"
+    },
+    {
+      "label": "loop key 361 reproduces key 1 on translation and scale for every animated layer (seamless 12.0 s clip)",
+      "ok": true,
+      "detail": "31 animated nodes compared"
+    },
+    {
+      "label": "animation samplers use STEP interpolation at exact 1/30 s keys (cuts are never interpolated between frames)",
+      "ok": true,
+      "detail": "interpolation ['STEP'], t 0.0000..12.0000 s, irregular intervals 0"
+    },
+    {
+      "label": "all 40 materials are single-sided (doubleSided=false); parked layers cannot show from behind",
+      "ok": true,
+      "detail": "doubleSided materials: []"
+    }
+  ],
+  "export_checks_passed": 40,
+  "export_checks_total": 40,
+  "blender_bounds_m": {
+    "min": [
+      -0.58,
+      -0.1,
+      0.0
+    ],
+    "max": [
+      0.58,
+      0.22,
+      0.78608
+    ],
+    "size": [
+      1.16,
+      0.32,
+      0.78608
+    ]
+  }
+}

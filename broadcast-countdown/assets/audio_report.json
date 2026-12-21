@@ -1,0 +1,166 @@
+{
+  "sample_rate_hz": 48000,
+  "events": [
+    {
+      "name": "BEEP_10",
+      "kind": "beep",
+      "frame_start": 1,
+      "duration_frames": 3,
+      "sample_offset": 0,
+      "frequency_hz": 880.0,
+      "duration_s": 0.1,
+      "file": "assets/audio/beep_880hz_100ms.wav"
+    },
+    {
+      "name": "BEEP_09",
+      "kind": "beep",
+      "frame_start": 31,
+      "duration_frames": 3,
+      "sample_offset": 48000,
+      "frequency_hz": 880.0,
+      "duration_s": 0.1,
+      "file": "assets/audio/beep_880hz_100ms.wav"
+    },
+    {
+      "name": "BEEP_08",
+      "kind": "beep",
+      "frame_start": 61,
+      "duration_frames": 3,
+      "sample_offset": 96000,
+      "frequency_hz": 880.0,
+      "duration_s": 0.1,
+      "file": "assets/audio/beep_880hz_100ms.wav"
+    },
+    {
+      "name": "BEEP_07",
+      "kind": "beep",
+      "frame_start": 91,
+      "duration_frames": 3,
+      "sample_offset": 144000,
+      "frequency_hz": 880.0,
+      "duration_s": 0.1,
+      "file": "assets/audio/beep_880hz_100ms.wav"
+    },
+    {
+      "name": "BEEP_06",
+      "kind": "beep",
+      "frame_start": 121,
+      "duration_frames": 3,
+      "sample_offset": 192000,
+      "frequency_hz": 880.0,
+      "duration_s": 0.1,
+      "file": "assets/audio/beep_880hz_100ms.wav"
+    },
+    {
+      "name": "BEEP_05",
+      "kind": "beep",
+      "frame_start": 151,
+      "duration_frames": 3,
+      "sample_offset": 240000,
+      "frequency_hz": 880.0,
+      "duration_s": 0.1,
+      "file": "assets/audio/beep_880hz_100ms.wav"
+    },
+    {
+      "name": "BEEP_04",
+      "kind": "beep",
+      "frame_start": 181,
+      "duration_frames": 3,
+      "sample_offset": 288000,
+      "frequency_hz": 880.0,
+      "duration_s": 0.1,
+      "file": "assets/audio/beep_880hz_100ms.wav"
+    },
+    {
+      "name": "BEEP_03",
+      "kind": "beep",
+      "frame_start": 211,
+      "duration_frames": 3,
+      "sample_offset": 336000,
+      "frequency_hz": 880.0,
+      "duration_s": 0.1,
+      "file": "assets/audio/beep_880hz_100ms.wav"
+    },
+    {
+      "name": "BEEP_02",
+      "kind": "beep",
+      "frame_start": 241,
+      "duration_frames": 3,
+      "sample_offset": 384000,
+      "frequency_hz": 880.0,
+      "duration_s": 0.1,
+      "file": "assets/audio/beep_880hz_100ms.wav"
+    },
+    {
+      "name": "BEEP_01",
+      "kind": "beep",
+      "frame_start": 271,
+      "duration_frames": 3,
+      "sample_offset": 432000,
+      "frequency_hz": 880.0,
+      "duration_s": 0.1,
+      "file": "assets/audio/beep_880hz_100ms.wav"
+    },
+    {
+      "name": "TONE_LAUNCH",
+      "kind": "tone",
+      "frame_start": 301,
+      "duration_frames": 15,
+      "sample_offset": 480000,
+      "frequency_hz": 1320.0,
+      "duration_s": 0.5,
+      "file": "assets/audio/tone_1320hz_500ms.wav"
+    }
+  ],
+  "files": [
+    {
+      "file": "assets/audio/beep_880hz_100ms.wav",
+      "sample_rate_hz": 48000,
+      "channels": 1,
+      "bits": 16,
+      "sample_count": 4800,
+      "duration_s": 0.1,
+      "peak_frequency_hz": 880.0,
+      "target_frequency_hz": 880.0,
+      "rms": 0.47955,
+      "peak": 0.71997,
+      "first_sample": 0,
+      "last_sample": 0
+    },
+    {
+      "file": "assets/audio/tone_1320hz_500ms.wav",
+      "sample_rate_hz": 48000,
+      "channels": 1,
+      "bits": 16,
+      "sample_count": 24000,
+      "duration_s": 0.5,
+      "peak_frequency_hz": 1320.0,
+      "target_frequency_hz": 1320.0,
+      "rms": 0.48764,
+      "peak": 0.71997,
+      "first_sample": 0,
+      "last_sample": 0
+    },
+    {
+      "file": "assets/audio/soundtrack.wav",
+      "sample_rate_hz": 48000,
+      "channels": 1,
+      "bits": 16,
+      "sample_count": 576000,
+      "duration_s": 12.0,
+      "peak_frequency_hz": null,
+      "target_frequency_hz": null,
+      "rms": 0.17051,
+      "peak": 0.71997,
+      "first_sample": 0,
+      "last_sample": 0
+    }
+  ],
+  "mix": {
+    "sample_count": 576000,
+    "duration_s": 12.0,
+    "events": 11,
+    "beeps": 10,
+    "tones": 1
+  }
+}
