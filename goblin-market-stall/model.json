@@ -1,0 +1,25 @@
+{
+  "title": "Twilight Bazaar",
+  "description": "Twilight Bazaar: a low-poly goblin market on a 2 x 1.5 m cobblestone plinth. Three striped stalls sell fruit crates, hanging sausages, glowing potion jars and stacked weapons as 18 collection instances, while a hunched goblin hawks wares under ten catenary lanterns and a flickering campfire.",
+  "tags": [
+    "Low-poly diorama",
+    "Fantasy market",
+    "Cobblestone",
+    "Game-ready palette",
+    "Animated"
+  ],
+  "shape": "wide",
+  "accent": "#F6A23C",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.05,
+    "bloom": 0.42,
+    "bloomThreshold": 0.85,
+    "environmentIntensity": 0.7,
+    "heroDirection": [
+      0.364,
+      0.233,
+      0.902
+    ]
+  }
+}

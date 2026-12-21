@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Thirty-two procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Thirty-three procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -38,6 +38,7 @@ Thirty-two procedurally built 3D scenes, each in its own top-level folder and ea
 | [alchemists-workshop](alchemists-workshop) | `/models/alchemists-workshop` | `model.glb` · 889 KB | The Verdant Crucible: low-poly isometric alchemist's workshop on a 2 × 2 m chamfered plinth — 69 flat-shaded props (green elixir cauldron, 12 potion bottles in 5 colours, tilted-book bookcase, hanging lantern) between two 1.6 m plank walls, 12,390 tris |
 | [mountain-shrine](mountain-shrine) | `/models/mountain-shrine` | `model.glb` · 874 KB | Sakura Summit Shrine: floating low-poly island at dusk — 0.60 m torii, curved two-tier shrine roof, 14 winding stone steps, two glowing lanterns, 32-cluster cherry tree and 150 Geometry Nodes petals kept clear of the stairs, 11,238 tris |
 | [wizard-tower-cutaway](wizard-tower-cutaway) | `/models/wizard-tower-cutaway` | `model.glb` · 1.1 MB | The Cutaway Spire: 3 m × R1 m wizard tower opened by a live 90° Exact Boolean — three lit floors (library, telescope + star charts, levitating orb bobbing 0.05 m over a 48-frame loop), spiral stair, 12-segment tiled cone roof, 0 non-manifold shell edges, 18,191 tris |
+| [goblin-market-stall](goblin-market-stall) | `/models/goblin-market-stall` | `model.glb` · 1.7 MB | Twilight Bazaar: low-poly goblin market on 115 individually beveled cobbles — three striped stalls with 18 collection-instance goods, a 2,880-tri goblin merchant, 10 emissive lanterns on an exact catenary (sag 0.259 m), an animated campfire and one 256² palette atlas, 20,814 tris |
 
 ## Shared project layout
 

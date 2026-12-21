@@ -1,0 +1,6493 @@
+{
+  "project": "goblin-market-stall",
+  "title": "Twilight Bazaar",
+  "generated_by": "scripts/check_scene.py (read-only audit: scene.blend evaluated meshes + depsgraph instances, model.glb read-back, atlas PNG, renders and thumbnail)",
+  "blender_version": "5.3.1",
+  "summary": {
+    "checks_total": 68,
+    "passed": 68,
+    "failed": 0,
+    "all_passed": true
+  },
+  "answers": {
+    "cobblestone_count": 115,
+    "cobblestones": {
+      "count": 115,
+      "height_range_m": [
+        0.01207,
+        0.02972
+      ],
+      "height_mean_m": 0.02126,
+      "height_stdev_m": 0.00491,
+      "seed": 20261221,
+      "bevel": "1-segment bmesh bevel on all 12 edges, applied (no modifiers): 24 welded corners, 26 faces (20 chamfer faces), 44 tris each"
+    },
+    "lantern_count": 10,
+    "unique_materials": {
+      "count": 2,
+      "names": [
+        "M_Palette",
+        "M_Palette_Emissive"
+      ],
+      "image_textures": 1,
+      "atlas": "256 x 256 PNG, 16 x 16 gradient swatch cells",
+      "studio_meshes": 0
+    },
+    "total_triangles": {
+      "diorama_evaluated": 20814,
+      "glb": 20814,
+      "subtotals": {
+        "base_slab": 28,
+        "cobblestones": 5060,
+        "stalls": 1696,
+        "goods_realized": 5738,
+        "goblin": 2880,
+        "lantern_string": 2888,
+        "campfire": 584,
+        "clutter_props": 1940
+      },
+      "scope": "Diorama collection meshes with 18 goods collection instances realized (base slab + 115 cobbles + 3 stalls + goods + goblin + lantern poles/cord/10 lanterns + campfire ring/logs/3 flames + 7 clutter props); Studio has 0 meshes"
+    },
+    "goblin_triangles": 2880,
+    "lantern_sag": {
+      "formula": "z(x) = a * cosh((x - x0) / a) + c",
+      "a_m": 1.75,
+      "x0_m": 0.0,
+      "c_m": -0.508586,
+      "poles": {
+        "x": [
+          -0.94,
+          0.94
+        ],
+        "y": 0.42,
+        "cord_attachment_z_m": 1.5
+      },
+      "lowest_point_of_catenary_curve": {
+        "x_m": 0.0,
+        "y_m": 0.42,
+        "z_m": 1.241414,
+        "note": "vertex of the string at x = x0; sag depth is measured from the pole attachment height to this point"
+      },
+      "lowest_lantern_centre": {
+        "name": "Lantern_05",
+        "x_m": -0.085455,
+        "y_m": 0.42,
+        "z_m": 1.243501,
+        "note": "lanterns sit at x = x0 +/- 0.0855 m so the lowest two centres are 2.1 mm above the curve vertex"
+      },
+      "sag_depth_m": 0.258586,
+      "sag_depth_definition": "pole cord attachment z (1.500 m) minus lowest point z of the catenary at x = 0",
+      "max_lantern_residual_m": 3.1383651011296365e-08,
+      "refit": {
+        "a_m": 1.75,
+        "x0_m": 0.0,
+        "c_m": -0.508589,
+        "max_residual_m": 3.7257289520198356e-07
+      }
+    },
+    "goods_instances": {
+      "total": 18,
+      "by_category": {
+        "crates_of_fruit": {
+          "instances": 5,
+          "realized_tris": 2190,
+          "realized_source_objects": 5,
+          "unique_source_meshes": 3,
+          "unique_source_collections": 3,
+          "source_collections": [
+            "Src_CrateFruit_Apples",
+            "Src_CrateFruit_Citrus",
+            "Src_CrateFruit_Mixed"
+          ],
+          "instance_names": [
+            "Goods_CrateFruit_01",
+            "Goods_CrateFruit_02",
+            "Goods_CrateFruit_03",
+            "Goods_CrateFruit_04",
+            "Goods_CrateFruit_05"
+          ]
+        },
+        "hanging_sausages": {
+          "instances": 3,
+          "realized_tris": 1374,
+          "realized_source_objects": 3,
+          "unique_source_meshes": 2,
+          "unique_source_collections": 2,
+          "source_collections": [
+            "Src_SausageString_A",
+            "Src_SausageString_B"
+          ],
+          "instance_names": [
+            "Goods_Sausages_01",
+            "Goods_Sausages_02",
+            "Goods_Sausages_03"
+          ]
+        },
+        "potion_jars": {
+          "instances": 6,
+          "realized_tris": 1022,
+          "realized_source_objects": 6,
+          "unique_source_meshes": 4,
+          "unique_source_collections": 4,
+          "source_collections": [
+            "Src_PotionJar_Cyan",
+            "Src_PotionJar_Green",
+            "Src_PotionJar_Hanging",
+            "Src_PotionJar_Magenta"
+          ],
+          "instance_names": [
+            "Goods_PotionJar_01",
+            "Goods_PotionJar_02",
+            "Goods_PotionJar_03",
+            "Goods_PotionJar_04",
+            "Goods_PotionJar_05",
+            "Goods_PotionJar_06"
+          ]
+        },
+        "stacked_weapons": {
+          "instances": 4,
+          "realized_tris": 1152,
+          "realized_source_objects": 4,
+          "unique_source_meshes": 3,
+          "unique_source_collections": 3,
+          "source_collections": [
+            "Src_WeaponStack_Axes",
+            "Src_WeaponStack_Shields",
+            "Src_WeaponStack_Swords"
+          ],
+          "instance_names": [
+            "Goods_WeaponStack_01",
+            "Goods_WeaponStack_02",
+            "Goods_WeaponStack_03",
+            "Goods_WeaponStack_04"
+          ]
+        }
+      },
+      "realized_triangles_total": 5738,
+      "source_collections": [
+        "Src_CrateFruit_Apples",
+        "Src_CrateFruit_Citrus",
+        "Src_CrateFruit_Mixed",
+        "Src_PotionJar_Cyan",
+        "Src_PotionJar_Green",
+        "Src_PotionJar_Hanging",
+        "Src_PotionJar_Magenta",
+        "Src_SausageString_A",
+        "Src_SausageString_B",
+        "Src_WeaponStack_Axes",
+        "Src_WeaponStack_Shields",
+        "Src_WeaponStack_Swords"
+      ],
+      "source_mesh_datablocks": 12
+    },
+    "campfire_light": {
+      "light": "Light_Campfire",
+      "type": "POINT",
+      "object_type": "LIGHT",
+      "world_location": [
+        0.55,
+        -0.55,
+        0.706
+      ],
+      "shadow_soft_size_m": 0.07,
+      "parent_in_diorama": true,
+      "action": "Light_Campfire_Flicker",
+      "fcurves": 4,
+      "key_frames": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33,
+        37,
+        41,
+        45,
+        49
+      ],
+      "energy_key_count": 13,
+      "energy_key_min_w": 150.0,
+      "energy_key_max_w": 250.0,
+      "energy_samples_1_49": {
+        "min_w": 150.0,
+        "max_w": 250.0,
+        "mean_w": 192.336
+      },
+      "colour_r_g_b_ranges": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          0.4382,
+          0.5853
+        ],
+        [
+          0.1103,
+          0.222
+        ]
+      ],
+      "warm_r_gt_g_gt_b": true,
+      "loop_delta_max": 0.0,
+      "interpolation": [
+        "LINEAR"
+      ],
+      "energy_at_frame1_w": 230.783,
+      "energy_at_frame49_w": 230.783
+    },
+    "glb": {
+      "bytes": 1691924,
+      "mb": 1.614,
+      "nodes": 164,
+      "mesh_nodes": 163,
+      "meshes": 163,
+      "primitives": 182,
+      "triangles": 20814,
+      "materials": [
+        {
+          "name": "M_Palette",
+          "baseColorTexture": {
+            "index": 0
+          },
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.8199999928474426,
+          "emissiveTexture": null,
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1.0,
+          "doubleSided": true,
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "M_Palette_Emissive",
+          "baseColorTexture": {
+            "index": 2
+          },
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.550000011920929,
+          "emissiveTexture": {
+            "index": 1
+          },
+          "emissiveFactor": [
+            1,
+            1,
+            1
+          ],
+          "emissiveStrength": 2.5999999046325684,
+          "doubleSided": true,
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": 3,
+      "images": [
+        {
+          "name": "palette_atlas",
+          "mimeType": "image/png",
+          "embedded_bytes": 10599,
+          "width": 256,
+          "height": 256,
+          "bit_depth": 8,
+          "matches_atlas_file": true
+        }
+      ],
+      "animations": [
+        {
+          "name": "Campfire_Flicker_48f",
+          "duration_s": 2.0,
+          "channels": 9
+        }
+      ]
+    }
+  },
+  "requirements": {
+    "base_2x1p5_cobblestone_at_least_80_individually_beveled": {
+      "value": {
+        "count": 115,
+        "height_range_m": [
+          0.01207,
+          0.02972
+        ],
+        "height_mean_m": 0.02126,
+        "height_stdev_m": 0.00491,
+        "seed": 20261221,
+        "bevel": "1-segment bmesh bevel on all 12 edges, applied (no modifiers): 24 welded corners, 26 faces (20 chamfer faces), 44 tris each"
+      },
+      "checks": [
+        "base_bounds_2x1p5",
+        "base_mortar_slab",
+        "cobble_count",
+        "cobble_each_beveled",
+        "cobble_heights_in_range",
+        "cobble_heights_randomised",
+        "cobble_mortar_gaps"
+      ],
+      "status": "PASS"
+    },
+    "three_stalls_striped_awnings_three_colour_schemes": {
+      "value": [
+        {
+          "name": "Stall_01_Apothecary",
+          "title": "apothecary",
+          "x_center": -0.625,
+          "tris": 530,
+          "faces": 262,
+          "stripe_count": 8,
+          "tab_faces_pentagon": true,
+          "stripe_colours": [
+            "cloth_ivory",
+            "cloth_teal"
+          ],
+          "stripe_hex": [
+            "#F5EEDB",
+            "#17A39E"
+          ],
+          "stripe_tab_counts": {
+            "cloth_teal": 4,
+            "cloth_ivory": 4
+          },
+          "stripe_sequence": [
+            "cloth_teal",
+            "cloth_ivory",
+            "cloth_teal",
+            "cloth_ivory",
+            "cloth_teal",
+            "cloth_ivory",
+            "cloth_teal",
+            "cloth_ivory"
+          ],
+          "roof_slope": 0.2381,
+          "roof_slope_deg": 13.39,
+          "roof_front_z": 0.926,
+          "roof_back_z": 1.076,
+          "counter_top_z": 0.546,
+          "wood_faces": 152,
+          "posts_found": 4,
+          "sign": "flask",
+          "sign_ok": true,
+          "sign_swatches": [
+            "cloth_ivory",
+            "cloth_teal",
+            "cork",
+            "emit_potion_cyan",
+            "glass_pale",
+            "rope_twine",
+            "wood_deep",
+            "wood_light"
+          ],
+          "bounds_min": [
+            -0.905,
+            -0.0322,
+            0.126
+          ],
+          "bounds_max": [
+            -0.345,
+            0.63,
+            1.076
+          ],
+          "emissive_cloth_faces": 0
+        },
+        {
+          "name": "Stall_02_Orchard",
+          "title": "orchard and smokehouse",
+          "x_center": 0.0,
+          "tris": 614,
+          "faces": 308,
+          "stripe_count": 9,
+          "tab_faces_pentagon": true,
+          "stripe_colours": [
+            "cloth_cream",
+            "cloth_crimson"
+          ],
+          "stripe_hex": [
+            "#F8E4BE",
+            "#D5332B"
+          ],
+          "stripe_tab_counts": {
+            "cloth_crimson": 5,
+            "cloth_cream": 4
+          },
+          "stripe_sequence": [
+            "cloth_crimson",
+            "cloth_cream",
+            "cloth_crimson",
+            "cloth_cream",
+            "cloth_crimson",
+            "cloth_cream",
+            "cloth_crimson",
+            "cloth_cream",
+            "cloth_crimson"
+          ],
+          "roof_slope": 0.2381,
+          "roof_slope_deg": 13.39,
+          "roof_front_z": 0.926,
+          "roof_back_z": 1.076,
+          "counter_top_z": 0.546,
+          "wood_faces": 158,
+          "posts_found": 4,
+          "sign": "apple",
+          "sign_ok": true,
+          "sign_swatches": [
+            "apple_red",
+            "bark_dark",
+            "cloth_cream",
+            "cloth_crimson",
+            "leaf_green",
+            "rope_twine",
+            "wood_deep",
+            "wood_light"
+          ],
+          "bounds_min": [
+            -0.28,
+            -0.037,
+            0.126
+          ],
+          "bounds_max": [
+            0.28,
+            0.63,
+            1.076
+          ],
+          "emissive_cloth_faces": 0
+        },
+        {
+          "name": "Stall_03_Bladesmith",
+          "title": "bladesmith",
+          "x_center": 0.625,
+          "tris": 552,
+          "faces": 268,
+          "stripe_count": 7,
+          "tab_faces_pentagon": true,
+          "stripe_colours": [
+            "cloth_gold",
+            "cloth_purple"
+          ],
+          "stripe_hex": [
+            "#F6BA3E",
+            "#7C3FB8"
+          ],
+          "stripe_tab_counts": {
+            "cloth_purple": 4,
+            "cloth_gold": 3
+          },
+          "stripe_sequence": [
+            "cloth_purple",
+            "cloth_gold",
+            "cloth_purple",
+            "cloth_gold",
+            "cloth_purple",
+            "cloth_gold",
+            "cloth_purple"
+          ],
+          "roof_slope": 0.2381,
+          "roof_slope_deg": 13.39,
+          "roof_front_z": 0.926,
+          "roof_back_z": 1.076,
+          "counter_top_z": 0.546,
+          "wood_faces": 152,
+          "posts_found": 4,
+          "sign": "swords",
+          "sign_ok": true,
+          "sign_swatches": [
+            "cloth_gold",
+            "cloth_purple",
+            "grip_red",
+            "rope_twine",
+            "steel_bright",
+            "trim_gold",
+            "wood_deep",
+            "wood_light"
+          ],
+          "bounds_min": [
+            0.345,
+            -0.0335,
+            0.126
+          ],
+          "bounds_max": [
+            0.905,
+            0.63,
+            1.076
+          ],
+          "emissive_cloth_faces": 0
+        }
+      ],
+      "checks": [
+        "stalls_three",
+        "stall_awning_stripes",
+        "stall_colour_schemes_differ",
+        "stall_wooden_counter",
+        "stall_posts",
+        "stall_roof_slope",
+        "stall_signs"
+      ],
+      "status": "PASS"
+    },
+    "goods_as_real_collection_instances": {
+      "value": {
+        "total": 18,
+        "by_category": {
+          "crates_of_fruit": {
+            "instances": 5,
+            "realized_tris": 2190,
+            "realized_source_objects": 5,
+            "unique_source_meshes": 3,
+            "unique_source_collections": 3,
+            "source_collections": [
+              "Src_CrateFruit_Apples",
+              "Src_CrateFruit_Citrus",
+              "Src_CrateFruit_Mixed"
+            ],
+            "instance_names": [
+              "Goods_CrateFruit_01",
+              "Goods_CrateFruit_02",
+              "Goods_CrateFruit_03",
+              "Goods_CrateFruit_04",
+              "Goods_CrateFruit_05"
+            ]
+          },
+          "hanging_sausages": {
+            "instances": 3,
+            "realized_tris": 1374,
+            "realized_source_objects": 3,
+            "unique_source_meshes": 2,
+            "unique_source_collections": 2,
+            "source_collections": [
+              "Src_SausageString_A",
+              "Src_SausageString_B"
+            ],
+            "instance_names": [
+              "Goods_Sausages_01",
+              "Goods_Sausages_02",
+              "Goods_Sausages_03"
+            ]
+          },
+          "potion_jars": {
+            "instances": 6,
+            "realized_tris": 1022,
+            "realized_source_objects": 6,
+            "unique_source_meshes": 4,
+            "unique_source_collections": 4,
+            "source_collections": [
+              "Src_PotionJar_Cyan",
+              "Src_PotionJar_Green",
+              "Src_PotionJar_Hanging",
+              "Src_PotionJar_Magenta"
+            ],
+            "instance_names": [
+              "Goods_PotionJar_01",
+              "Goods_PotionJar_02",
+              "Goods_PotionJar_03",
+              "Goods_PotionJar_04",
+              "Goods_PotionJar_05",
+              "Goods_PotionJar_06"
+            ]
+          },
+          "stacked_weapons": {
+            "instances": 4,
+            "realized_tris": 1152,
+            "realized_source_objects": 4,
+            "unique_source_meshes": 3,
+            "unique_source_collections": 3,
+            "source_collections": [
+              "Src_WeaponStack_Axes",
+              "Src_WeaponStack_Shields",
+              "Src_WeaponStack_Swords"
+            ],
+            "instance_names": [
+              "Goods_WeaponStack_01",
+              "Goods_WeaponStack_02",
+              "Goods_WeaponStack_03",
+              "Goods_WeaponStack_04"
+            ]
+          }
+        },
+        "realized_triangles_total": 5738,
+        "source_collections": [
+          "Src_CrateFruit_Apples",
+          "Src_CrateFruit_Citrus",
+          "Src_CrateFruit_Mixed",
+          "Src_PotionJar_Cyan",
+          "Src_PotionJar_Green",
+          "Src_PotionJar_Hanging",
+          "Src_PotionJar_Magenta",
+          "Src_SausageString_A",
+          "Src_SausageString_B",
+          "Src_WeaponStack_Axes",
+          "Src_WeaponStack_Shields",
+          "Src_WeaponStack_Swords"
+        ],
+        "source_mesh_datablocks": 12
+      },
+      "checks": [
+        "goods_instances_real_collection",
+        "goods_sources_excluded",
+        "goods_category_counts",
+        "goods_shared_data",
+        "goods_contents",
+        "glb_goods_instances_realized"
+      ],
+      "status": "PASS"
+    },
+    "hunched_goblin_at_most_3000_triangles": {
+      "value": {
+        "triangles": 2880,
+        "limit": 3000
+      },
+      "checks": [
+        "goblin_triangle_budget",
+        "goblin_materials_green_dominant",
+        "goblin_hunched_posture",
+        "goblin_long_hooked_nose",
+        "goblin_ears_cap_apron",
+        "goblin_flat_shaded"
+      ],
+      "status": "PASS"
+    },
+    "ten_emissive_lanterns_on_catenary": {
+      "value": {
+        "formula": "z(x) = a * cosh((x - x0) / a) + c",
+        "a_m": 1.75,
+        "x0_m": 0.0,
+        "c_m": -0.508586,
+        "poles": {
+          "x": [
+            -0.94,
+            0.94
+          ],
+          "y": 0.42,
+          "cord_attachment_z_m": 1.5
+        },
+        "lowest_point_of_catenary_curve": {
+          "x_m": 0.0,
+          "y_m": 0.42,
+          "z_m": 1.241414,
+          "note": "vertex of the string at x = x0; sag depth is measured from the pole attachment height to this point"
+        },
+        "lowest_lantern_centre": {
+          "name": "Lantern_05",
+          "x_m": -0.085455,
+          "y_m": 0.42,
+          "z_m": 1.243501,
+          "note": "lanterns sit at x = x0 +/- 0.0855 m so the lowest two centres are 2.1 mm above the curve vertex"
+        },
+        "sag_depth_m": 0.258586,
+        "sag_depth_definition": "pole cord attachment z (1.500 m) minus lowest point z of the catenary at x = 0",
+        "max_lantern_residual_m": 3.1383651011296365e-08,
+        "refit": {
+          "a_m": 1.75,
+          "x0_m": 0.0,
+          "c_m": -0.508589,
+          "max_residual_m": 3.7257289520198356e-07
+        }
+      },
+      "checks": [
+        "lantern_count_exactly_10",
+        "lantern_centres_on_catenary",
+        "lantern_catenary_refit",
+        "lantern_poles",
+        "lantern_cord_follows_catenary",
+        "lanterns_emissive_paper",
+        "lantern_sag_reported"
+      ],
+      "status": "PASS"
+    },
+    "campfire_with_animated_flickering_light": {
+      "value": {
+        "light": {
+          "light": "Light_Campfire",
+          "type": "POINT",
+          "object_type": "LIGHT",
+          "world_location": [
+            0.55,
+            -0.55,
+            0.706
+          ],
+          "shadow_soft_size_m": 0.07,
+          "parent_in_diorama": true,
+          "action": "Light_Campfire_Flicker",
+          "fcurves": 4,
+          "key_frames": [
+            1,
+            5,
+            9,
+            13,
+            17,
+            21,
+            25,
+            29,
+            33,
+            37,
+            41,
+            45,
+            49
+          ],
+          "energy_key_count": 13,
+          "energy_key_min_w": 150.0,
+          "energy_key_max_w": 250.0,
+          "energy_samples_1_49": {
+            "min_w": 150.0,
+            "max_w": 250.0,
+            "mean_w": 192.336
+          },
+          "colour_r_g_b_ranges": [
+            [
+              1.0,
+              1.0
+            ],
+            [
+              0.4382,
+              0.5853
+            ],
+            [
+              0.1103,
+              0.222
+            ]
+          ],
+          "warm_r_gt_g_gt_b": true,
+          "loop_delta_max": 0.0,
+          "interpolation": [
+            "LINEAR"
+          ],
+          "energy_at_frame1_w": 230.783,
+          "energy_at_frame49_w": 230.783
+        },
+        "clip": [
+          {
+            "name": "Campfire_Flicker_48f",
+            "duration_s": 2.0,
+            "channels": 9,
+            "t_range": [
+              0.0,
+              2.0
+            ],
+            "channel_table": [
+              {
+                "node": "Campfire_Flame_Inner",
+                "path": "translation",
+                "interpolation": "LINEAR",
+                "keys": 49,
+                "t0": 0.0,
+                "t1": 2.0,
+                "first_last_diff": 0.0
+              },
+              {
+                "node": "Campfire_Flame_Inner",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keys": 49,
+                "t0": 0.0,
+                "t1": 2.0,
+                "first_last_diff": 0.0
+              },
+              {
+                "node": "Campfire_Flame_Inner",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keys": 49,
+                "t0": 0.0,
+                "t1": 2.0,
+                "first_last_diff": 0.0
+              },
+              {
+                "node": "Campfire_Flame_Mid",
+                "path": "translation",
+                "interpolation": "LINEAR",
+                "keys": 49,
+                "t0": 0.0,
+                "t1": 2.0,
+                "first_last_diff": 0.0
+              },
+              {
+                "node": "Campfire_Flame_Mid",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keys": 49,
+                "t0": 0.0,
+                "t1": 2.0,
+                "first_last_diff": 0.0
+              },
+              {
+                "node": "Campfire_Flame_Mid",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keys": 49,
+                "t0": 0.0,
+                "t1": 2.0,
+                "first_last_diff": 0.0
+              },
+              {
+                "node": "Campfire_Flame_Outer",
+                "path": "translation",
+                "interpolation": "LINEAR",
+                "keys": 49,
+                "t0": 0.0,
+                "t1": 2.0,
+                "first_last_diff": 0.0
+              },
+              {
+                "node": "Campfire_Flame_Outer",
+                "path": "rotation",
+                "interpolation": "LINEAR",
+                "keys": 49,
+                "t0": 0.0,
+                "t1": 2.0,
+                "first_last_diff": 0.0
+              },
+              {
+                "node": "Campfire_Flame_Outer",
+                "path": "scale",
+                "interpolation": "LINEAR",
+                "keys": 49,
+                "t0": 0.0,
+                "t1": 2.0,
+                "first_last_diff": 0.0
+              }
+            ],
+            "ok": true
+          }
+        ]
+      },
+      "checks": [
+        "campfire_stone_ring",
+        "campfire_crossed_logs",
+        "campfire_three_flame_layers",
+        "flames_animated_loop",
+        "campfire_point_light_animated",
+        "glb_campfire_clip"
+      ],
+      "status": "PASS"
+    },
+    "single_shared_palette_atlas_one_or_two_materials": {
+      "value": {
+        "count": 2,
+        "names": [
+          "M_Palette",
+          "M_Palette_Emissive"
+        ],
+        "image_textures": 1,
+        "atlas": "256 x 256 PNG, 16 x 16 gradient swatch cells",
+        "studio_meshes": 0
+      },
+      "checks": [
+        "atlas_png_256",
+        "atlas_swatch_table",
+        "atlas_cell_colours_match_table",
+        "atlas_packed_in_blend",
+        "materials_two_max",
+        "materials_only_two_in_file",
+        "materials_texture_wiring",
+        "studio_has_no_meshes",
+        "uv_layers_everywhere",
+        "uv_faces_inside_swatch_cells",
+        "glb_two_materials_textured"
+      ],
+      "status": "PASS"
+    },
+    "flat_shaded_low_poly_under_40k": {
+      "value": {
+        "diorama_evaluated": 20814,
+        "glb": 20814,
+        "subtotals": {
+          "base_slab": 28,
+          "cobblestones": 5060,
+          "stalls": 1696,
+          "goods_realized": 5738,
+          "goblin": 2880,
+          "lantern_string": 2888,
+          "campfire": 584,
+          "clutter_props": 1940
+        },
+        "scope": "Diorama collection meshes with 18 goods collection instances realized (base slab + 115 cobbles + 3 stalls + goods + goblin + lantern poles/cord/10 lanterns + campfire ring/logs/3 flames + 7 clutter props); Studio has 0 meshes"
+      },
+      "checks": [
+        "flat_shading_blend",
+        "triangles_evaluated",
+        "glb_triangles_match",
+        "glb_uvs_and_normals"
+      ],
+      "status": "PASS"
+    },
+    "viewer_friendly_glb": {
+      "value": {
+        "bytes": 1691924,
+        "mb": 1.614,
+        "nodes": 164,
+        "mesh_nodes": 163,
+        "meshes": 163,
+        "primitives": 182,
+        "triangles": 20814,
+        "materials": [
+          {
+            "name": "M_Palette",
+            "baseColorTexture": {
+              "index": 0
+            },
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.8199999928474426,
+            "emissiveTexture": null,
+            "emissiveFactor": [
+              0,
+              0,
+              0
+            ],
+            "emissiveStrength": 1.0,
+            "doubleSided": true,
+            "alphaMode": "OPAQUE"
+          },
+          {
+            "name": "M_Palette_Emissive",
+            "baseColorTexture": {
+              "index": 2
+            },
+            "baseColorFactor": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "metallicFactor": 0,
+            "roughnessFactor": 0.550000011920929,
+            "emissiveTexture": {
+              "index": 1
+            },
+            "emissiveFactor": [
+              1,
+              1,
+              1
+            ],
+            "emissiveStrength": 2.5999999046325684,
+            "doubleSided": true,
+            "alphaMode": "OPAQUE"
+          }
+        ],
+        "textures": 3,
+        "images": [
+          {
+            "name": "palette_atlas",
+            "mimeType": "image/png",
+            "embedded_bytes": 10599,
+            "width": 256,
+            "height": 256,
+            "bit_depth": 8,
+            "matches_atlas_file": true
+          }
+        ],
+        "animations": [
+          {
+            "name": "Campfire_Flicker_48f",
+            "duration_s": 2.0,
+            "channels": 9
+          }
+        ]
+      },
+      "checks": [
+        "glb_container_and_size",
+        "glb_triangles_match",
+        "glb_goods_instances_realized",
+        "glb_two_materials_textured",
+        "glb_uvs_and_normals",
+        "glb_bounds_y_up",
+        "glb_campfire_clip",
+        "glb_no_studio"
+      ],
+      "status": "PASS"
+    },
+    "manifest_renders_card": {
+      "value": {
+        "manifest": {
+          "title": "Twilight Bazaar",
+          "description": "Twilight Bazaar: a low-poly goblin market on a 2 x 1.5 m cobblestone plinth. Three striped stalls sell fruit crates, hanging sausages, glowing potion jars and stacked weapons as 18 collection instances, while a hunched goblin hawks wares under ten catenary lanterns and a flickering campfire.",
+          "tags": [
+            "Low-poly diorama",
+            "Fantasy market",
+            "Cobblestone",
+            "Game-ready palette",
+            "Animated"
+          ],
+          "shape": "wide",
+          "accent": "#F6A23C",
+          "viewer": {
+            "defaultView": "hero",
+            "exposure": 1.05,
+            "bloom": 0.42,
+            "bloomThreshold": 0.85,
+            "environmentIntensity": 0.7,
+            "heroDirection": [
+              0.364,
+              0.233,
+              0.902
+            ]
+          }
+        },
+        "renders": {
+          "hero.png": {
+            "width": 1600,
+            "height": 1000,
+            "bytes": 1663257
+          },
+          "detail.png": {
+            "width": 1600,
+            "height": 1000,
+            "bytes": 1824797
+          },
+          "lanterns.png": {
+            "width": 1400,
+            "height": 1000,
+            "bytes": 1567117
+          },
+          "palette.png": {
+            "width": 512,
+            "height": 512,
+            "bytes": 17481
+          },
+          "wireframe.png": {
+            "width": 1600,
+            "height": 1000,
+            "bytes": 1903535
+          }
+        },
+        "hero_pixels": {
+          "corners_rgb": [
+            [
+              37,
+              18,
+              46
+            ],
+            [
+              76,
+              46,
+              49
+            ],
+            [
+              13,
+              8,
+              22
+            ],
+            [
+              20,
+              12,
+              22
+            ]
+          ],
+          "corner_max_channel": 76,
+          "content_fraction": 0.2614,
+          "content_margins_pct": {
+            "left": 20.62,
+            "right": 20.5,
+            "top": 7.8,
+            "bottom": 11.7
+          },
+          "mean_luminance_corner_patch": 0.0983,
+          "mean_luminance_inside_content": 0.6522
+        }
+      },
+      "checks": [
+        "manifest_fields",
+        "manifest_hero_direction_matches_camera",
+        "hero_camera_fitted",
+        "supporting_cameras",
+        "renders_exist_with_sizes",
+        "hero_render_readable_dark_twilight",
+        "palette_preview_matches_atlas",
+        "supporting_renders_content",
+        "thumbnail_webp_16x10",
+        "studio_setup"
+      ],
+      "status": "PASS"
+    }
+  },
+  "measurements": {
+    "palette": {
+      "atlas_file": "assets/palette_atlas.png",
+      "atlas_bytes": 10599,
+      "defined_swatches": 164,
+      "spare_cells": 92,
+      "materials": [
+        {
+          "name": "M_Palette",
+          "base_colour_from_atlas": true,
+          "emission_from_atlas": false,
+          "emission_strength": 0.0,
+          "roughness": 0.82,
+          "image_texture_nodes": 1,
+          "polys": 10441,
+          "ok": true
+        },
+        {
+          "name": "M_Palette_Emissive",
+          "base_colour_from_atlas": true,
+          "emission_from_atlas": true,
+          "emission_strength": 2.6,
+          "roughness": 0.55,
+          "image_texture_nodes": 1,
+          "polys": 668,
+          "ok": true
+        }
+      ],
+      "uv_polygons_checked": 11109,
+      "uv_loops": 41018,
+      "uv_range": [
+        0.00812,
+        0.99187
+      ],
+      "uv_min_cell_inset": 0.13
+    },
+    "base": {
+      "slab_bounds_min": [
+        -1.0,
+        -0.75,
+        0.0
+      ],
+      "slab_bounds_max": [
+        1.0,
+        0.75,
+        0.1
+      ],
+      "mortar_top_faces": 1,
+      "chamfer_faces": 4,
+      "earth_side_faces": 13
+    },
+    "cobbles": {
+      "count": 115,
+      "heights_m": {
+        "min": 0.01207,
+        "max": 0.02972,
+        "mean": 0.02126,
+        "stdev": 0.00491,
+        "distinct": 114,
+        "below_0.021": 54,
+        "at_or_above_0.021": 61
+      },
+      "gap_fraction": 0.3738,
+      "field_x": [
+        -0.9566,
+        0.95
+      ],
+      "field_y": [
+        -0.7027,
+        0.7032
+      ],
+      "tones": {
+        "cobble_grey": 34,
+        "cobble_sand": 16,
+        "cobble_blue": 13,
+        "cobble_moss": 11,
+        "cobble_slate": 20,
+        "cobble_rose": 13,
+        "cobble_dark": 8
+      },
+      "tris_subtotal": 5060,
+      "stones": [
+        {
+          "index": 1,
+          "name": "Cobble_001",
+          "height_m": 0.02004,
+          "stored_height_m": 0.02004,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.8885,
+          "y": -0.64,
+          "w": 0.1361,
+          "d": 0.1187,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 2,
+          "name": "Cobble_002",
+          "height_m": 0.02106,
+          "stored_height_m": 0.02106,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.7213,
+          "y": -0.6426,
+          "w": 0.1335,
+          "d": 0.1103,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 3,
+          "name": "Cobble_003",
+          "height_m": 0.01906,
+          "stored_height_m": 0.01906,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.565,
+          "y": -0.6422,
+          "w": 0.1367,
+          "d": 0.1117,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 4,
+          "name": "Cobble_004",
+          "height_m": 0.02144,
+          "stored_height_m": 0.02144,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.4053,
+          "y": -0.642,
+          "w": 0.1242,
+          "d": 0.1102,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 5,
+          "name": "Cobble_005",
+          "height_m": 0.01757,
+          "stored_height_m": 0.01757,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.2393,
+          "y": -0.6469,
+          "w": 0.1354,
+          "d": 0.1047,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 6,
+          "name": "Cobble_006",
+          "height_m": 0.02278,
+          "stored_height_m": 0.02278,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.0777,
+          "y": -0.6451,
+          "w": 0.1254,
+          "d": 0.1106,
+          "swatch": "cobble_moss"
+        },
+        {
+          "index": 7,
+          "name": "Cobble_007",
+          "height_m": 0.02547,
+          "stored_height_m": 0.02547,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.0832,
+          "y": -0.6453,
+          "w": 0.1272,
+          "d": 0.1104,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 8,
+          "name": "Cobble_008",
+          "height_m": 0.01758,
+          "stored_height_m": 0.01758,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.243,
+          "y": -0.6404,
+          "w": 0.1233,
+          "d": 0.1068,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 9,
+          "name": "Cobble_009",
+          "height_m": 0.01512,
+          "stored_height_m": 0.01512,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.401,
+          "y": -0.6424,
+          "w": 0.1255,
+          "d": 0.1103,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 10,
+          "name": "Cobble_010",
+          "height_m": 0.02618,
+          "stored_height_m": 0.02618,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.5633,
+          "y": -0.6424,
+          "w": 0.1242,
+          "d": 0.1118,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 11,
+          "name": "Cobble_011",
+          "height_m": 0.01481,
+          "stored_height_m": 0.01481,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.7196,
+          "y": -0.6469,
+          "w": 0.1321,
+          "d": 0.1116,
+          "swatch": "cobble_moss"
+        },
+        {
+          "index": 12,
+          "name": "Cobble_012",
+          "height_m": 0.01631,
+          "stored_height_m": 0.01631,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.8861,
+          "y": -0.6453,
+          "w": 0.1247,
+          "d": 0.1093,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 13,
+          "name": "Cobble_013",
+          "height_m": 0.02972,
+          "stored_height_m": 0.02972,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.8741,
+          "y": -0.4989,
+          "w": 0.149,
+          "d": 0.1095,
+          "swatch": "cobble_moss"
+        },
+        {
+          "index": 14,
+          "name": "Cobble_014",
+          "height_m": 0.02257,
+          "stored_height_m": 0.02257,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.6988,
+          "y": -0.4965,
+          "w": 0.148,
+          "d": 0.1049,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 15,
+          "name": "Cobble_015",
+          "height_m": 0.01882,
+          "stored_height_m": 0.01882,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.5303,
+          "y": -0.504,
+          "w": 0.1479,
+          "d": 0.1179,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 16,
+          "name": "Cobble_016",
+          "height_m": 0.01688,
+          "stored_height_m": 0.01689,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.3479,
+          "y": -0.5015,
+          "w": 0.1363,
+          "d": 0.1144,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 17,
+          "name": "Cobble_017",
+          "height_m": 0.01574,
+          "stored_height_m": 0.01574,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.1754,
+          "y": -0.5009,
+          "w": 0.1402,
+          "d": 0.1154,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 18,
+          "name": "Cobble_018",
+          "height_m": 0.01973,
+          "stored_height_m": 0.01973,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.0025,
+          "y": -0.5022,
+          "w": 0.1403,
+          "d": 0.1077,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 19,
+          "name": "Cobble_019",
+          "height_m": 0.02599,
+          "stored_height_m": 0.02599,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.1721,
+          "y": -0.504,
+          "w": 0.1509,
+          "d": 0.1207,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 20,
+          "name": "Cobble_020",
+          "height_m": 0.02772,
+          "stored_height_m": 0.02772,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.3501,
+          "y": -0.4972,
+          "w": 0.1457,
+          "d": 0.1104,
+          "swatch": "cobble_moss"
+        },
+        {
+          "index": 21,
+          "name": "Cobble_021",
+          "height_m": 0.01439,
+          "stored_height_m": 0.01439,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.524,
+          "y": -0.4985,
+          "w": 0.134,
+          "d": 0.1077,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 22,
+          "name": "Cobble_022",
+          "height_m": 0.02318,
+          "stored_height_m": 0.02318,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.7027,
+          "y": -0.498,
+          "w": 0.1491,
+          "d": 0.1085,
+          "swatch": "cobble_dark"
+        },
+        {
+          "index": 23,
+          "name": "Cobble_023",
+          "height_m": 0.01287,
+          "stored_height_m": 0.01287,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.8777,
+          "y": -0.4986,
+          "w": 0.141,
+          "d": 0.1093,
+          "swatch": "cobble_dark"
+        },
+        {
+          "index": 24,
+          "name": "Cobble_024",
+          "height_m": 0.02027,
+          "stored_height_m": 0.02027,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.8866,
+          "y": -0.3545,
+          "w": 0.1248,
+          "d": 0.1069,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 25,
+          "name": "Cobble_025",
+          "height_m": 0.0291,
+          "stored_height_m": 0.0291,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.722,
+          "y": -0.3601,
+          "w": 0.1258,
+          "d": 0.1103,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 26,
+          "name": "Cobble_026",
+          "height_m": 0.02639,
+          "stored_height_m": 0.02639,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.56,
+          "y": -0.3563,
+          "w": 0.1322,
+          "d": 0.1104,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 27,
+          "name": "Cobble_027",
+          "height_m": 0.01872,
+          "stored_height_m": 0.01872,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.4019,
+          "y": -0.3569,
+          "w": 0.1215,
+          "d": 0.1152,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 28,
+          "name": "Cobble_028",
+          "height_m": 0.01386,
+          "stored_height_m": 0.01386,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.2385,
+          "y": -0.3541,
+          "w": 0.1289,
+          "d": 0.1121,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 29,
+          "name": "Cobble_029",
+          "height_m": 0.02078,
+          "stored_height_m": 0.02078,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.0791,
+          "y": -0.3578,
+          "w": 0.1275,
+          "d": 0.115,
+          "swatch": "cobble_moss"
+        },
+        {
+          "index": 30,
+          "name": "Cobble_030",
+          "height_m": 0.02645,
+          "stored_height_m": 0.02645,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.0793,
+          "y": -0.3565,
+          "w": 0.126,
+          "d": 0.11,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 31,
+          "name": "Cobble_031",
+          "height_m": 0.02916,
+          "stored_height_m": 0.02916,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.2449,
+          "y": -0.3577,
+          "w": 0.1263,
+          "d": 0.1144,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 32,
+          "name": "Cobble_032",
+          "height_m": 0.01318,
+          "stored_height_m": 0.01318,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.4006,
+          "y": -0.3592,
+          "w": 0.123,
+          "d": 0.1048,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 33,
+          "name": "Cobble_033",
+          "height_m": 0.02214,
+          "stored_height_m": 0.02215,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.5586,
+          "y": -0.3562,
+          "w": 0.1299,
+          "d": 0.1142,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 34,
+          "name": "Cobble_034",
+          "height_m": 0.01359,
+          "stored_height_m": 0.01359,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.7227,
+          "y": -0.3565,
+          "w": 0.1231,
+          "d": 0.1133,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 35,
+          "name": "Cobble_035",
+          "height_m": 0.0122,
+          "stored_height_m": 0.0122,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.8867,
+          "y": -0.3582,
+          "w": 0.1213,
+          "d": 0.105,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 36,
+          "name": "Cobble_036",
+          "height_m": 0.01629,
+          "stored_height_m": 0.01629,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.876,
+          "y": -0.216,
+          "w": 0.1453,
+          "d": 0.117,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 37,
+          "name": "Cobble_037",
+          "height_m": 0.02955,
+          "stored_height_m": 0.02955,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.7022,
+          "y": -0.2129,
+          "w": 0.1397,
+          "d": 0.1208,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 38,
+          "name": "Cobble_038",
+          "height_m": 0.02181,
+          "stored_height_m": 0.02181,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.5246,
+          "y": -0.2121,
+          "w": 0.1453,
+          "d": 0.106,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 39,
+          "name": "Cobble_039",
+          "height_m": 0.02779,
+          "stored_height_m": 0.02779,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.3493,
+          "y": -0.2159,
+          "w": 0.1449,
+          "d": 0.1053,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 40,
+          "name": "Cobble_040",
+          "height_m": 0.02665,
+          "stored_height_m": 0.02665,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.177,
+          "y": -0.2118,
+          "w": 0.1484,
+          "d": 0.1045,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 41,
+          "name": "Cobble_041",
+          "height_m": 0.02724,
+          "stored_height_m": 0.02724,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.0004,
+          "y": -0.2117,
+          "w": 0.1397,
+          "d": 0.1142,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 42,
+          "name": "Cobble_042",
+          "height_m": 0.02163,
+          "stored_height_m": 0.02163,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.1787,
+          "y": -0.2128,
+          "w": 0.1477,
+          "d": 0.1141,
+          "swatch": "cobble_dark"
+        },
+        {
+          "index": 43,
+          "name": "Cobble_043",
+          "height_m": 0.02409,
+          "stored_height_m": 0.02409,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.3551,
+          "y": -0.212,
+          "w": 0.1371,
+          "d": 0.1087,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 44,
+          "name": "Cobble_044",
+          "height_m": 0.02764,
+          "stored_height_m": 0.02764,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.5305,
+          "y": -0.2118,
+          "w": 0.137,
+          "d": 0.112,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 45,
+          "name": "Cobble_045",
+          "height_m": 0.01524,
+          "stored_height_m": 0.01524,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.7052,
+          "y": -0.2185,
+          "w": 0.14,
+          "d": 0.1188,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 46,
+          "name": "Cobble_046",
+          "height_m": 0.01701,
+          "stored_height_m": 0.01701,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.8732,
+          "y": -0.2145,
+          "w": 0.1392,
+          "d": 0.1049,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 47,
+          "name": "Cobble_047",
+          "height_m": 0.02887,
+          "stored_height_m": 0.02887,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.885,
+          "y": -0.0753,
+          "w": 0.123,
+          "d": 0.1141,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 48,
+          "name": "Cobble_048",
+          "height_m": 0.02644,
+          "stored_height_m": 0.02644,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.7202,
+          "y": -0.0729,
+          "w": 0.1276,
+          "d": 0.112,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 49,
+          "name": "Cobble_049",
+          "height_m": 0.01414,
+          "stored_height_m": 0.01414,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.5612,
+          "y": -0.0743,
+          "w": 0.1355,
+          "d": 0.1098,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 50,
+          "name": "Cobble_050",
+          "height_m": 0.02261,
+          "stored_height_m": 0.02261,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.4018,
+          "y": -0.0715,
+          "w": 0.1222,
+          "d": 0.103,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 51,
+          "name": "Cobble_051",
+          "height_m": 0.01827,
+          "stored_height_m": 0.01827,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.2428,
+          "y": -0.0682,
+          "w": 0.1281,
+          "d": 0.1129,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 52,
+          "name": "Cobble_052",
+          "height_m": 0.02453,
+          "stored_height_m": 0.02453,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.0802,
+          "y": -0.0717,
+          "w": 0.1311,
+          "d": 0.1121,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 53,
+          "name": "Cobble_053",
+          "height_m": 0.02131,
+          "stored_height_m": 0.02131,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.0765,
+          "y": -0.0677,
+          "w": 0.1327,
+          "d": 0.1078,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 54,
+          "name": "Cobble_054",
+          "height_m": 0.01719,
+          "stored_height_m": 0.01719,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.2416,
+          "y": -0.0685,
+          "w": 0.1338,
+          "d": 0.113,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 55,
+          "name": "Cobble_055",
+          "height_m": 0.0247,
+          "stored_height_m": 0.0247,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.4037,
+          "y": -0.0706,
+          "w": 0.1278,
+          "d": 0.1077,
+          "swatch": "cobble_moss"
+        },
+        {
+          "index": 56,
+          "name": "Cobble_056",
+          "height_m": 0.02956,
+          "stored_height_m": 0.02956,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.5597,
+          "y": -0.073,
+          "w": 0.1321,
+          "d": 0.1137,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 57,
+          "name": "Cobble_057",
+          "height_m": 0.02432,
+          "stored_height_m": 0.02432,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.7266,
+          "y": -0.0715,
+          "w": 0.1291,
+          "d": 0.1146,
+          "swatch": "cobble_dark"
+        },
+        {
+          "index": 58,
+          "name": "Cobble_058",
+          "height_m": 0.02308,
+          "stored_height_m": 0.02308,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.8868,
+          "y": -0.0704,
+          "w": 0.1217,
+          "d": 0.1153,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 59,
+          "name": "Cobble_059",
+          "height_m": 0.01446,
+          "stored_height_m": 0.01446,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.8786,
+          "y": 0.0751,
+          "w": 0.1491,
+          "d": 0.1197,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 60,
+          "name": "Cobble_060",
+          "height_m": 0.01548,
+          "stored_height_m": 0.01548,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.6993,
+          "y": 0.0728,
+          "w": 0.1495,
+          "d": 0.1093,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 61,
+          "name": "Cobble_061",
+          "height_m": 0.01636,
+          "stored_height_m": 0.01636,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.5288,
+          "y": 0.0716,
+          "w": 0.1407,
+          "d": 0.1088,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 62,
+          "name": "Cobble_062",
+          "height_m": 0.02081,
+          "stored_height_m": 0.02081,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.3503,
+          "y": 0.0695,
+          "w": 0.1468,
+          "d": 0.1135,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 63,
+          "name": "Cobble_063",
+          "height_m": 0.02596,
+          "stored_height_m": 0.02596,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.1758,
+          "y": 0.0749,
+          "w": 0.1442,
+          "d": 0.1076,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 64,
+          "name": "Cobble_064",
+          "height_m": 0.01263,
+          "stored_height_m": 0.01264,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.0032,
+          "y": 0.0752,
+          "w": 0.1505,
+          "d": 0.1111,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 65,
+          "name": "Cobble_065",
+          "height_m": 0.02064,
+          "stored_height_m": 0.02064,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.1732,
+          "y": 0.0684,
+          "w": 0.1378,
+          "d": 0.1186,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 66,
+          "name": "Cobble_066",
+          "height_m": 0.01462,
+          "stored_height_m": 0.01462,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.3464,
+          "y": 0.0735,
+          "w": 0.1494,
+          "d": 0.1152,
+          "swatch": "cobble_dark"
+        },
+        {
+          "index": 67,
+          "name": "Cobble_067",
+          "height_m": 0.01551,
+          "stored_height_m": 0.01551,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.5284,
+          "y": 0.0699,
+          "w": 0.1436,
+          "d": 0.1031,
+          "swatch": "cobble_moss"
+        },
+        {
+          "index": 68,
+          "name": "Cobble_068",
+          "height_m": 0.02521,
+          "stored_height_m": 0.02521,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.7005,
+          "y": 0.0676,
+          "w": 0.1374,
+          "d": 0.1128,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 69,
+          "name": "Cobble_069",
+          "height_m": 0.0277,
+          "stored_height_m": 0.0277,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.8776,
+          "y": 0.0724,
+          "w": 0.1418,
+          "d": 0.1152,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 70,
+          "name": "Cobble_070",
+          "height_m": 0.01977,
+          "stored_height_m": 0.01977,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.883,
+          "y": 0.2168,
+          "w": 0.1321,
+          "d": 0.1032,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 71,
+          "name": "Cobble_071",
+          "height_m": 0.02695,
+          "stored_height_m": 0.02695,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.7269,
+          "y": 0.2155,
+          "w": 0.1278,
+          "d": 0.1137,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 72,
+          "name": "Cobble_072",
+          "height_m": 0.02198,
+          "stored_height_m": 0.02198,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.5622,
+          "y": 0.2132,
+          "w": 0.1315,
+          "d": 0.1082,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 73,
+          "name": "Cobble_073",
+          "height_m": 0.02085,
+          "stored_height_m": 0.02085,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.4065,
+          "y": 0.2113,
+          "w": 0.1281,
+          "d": 0.1178,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 74,
+          "name": "Cobble_074",
+          "height_m": 0.02749,
+          "stored_height_m": 0.02749,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.2398,
+          "y": 0.2125,
+          "w": 0.1259,
+          "d": 0.1136,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 75,
+          "name": "Cobble_075",
+          "height_m": 0.02618,
+          "stored_height_m": 0.02618,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.0837,
+          "y": 0.2113,
+          "w": 0.1277,
+          "d": 0.1154,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 76,
+          "name": "Cobble_076",
+          "height_m": 0.01544,
+          "stored_height_m": 0.01544,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.0832,
+          "y": 0.2152,
+          "w": 0.1319,
+          "d": 0.1121,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 77,
+          "name": "Cobble_077",
+          "height_m": 0.0275,
+          "stored_height_m": 0.02751,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.2378,
+          "y": 0.2166,
+          "w": 0.1261,
+          "d": 0.1046,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 78,
+          "name": "Cobble_078",
+          "height_m": 0.01304,
+          "stored_height_m": 0.01304,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.4065,
+          "y": 0.2162,
+          "w": 0.1327,
+          "d": 0.1157,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 79,
+          "name": "Cobble_079",
+          "height_m": 0.01726,
+          "stored_height_m": 0.01726,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.5613,
+          "y": 0.2132,
+          "w": 0.1316,
+          "d": 0.1022,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 80,
+          "name": "Cobble_080",
+          "height_m": 0.01697,
+          "stored_height_m": 0.01697,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.7194,
+          "y": 0.2176,
+          "w": 0.1363,
+          "d": 0.1153,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 81,
+          "name": "Cobble_081",
+          "height_m": 0.02088,
+          "stored_height_m": 0.02088,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.8828,
+          "y": 0.213,
+          "w": 0.1248,
+          "d": 0.1082,
+          "swatch": "cobble_moss"
+        },
+        {
+          "index": 82,
+          "name": "Cobble_082",
+          "height_m": 0.02324,
+          "stored_height_m": 0.02324,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.8738,
+          "y": 0.3604,
+          "w": 0.1382,
+          "d": 0.1055,
+          "swatch": "cobble_dark"
+        },
+        {
+          "index": 83,
+          "name": "Cobble_083",
+          "height_m": 0.0165,
+          "stored_height_m": 0.0165,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.6981,
+          "y": 0.3555,
+          "w": 0.1388,
+          "d": 0.108,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 84,
+          "name": "Cobble_084",
+          "height_m": 0.02213,
+          "stored_height_m": 0.02213,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.5269,
+          "y": 0.3587,
+          "w": 0.1389,
+          "d": 0.1078,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 85,
+          "name": "Cobble_085",
+          "height_m": 0.02736,
+          "stored_height_m": 0.02736,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.349,
+          "y": 0.3558,
+          "w": 0.147,
+          "d": 0.1079,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 86,
+          "name": "Cobble_086",
+          "height_m": 0.01941,
+          "stored_height_m": 0.01941,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.1779,
+          "y": 0.3556,
+          "w": 0.145,
+          "d": 0.1172,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 87,
+          "name": "Cobble_087",
+          "height_m": 0.01207,
+          "stored_height_m": 0.01207,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.0032,
+          "y": 0.3548,
+          "w": 0.1383,
+          "d": 0.1094,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 88,
+          "name": "Cobble_088",
+          "height_m": 0.01513,
+          "stored_height_m": 0.01513,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.174,
+          "y": 0.3577,
+          "w": 0.1469,
+          "d": 0.1131,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 89,
+          "name": "Cobble_089",
+          "height_m": 0.02447,
+          "stored_height_m": 0.02447,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.351,
+          "y": 0.3578,
+          "w": 0.1358,
+          "d": 0.1125,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 90,
+          "name": "Cobble_090",
+          "height_m": 0.01536,
+          "stored_height_m": 0.01536,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.5276,
+          "y": 0.3598,
+          "w": 0.1494,
+          "d": 0.1086,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 91,
+          "name": "Cobble_091",
+          "height_m": 0.02555,
+          "stored_height_m": 0.02555,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.7005,
+          "y": 0.359,
+          "w": 0.1416,
+          "d": 0.1079,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 92,
+          "name": "Cobble_092",
+          "height_m": 0.02516,
+          "stored_height_m": 0.02516,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.8799,
+          "y": 0.3564,
+          "w": 0.1393,
+          "d": 0.1203,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 93,
+          "name": "Cobble_093",
+          "height_m": 0.01756,
+          "stored_height_m": 0.01756,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.8831,
+          "y": 0.4975,
+          "w": 0.1268,
+          "d": 0.1082,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 94,
+          "name": "Cobble_094",
+          "height_m": 0.0256,
+          "stored_height_m": 0.0256,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.7259,
+          "y": 0.5023,
+          "w": 0.1316,
+          "d": 0.1055,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 95,
+          "name": "Cobble_095",
+          "height_m": 0.02737,
+          "stored_height_m": 0.02737,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.5586,
+          "y": 0.4972,
+          "w": 0.1304,
+          "d": 0.1165,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 96,
+          "name": "Cobble_096",
+          "height_m": 0.0164,
+          "stored_height_m": 0.0164,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.4056,
+          "y": 0.4995,
+          "w": 0.1263,
+          "d": 0.1138,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 97,
+          "name": "Cobble_097",
+          "height_m": 0.02612,
+          "stored_height_m": 0.02612,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.2395,
+          "y": 0.5023,
+          "w": 0.1332,
+          "d": 0.1101,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 98,
+          "name": "Cobble_098",
+          "height_m": 0.02399,
+          "stored_height_m": 0.02399,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.0801,
+          "y": 0.4968,
+          "w": 0.1243,
+          "d": 0.1058,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 99,
+          "name": "Cobble_099",
+          "height_m": 0.01659,
+          "stored_height_m": 0.01659,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.0826,
+          "y": 0.4968,
+          "w": 0.1255,
+          "d": 0.1124,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 100,
+          "name": "Cobble_100",
+          "height_m": 0.02069,
+          "stored_height_m": 0.02069,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.2423,
+          "y": 0.5016,
+          "w": 0.1329,
+          "d": 0.1092,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 101,
+          "name": "Cobble_101",
+          "height_m": 0.01687,
+          "stored_height_m": 0.01687,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.4023,
+          "y": 0.4991,
+          "w": 0.1353,
+          "d": 0.1092,
+          "swatch": "cobble_dark"
+        },
+        {
+          "index": 102,
+          "name": "Cobble_102",
+          "height_m": 0.0274,
+          "stored_height_m": 0.0274,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.5658,
+          "y": 0.4976,
+          "w": 0.1329,
+          "d": 0.1134,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 103,
+          "name": "Cobble_103",
+          "height_m": 0.02356,
+          "stored_height_m": 0.02356,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.7254,
+          "y": 0.5026,
+          "w": 0.1267,
+          "d": 0.1128,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 104,
+          "name": "Cobble_104",
+          "height_m": 0.02248,
+          "stored_height_m": 0.02248,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.8866,
+          "y": 0.4978,
+          "w": 0.1267,
+          "d": 0.1029,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 105,
+          "name": "Cobble_105",
+          "height_m": 0.02719,
+          "stored_height_m": 0.02719,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.8733,
+          "y": 0.6451,
+          "w": 0.1374,
+          "d": 0.1049,
+          "swatch": "cobble_sand"
+        },
+        {
+          "index": 106,
+          "name": "Cobble_106",
+          "height_m": 0.0214,
+          "stored_height_m": 0.0214,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.7056,
+          "y": 0.6403,
+          "w": 0.1445,
+          "d": 0.1127,
+          "swatch": "cobble_moss"
+        },
+        {
+          "index": 107,
+          "name": "Cobble_107",
+          "height_m": 0.02115,
+          "stored_height_m": 0.02115,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.5262,
+          "y": 0.6456,
+          "w": 0.1382,
+          "d": 0.1153,
+          "swatch": "cobble_rose"
+        },
+        {
+          "index": 108,
+          "name": "Cobble_108",
+          "height_m": 0.02222,
+          "stored_height_m": 0.02222,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.3507,
+          "y": 0.6399,
+          "w": 0.1488,
+          "d": 0.1156,
+          "swatch": "cobble_moss"
+        },
+        {
+          "index": 109,
+          "name": "Cobble_109",
+          "height_m": 0.01592,
+          "stored_height_m": 0.01592,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": -0.1792,
+          "y": 0.6435,
+          "w": 0.1375,
+          "d": 0.1146,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 110,
+          "name": "Cobble_110",
+          "height_m": 0.02658,
+          "stored_height_m": 0.02658,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.0011,
+          "y": 0.6456,
+          "w": 0.136,
+          "d": 0.1101,
+          "swatch": "cobble_moss"
+        },
+        {
+          "index": 111,
+          "name": "Cobble_111",
+          "height_m": 0.02825,
+          "stored_height_m": 0.02825,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.1727,
+          "y": 0.6451,
+          "w": 0.1416,
+          "d": 0.1068,
+          "swatch": "cobble_grey"
+        },
+        {
+          "index": 112,
+          "name": "Cobble_112",
+          "height_m": 0.01902,
+          "stored_height_m": 0.01902,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.3484,
+          "y": 0.6428,
+          "w": 0.141,
+          "d": 0.1073,
+          "swatch": "cobble_slate"
+        },
+        {
+          "index": 113,
+          "name": "Cobble_113",
+          "height_m": 0.02523,
+          "stored_height_m": 0.02523,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.5287,
+          "y": 0.6426,
+          "w": 0.1379,
+          "d": 0.1098,
+          "swatch": "cobble_dark"
+        },
+        {
+          "index": 114,
+          "name": "Cobble_114",
+          "height_m": 0.02322,
+          "stored_height_m": 0.02322,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.7025,
+          "y": 0.647,
+          "w": 0.1461,
+          "d": 0.1096,
+          "swatch": "cobble_blue"
+        },
+        {
+          "index": 115,
+          "name": "Cobble_115",
+          "height_m": 0.01887,
+          "stored_height_m": 0.01887,
+          "verts_mesh": 96,
+          "unique_corner_positions": 24,
+          "faces": 26,
+          "tris": 44,
+          "chamfer_faces": 20,
+          "corner_tri_faces": 8,
+          "modifiers": 0,
+          "beveled": true,
+          "x": 0.8778,
+          "y": 0.6427,
+          "w": 0.1417,
+          "d": 0.1138,
+          "swatch": "cobble_grey"
+        }
+      ]
+    },
+    "stalls": [
+      {
+        "name": "Stall_01_Apothecary",
+        "title": "apothecary",
+        "x_center": -0.625,
+        "tris": 530,
+        "faces": 262,
+        "stripe_count": 8,
+        "tab_faces_pentagon": true,
+        "stripe_colours": [
+          "cloth_ivory",
+          "cloth_teal"
+        ],
+        "stripe_hex": [
+          "#F5EEDB",
+          "#17A39E"
+        ],
+        "stripe_tab_counts": {
+          "cloth_teal": 4,
+          "cloth_ivory": 4
+        },
+        "stripe_sequence": [
+          "cloth_teal",
+          "cloth_ivory",
+          "cloth_teal",
+          "cloth_ivory",
+          "cloth_teal",
+          "cloth_ivory",
+          "cloth_teal",
+          "cloth_ivory"
+        ],
+        "roof_slope": 0.2381,
+        "roof_slope_deg": 13.39,
+        "roof_front_z": 0.926,
+        "roof_back_z": 1.076,
+        "counter_top_z": 0.546,
+        "wood_faces": 152,
+        "posts_found": 4,
+        "sign": "flask",
+        "sign_ok": true,
+        "sign_swatches": [
+          "cloth_ivory",
+          "cloth_teal",
+          "cork",
+          "emit_potion_cyan",
+          "glass_pale",
+          "rope_twine",
+          "wood_deep",
+          "wood_light"
+        ],
+        "bounds_min": [
+          -0.905,
+          -0.0322,
+          0.126
+        ],
+        "bounds_max": [
+          -0.345,
+          0.63,
+          1.076
+        ],
+        "emissive_cloth_faces": 0
+      },
+      {
+        "name": "Stall_02_Orchard",
+        "title": "orchard and smokehouse",
+        "x_center": 0.0,
+        "tris": 614,
+        "faces": 308,
+        "stripe_count": 9,
+        "tab_faces_pentagon": true,
+        "stripe_colours": [
+          "cloth_cream",
+          "cloth_crimson"
+        ],
+        "stripe_hex": [
+          "#F8E4BE",
+          "#D5332B"
+        ],
+        "stripe_tab_counts": {
+          "cloth_crimson": 5,
+          "cloth_cream": 4
+        },
+        "stripe_sequence": [
+          "cloth_crimson",
+          "cloth_cream",
+          "cloth_crimson",
+          "cloth_cream",
+          "cloth_crimson",
+          "cloth_cream",
+          "cloth_crimson",
+          "cloth_cream",
+          "cloth_crimson"
+        ],
+        "roof_slope": 0.2381,
+        "roof_slope_deg": 13.39,
+        "roof_front_z": 0.926,
+        "roof_back_z": 1.076,
+        "counter_top_z": 0.546,
+        "wood_faces": 158,
+        "posts_found": 4,
+        "sign": "apple",
+        "sign_ok": true,
+        "sign_swatches": [
+          "apple_red",
+          "bark_dark",
+          "cloth_cream",
+          "cloth_crimson",
+          "leaf_green",
+          "rope_twine",
+          "wood_deep",
+          "wood_light"
+        ],
+        "bounds_min": [
+          -0.28,
+          -0.037,
+          0.126
+        ],
+        "bounds_max": [
+          0.28,
+          0.63,
+          1.076
+        ],
+        "emissive_cloth_faces": 0
+      },
+      {
+        "name": "Stall_03_Bladesmith",
+        "title": "bladesmith",
+        "x_center": 0.625,
+        "tris": 552,
+        "faces": 268,
+        "stripe_count": 7,
+        "tab_faces_pentagon": true,
+        "stripe_colours": [
+          "cloth_gold",
+          "cloth_purple"
+        ],
+        "stripe_hex": [
+          "#F6BA3E",
+          "#7C3FB8"
+        ],
+        "stripe_tab_counts": {
+          "cloth_purple": 4,
+          "cloth_gold": 3
+        },
+        "stripe_sequence": [
+          "cloth_purple",
+          "cloth_gold",
+          "cloth_purple",
+          "cloth_gold",
+          "cloth_purple",
+          "cloth_gold",
+          "cloth_purple"
+        ],
+        "roof_slope": 0.2381,
+        "roof_slope_deg": 13.39,
+        "roof_front_z": 0.926,
+        "roof_back_z": 1.076,
+        "counter_top_z": 0.546,
+        "wood_faces": 152,
+        "posts_found": 4,
+        "sign": "swords",
+        "sign_ok": true,
+        "sign_swatches": [
+          "cloth_gold",
+          "cloth_purple",
+          "grip_red",
+          "rope_twine",
+          "steel_bright",
+          "trim_gold",
+          "wood_deep",
+          "wood_light"
+        ],
+        "bounds_min": [
+          0.345,
+          -0.0335,
+          0.126
+        ],
+        "bounds_max": [
+          0.905,
+          0.63,
+          1.076
+        ],
+        "emissive_cloth_faces": 0
+      }
+    ],
+    "goods": {
+      "total_instances": 18,
+      "by_category": {
+        "crates_of_fruit": {
+          "instances": 5,
+          "realized_tris": 2190,
+          "realized_source_objects": 5,
+          "unique_source_meshes": 3,
+          "unique_source_collections": 3,
+          "source_collections": [
+            "Src_CrateFruit_Apples",
+            "Src_CrateFruit_Citrus",
+            "Src_CrateFruit_Mixed"
+          ],
+          "instance_names": [
+            "Goods_CrateFruit_01",
+            "Goods_CrateFruit_02",
+            "Goods_CrateFruit_03",
+            "Goods_CrateFruit_04",
+            "Goods_CrateFruit_05"
+          ]
+        },
+        "hanging_sausages": {
+          "instances": 3,
+          "realized_tris": 1374,
+          "realized_source_objects": 3,
+          "unique_source_meshes": 2,
+          "unique_source_collections": 2,
+          "source_collections": [
+            "Src_SausageString_A",
+            "Src_SausageString_B"
+          ],
+          "instance_names": [
+            "Goods_Sausages_01",
+            "Goods_Sausages_02",
+            "Goods_Sausages_03"
+          ]
+        },
+        "potion_jars": {
+          "instances": 6,
+          "realized_tris": 1022,
+          "realized_source_objects": 6,
+          "unique_source_meshes": 4,
+          "unique_source_collections": 4,
+          "source_collections": [
+            "Src_PotionJar_Cyan",
+            "Src_PotionJar_Green",
+            "Src_PotionJar_Hanging",
+            "Src_PotionJar_Magenta"
+          ],
+          "instance_names": [
+            "Goods_PotionJar_01",
+            "Goods_PotionJar_02",
+            "Goods_PotionJar_03",
+            "Goods_PotionJar_04",
+            "Goods_PotionJar_05",
+            "Goods_PotionJar_06"
+          ]
+        },
+        "stacked_weapons": {
+          "instances": 4,
+          "realized_tris": 1152,
+          "realized_source_objects": 4,
+          "unique_source_meshes": 3,
+          "unique_source_collections": 3,
+          "source_collections": [
+            "Src_WeaponStack_Axes",
+            "Src_WeaponStack_Shields",
+            "Src_WeaponStack_Swords"
+          ],
+          "instance_names": [
+            "Goods_WeaponStack_01",
+            "Goods_WeaponStack_02",
+            "Goods_WeaponStack_03",
+            "Goods_WeaponStack_04"
+          ]
+        }
+      },
+      "realized_triangles": 5738,
+      "assets_excluded_from_view_layer": true,
+      "source_mesh_datablocks": 12,
+      "source_collections": {
+        "Src_CrateFruit_Apples": {
+          "objects": 1,
+          "tris": 388
+        },
+        "Src_CrateFruit_Citrus": {
+          "objects": 1,
+          "tris": 464
+        },
+        "Src_CrateFruit_Mixed": {
+          "objects": 1,
+          "tris": 486
+        },
+        "Src_PotionJar_Cyan": {
+          "objects": 1,
+          "tris": 140
+        },
+        "Src_PotionJar_Green": {
+          "objects": 1,
+          "tris": 180
+        },
+        "Src_PotionJar_Hanging": {
+          "objects": 1,
+          "tris": 206
+        },
+        "Src_PotionJar_Magenta": {
+          "objects": 1,
+          "tris": 176
+        },
+        "Src_SausageString_A": {
+          "objects": 1,
+          "tris": 482
+        },
+        "Src_SausageString_B": {
+          "objects": 1,
+          "tris": 410
+        },
+        "Src_WeaponStack_Axes": {
+          "objects": 1,
+          "tris": 232
+        },
+        "Src_WeaponStack_Shields": {
+          "objects": 1,
+          "tris": 200
+        },
+        "Src_WeaponStack_Swords": {
+          "objects": 1,
+          "tris": 360
+        }
+      },
+      "realized_placements": 18,
+      "unique_realized_mesh_datablocks": 12,
+      "instances": [
+        {
+          "name": "Goods_PotionJar_01",
+          "category": "potion_jars",
+          "source_collection": "Src_PotionJar_Green",
+          "expected_source": "Src_PotionJar_Green",
+          "location": [
+            -0.785,
+            0.27,
+            0.546
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 180,
+          "source_tris": 180,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_PotionJar_02",
+          "category": "potion_jars",
+          "source_collection": "Src_PotionJar_Cyan",
+          "expected_source": "Src_PotionJar_Cyan",
+          "location": [
+            -0.645,
+            0.26,
+            0.546
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 140,
+          "source_tris": 140,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_PotionJar_03",
+          "category": "potion_jars",
+          "source_collection": "Src_PotionJar_Magenta",
+          "expected_source": "Src_PotionJar_Magenta",
+          "location": [
+            -0.495,
+            0.27,
+            0.546
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 176,
+          "source_tris": 176,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_PotionJar_04",
+          "category": "potion_jars",
+          "source_collection": "Src_PotionJar_Cyan",
+          "expected_source": "Src_PotionJar_Cyan",
+          "location": [
+            -0.72,
+            0.52,
+            0.751
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 140,
+          "source_tris": 140,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_PotionJar_05",
+          "category": "potion_jars",
+          "source_collection": "Src_PotionJar_Green",
+          "expected_source": "Src_PotionJar_Green",
+          "location": [
+            -0.52,
+            0.52,
+            0.751
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 180,
+          "source_tris": 180,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_PotionJar_06",
+          "category": "potion_jars",
+          "source_collection": "Src_PotionJar_Hanging",
+          "expected_source": "Src_PotionJar_Hanging",
+          "location": [
+            -0.425,
+            0.055,
+            0.726
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 206,
+          "source_tris": 206,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_CrateFruit_01",
+          "category": "crates_of_fruit",
+          "source_collection": "Src_CrateFruit_Apples",
+          "expected_source": "Src_CrateFruit_Apples",
+          "location": [
+            -0.125,
+            0.275,
+            0.546
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 388,
+          "source_tris": 388,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_CrateFruit_02",
+          "category": "crates_of_fruit",
+          "source_collection": "Src_CrateFruit_Citrus",
+          "expected_source": "Src_CrateFruit_Citrus",
+          "location": [
+            0.125,
+            0.275,
+            0.546
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 464,
+          "source_tris": 464,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_CrateFruit_03",
+          "category": "crates_of_fruit",
+          "source_collection": "Src_CrateFruit_Mixed",
+          "expected_source": "Src_CrateFruit_Mixed",
+          "location": [
+            -0.315,
+            0.02,
+            0.126
+          ],
+          "rotation_z_deg": 12.0,
+          "realized_objects": 1,
+          "realized_tris": 486,
+          "source_tris": 486,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_CrateFruit_04",
+          "category": "crates_of_fruit",
+          "source_collection": "Src_CrateFruit_Apples",
+          "expected_source": "Src_CrateFruit_Apples",
+          "location": [
+            0.3,
+            -0.03,
+            0.126
+          ],
+          "rotation_z_deg": -14.0,
+          "realized_objects": 1,
+          "realized_tris": 388,
+          "source_tris": 388,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_CrateFruit_05",
+          "category": "crates_of_fruit",
+          "source_collection": "Src_CrateFruit_Citrus",
+          "expected_source": "Src_CrateFruit_Citrus",
+          "location": [
+            -0.85,
+            -0.16,
+            0.456
+          ],
+          "rotation_z_deg": 8.0,
+          "realized_objects": 1,
+          "realized_tris": 464,
+          "source_tris": 464,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_Sausages_01",
+          "category": "hanging_sausages",
+          "source_collection": "Src_SausageString_A",
+          "expected_source": "Src_SausageString_A",
+          "location": [
+            -0.15,
+            0.03,
+            0.861
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 482,
+          "source_tris": 482,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_Sausages_02",
+          "category": "hanging_sausages",
+          "source_collection": "Src_SausageString_B",
+          "expected_source": "Src_SausageString_B",
+          "location": [
+            0.0,
+            0.03,
+            0.861
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 410,
+          "source_tris": 410,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_Sausages_03",
+          "category": "hanging_sausages",
+          "source_collection": "Src_SausageString_A",
+          "expected_source": "Src_SausageString_A",
+          "location": [
+            0.14,
+            0.03,
+            0.861
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 482,
+          "source_tris": 482,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_WeaponStack_01",
+          "category": "stacked_weapons",
+          "source_collection": "Src_WeaponStack_Swords",
+          "expected_source": "Src_WeaponStack_Swords",
+          "location": [
+            0.505,
+            0.335,
+            0.546
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 360,
+          "source_tris": 360,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_WeaponStack_02",
+          "category": "stacked_weapons",
+          "source_collection": "Src_WeaponStack_Axes",
+          "expected_source": "Src_WeaponStack_Axes",
+          "location": [
+            0.745,
+            0.335,
+            0.546
+          ],
+          "rotation_z_deg": 0.0,
+          "realized_objects": 1,
+          "realized_tris": 232,
+          "source_tris": 232,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_WeaponStack_03",
+          "category": "stacked_weapons",
+          "source_collection": "Src_WeaponStack_Shields",
+          "expected_source": "Src_WeaponStack_Shields",
+          "location": [
+            0.805,
+            -0.075,
+            0.126
+          ],
+          "rotation_z_deg": -15.0,
+          "realized_objects": 1,
+          "realized_tris": 200,
+          "source_tris": 200,
+          "source_object_count": 1,
+          "ok": true
+        },
+        {
+          "name": "Goods_WeaponStack_04",
+          "category": "stacked_weapons",
+          "source_collection": "Src_WeaponStack_Swords",
+          "expected_source": "Src_WeaponStack_Swords",
+          "location": [
+            0.86,
+            -0.405,
+            0.126
+          ],
+          "rotation_z_deg": -30.0,
+          "realized_objects": 1,
+          "realized_tris": 360,
+          "source_tris": 360,
+          "source_object_count": 1,
+          "ok": true
+        }
+      ]
+    },
+    "goblin": {
+      "name": "Goblin_Merchant",
+      "triangles": 2880,
+      "polygons": 1833,
+      "split_vertices": 6546,
+      "limit": 3000,
+      "materials": [
+        "M_Palette",
+        "M_Palette_Emissive"
+      ],
+      "face_area_by_family_pct": {
+        "goblin_green_skin": 36.98,
+        "leather_vest_and_belt": 27.12,
+        "cap_and_brass": 10.76,
+        "trousers": 10.37,
+        "apron": 5.65,
+        "sleeve": 5.58,
+        "held_potion": 1.97,
+        "face_details": 1.52,
+        "other": 0.05
+      },
+      "green_skin_area_pct": 36.98,
+      "swatch_face_counts": {
+        "bell_gold": 8,
+        "cloth_plum": 64,
+        "cloth_plum_dark": 23,
+        "cork": 9,
+        "emit_eye": 48,
+        "emit_potion_cyan": 45,
+        "glass_pale": 8,
+        "glass_teal": 10,
+        "goblin_apron": 22,
+        "goblin_apron_dark": 39,
+        "goblin_ear": 19,
+        "goblin_mouth": 32,
+        "goblin_nose": 35,
+        "goblin_nose_tip": 34,
+        "goblin_skin": 460,
+        "goblin_skin_dark": 33,
+        "goblin_skin_light": 152,
+        "goblin_sleeve": 130,
+        "goblin_tooth": 39,
+        "goblin_trousers": 58,
+        "goblin_wart": 36,
+        "label_parchment": 6,
+        "label_wax": 8,
+        "leather_brown": 182,
+        "leather_cream": 10,
+        "leather_dark": 52,
+        "leather_red": 8,
+        "leather_strap": 68,
+        "leather_tan": 39,
+        "trim_gold": 150,
+        "twine_pale": 6
+      },
+      "posture": {
+        "head_centre_world": [
+          -0.0721,
+          -0.266,
+          0.6332
+        ],
+        "hips_centre_world": [
+          -0.1261,
+          -0.0655,
+          0.37
+        ],
+        "hump_centre_world": [
+          -0.1364,
+          -0.0082,
+          0.5936
+        ],
+        "forward_offset_head_vs_hips_m": 0.2068,
+        "forward_offset_hump_vs_hips_m": -0.0583,
+        "spine_lean_deg_from_vertical": 38.15,
+        "head_top_z": 0.853,
+        "hump_top_z": 0.654,
+        "torso_top_z": 0.6416
+      },
+      "nose": {
+        "projection_m": 0.2076,
+        "tip_forward_of_head_centre_m": 0.2068,
+        "hook_drop_m": 0.1467
+      },
+      "ear_span_m": 0.6013,
+      "ears_inner_faces": 19,
+      "apron_faces": 71,
+      "cap_and_trim_faces": 245,
+      "bottle_faces": 45
+    },
+    "lanterns": {
+      "count": 10,
+      "sag": {
+        "formula": "z(x) = a * cosh((x - x0) / a) + c",
+        "a_m": 1.75,
+        "x0_m": 0.0,
+        "c_m": -0.508586,
+        "poles": {
+          "x": [
+            -0.94,
+            0.94
+          ],
+          "y": 0.42,
+          "cord_attachment_z_m": 1.5
+        },
+        "lowest_point_of_catenary_curve": {
+          "x_m": 0.0,
+          "y_m": 0.42,
+          "z_m": 1.241414,
+          "note": "vertex of the string at x = x0; sag depth is measured from the pole attachment height to this point"
+        },
+        "lowest_lantern_centre": {
+          "name": "Lantern_05",
+          "x_m": -0.085455,
+          "y_m": 0.42,
+          "z_m": 1.243501,
+          "note": "lanterns sit at x = x0 +/- 0.0855 m so the lowest two centres are 2.1 mm above the curve vertex"
+        },
+        "sag_depth_m": 0.258586,
+        "sag_depth_definition": "pole cord attachment z (1.500 m) minus lowest point z of the catenary at x = 0",
+        "max_lantern_residual_m": 3.1383651011296365e-08,
+        "refit": {
+          "a_m": 1.75,
+          "x0_m": 0.0,
+          "c_m": -0.508589,
+          "max_residual_m": 3.7257289520198356e-07
+        }
+      },
+      "lanterns": [
+        {
+          "name": "Lantern_01",
+          "x": -0.769091,
+          "y": 0.42,
+          "z_measured": 1.413152,
+          "z_catenary": 1.413152,
+          "residual_m": -2.0179451443169683e-08,
+          "residual_mm": 2e-05,
+          "mesh_centre_offset_x_m": 0.0,
+          "origin_y_plane": 0.42,
+          "main_swatch": "emit_lantern_gold",
+          "main_faces": 16,
+          "paper_glow_faces": 24,
+          "caps_and_rings": true,
+          "tassel": true,
+          "tris": 191
+        },
+        {
+          "name": "Lantern_02",
+          "x": -0.598182,
+          "y": 0.42,
+          "z_measured": 1.344648,
+          "z_catenary": 1.344648,
+          "residual_m": -3.663320757851807e-10,
+          "residual_mm": 0.0,
+          "mesh_centre_offset_x_m": 0.0,
+          "origin_y_plane": 0.42,
+          "main_swatch": "emit_lantern_amber",
+          "main_faces": 16,
+          "paper_glow_faces": 24,
+          "caps_and_rings": true,
+          "tassel": true,
+          "tris": 191
+        },
+        {
+          "name": "Lantern_03",
+          "x": -0.427273,
+          "y": 0.42,
+          "z_measured": 1.293834,
+          "z_catenary": 1.293834,
+          "residual_m": 3.1383651011296365e-08,
+          "residual_mm": 3.1e-05,
+          "mesh_centre_offset_x_m": 0.0,
+          "origin_y_plane": 0.42,
+          "main_swatch": "emit_lantern_coral",
+          "main_faces": 16,
+          "paper_glow_faces": 24,
+          "caps_and_rings": true,
+          "tassel": true,
+          "tris": 191
+        },
+        {
+          "name": "Lantern_04",
+          "x": -0.256364,
+          "y": 0.42,
+          "z_measured": 1.260226,
+          "z_catenary": 1.260226,
+          "residual_m": 2.9683451696627117e-08,
+          "residual_mm": 3e-05,
+          "mesh_centre_offset_x_m": -0.0,
+          "origin_y_plane": 0.42,
+          "main_swatch": "emit_lantern_gold",
+          "main_faces": 16,
+          "paper_glow_faces": 24,
+          "caps_and_rings": true,
+          "tassel": true,
+          "tris": 191
+        },
+        {
+          "name": "Lantern_05",
+          "x": -0.085455,
+          "y": 0.42,
+          "z_measured": 1.243501,
+          "z_catenary": 1.243501,
+          "residual_m": 1.455636411407113e-08,
+          "residual_mm": 1.5e-05,
+          "mesh_centre_offset_x_m": -0.0,
+          "origin_y_plane": 0.42,
+          "main_swatch": "emit_lantern_coral",
+          "main_faces": 16,
+          "paper_glow_faces": 24,
+          "caps_and_rings": true,
+          "tassel": true,
+          "tris": 191
+        },
+        {
+          "name": "Lantern_06",
+          "x": 0.085455,
+          "y": 0.42,
+          "z_measured": 1.243501,
+          "z_catenary": 1.243501,
+          "residual_m": 1.455636411407113e-08,
+          "residual_mm": 1.5e-05,
+          "mesh_centre_offset_x_m": 0.0,
+          "origin_y_plane": 0.42,
+          "main_swatch": "emit_lantern_amber",
+          "main_faces": 16,
+          "paper_glow_faces": 24,
+          "caps_and_rings": true,
+          "tassel": true,
+          "tris": 191
+        },
+        {
+          "name": "Lantern_07",
+          "x": 0.256364,
+          "y": 0.42,
+          "z_measured": 1.260226,
+          "z_catenary": 1.260226,
+          "residual_m": 2.9683451696627117e-08,
+          "residual_mm": 3e-05,
+          "mesh_centre_offset_x_m": 0.0,
+          "origin_y_plane": 0.42,
+          "main_swatch": "emit_lantern_gold",
+          "main_faces": 16,
+          "paper_glow_faces": 24,
+          "caps_and_rings": true,
+          "tassel": true,
+          "tris": 191
+        },
+        {
+          "name": "Lantern_08",
+          "x": 0.427273,
+          "y": 0.42,
+          "z_measured": 1.293834,
+          "z_catenary": 1.293834,
+          "residual_m": 3.1383651011296365e-08,
+          "residual_mm": 3.1e-05,
+          "mesh_centre_offset_x_m": 0.0,
+          "origin_y_plane": 0.42,
+          "main_swatch": "emit_lantern_amber",
+          "main_faces": 16,
+          "paper_glow_faces": 24,
+          "caps_and_rings": true,
+          "tassel": true,
+          "tris": 191
+        },
+        {
+          "name": "Lantern_09",
+          "x": 0.598182,
+          "y": 0.42,
+          "z_measured": 1.344648,
+          "z_catenary": 1.344648,
+          "residual_m": -3.663320757851807e-10,
+          "residual_mm": 0.0,
+          "mesh_centre_offset_x_m": 0.0,
+          "origin_y_plane": 0.42,
+          "main_swatch": "emit_lantern_coral",
+          "main_faces": 16,
+          "paper_glow_faces": 24,
+          "caps_and_rings": true,
+          "tassel": true,
+          "tris": 191
+        },
+        {
+          "name": "Lantern_10",
+          "x": 0.769091,
+          "y": 0.42,
+          "z_measured": 1.413152,
+          "z_catenary": 1.413152,
+          "residual_m": -2.0179451443169683e-08,
+          "residual_mm": 2e-05,
+          "mesh_centre_offset_x_m": 0.0,
+          "origin_y_plane": 0.42,
+          "main_swatch": "emit_lantern_gold",
+          "main_faces": 16,
+          "paper_glow_faces": 24,
+          "caps_and_rings": true,
+          "tassel": true,
+          "tris": 191
+        }
+      ],
+      "poles": [
+        {
+          "name": "LanternPole_L",
+          "axis_x": -0.94,
+          "axis_y": 0.42,
+          "z_range": [
+            0.1,
+            1.655
+          ],
+          "attach_z": 1.5,
+          "tris": 247
+        },
+        {
+          "name": "LanternPole_R",
+          "axis_x": 0.94,
+          "axis_y": 0.42,
+          "z_range": [
+            0.1,
+            1.655
+          ],
+          "attach_z": 1.5,
+          "tris": 247
+        }
+      ],
+      "cord": {
+        "tris": 484,
+        "deviation_m": 0.004770225459402644,
+        "x_range": [
+          -0.9513,
+          0.9513
+        ],
+        "z_min": 1.2372
+      },
+      "animation": "lanterns hang statically; only the flames are animated in Campfire_Flicker_48f"
+    },
+    "campfire": {
+      "position_xy": [
+        0.55,
+        -0.55
+      ],
+      "ring_stones": 9,
+      "ember_chunks": 6,
+      "logs": 5,
+      "flames": [
+        {
+          "name": "Campfire_Flame_Outer",
+          "layer": 0,
+          "swatch": "emit_flame_orange",
+          "emissive_swatches": [
+            "emit_ember",
+            "emit_flame_orange",
+            "emit_flame_yellow"
+          ],
+          "height_m": 0.3084,
+          "max_radius_m": 0.0946,
+          "emissive_faces": 48,
+          "total_faces": 48,
+          "tris": 58
+        },
+        {
+          "name": "Campfire_Flame_Mid",
+          "layer": 1,
+          "swatch": "emit_flame_yellow",
+          "emissive_swatches": [
+            "emit_ember",
+            "emit_flame_core",
+            "emit_flame_yellow"
+          ],
+          "height_m": 0.2292,
+          "max_radius_m": 0.0659,
+          "emissive_faces": 45,
+          "total_faces": 45,
+          "tris": 58
+        },
+        {
+          "name": "Campfire_Flame_Inner",
+          "layer": 2,
+          "swatch": "emit_flame_core",
+          "emissive_swatches": [
+            "emit_ember",
+            "emit_flame_core"
+          ],
+          "height_m": 0.1408,
+          "max_radius_m": 0.0419,
+          "emissive_faces": 44,
+          "total_faces": 44,
+          "tris": 58
+        }
+      ],
+      "flame_animation": [
+        {
+          "name": "Campfire_Flame_Outer",
+          "action": "Campfire_Flame_Outer_Flicker",
+          "fcurves": 9,
+          "channels": {
+            "location": [
+              0,
+              1,
+              2
+            ],
+            "rotation_euler": [
+              0,
+              1,
+              2
+            ],
+            "scale": [
+              0,
+              1,
+              2
+            ]
+          },
+          "keys_per_curve": [
+            49
+          ],
+          "interpolation": [
+            "LINEAR"
+          ],
+          "frames": "1..49",
+          "loop_delta_max": 0.0,
+          "scale_z_range": [
+            0.7304,
+            1.2482
+          ],
+          "rot_x_range_rad": [
+            -0.08,
+            0.08
+          ],
+          "loc_x_range_m": [
+            0.543,
+            0.557
+          ],
+          "ok": true
+        },
+        {
+          "name": "Campfire_Flame_Mid",
+          "action": "Campfire_Flame_Mid_Flicker",
+          "fcurves": 9,
+          "channels": {
+            "location": [
+              0,
+              1,
+              2
+            ],
+            "rotation_euler": [
+              0,
+              1,
+              2
+            ],
+            "scale": [
+              0,
+              1,
+              2
+            ]
+          },
+          "keys_per_curve": [
+            49
+          ],
+          "interpolation": [
+            "LINEAR"
+          ],
+          "frames": "1..49",
+          "loop_delta_max": 0.0,
+          "scale_z_range": [
+            0.8047,
+            1.2944
+          ],
+          "rot_x_range_rad": [
+            -0.0797,
+            0.0797
+          ],
+          "loc_x_range_m": [
+            0.531,
+            0.545
+          ],
+          "ok": true
+        },
+        {
+          "name": "Campfire_Flame_Inner",
+          "action": "Campfire_Flame_Inner_Flicker",
+          "fcurves": 9,
+          "channels": {
+            "location": [
+              0,
+              1,
+              2
+            ],
+            "rotation_euler": [
+              0,
+              1,
+              2
+            ],
+            "scale": [
+              0,
+              1,
+              2
+            ]
+          },
+          "keys_per_curve": [
+            49
+          ],
+          "interpolation": [
+            "LINEAR"
+          ],
+          "frames": "1..49",
+          "loop_delta_max": 0.0,
+          "scale_z_range": [
+            0.7115,
+            1.2258
+          ],
+          "rot_x_range_rad": [
+            -0.0794,
+            0.0794
+          ],
+          "loc_x_range_m": [
+            0.551,
+            0.565
+          ],
+          "ok": true
+        }
+      ],
+      "light": {
+        "light": "Light_Campfire",
+        "type": "POINT",
+        "object_type": "LIGHT",
+        "world_location": [
+          0.55,
+          -0.55,
+          0.706
+        ],
+        "shadow_soft_size_m": 0.07,
+        "parent_in_diorama": true,
+        "action": "Light_Campfire_Flicker",
+        "fcurves": 4,
+        "key_frames": [
+          1,
+          5,
+          9,
+          13,
+          17,
+          21,
+          25,
+          29,
+          33,
+          37,
+          41,
+          45,
+          49
+        ],
+        "energy_key_count": 13,
+        "energy_key_min_w": 150.0,
+        "energy_key_max_w": 250.0,
+        "energy_samples_1_49": {
+          "min_w": 150.0,
+          "max_w": 250.0,
+          "mean_w": 192.336
+        },
+        "sampled_energy_curve_w": [
+          230.8,
+          222.7,
+          214.6,
+          206.5,
+          198.4,
+          207.0,
+          215.5,
+          224.0,
+          232.5,
+          219.8,
+          207.2,
+          194.6,
+          182.0,
+          174.6,
+          167.2,
+          159.9,
+          152.5,
+          159.0,
+          165.5,
+          172.0,
+          178.4,
+          182.5,
+          186.6,
+          190.7,
+          194.8,
+          208.6,
+          222.4,
+          236.2,
+          250.0,
+          234.9,
+          219.8,
+          204.7,
+          189.7,
+          188.7,
+          187.7,
+          186.7,
+          185.7,
+          177.7,
+          169.7,
+          161.6,
+          153.6,
+          152.7,
+          151.8,
+          150.9,
+          150.0,
+          170.2,
+          190.4,
+          210.6,
+          230.8
+        ],
+        "colour_r_g_b_ranges": [
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.4382,
+            0.5853
+          ],
+          [
+            0.1103,
+            0.222
+          ]
+        ],
+        "warm_r_gt_g_gt_b": true,
+        "loop_delta_max": 0.0,
+        "interpolation": [
+          "LINEAR"
+        ],
+        "energy_at_frame1_w": 230.783,
+        "energy_at_frame49_w": 230.783
+      },
+      "tris_subtotal": 584
+    },
+    "triangles": {
+      "groups": {
+        "base_slab": 28,
+        "cobblestones": 5060,
+        "stalls": 1696,
+        "goods_realized": 5738,
+        "goblin": 2880,
+        "lantern_string": 2888,
+        "campfire": 584,
+        "clutter_props": 1940
+      },
+      "total": 20814,
+      "glb_total": 20814,
+      "static_objects": 145,
+      "realized_goods_objects": 18,
+      "objects": [
+        {
+          "name": "Base_Mortar",
+          "group": "base_slab",
+          "tris": 28
+        },
+        {
+          "name": "Campfire_Flame_Inner",
+          "group": "campfire",
+          "tris": 58
+        },
+        {
+          "name": "Campfire_Flame_Mid",
+          "group": "campfire",
+          "tris": 58
+        },
+        {
+          "name": "Campfire_Flame_Outer",
+          "group": "campfire",
+          "tris": 58
+        },
+        {
+          "name": "Campfire_Logs",
+          "group": "campfire",
+          "tris": 100
+        },
+        {
+          "name": "Campfire_Ring",
+          "group": "campfire",
+          "tris": 310
+        },
+        {
+          "name": "Cobble_001",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_002",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_003",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_004",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_005",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_006",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_007",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_008",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_009",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_010",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_011",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_012",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_013",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_014",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_015",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_016",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_017",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_018",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_019",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_020",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_021",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_022",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_023",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_024",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_025",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_026",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_027",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_028",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_029",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_030",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_031",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_032",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_033",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_034",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_035",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_036",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_037",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_038",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_039",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_040",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_041",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_042",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_043",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_044",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_045",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_046",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_047",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_048",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_049",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_050",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_051",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_052",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_053",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_054",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_055",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_056",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_057",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_058",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_059",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_060",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_061",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_062",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_063",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_064",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_065",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_066",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_067",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_068",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_069",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_070",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_071",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_072",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_073",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_074",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_075",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_076",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_077",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_078",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_079",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_080",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_081",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_082",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_083",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_084",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_085",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_086",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_087",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_088",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_089",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_090",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_091",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_092",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_093",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_094",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_095",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_096",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_097",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_098",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_099",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_100",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_101",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_102",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_103",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_104",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_105",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_106",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_107",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_108",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_109",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_110",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_111",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_112",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_113",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_114",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Cobble_115",
+          "group": "cobblestones",
+          "tris": 44
+        },
+        {
+          "name": "Goblin_Merchant",
+          "group": "goblin",
+          "tris": 2880
+        },
+        {
+          "name": "LanternCord",
+          "group": "lantern_string",
+          "tris": 484
+        },
+        {
+          "name": "LanternPole_L",
+          "group": "lantern_string",
+          "tris": 247
+        },
+        {
+          "name": "LanternPole_R",
+          "group": "lantern_string",
+          "tris": 247
+        },
+        {
+          "name": "Lantern_01",
+          "group": "lantern_string",
+          "tris": 191
+        },
+        {
+          "name": "Lantern_02",
+          "group": "lantern_string",
+          "tris": 191
+        },
+        {
+          "name": "Lantern_03",
+          "group": "lantern_string",
+          "tris": 191
+        },
+        {
+          "name": "Lantern_04",
+          "group": "lantern_string",
+          "tris": 191
+        },
+        {
+          "name": "Lantern_05",
+          "group": "lantern_string",
+          "tris": 191
+        },
+        {
+          "name": "Lantern_06",
+          "group": "lantern_string",
+          "tris": 191
+        },
+        {
+          "name": "Lantern_07",
+          "group": "lantern_string",
+          "tris": 191
+        },
+        {
+          "name": "Lantern_08",
+          "group": "lantern_string",
+          "tris": 191
+        },
+        {
+          "name": "Lantern_09",
+          "group": "lantern_string",
+          "tris": 191
+        },
+        {
+          "name": "Lantern_10",
+          "group": "lantern_string",
+          "tris": 191
+        },
+        {
+          "name": "Prop_Barrel_L",
+          "group": "clutter_props",
+          "tris": 148
+        },
+        {
+          "name": "Prop_Cat",
+          "group": "clutter_props",
+          "tris": 424
+        },
+        {
+          "name": "Prop_Coins",
+          "group": "clutter_props",
+          "tris": 326
+        },
+        {
+          "name": "Prop_Herbs_Garlic",
+          "group": "clutter_props",
+          "tris": 204
+        },
+        {
+          "name": "Prop_Herbs_Herbs",
+          "group": "clutter_props",
+          "tris": 150
+        },
+        {
+          "name": "Prop_Pumpkins",
+          "group": "clutter_props",
+          "tris": 366
+        },
+        {
+          "name": "Prop_Sacks",
+          "group": "clutter_props",
+          "tris": 322
+        },
+        {
+          "name": "Stall_01_Apothecary",
+          "group": "stalls",
+          "tris": 530
+        },
+        {
+          "name": "Stall_02_Orchard",
+          "group": "stalls",
+          "tris": 614
+        },
+        {
+          "name": "Stall_03_Bladesmith",
+          "group": "stalls",
+          "tris": 552
+        }
+      ],
+      "bounds_min": [
+        -1.0,
+        -0.7683,
+        0.0
+      ],
+      "bounds_max": [
+        1.0,
+        0.75,
+        1.655
+      ]
+    },
+    "glb": {
+      "bytes": 1691924,
+      "sha256": "2a8d39a16ef4d1fae687895b81b43ae280946dfda6731e0860cd1bcd9d53dae8",
+      "nodes": 164,
+      "mesh_nodes": 163,
+      "meshes": 163,
+      "primitives": 182,
+      "triangles": 20814,
+      "materials": [
+        {
+          "name": "M_Palette",
+          "baseColorTexture": {
+            "index": 0
+          },
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.8199999928474426,
+          "emissiveTexture": null,
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1.0,
+          "doubleSided": true,
+          "alphaMode": "OPAQUE"
+        },
+        {
+          "name": "M_Palette_Emissive",
+          "baseColorTexture": {
+            "index": 2
+          },
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 0,
+          "roughnessFactor": 0.550000011920929,
+          "emissiveTexture": {
+            "index": 1
+          },
+          "emissiveFactor": [
+            1,
+            1,
+            1
+          ],
+          "emissiveStrength": 2.5999999046325684,
+          "doubleSided": true,
+          "alphaMode": "OPAQUE"
+        }
+      ],
+      "textures": 3,
+      "images": [
+        {
+          "name": "palette_atlas",
+          "mimeType": "image/png",
+          "embedded_bytes": 10599,
+          "width": 256,
+          "height": 256,
+          "bit_depth": 8,
+          "matches_atlas_file": true
+        }
+      ],
+      "animations": [
+        {
+          "name": "Campfire_Flicker_48f",
+          "duration_s": 2.0,
+          "channels": 9,
+          "t_range": [
+            0.0,
+            2.0
+          ],
+          "channel_table": [
+            {
+              "node": "Campfire_Flame_Inner",
+              "path": "translation",
+              "interpolation": "LINEAR",
+              "keys": 49,
+              "t0": 0.0,
+              "t1": 2.0,
+              "first_last_diff": 0.0
+            },
+            {
+              "node": "Campfire_Flame_Inner",
+              "path": "rotation",
+              "interpolation": "LINEAR",
+              "keys": 49,
+              "t0": 0.0,
+              "t1": 2.0,
+              "first_last_diff": 0.0
+            },
+            {
+              "node": "Campfire_Flame_Inner",
+              "path": "scale",
+              "interpolation": "LINEAR",
+              "keys": 49,
+              "t0": 0.0,
+              "t1": 2.0,
+              "first_last_diff": 0.0
+            },
+            {
+              "node": "Campfire_Flame_Mid",
+              "path": "translation",
+              "interpolation": "LINEAR",
+              "keys": 49,
+              "t0": 0.0,
+              "t1": 2.0,
+              "first_last_diff": 0.0
+            },
+            {
+              "node": "Campfire_Flame_Mid",
+              "path": "rotation",
+              "interpolation": "LINEAR",
+              "keys": 49,
+              "t0": 0.0,
+              "t1": 2.0,
+              "first_last_diff": 0.0
+            },
+            {
+              "node": "Campfire_Flame_Mid",
+              "path": "scale",
+              "interpolation": "LINEAR",
+              "keys": 49,
+              "t0": 0.0,
+              "t1": 2.0,
+              "first_last_diff": 0.0
+            },
+            {
+              "node": "Campfire_Flame_Outer",
+              "path": "translation",
+              "interpolation": "LINEAR",
+              "keys": 49,
+              "t0": 0.0,
+              "t1": 2.0,
+              "first_last_diff": 0.0
+            },
+            {
+              "node": "Campfire_Flame_Outer",
+              "path": "rotation",
+              "interpolation": "LINEAR",
+              "keys": 49,
+              "t0": 0.0,
+              "t1": 2.0,
+              "first_last_diff": 0.0
+            },
+            {
+              "node": "Campfire_Flame_Outer",
+              "path": "scale",
+              "interpolation": "LINEAR",
+              "keys": 49,
+              "t0": 0.0,
+              "t1": 2.0,
+              "first_last_diff": 0.0
+            }
+          ],
+          "ok": true
+        }
+      ],
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ],
+      "bounds_y_up_min": [
+        -1.0,
+        0.0,
+        -0.75
+      ],
+      "bounds_y_up_max": [
+        1.0,
+        1.655,
+        0.7683
+      ],
+      "bounds_blender_min": [
+        -1.0,
+        -0.7683,
+        0.0
+      ],
+      "bounds_blender_max": [
+        1.0,
+        0.75,
+        1.655
+      ],
+      "uv_range": [
+        0.00812,
+        0.99187
+      ],
+      "uv_cell_fraction_range": [
+        0.13,
+        0.87
+      ],
+      "flat": {
+        "triangles_checked": 20814,
+        "mismatches": 0,
+        "min_dot": 0.99983
+      },
+      "goods_realized_nodes": [
+        "Goods_CrateFruit_01",
+        "Goods_CrateFruit_02",
+        "Goods_CrateFruit_03",
+        "Goods_CrateFruit_04",
+        "Goods_CrateFruit_05",
+        "Goods_PotionJar_01",
+        "Goods_PotionJar_02",
+        "Goods_PotionJar_03",
+        "Goods_PotionJar_04",
+        "Goods_PotionJar_05",
+        "Goods_PotionJar_06",
+        "Goods_Sausages_01",
+        "Goods_Sausages_02",
+        "Goods_Sausages_03",
+        "Goods_WeaponStack_01",
+        "Goods_WeaponStack_02",
+        "Goods_WeaponStack_03",
+        "Goods_WeaponStack_04"
+      ],
+      "extensionsUsed": [
+        "KHR_materials_emissive_strength",
+        "KHR_materials_specular"
+      ],
+      "extensionsRequired": [],
+      "node_triangles": {
+        "Base_Mortar": 28,
+        "Campfire_Flame_Inner": 58,
+        "Campfire_Flame_Mid": 58,
+        "Campfire_Flame_Outer": 58,
+        "Campfire_Logs": 100,
+        "Campfire_Ring": 310,
+        "Cobble_001": 44,
+        "Cobble_002": 44,
+        "Cobble_003": 44,
+        "Cobble_004": 44,
+        "Cobble_005": 44,
+        "Cobble_006": 44,
+        "Cobble_007": 44,
+        "Cobble_008": 44,
+        "Cobble_009": 44,
+        "Cobble_010": 44,
+        "Cobble_011": 44,
+        "Cobble_012": 44,
+        "Cobble_013": 44,
+        "Cobble_014": 44,
+        "Cobble_015": 44,
+        "Cobble_016": 44,
+        "Cobble_017": 44,
+        "Cobble_018": 44,
+        "Cobble_019": 44,
+        "Cobble_020": 44,
+        "Cobble_021": 44,
+        "Cobble_022": 44,
+        "Cobble_023": 44,
+        "Cobble_024": 44,
+        "Cobble_025": 44,
+        "Cobble_026": 44,
+        "Cobble_027": 44,
+        "Cobble_028": 44,
+        "Cobble_029": 44,
+        "Cobble_030": 44,
+        "Cobble_031": 44,
+        "Cobble_032": 44,
+        "Cobble_033": 44,
+        "Cobble_034": 44,
+        "Cobble_035": 44,
+        "Cobble_036": 44,
+        "Cobble_037": 44,
+        "Cobble_038": 44,
+        "Cobble_039": 44,
+        "Cobble_040": 44,
+        "Cobble_041": 44,
+        "Cobble_042": 44,
+        "Cobble_043": 44,
+        "Cobble_044": 44,
+        "Cobble_045": 44,
+        "Cobble_046": 44,
+        "Cobble_047": 44,
+        "Cobble_048": 44,
+        "Cobble_049": 44,
+        "Cobble_050": 44,
+        "Cobble_051": 44,
+        "Cobble_052": 44,
+        "Cobble_053": 44,
+        "Cobble_054": 44,
+        "Cobble_055": 44,
+        "Cobble_056": 44,
+        "Cobble_057": 44,
+        "Cobble_058": 44,
+        "Cobble_059": 44,
+        "Cobble_060": 44,
+        "Cobble_061": 44,
+        "Cobble_062": 44,
+        "Cobble_063": 44,
+        "Cobble_064": 44,
+        "Cobble_065": 44,
+        "Cobble_066": 44,
+        "Cobble_067": 44,
+        "Cobble_068": 44,
+        "Cobble_069": 44,
+        "Cobble_070": 44,
+        "Cobble_071": 44,
+        "Cobble_072": 44,
+        "Cobble_073": 44,
+        "Cobble_074": 44,
+        "Cobble_075": 44,
+        "Cobble_076": 44,
+        "Cobble_077": 44,
+        "Cobble_078": 44,
+        "Cobble_079": 44,
+        "Cobble_080": 44,
+        "Cobble_081": 44,
+        "Cobble_082": 44,
+        "Cobble_083": 44,
+        "Cobble_084": 44,
+        "Cobble_085": 44,
+        "Cobble_086": 44,
+        "Cobble_087": 44,
+        "Cobble_088": 44,
+        "Cobble_089": 44,
+        "Cobble_090": 44,
+        "Cobble_091": 44,
+        "Cobble_092": 44,
+        "Cobble_093": 44,
+        "Cobble_094": 44,
+        "Cobble_095": 44,
+        "Cobble_096": 44,
+        "Cobble_097": 44,
+        "Cobble_098": 44,
+        "Cobble_099": 44,
+        "Cobble_100": 44,
+        "Cobble_101": 44,
+        "Cobble_102": 44,
+        "Cobble_103": 44,
+        "Cobble_104": 44,
+        "Cobble_105": 44,
+        "Cobble_106": 44,
+        "Cobble_107": 44,
+        "Cobble_108": 44,
+        "Cobble_109": 44,
+        "Cobble_110": 44,
+        "Cobble_111": 44,
+        "Cobble_112": 44,
+        "Cobble_113": 44,
+        "Cobble_114": 44,
+        "Cobble_115": 44,
+        "Goblin_Merchant": 2880,
+        "Goods_CrateFruit_01": 388,
+        "Goods_CrateFruit_02": 464,
+        "Goods_CrateFruit_03": 486,
+        "Goods_CrateFruit_04": 388,
+        "Goods_CrateFruit_05": 464,
+        "Goods_PotionJar_01": 180,
+        "Goods_PotionJar_02": 140,
+        "Goods_PotionJar_03": 176,
+        "Goods_PotionJar_04": 140,
+        "Goods_PotionJar_05": 180,
+        "Goods_PotionJar_06": 206,
+        "Goods_Sausages_01": 482,
+        "Goods_Sausages_02": 410,
+        "Goods_Sausages_03": 482,
+        "Goods_WeaponStack_01": 360,
+        "Goods_WeaponStack_02": 232,
+        "Goods_WeaponStack_03": 200,
+        "Goods_WeaponStack_04": 360,
+        "LanternCord": 484,
+        "LanternPole_L": 247,
+        "LanternPole_R": 247,
+        "Lantern_01": 191,
+        "Lantern_02": 191,
+        "Lantern_03": 191,
+        "Lantern_04": 191,
+        "Lantern_05": 191,
+        "Lantern_06": 191,
+        "Lantern_07": 191,
+        "Lantern_08": 191,
+        "Lantern_09": 191,
+        "Lantern_10": 191,
+        "Prop_Barrel_L": 148,
+        "Prop_Cat": 424,
+        "Prop_Coins": 326,
+        "Prop_Herbs_Garlic": 204,
+        "Prop_Herbs_Herbs": 150,
+        "Prop_Pumpkins": 366,
+        "Prop_Sacks": 322,
+        "Stall_01_Apothecary": 530,
+        "Stall_02_Orchard": 614,
+        "Stall_03_Bladesmith": 552
+      }
+    },
+    "manifest": {
+      "title": "Twilight Bazaar",
+      "description": "Twilight Bazaar: a low-poly goblin market on a 2 x 1.5 m cobblestone plinth. Three striped stalls sell fruit crates, hanging sausages, glowing potion jars and stacked weapons as 18 collection instances, while a hunched goblin hawks wares under ten catenary lanterns and a flickering campfire.",
+      "tags": [
+        "Low-poly diorama",
+        "Fantasy market",
+        "Cobblestone",
+        "Game-ready palette",
+        "Animated"
+      ],
+      "shape": "wide",
+      "accent": "#F6A23C",
+      "viewer": {
+        "defaultView": "hero",
+        "exposure": 1.05,
+        "bloom": 0.42,
+        "bloomThreshold": 0.85,
+        "environmentIntensity": 0.7,
+        "heroDirection": [
+          0.364,
+          0.233,
+          0.902
+        ]
+      }
+    },
+    "legend": {
+      "camera": {
+        "radius_m": 5.552295,
+        "target": [
+          -0.064121,
+          -0.01828,
+          0.652212
+        ],
+        "direction_blender": [
+          0.3642561137676239,
+          -0.9015657305717468,
+          0.23344537615776062
+        ],
+        "direction_three": [
+          0.3642561137676239,
+          0.23344537615776062,
+          0.9015657305717468
+        ],
+        "azimuth_deg": 21.99999531806257,
+        "elevation_deg": 13.500000724872674,
+        "lens_mm": 50.0,
+        "ndc_bounds": [
+          0.20441308617591858,
+          0.7955483198165894,
+          0.030465994030237198,
+          0.9692944884300232
+        ]
+      }
+    },
+    "renders": {
+      "files": {
+        "hero.png": {
+          "width": 1600,
+          "height": 1000,
+          "bytes": 1663257
+        },
+        "detail.png": {
+          "width": 1600,
+          "height": 1000,
+          "bytes": 1824797
+        },
+        "lanterns.png": {
+          "width": 1400,
+          "height": 1000,
+          "bytes": 1567117
+        },
+        "palette.png": {
+          "width": 512,
+          "height": 512,
+          "bytes": 17481
+        },
+        "wireframe.png": {
+          "width": 1600,
+          "height": 1000,
+          "bytes": 1903535
+        }
+      },
+      "hero_pixels": {
+        "corners_rgb": [
+          [
+            37,
+            18,
+            46
+          ],
+          [
+            76,
+            46,
+            49
+          ],
+          [
+            13,
+            8,
+            22
+          ],
+          [
+            20,
+            12,
+            22
+          ]
+        ],
+        "corner_max_channel": 76,
+        "content_fraction": 0.2614,
+        "content_margins_pct": {
+          "left": 20.62,
+          "right": 20.5,
+          "top": 7.8,
+          "bottom": 11.7
+        },
+        "mean_luminance_corner_patch": 0.0983,
+        "mean_luminance_inside_content": 0.6522
+      },
+      "cameras": {
+        "Cam_Hero": {
+          "type": "PERSP",
+          "lens_mm": 50.0,
+          "ortho_scale": null,
+          "res": [
+            1600,
+            1000
+          ],
+          "exposure_offset": 0.0
+        },
+        "Cam_Detail": {
+          "type": "PERSP",
+          "lens_mm": 50.0,
+          "ortho_scale": null,
+          "res": [
+            1600,
+            1000
+          ],
+          "exposure_offset": 0.0
+        },
+        "Cam_Lanterns": {
+          "type": "ORTHO",
+          "lens_mm": null,
+          "ortho_scale": 2.940000057220459,
+          "res": [
+            1400,
+            1000
+          ],
+          "exposure_offset": 0.0
+        }
+      },
+      "world": {
+        "yaw_str": "twilight gradient + warm horizon glow",
+        "view_transform": "Standard",
+        "look": "None",
+        "exposure": -1.25
+      },
+      "lights": {
+        "Light_Campfire": {
+          "type": "POINT",
+          "energy_w": 230.78,
+          "color": [
+            1.0,
+            0.5853,
+            0.222
+          ],
+          "location": [
+            0.55,
+            -0.55,
+            0.706
+          ]
+        },
+        "Light_Fill_Cool": {
+          "type": "AREA",
+          "energy_w": 185.0,
+          "color": [
+            0.46,
+            0.6,
+            1.0
+          ],
+          "location": [
+            -2.9,
+            -2.3,
+            2.2
+          ]
+        },
+        "Light_Key_Warm": {
+          "type": "AREA",
+          "energy_w": 350.0,
+          "color": [
+            1.0,
+            0.84,
+            0.7
+          ],
+          "location": [
+            1.1,
+            -3.1,
+            3.0
+          ]
+        },
+        "Light_LanternGlow_1": {
+          "type": "POINT",
+          "energy_w": 4.8,
+          "color": [
+            1.0,
+            0.56,
+            0.26
+          ],
+          "location": [
+            -0.62,
+            0.36,
+            1.2
+          ]
+        },
+        "Light_LanternGlow_2": {
+          "type": "POINT",
+          "energy_w": 4.8,
+          "color": [
+            1.0,
+            0.56,
+            0.26
+          ],
+          "location": [
+            0.0,
+            0.36,
+            1.2
+          ]
+        },
+        "Light_LanternGlow_3": {
+          "type": "POINT",
+          "energy_w": 4.8,
+          "color": [
+            1.0,
+            0.56,
+            0.26
+          ],
+          "location": [
+            0.62,
+            0.36,
+            1.2
+          ]
+        },
+        "Light_PotionGlow": {
+          "type": "POINT",
+          "energy_w": 1.9,
+          "color": [
+            0.3,
+            0.95,
+            0.85
+          ],
+          "location": [
+            -0.625,
+            0.25,
+            0.74
+          ]
+        },
+        "Light_Rim_Violet": {
+          "type": "AREA",
+          "energy_w": 280.0,
+          "color": [
+            0.7,
+            0.52,
+            1.0
+          ],
+          "location": [
+            -1.2,
+            2.7,
+            2.8
+          ]
+        },
+        "Light_Rim_Warm": {
+          "type": "AREA",
+          "energy_w": 135.0,
+          "color": [
+            1.0,
+            0.6,
+            0.4
+          ],
+          "location": [
+            2.3,
+            2.3,
+            2.0
+          ]
+        }
+      }
+    },
+    "thumbnail": {
+      "width": 1600,
+      "height": 1000,
+      "bytes": 104588
+    }
+  },
+  "checks": [
+    {
+      "id": "atlas_png_256",
+      "label": "assets/palette_atlas.png is a 256 x 256 8-bit RGB PNG",
+      "passed": true,
+      "measured": "256x256, 3 channels, 10599 bytes"
+    },
+    {
+      "id": "atlas_swatch_table",
+      "label": "swatch table covers the full 16 x 16 grid: 164 named swatches + 92 spare cells, UV rects on the 1/16 grid",
+      "passed": true,
+      "measured": "164 named + 92 spare = 256 cells, 16 emissive swatches"
+    },
+    {
+      "id": "atlas_cell_colours_match_table",
+      "label": "every named swatch's centre pixel equals its gradient value from the table colour (+/-3) and every cell darkens toward its bottom",
+      "passed": true,
+      "measured": "colour matches 164/164, gradient top>bottom 164/164"
+    },
+    {
+      "id": "atlas_packed_in_blend",
+      "label": "the single atlas image is packed into scene.blend and its packed bytes equal the PNG on disk",
+      "passed": true,
+      "measured": "image 'Palette_Atlas_256' (256, 256), packed 10599 bytes, sha256 a8d70b0d7365877b..."
+    },
+    {
+      "id": "materials_two_max",
+      "label": "diorama meshes (static + goods sources) use at most 2 unique materials",
+      "passed": true,
+      "measured": "2 materials: M_Palette (10441 polys), M_Palette_Emissive (668 polys)"
+    },
+    {
+      "id": "materials_only_two_in_file",
+      "label": "the blend contains exactly those two material datablocks and one image texture datablock",
+      "passed": true,
+      "measured": "materials ['M_Palette', 'M_Palette_Emissive'], images ['Palette_Atlas_256'], texture images used ['Palette_Atlas_256']"
+    },
+    {
+      "id": "materials_texture_wiring",
+      "label": "both materials read base colour from the one atlas via an Image Texture node; the emissive variant also reads emission from the atlas (strength > 1)",
+      "passed": true,
+      "measured": "M_Palette: base=True emission=False strength=0.0; M_Palette_Emissive: base=True emission=True strength=2.6"
+    },
+    {
+      "id": "studio_has_no_meshes",
+      "label": "Studio holds no geometry (so no extra materials outside the counted scope)",
+      "passed": true,
+      "measured": "Studio mesh objects: 0; whole-file mesh objects: 157 = 145 static + 12 goods sources"
+    },
+    {
+      "id": "uv_layers_everywhere",
+      "label": "every diorama mesh (static meshes and all goods source meshes) carries a UV layer",
+      "passed": true,
+      "measured": "157/157 meshes, 41018 loops, UV range [0.0081, 0.9919]"
+    },
+    {
+      "id": "uv_faces_inside_swatch_cells",
+      "label": "every polygon's UVs sit inside one swatch cell within the inset gradient band and match its swatch_id attribute",
+      "passed": true,
+      "measured": "11109/11109 polygons inside a single cell; min distance to any cell edge 0.13 cell (inset 0.13); failures 0"
+    },
+    {
+      "id": "base_bounds_2x1p5",
+      "label": "Base_Mortar measures 2.0 x 1.5 m in XY (z 0 -> 0.10 m)",
+      "passed": true,
+      "measured": "bounds min [-1.0, -0.75, 0.0] max [1.0, 0.75, 0.1] -> 2.0 x 1.5 x 0.1 m"
+    },
+    {
+      "id": "base_mortar_slab",
+      "label": "the slab is a dark mortar bed with earth sides and a 45-degree top chamfer rim",
+      "passed": true,
+      "measured": "mortar top faces 1 (area 2.917 m2 at z 0.1), chamfer faces 4, earth side faces 13"
+    },
+    {
+      "id": "cobble_count",
+      "label": "at least 80 individually beveled cobblestones (aim 100-140)",
+      "passed": true,
+      "measured": "115 cobbles Cobble_001..Cobble_115 (5 staggered rows of 12 + 5 rows of 11 = 115)"
+    },
+    {
+      "id": "cobble_each_beveled",
+      "label": "every cobble is its own beveled block with applied chamfer geometry (no modifiers, flat shaded)",
+      "passed": true,
+      "measured": "all 115 stones: welded corner positions [24], faces [26] (18 quads + 8 corner tris), triangles [44], chamfer faces [20] at 45 deg to the axes, modifiers 0, underside on mortar z=0.1"
+    },
+    {
+      "id": "cobble_heights_in_range",
+      "label": "every cobble height (measured z extent) lies within [0.01, 0.03] m",
+      "passed": true,
+      "measured": "min 0.01207 m, max 0.02972 m, mean 0.02126 m, stored==measured True"
+    },
+    {
+      "id": "cobble_heights_randomised",
+      "label": "heights are randomised from a fixed seed (many distinct values, spread across the range)",
+      "passed": true,
+      "measured": "seed 20261221, 114/115 distinct heights, stdev 0.00491 m, 54 below 0.021 m / 61 at or above, span 0.01765 m"
+    },
+    {
+      "id": "cobble_mortar_gaps",
+      "label": "dark mortar shows between stones and as a rim: gaps >= 15% of the field area",
+      "passed": true,
+      "measured": "stone footprint 1.7283 m2 of field 2.7599 m2 -> 37.38% open mortar; rim 0.035 m sides / 0.035 m front-back"
+    },
+    {
+      "id": "cobble_field_layout",
+      "label": "the cobble field spans the 2.0 x 1.5 m base inside the mortar rim",
+      "passed": true,
+      "measured": "field x [-0.9566, 0.9500] y [-0.7027, 0.7032] m; tones {'cobble_grey': 34, 'cobble_sand': 16, 'cobble_blue': 13, 'cobble_moss': 11, 'cobble_slate': 20, 'cobble_rose': 13, 'cobble_dark': 8}"
+    },
+    {
+      "id": "stalls_three",
+      "label": "three market stalls exist, one mesh object each, all standing on the cobbles in front of the back rim",
+      "passed": true,
+      "measured": "Stall_01_Apothecary (530 tris); Stall_02_Orchard (614 tris); Stall_03_Bladesmith (552 tris)"
+    },
+    {
+      "id": "stall_awning_stripes",
+      "label": "each stall has a striped awning measured from its valance tabs: 8 / 9 / 7 stripes, all distinct",
+      "passed": true,
+      "measured": "Stall_01_Apothecary: 8 tabs {'cloth_teal': 4, 'cloth_ivory': 4}; Stall_02_Orchard: 9 tabs {'cloth_crimson': 5, 'cloth_cream': 4}; Stall_03_Bladesmith: 7 tabs {'cloth_purple': 4, 'cloth_gold': 3}"
+    },
+    {
+      "id": "stall_colour_schemes_differ",
+      "label": "the three awnings use three different colour schemes with disjoint swatch sets",
+      "passed": true,
+      "measured": "Stall_01_Apothecary: cloth_ivory/cloth_teal (#F5EEDB/#17A39E); Stall_02_Orchard: cloth_cream/cloth_crimson (#F8E4BE/#D5332B); Stall_03_Bladesmith: cloth_gold/cloth_purple (#F6BA3E/#7C3FB8)"
+    },
+    {
+      "id": "stall_wooden_counter",
+      "label": "each stall has a wooden counter with top at the goods height and planked front",
+      "passed": true,
+      "measured": "Stall_01_Apothecary: counter top z 0.5460 m (target 0.546), 152 wood faces; Stall_02_Orchard: counter top z 0.5460 m (target 0.546), 158 wood faces; Stall_03_Bladesmith: counter top z 0.5460 m (target 0.546), 152 wood faces"
+    },
+    {
+      "id": "stall_posts",
+      "label": "each stall has four timber posts reaching the roof beams",
+      "passed": true,
+      "measured": "Stall_01_Apothecary: 4/4 posts; Stall_02_Orchard: 4/4 posts; Stall_03_Bladesmith: 4/4 posts"
+    },
+    {
+      "id": "stall_roof_slope",
+      "label": "each cloth roof slopes up from the front edge to the back (slope > 0.15)",
+      "passed": true,
+      "measured": "Stall_01_Apothecary: slope 0.238 (13.4 deg), front z 0.926 -> back z 1.076; Stall_02_Orchard: slope 0.238 (13.4 deg), front z 0.926 -> back z 1.076; Stall_03_Bladesmith: slope 0.238 (13.4 deg), front z 0.926 -> back z 1.076"
+    },
+    {
+      "id": "stall_signs",
+      "label": "each stall hangs a readable emblem plaque (flask / apple / crossed swords)",
+      "passed": true,
+      "measured": "Stall_01_Apothecary: flask emblem swatches ['cloth_ivory', 'cloth_teal', 'cork', 'emit_potion_cyan', 'glass_pale', 'rope_twine', 'wood_deep', 'wood_light']; Stall_02_Orchard: apple emblem swatches ['apple_red', 'bark_dark', 'cloth_cream', 'cloth_crimson', 'leaf_green', 'rope_twine', 'wood_deep', 'wood_light']; Stall_03_Bladesmith: swords emblem swatches ['cloth_gold', 'cloth_purple', 'grip_red', 'rope_twine', 'steel_bright', 'trim_gold', 'wood_deep', 'wood_light']"
+    },
+    {
+      "id": "goods_instances_real_collection",
+      "label": "18 goods empties are real COLLECTION instances referencing source collections",
+      "passed": true,
+      "measured": "18 empties with instance_type=COLLECTION, 12 distinct source collections: ['Src_CrateFruit_Apples', 'Src_CrateFruit_Citrus', 'Src_CrateFruit_Mixed', 'Src_PotionJar_Cyan', 'Src_PotionJar_Green', 'Src_PotionJar_Hanging', 'Src_PotionJar_Magenta', 'Src_SausageString_A', 'Src_SausageString_B', 'Src_WeaponStack_Axes', 'Src_WeaponStack_Shields', 'Src_WeaponStack_Swords']"
+    },
+    {
+      "id": "goods_sources_excluded",
+      "label": "source objects live in Assets_Goods (excluded from the view layer) so only the instances render",
+      "passed": true,
+      "measured": "Assets_Goods children 12 source collections, 12 source mesh objects, layer collection exclude=True"
+    },
+    {
+      "id": "goods_category_counts",
+      "label": "goods fall into the four requested categories with real instances: crates of fruit 5, hanging sausages 3, potion jars 6, stacked weapons 4",
+      "passed": true,
+      "measured": "crates_of_fruit: 5 instances from 3 source collections (2190 tris realized); hanging_sausages: 3 instances from 2 source collections (1374 tris realized); potion_jars: 6 instances from 4 source collections (1022 tris realized); stacked_weapons: 4 instances from 3 source collections (1152 tris realized); total 18 instances"
+    },
+    {
+      "id": "goods_shared_data",
+      "label": "instance meshes are shared datablocks, not copies: the 18 instances reference a pool of 12 source meshes and Diorama holds no goods mesh copies",
+      "passed": true,
+      "measured": "18 realized source-object placements reference 12 unique mesh datablocks (sharing ratio 1.5x); extra goods mesh copies in file: 0"
+    },
+    {
+      "id": "goods_contents",
+      "label": "each category visibly carries its goods: fruit crates hold fruit, strings hold linked sausages, jars hold glowing liquids, stacks hold swords/axes/shields",
+      "passed": true,
+      "measured": "fruit kinds ['apple_red', 'orange', 'lemon', 'lime_green', 'cabbage', 'plum_fruit', 'grape', 'carrot']; sausage swatches ['sausage', 'sausage_light', 'sausage_dark', 'cured_red']; potion liquids ['emit_potion_green', 'emit_potion_cyan', 'emit_potion_magenta', 'emit_potion_amber']; weapon swatches ['steel_bright', 'blade_blue', 'axe_bronze', 'shield_red', 'shield_blue', 'trim_gold', 'wood_shaft']"
+    },
+    {
+      "id": "goblin_triangle_budget",
+      "label": "hunched goblin merchant is <= 3,000 triangles (evaluated mesh)",
+      "passed": true,
+      "measured": "Goblin_Merchant: 2880 triangles, 1833 polygons, 6546 split vertices (limit 3000)"
+    },
+    {
+      "id": "goblin_materials_green_dominant",
+      "label": "goblin is built from the shared palette materials with green skin as the dominant colour family",
+      "passed": true,
+      "measured": "materials ['M_Palette', 'M_Palette_Emissive']; face area by family: goblin_green_skin 37.0%, leather_vest_and_belt 27.1%, cap_and_brass 10.8%, trousers 10.4%, apron 5.7%, sleeve 5.6%, held_potion 2.0%, face_details 1.5%, other 0.1%; green skin 37.0%"
+    },
+    {
+      "id": "goblin_hunched_posture",
+      "label": "hunched posture measured from Head/Hips/Hump vertex groups: head thrust forward of the hips, back hump raised behind and above the neck",
+      "passed": true,
+      "measured": "head centre 0.207 m forward of hips (lean 38.2 deg from vertical, dz 0.263 m); hump centre 0.058 m behind hips, hump top 0.532 m above soles vs torso top 0.520 m; head-to-hump separation 0.265 m"
+    },
+    {
+      "id": "goblin_long_hooked_nose",
+      "label": "long hooked nose projects well forward of the head and hooks downward at the tip",
+      "passed": true,
+      "measured": "nose spans 0.208 m from bridge to tip (0.207 m in front of the head centre), hook drops 0.147 m from bridge height to tip"
+    },
+    {
+      "id": "goblin_ears_cap_apron",
+      "label": "goblin has big pointy ears, an apron, a plum cap with gold band and bell, glowing eyes, tusks, a tooth necklace and a glowing potion in hand",
+      "passed": true,
+      "measured": "ear span 0.601 m tip to tip (19 inner-ear faces); apron 71 faces; cap/trim 245 faces; emerald potion 45 faces; teeth 39; glowing eyes 48"
+    },
+    {
+      "id": "goblin_flat_shaded",
+      "label": "goblin is flat shaded",
+      "passed": true,
+      "measured": "0 smooth polygons of 1833"
+    },
+    {
+      "id": "lantern_count_exactly_10",
+      "label": "exactly 10 paper lantern objects hang on the string",
+      "passed": true,
+      "measured": "10 objects Lantern_01..Lantern_10; x span [-0.7691, 0.7691] m; spacing 0.17091 m"
+    },
+    {
+      "id": "lantern_centres_on_catenary",
+      "label": "every lantern centre (object origin) lies on z = a*cosh((x - x0)/a) + c with residual < 1 mm",
+      "passed": true,
+      "measured": "a=1.75 m, x0=0.0 m, c=-0.508586 m; max |residual| 0.000031 mm; max |mesh centre - origin| x 0.000 mm"
+    },
+    {
+      "id": "lantern_catenary_refit",
+      "label": "independent least-squares refit of the 10 measured centres recovers the design catenary",
+      "passed": true,
+      "measured": "fit a=1.7500 m, x0=0.00000 m, c=-0.50859 m, max residual 0.00037 mm (design a=1.75, x0=0.0, c=-0.50859)"
+    },
+    {
+      "id": "lantern_poles",
+      "label": "two poles stand at x = +/-0.94 m, y = 0.42 m on the base, rising above the cord attachment height (1.50 m) and inside the 2 m base",
+      "passed": true,
+      "measured": "LanternPole_L: shaft axis x -0.9400, y 0.4200, z [0.1, 1.655] (attach 1.5); LanternPole_R: shaft axis x +0.9400, y 0.4200, z [0.1, 1.655] (attach 1.5)"
+    },
+    {
+      "id": "lantern_cord_follows_catenary",
+      "label": "the cord is a polyline sampled along the same catenary from pole to pole: passes through all 10 lantern origins and both attachment points, vertices hug the curve within the cord radius",
+      "passed": true,
+      "measured": "cord x [-0.9513, 0.9513] m, mesh z min 1.2372 m (catenary vertex 1.2414 m), max |z - catenary(x)| 4.77 mm (cord radius 4.2 mm); distance to lantern origins <= 4.200 mm, to pole attachments <= 4.200 mm; 484 tris"
+    },
+    {
+      "id": "lanterns_emissive_paper",
+      "label": "every lantern has an emissive paper body (M_Palette_Emissive, 3 warm swatches cycled), capped top and bottom, and a tassel",
+      "passed": true,
+      "measured": "main swatches ['emit_lantern_amber', 'emit_lantern_coral', 'emit_lantern_gold']; paper glow faces per lantern 24-24; caps/rings/tassels on all 10"
+    },
+    {
+      "id": "lantern_sag_reported",
+      "label": "lowest point of the string's sag is computed and consistent: z_min = a*cosh((x0-x0)/a)+c, sag = attach z - z_min",
+      "passed": true,
+      "measured": "catenary vertex (x=0, y=0.42): z_min = 1.2414 m; lowest lantern centre Lantern_05 z = 1.2435 m; attach z = 1.500 m -> sag depth 0.2586 m"
+    },
+    {
+      "id": "campfire_stone_ring",
+      "label": "campfire sits in a ring of stones around a glowing ember bed",
+      "passed": true,
+      "measured": "9 ring stones (from angular clustering of 135 stone faces), 6 emissive ember chunks, ash bed, 310 tris"
+    },
+    {
+      "id": "campfire_crossed_logs",
+      "label": "crossed logs burn in the ring (each log has two cut end-grain caps)",
+      "passed": true,
+      "measured": "5 logs measured from 10 end-grain end caps (100 tris)"
+    },
+    {
+      "id": "campfire_three_flame_layers",
+      "label": "three nested low-poly flame layers (orange outer > yellow mid > pale core) are fully emissive",
+      "passed": true,
+      "measured": "Campfire_Flame_Outer: emit_flame_orange height 0.308 m, radius 0.095 m, 48/48 emissive faces; Campfire_Flame_Mid: emit_flame_yellow height 0.229 m, radius 0.066 m, 45/45 emissive faces; Campfire_Flame_Inner: emit_flame_core height 0.141 m, radius 0.042 m, 44/44 emissive faces"
+    },
+    {
+      "id": "flames_animated_loop",
+      "label": "each flame object has LINEAR location/rotation/scale keys on every frame 1..49 with frame 49 == frame 1 (48-frame seamless loop)",
+      "passed": true,
+      "measured": "fps 24, frames 1..49 (48 intervals = 2.0 s); Campfire_Flame_Outer: 9 fcurves x [49] keys, loop delta 0.00e+00, scale_z [0.7304, 1.2482]; Campfire_Flame_Mid: 9 fcurves x [49] keys, loop delta 0.00e+00, scale_z [0.8047, 1.2944]; Campfire_Flame_Inner: 9 fcurves x [49] keys, loop delta 0.00e+00, scale_z [0.7115, 1.2258]"
+    },
+    {
+      "id": "campfire_point_light_animated",
+      "label": "real POINT light Light_Campfire flickers with keyed energy inside 140-260 W and warm colour shift, periodic so frame 1 == frame 49",
+      "passed": true,
+      "measured": "POINT at [0.55, -0.55, 0.706]; 13 keys at frames [1, 5, 9]...[49]; energy 150.0-250.0 W (limit 140-260), mean 192.336 W; colour R [1.0, 1.0] G [0.4382, 0.5853] B [0.1103, 0.222]; loop delta 0.0e+00"
+    },
+    {
+      "id": "flat_shading_blend",
+      "label": "every polygon of every diorama mesh (static + goods sources) is flat shaded",
+      "passed": true,
+      "measured": "0 smooth polygons of 11109 across 157 meshes"
+    },
+    {
+      "id": "triangles_evaluated",
+      "label": "diorama evaluated total (base + cobbles + stalls + realized goods + goblin + lanterns + campfire + clutter) stays under 40,000",
+      "passed": true,
+      "measured": "20814 tris = base 28 + cobbles 5060 + stalls 1696 + goods realized 5738 + goblin 2880 + lantern string 2888 + campfire 584 + clutter 1940"
+    },
+    {
+      "id": "glb_container_and_size",
+      "label": "model.glb is a valid glTF 2.0 binary under 10 MB with the single root Diorama",
+      "passed": true,
+      "measured": "1691924 bytes (1.614 MB), glTF 2.0, generator Khronos glTF Blender I/O v5.3.43, roots ['Diorama'], nodes 164 (163 mesh nodes), meshes 163, primitives 182"
+    },
+    {
+      "id": "glb_triangles_match",
+      "label": "GLB triangle count equals the evaluated diorama total",
+      "passed": true,
+      "measured": "GLB 20814 tris == blend evaluated 20814 tris"
+    },
+    {
+      "id": "glb_goods_instances_realized",
+      "label": "the 18 goods collection instances are realised as snapshot mesh nodes in the GLB (glTF has no collection instances)",
+      "passed": true,
+      "measured": "18 realized Goods_* nodes, 5738 tris == 5738 realized tris in the blend"
+    },
+    {
+      "id": "glb_two_materials_textured",
+      "label": "GLB carries exactly two materials, both sampling the one embedded 256 x 256 PNG atlas; emissive variant has emissiveTexture + strength",
+      "passed": true,
+      "measured": "materials [('M_Palette', 'baseColorTexture', None, 1.0), ('M_Palette_Emissive', 'baseColorTexture', 'emissiveTexture', 2.5999999046325684)]; textures 3, images [{'name': 'palette_atlas', 'mimeType': 'image/png', 'embedded_bytes': 10599, 'width': 256, 'height': 256, 'bit_depth': 8, 'matches_atlas_file': True}]"
+    },
+    {
+      "id": "glb_uvs_and_normals",
+      "label": "every GLB primitive has TEXCOORD_0, every UV is inside the unit square and safely inside a swatch cell, and every vertex normal equals its geometric face normal",
+      "passed": true,
+      "measured": "attributes ['NORMAL', 'POSITION', 'TEXCOORD_0']; UV range [0.0081, 0.9919], fraction inside cell [0.130, 0.870] cell (inset band 0.13..0.87); flat check 20814 tris, mismatches 0, min dot 0.999830"
+    },
+    {
+      "id": "glb_bounds_y_up",
+      "label": "GLB is Y-up (metres); converting back to Z-up matches the evaluated diorama bounds",
+      "passed": true,
+      "measured": "GLB Blender-space bounds min [-1.0, -0.7683, 0.0] max [1.0, 0.75, 1.655] vs evaluated [-1.0, -0.7683, 0.0] .. [1.0, 0.75, 1.655]; glTF Y-up min [-1.0, 0.0, -0.75] max [1.0, 1.655, 0.7683]"
+    },
+    {
+      "id": "glb_campfire_clip",
+      "label": "GLB contains one flicker clip Campfire_Flicker_48f: 2.0 s LINEAR, 49 samples over frames 1..49, translation+rotation+scale on all three flames, first == last",
+      "passed": true,
+      "measured": "1 animation(s): Campfire_Flicker_48f: 2.0 s, 9 channels, t [0.0, 2.0], max |first-last| 0.00e+00"
+    },
+    {
+      "id": "glb_no_studio",
+      "label": "GLB excludes lights, cameras and skins",
+      "passed": true,
+      "measured": "cameras 0, skins 0, extensionsUsed ['KHR_materials_emissive_strength', 'KHR_materials_specular'], extensionsRequired []"
+    },
+    {
+      "id": "manifest_fields",
+      "label": "model.json: title, description 200-320 chars, tags, shape wide, accent hex, allowed viewer keys in range",
+      "passed": true,
+      "measured": "title 'Twilight Bazaar'; description 292 chars; tags ['Low-poly diorama', 'Fantasy market', 'Cobblestone', 'Game-ready palette', 'Animated']; shape wide; accent #F6A23C; viewer keys ['bloom', 'bloomThreshold', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection']"
+    },
+    {
+      "id": "manifest_hero_direction_matches_camera",
+      "label": "viewer.heroDirection matches Cam_Hero's direction in glTF/three.js axes (x, y_up, z)",
+      "passed": true,
+      "measured": "heroDirection [0.3639, 0.233, 0.9018] vs Cam_Hero converted [0.3643, 0.2334, 0.9016] (dot 1.000000)"
+    },
+    {
+      "id": "hero_camera_fitted",
+      "label": "Cam_Hero is a 50 mm perspective camera fitted to every diorama vertex with balanced margins, filling the 16:10 card",
+      "passed": true,
+      "measured": "lens 50.0 mm, azimuth 22.00 deg, elevation 13.50 deg, target [-0.0641, -0.0183, 0.6522], distance 5.552 m; NDC x [0.2044, 0.7955] y [0.0305, 0.9693] -> fill 59.1% x 93.9%, margins L/R 20.44/20.45% B/T 3.05/3.07%"
+    },
+    {
+      "id": "supporting_cameras",
+      "label": "Cam_Lanterns is a straight-on orthographic front elevation and Cam_Detail a 50 mm close-up",
+      "passed": true,
+      "measured": "Cam_Lanterns ORTHO scale 2.940000057220459 at [0.0, -6.0, 0.9] rot (90.0 deg, 0, 0); Cam_Detail 50.0 mm"
+    },
+    {
+      "id": "renders_exist_with_sizes",
+      "label": "hero.png 1600x1000, detail.png 1600x1000, lanterns.png 1400x1000, palette.png 512x512, wireframe.png 1600x1000",
+      "passed": true,
+      "measured": "hero.png 1600x1000 (1624 KB); detail.png 1600x1000 (1782 KB); lanterns.png 1400x1000 (1530 KB); palette.png 512x512 (17 KB); wireframe.png 1600x1000 (1858 KB)"
+    },
+    {
+      "id": "hero_render_readable_dark_twilight",
+      "label": "hero.png reads as a warm diorama on a dark twilight field: dark corners, bright content filling most of the frame, nothing cropped",
+      "passed": true,
+      "measured": "corner RGB [[37, 18, 46], [76, 46, 49], [13, 8, 22], [20, 12, 22]] (max channel 76); lit content 26.1% of frame; content bbox x 330..1271 y 78..882 -> margins L 20.6% R 20.5% T 7.8% B 11.7%; corner luminance 0.098 vs content 0.652"
+    },
+    {
+      "id": "palette_preview_matches_atlas",
+      "label": "renders/palette.png is the 2x nearest-neighbour upscale of the 256 x 256 atlas with cell separators",
+      "passed": true,
+      "measured": "sampled 6624 pixels across the 512 x 512 grid, all equal to atlas pixels at (x//2, y//2); separators (16,16,24)"
+    },
+    {
+      "id": "supporting_renders_content",
+      "label": "lanterns.png and wireframe.png contain rendered content (elevation with overlay; green wireframe)",
+      "passed": true,
+      "measured": "lanterns.png bright sampled pixels 12959; wireframe.png green wire pixels 6884"
+    },
+    {
+      "id": "thumbnail_webp_16x10",
+      "label": "thumbnail.webp is a 16:10 WebP card built from hero.png",
+      "passed": true,
+      "measured": "1600x1000, 104588 bytes (102 KB)"
+    },
+    {
+      "id": "studio_setup",
+      "label": "Cycles scene with Standard view, bloom compositor, twilight world and separate Studio lights/cameras",
+      "passed": true,
+      "measured": "engine CYCLES, samples 128, view Standard, exposure -1.25, compositor Bazaar_Compositor, studio lights 8, cameras ['Cam_Hero', 'Cam_Detail', 'Cam_Lanterns']"
+    }
+  ]
+}

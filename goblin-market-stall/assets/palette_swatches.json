@@ -1,0 +1,6444 @@
+{
+  "image": "palette_atlas.png",
+  "size": 256,
+  "grid": 16,
+  "cell_px": 16,
+  "layout": "index = row * 16 + col; row 0 is the bottom row (v = 0)",
+  "gradient": "vertical: bottom = base darkened 17% toward black, top = base lightened 16% toward warm white",
+  "tone_bands_v_in_cell": {
+    "0": [
+      0.13,
+      0.37
+    ],
+    "1": [
+      0.39,
+      0.61
+    ],
+    "2": [
+      0.63,
+      0.87
+    ]
+  },
+  "defined_swatches": 164,
+  "spare_cells": 92,
+  "emissive_swatches": [
+    "emit_ember",
+    "emit_eye",
+    "emit_flame_core",
+    "emit_flame_orange",
+    "emit_flame_yellow",
+    "emit_glow_cyan",
+    "emit_glow_gold",
+    "emit_glow_magenta",
+    "emit_lantern_amber",
+    "emit_lantern_coral",
+    "emit_lantern_gold",
+    "emit_lantern_pale",
+    "emit_potion_amber",
+    "emit_potion_cyan",
+    "emit_potion_green",
+    "emit_potion_magenta"
+  ],
+  "swatches": [
+    {
+      "index": 0,
+      "name": "cobble_grey",
+      "col": 0,
+      "row": 0,
+      "hex": "#8E8880",
+      "base_rgb": [
+        142,
+        136,
+        128
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.0,
+        0.0625,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.008125,
+        0.054375,
+        0.054375
+      ]
+    },
+    {
+      "index": 1,
+      "name": "cobble_slate",
+      "col": 1,
+      "row": 0,
+      "hex": "#6C7480",
+      "base_rgb": [
+        108,
+        116,
+        128
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.0,
+        0.125,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.008125,
+        0.116875,
+        0.054375
+      ]
+    },
+    {
+      "index": 2,
+      "name": "cobble_sand",
+      "col": 2,
+      "row": 0,
+      "hex": "#A9977D",
+      "base_rgb": [
+        169,
+        151,
+        125
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.0,
+        0.1875,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.008125,
+        0.179375,
+        0.054375
+      ]
+    },
+    {
+      "index": 3,
+      "name": "cobble_rose",
+      "col": 3,
+      "row": 0,
+      "hex": "#9B7B6E",
+      "base_rgb": [
+        155,
+        123,
+        110
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.0,
+        0.25,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.008125,
+        0.241875,
+        0.054375
+      ]
+    },
+    {
+      "index": 4,
+      "name": "cobble_blue",
+      "col": 4,
+      "row": 0,
+      "hex": "#5F6D80",
+      "base_rgb": [
+        95,
+        109,
+        128
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.0,
+        0.3125,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.008125,
+        0.304375,
+        0.054375
+      ]
+    },
+    {
+      "index": 5,
+      "name": "cobble_moss",
+      "col": 5,
+      "row": 0,
+      "hex": "#7A8360",
+      "base_rgb": [
+        122,
+        131,
+        96
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.0,
+        0.375,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.008125,
+        0.366875,
+        0.054375
+      ]
+    },
+    {
+      "index": 6,
+      "name": "cobble_dark",
+      "col": 6,
+      "row": 0,
+      "hex": "#5C5856",
+      "base_rgb": [
+        92,
+        88,
+        86
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.0,
+        0.4375,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.008125,
+        0.429375,
+        0.054375
+      ]
+    },
+    {
+      "index": 7,
+      "name": "mortar_dark",
+      "col": 7,
+      "row": 0,
+      "hex": "#2A2420",
+      "base_rgb": [
+        42,
+        36,
+        32
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.0,
+        0.5,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.008125,
+        0.491875,
+        0.054375
+      ]
+    },
+    {
+      "index": 8,
+      "name": "mortar_warm",
+      "col": 8,
+      "row": 0,
+      "hex": "#3A3028",
+      "base_rgb": [
+        58,
+        48,
+        40
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.0,
+        0.5625,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.008125,
+        0.554375,
+        0.054375
+      ]
+    },
+    {
+      "index": 9,
+      "name": "base_earth",
+      "col": 9,
+      "row": 0,
+      "hex": "#221A18",
+      "base_rgb": [
+        34,
+        26,
+        24
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.0,
+        0.625,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.008125,
+        0.616875,
+        0.054375
+      ]
+    },
+    {
+      "index": 10,
+      "name": "base_trim",
+      "col": 10,
+      "row": 0,
+      "hex": "#4C3B30",
+      "base_rgb": [
+        76,
+        59,
+        48
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.0,
+        0.6875,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.008125,
+        0.679375,
+        0.054375
+      ]
+    },
+    {
+      "index": 11,
+      "name": "stone_dark",
+      "col": 11,
+      "row": 0,
+      "hex": "#3E3C44",
+      "base_rgb": [
+        62,
+        60,
+        68
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.0,
+        0.75,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.008125,
+        0.741875,
+        0.054375
+      ]
+    },
+    {
+      "index": 12,
+      "name": "stone_mid",
+      "col": 12,
+      "row": 0,
+      "hex": "#5C5A65",
+      "base_rgb": [
+        92,
+        90,
+        101
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.0,
+        0.8125,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.008125,
+        0.804375,
+        0.054375
+      ]
+    },
+    {
+      "index": 13,
+      "name": "stone_light",
+      "col": 13,
+      "row": 0,
+      "hex": "#837F8A",
+      "base_rgb": [
+        131,
+        127,
+        138
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.0,
+        0.875,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.008125,
+        0.866875,
+        0.054375
+      ]
+    },
+    {
+      "index": 14,
+      "name": "ash_grey",
+      "col": 14,
+      "row": 0,
+      "hex": "#4B474E",
+      "base_rgb": [
+        75,
+        71,
+        78
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.0,
+        0.9375,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.008125,
+        0.929375,
+        0.054375
+      ]
+    },
+    {
+      "index": 15,
+      "name": "ember_coal",
+      "col": 15,
+      "row": 0,
+      "hex": "#2A2226",
+      "base_rgb": [
+        42,
+        34,
+        38
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.0,
+        1.0,
+        0.0625
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.008125,
+        0.991875,
+        0.054375
+      ]
+    },
+    {
+      "index": 16,
+      "name": "wood_light",
+      "col": 0,
+      "row": 1,
+      "hex": "#C8935A",
+      "base_rgb": [
+        200,
+        147,
+        90
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.0625,
+        0.0625,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.070625,
+        0.054375,
+        0.116875
+      ]
+    },
+    {
+      "index": 17,
+      "name": "wood_mid",
+      "col": 1,
+      "row": 1,
+      "hex": "#9C6B3F",
+      "base_rgb": [
+        156,
+        107,
+        63
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.0625,
+        0.125,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.070625,
+        0.116875,
+        0.116875
+      ]
+    },
+    {
+      "index": 18,
+      "name": "wood_dark",
+      "col": 2,
+      "row": 1,
+      "hex": "#6E472A",
+      "base_rgb": [
+        110,
+        71,
+        42
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.0625,
+        0.1875,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.070625,
+        0.179375,
+        0.116875
+      ]
+    },
+    {
+      "index": 19,
+      "name": "wood_deep",
+      "col": 3,
+      "row": 1,
+      "hex": "#4A2E1C",
+      "base_rgb": [
+        74,
+        46,
+        28
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.0625,
+        0.25,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.070625,
+        0.241875,
+        0.116875
+      ]
+    },
+    {
+      "index": 20,
+      "name": "wood_red",
+      "col": 4,
+      "row": 1,
+      "hex": "#A65A3B",
+      "base_rgb": [
+        166,
+        90,
+        59
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.0625,
+        0.3125,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.070625,
+        0.304375,
+        0.116875
+      ]
+    },
+    {
+      "index": 21,
+      "name": "wood_grey",
+      "col": 5,
+      "row": 1,
+      "hex": "#7D7268",
+      "base_rgb": [
+        125,
+        114,
+        104
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.0625,
+        0.375,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.070625,
+        0.366875,
+        0.116875
+      ]
+    },
+    {
+      "index": 22,
+      "name": "wood_plank",
+      "col": 6,
+      "row": 1,
+      "hex": "#B98450",
+      "base_rgb": [
+        185,
+        132,
+        80
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.0625,
+        0.4375,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.070625,
+        0.429375,
+        0.116875
+      ]
+    },
+    {
+      "index": 23,
+      "name": "wood_pale",
+      "col": 7,
+      "row": 1,
+      "hex": "#DDB077",
+      "base_rgb": [
+        221,
+        176,
+        119
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.0625,
+        0.5,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.070625,
+        0.491875,
+        0.116875
+      ]
+    },
+    {
+      "index": 24,
+      "name": "bark_dark",
+      "col": 8,
+      "row": 1,
+      "hex": "#52351F",
+      "base_rgb": [
+        82,
+        53,
+        31
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.0625,
+        0.5625,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.070625,
+        0.554375,
+        0.116875
+      ]
+    },
+    {
+      "index": 25,
+      "name": "bark_light",
+      "col": 9,
+      "row": 1,
+      "hex": "#6E4A2C",
+      "base_rgb": [
+        110,
+        74,
+        44
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.0625,
+        0.625,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.070625,
+        0.616875,
+        0.116875
+      ]
+    },
+    {
+      "index": 26,
+      "name": "endgrain",
+      "col": 10,
+      "row": 1,
+      "hex": "#D9B27C",
+      "base_rgb": [
+        217,
+        178,
+        124
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.0625,
+        0.6875,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.070625,
+        0.679375,
+        0.116875
+      ]
+    },
+    {
+      "index": 27,
+      "name": "rope_twine",
+      "col": 11,
+      "row": 1,
+      "hex": "#CDB48A",
+      "base_rgb": [
+        205,
+        180,
+        138
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.0625,
+        0.75,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.070625,
+        0.741875,
+        0.116875
+      ]
+    },
+    {
+      "index": 28,
+      "name": "rope_dark",
+      "col": 12,
+      "row": 1,
+      "hex": "#3A2A22",
+      "base_rgb": [
+        58,
+        42,
+        34
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.0625,
+        0.8125,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.070625,
+        0.804375,
+        0.116875
+      ]
+    },
+    {
+      "index": 29,
+      "name": "iron_dark",
+      "col": 13,
+      "row": 1,
+      "hex": "#383D46",
+      "base_rgb": [
+        56,
+        61,
+        70
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.0625,
+        0.875,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.070625,
+        0.866875,
+        0.116875
+      ]
+    },
+    {
+      "index": 30,
+      "name": "iron_mid",
+      "col": 14,
+      "row": 1,
+      "hex": "#5D6470",
+      "base_rgb": [
+        93,
+        100,
+        112
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.0625,
+        0.9375,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.070625,
+        0.929375,
+        0.116875
+      ]
+    },
+    {
+      "index": 31,
+      "name": "iron_light",
+      "col": 15,
+      "row": 1,
+      "hex": "#8E96A3",
+      "base_rgb": [
+        142,
+        150,
+        163
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.0625,
+        1.0,
+        0.125
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.070625,
+        0.991875,
+        0.116875
+      ]
+    },
+    {
+      "index": 32,
+      "name": "cloth_teal",
+      "col": 0,
+      "row": 2,
+      "hex": "#17A39E",
+      "base_rgb": [
+        23,
+        163,
+        158
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.125,
+        0.0625,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.133125,
+        0.054375,
+        0.179375
+      ]
+    },
+    {
+      "index": 33,
+      "name": "cloth_teal_dark",
+      "col": 1,
+      "row": 2,
+      "hex": "#0E7A79",
+      "base_rgb": [
+        14,
+        122,
+        121
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.125,
+        0.125,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.133125,
+        0.116875,
+        0.179375
+      ]
+    },
+    {
+      "index": 34,
+      "name": "cloth_ivory",
+      "col": 2,
+      "row": 2,
+      "hex": "#F5EEDB",
+      "base_rgb": [
+        245,
+        238,
+        219
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.125,
+        0.1875,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.133125,
+        0.179375,
+        0.179375
+      ]
+    },
+    {
+      "index": 35,
+      "name": "cloth_ivory_dark",
+      "col": 3,
+      "row": 2,
+      "hex": "#D8CDB0",
+      "base_rgb": [
+        216,
+        205,
+        176
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.125,
+        0.25,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.133125,
+        0.241875,
+        0.179375
+      ]
+    },
+    {
+      "index": 36,
+      "name": "cloth_crimson",
+      "col": 4,
+      "row": 2,
+      "hex": "#D5332B",
+      "base_rgb": [
+        213,
+        51,
+        43
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.125,
+        0.3125,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.133125,
+        0.304375,
+        0.179375
+      ]
+    },
+    {
+      "index": 37,
+      "name": "cloth_crimson_dark",
+      "col": 5,
+      "row": 2,
+      "hex": "#A3211F",
+      "base_rgb": [
+        163,
+        33,
+        31
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.125,
+        0.375,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.133125,
+        0.366875,
+        0.179375
+      ]
+    },
+    {
+      "index": 38,
+      "name": "cloth_cream",
+      "col": 6,
+      "row": 2,
+      "hex": "#F8E4BE",
+      "base_rgb": [
+        248,
+        228,
+        190
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.125,
+        0.4375,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.133125,
+        0.429375,
+        0.179375
+      ]
+    },
+    {
+      "index": 39,
+      "name": "cloth_cream_dark",
+      "col": 7,
+      "row": 2,
+      "hex": "#E2C493",
+      "base_rgb": [
+        226,
+        196,
+        147
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.125,
+        0.5,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.133125,
+        0.491875,
+        0.179375
+      ]
+    },
+    {
+      "index": 40,
+      "name": "trim_gold",
+      "col": 8,
+      "row": 2,
+      "hex": "#F3B43A",
+      "base_rgb": [
+        243,
+        180,
+        58
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.125,
+        0.5625,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.133125,
+        0.554375,
+        0.179375
+      ]
+    },
+    {
+      "index": 41,
+      "name": "gold_dark",
+      "col": 9,
+      "row": 2,
+      "hex": "#BD8420",
+      "base_rgb": [
+        189,
+        132,
+        32
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.125,
+        0.625,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.133125,
+        0.616875,
+        0.179375
+      ]
+    },
+    {
+      "index": 42,
+      "name": "bronze",
+      "col": 10,
+      "row": 2,
+      "hex": "#C48A45",
+      "base_rgb": [
+        196,
+        138,
+        69
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.125,
+        0.6875,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.133125,
+        0.679375,
+        0.179375
+      ]
+    },
+    {
+      "index": 43,
+      "name": "cloth_purple",
+      "col": 11,
+      "row": 2,
+      "hex": "#7C3FB8",
+      "base_rgb": [
+        124,
+        63,
+        184
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.125,
+        0.75,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.133125,
+        0.741875,
+        0.179375
+      ]
+    },
+    {
+      "index": 44,
+      "name": "cloth_purple_dark",
+      "col": 12,
+      "row": 2,
+      "hex": "#552A87",
+      "base_rgb": [
+        85,
+        42,
+        135
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.125,
+        0.8125,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.133125,
+        0.804375,
+        0.179375
+      ]
+    },
+    {
+      "index": 45,
+      "name": "cloth_gold",
+      "col": 13,
+      "row": 2,
+      "hex": "#F6BA3E",
+      "base_rgb": [
+        246,
+        186,
+        62
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.125,
+        0.875,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.133125,
+        0.866875,
+        0.179375
+      ]
+    },
+    {
+      "index": 46,
+      "name": "cloth_gold_dark",
+      "col": 14,
+      "row": 2,
+      "hex": "#CE8E22",
+      "base_rgb": [
+        206,
+        142,
+        34
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.125,
+        0.9375,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.133125,
+        0.929375,
+        0.179375
+      ]
+    },
+    {
+      "index": 47,
+      "name": "cloth_plum",
+      "col": 15,
+      "row": 2,
+      "hex": "#5F2F78",
+      "base_rgb": [
+        95,
+        47,
+        120
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.125,
+        1.0,
+        0.1875
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.133125,
+        0.991875,
+        0.179375
+      ]
+    },
+    {
+      "index": 48,
+      "name": "cloth_plum_dark",
+      "col": 0,
+      "row": 3,
+      "hex": "#40205A",
+      "base_rgb": [
+        64,
+        32,
+        90
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.1875,
+        0.0625,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.195625,
+        0.054375,
+        0.241875
+      ]
+    },
+    {
+      "index": 49,
+      "name": "cloth_rose",
+      "col": 1,
+      "row": 3,
+      "hex": "#E8608A",
+      "base_rgb": [
+        232,
+        96,
+        138
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.1875,
+        0.125,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.195625,
+        0.116875,
+        0.241875
+      ]
+    },
+    {
+      "index": 50,
+      "name": "cloth_orange",
+      "col": 2,
+      "row": 3,
+      "hex": "#F2842D",
+      "base_rgb": [
+        242,
+        132,
+        45
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.1875,
+        0.1875,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.195625,
+        0.179375,
+        0.241875
+      ]
+    },
+    {
+      "index": 51,
+      "name": "cloth_yellow",
+      "col": 3,
+      "row": 3,
+      "hex": "#F6D24A",
+      "base_rgb": [
+        246,
+        210,
+        74
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.1875,
+        0.25,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.195625,
+        0.241875,
+        0.241875
+      ]
+    },
+    {
+      "index": 52,
+      "name": "cloth_sky",
+      "col": 4,
+      "row": 3,
+      "hex": "#4FB3E8",
+      "base_rgb": [
+        79,
+        179,
+        232
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.1875,
+        0.3125,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.195625,
+        0.304375,
+        0.241875
+      ]
+    },
+    {
+      "index": 53,
+      "name": "cloth_navy",
+      "col": 5,
+      "row": 3,
+      "hex": "#2C3E76",
+      "base_rgb": [
+        44,
+        62,
+        118
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.1875,
+        0.375,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.195625,
+        0.366875,
+        0.241875
+      ]
+    },
+    {
+      "index": 54,
+      "name": "leather_tan",
+      "col": 6,
+      "row": 3,
+      "hex": "#B88252",
+      "base_rgb": [
+        184,
+        130,
+        82
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.1875,
+        0.4375,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.195625,
+        0.429375,
+        0.241875
+      ]
+    },
+    {
+      "index": 55,
+      "name": "leather_brown",
+      "col": 7,
+      "row": 3,
+      "hex": "#7A4E2C",
+      "base_rgb": [
+        122,
+        78,
+        44
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.1875,
+        0.5,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.195625,
+        0.491875,
+        0.241875
+      ]
+    },
+    {
+      "index": 56,
+      "name": "leather_dark",
+      "col": 8,
+      "row": 3,
+      "hex": "#45291B",
+      "base_rgb": [
+        69,
+        41,
+        27
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.1875,
+        0.5625,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.195625,
+        0.554375,
+        0.241875
+      ]
+    },
+    {
+      "index": 57,
+      "name": "leather_red",
+      "col": 9,
+      "row": 3,
+      "hex": "#A8402F",
+      "base_rgb": [
+        168,
+        64,
+        47
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.1875,
+        0.625,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.195625,
+        0.616875,
+        0.241875
+      ]
+    },
+    {
+      "index": 58,
+      "name": "leather_olive",
+      "col": 10,
+      "row": 3,
+      "hex": "#6F6A3A",
+      "base_rgb": [
+        111,
+        106,
+        58
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.1875,
+        0.6875,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.195625,
+        0.679375,
+        0.241875
+      ]
+    },
+    {
+      "index": 59,
+      "name": "leather_cream",
+      "col": 11,
+      "row": 3,
+      "hex": "#E2CEA6",
+      "base_rgb": [
+        226,
+        206,
+        166
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.1875,
+        0.75,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.195625,
+        0.741875,
+        0.241875
+      ]
+    },
+    {
+      "index": 60,
+      "name": "leather_strap",
+      "col": 12,
+      "row": 3,
+      "hex": "#3A2418",
+      "base_rgb": [
+        58,
+        36,
+        24
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.1875,
+        0.8125,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.195625,
+        0.804375,
+        0.241875
+      ]
+    },
+    {
+      "index": 61,
+      "name": "hide_tan",
+      "col": 13,
+      "row": 3,
+      "hex": "#D2B58A",
+      "base_rgb": [
+        210,
+        181,
+        138
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.1875,
+        0.875,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.195625,
+        0.866875,
+        0.241875
+      ]
+    },
+    {
+      "index": 62,
+      "name": "goblin_skin",
+      "col": 14,
+      "row": 3,
+      "hex": "#6FAF3E",
+      "base_rgb": [
+        111,
+        175,
+        62
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.1875,
+        0.9375,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.195625,
+        0.929375,
+        0.241875
+      ]
+    },
+    {
+      "index": 63,
+      "name": "goblin_skin_dark",
+      "col": 15,
+      "row": 3,
+      "hex": "#4E8A2E",
+      "base_rgb": [
+        78,
+        138,
+        46
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.1875,
+        1.0,
+        0.25
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.195625,
+        0.991875,
+        0.241875
+      ]
+    },
+    {
+      "index": 64,
+      "name": "goblin_skin_light",
+      "col": 0,
+      "row": 4,
+      "hex": "#93C756",
+      "base_rgb": [
+        147,
+        199,
+        86
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.25,
+        0.0625,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.258125,
+        0.054375,
+        0.304375
+      ]
+    },
+    {
+      "index": 65,
+      "name": "goblin_belly",
+      "col": 1,
+      "row": 4,
+      "hex": "#B9D36C",
+      "base_rgb": [
+        185,
+        211,
+        108
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.25,
+        0.125,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.258125,
+        0.116875,
+        0.304375
+      ]
+    },
+    {
+      "index": 66,
+      "name": "goblin_ear",
+      "col": 2,
+      "row": 4,
+      "hex": "#D98E6C",
+      "base_rgb": [
+        217,
+        142,
+        108
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.25,
+        0.1875,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.258125,
+        0.179375,
+        0.304375
+      ]
+    },
+    {
+      "index": 67,
+      "name": "goblin_nose",
+      "col": 3,
+      "row": 4,
+      "hex": "#7FBC4A",
+      "base_rgb": [
+        127,
+        188,
+        74
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.25,
+        0.25,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.258125,
+        0.241875,
+        0.304375
+      ]
+    },
+    {
+      "index": 68,
+      "name": "goblin_nose_tip",
+      "col": 4,
+      "row": 4,
+      "hex": "#CC8264",
+      "base_rgb": [
+        204,
+        130,
+        100
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.25,
+        0.3125,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.258125,
+        0.304375,
+        0.304375
+      ]
+    },
+    {
+      "index": 69,
+      "name": "goblin_wart",
+      "col": 5,
+      "row": 4,
+      "hex": "#3C6E29",
+      "base_rgb": [
+        60,
+        110,
+        41
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.25,
+        0.375,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.258125,
+        0.366875,
+        0.304375
+      ]
+    },
+    {
+      "index": 70,
+      "name": "goblin_tooth",
+      "col": 6,
+      "row": 4,
+      "hex": "#F3E9CC",
+      "base_rgb": [
+        243,
+        233,
+        204
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.25,
+        0.4375,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.258125,
+        0.429375,
+        0.304375
+      ]
+    },
+    {
+      "index": 71,
+      "name": "goblin_mouth",
+      "col": 7,
+      "row": 4,
+      "hex": "#3A1F22",
+      "base_rgb": [
+        58,
+        31,
+        34
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.25,
+        0.5,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.258125,
+        0.491875,
+        0.304375
+      ]
+    },
+    {
+      "index": 72,
+      "name": "goblin_apron",
+      "col": 8,
+      "row": 4,
+      "hex": "#E3CE9C",
+      "base_rgb": [
+        227,
+        206,
+        156
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.25,
+        0.5625,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.258125,
+        0.554375,
+        0.304375
+      ]
+    },
+    {
+      "index": 73,
+      "name": "goblin_apron_dark",
+      "col": 9,
+      "row": 4,
+      "hex": "#C0A570",
+      "base_rgb": [
+        192,
+        165,
+        112
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.25,
+        0.625,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.258125,
+        0.616875,
+        0.304375
+      ]
+    },
+    {
+      "index": 74,
+      "name": "goblin_trousers",
+      "col": 10,
+      "row": 4,
+      "hex": "#3E3550",
+      "base_rgb": [
+        62,
+        53,
+        80
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.25,
+        0.6875,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.258125,
+        0.679375,
+        0.304375
+      ]
+    },
+    {
+      "index": 75,
+      "name": "goblin_sleeve",
+      "col": 11,
+      "row": 4,
+      "hex": "#E6D6BC",
+      "base_rgb": [
+        230,
+        214,
+        188
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.25,
+        0.75,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.258125,
+        0.741875,
+        0.304375
+      ]
+    },
+    {
+      "index": 76,
+      "name": "apple_red",
+      "col": 12,
+      "row": 4,
+      "hex": "#D8263A",
+      "base_rgb": [
+        216,
+        38,
+        58
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.25,
+        0.8125,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.258125,
+        0.804375,
+        0.304375
+      ]
+    },
+    {
+      "index": 77,
+      "name": "apple_dark",
+      "col": 13,
+      "row": 4,
+      "hex": "#A11C2D",
+      "base_rgb": [
+        161,
+        28,
+        45
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.25,
+        0.875,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.258125,
+        0.866875,
+        0.304375
+      ]
+    },
+    {
+      "index": 78,
+      "name": "apple_shine",
+      "col": 14,
+      "row": 4,
+      "hex": "#F2645C",
+      "base_rgb": [
+        242,
+        100,
+        92
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.25,
+        0.9375,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.258125,
+        0.929375,
+        0.304375
+      ]
+    },
+    {
+      "index": 79,
+      "name": "orange",
+      "col": 15,
+      "row": 4,
+      "hex": "#F68B1F",
+      "base_rgb": [
+        246,
+        139,
+        31
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.25,
+        1.0,
+        0.3125
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.258125,
+        0.991875,
+        0.304375
+      ]
+    },
+    {
+      "index": 80,
+      "name": "orange_dark",
+      "col": 0,
+      "row": 5,
+      "hex": "#C96A12",
+      "base_rgb": [
+        201,
+        106,
+        18
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.3125,
+        0.0625,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.320625,
+        0.054375,
+        0.366875
+      ]
+    },
+    {
+      "index": 81,
+      "name": "lemon",
+      "col": 1,
+      "row": 5,
+      "hex": "#F8D63E",
+      "base_rgb": [
+        248,
+        214,
+        62
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.3125,
+        0.125,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.320625,
+        0.116875,
+        0.366875
+      ]
+    },
+    {
+      "index": 82,
+      "name": "lemon_dark",
+      "col": 2,
+      "row": 5,
+      "hex": "#D2AE1F",
+      "base_rgb": [
+        210,
+        174,
+        31
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.3125,
+        0.1875,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.320625,
+        0.179375,
+        0.366875
+      ]
+    },
+    {
+      "index": 83,
+      "name": "lime_green",
+      "col": 3,
+      "row": 5,
+      "hex": "#8DC63F",
+      "base_rgb": [
+        141,
+        198,
+        63
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.3125,
+        0.25,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.320625,
+        0.241875,
+        0.366875
+      ]
+    },
+    {
+      "index": 84,
+      "name": "lime_dark",
+      "col": 4,
+      "row": 5,
+      "hex": "#5E9427",
+      "base_rgb": [
+        94,
+        148,
+        39
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.3125,
+        0.3125,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.320625,
+        0.304375,
+        0.366875
+      ]
+    },
+    {
+      "index": 85,
+      "name": "leaf_green",
+      "col": 5,
+      "row": 5,
+      "hex": "#3F9038",
+      "base_rgb": [
+        63,
+        144,
+        56
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.3125,
+        0.375,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.320625,
+        0.366875,
+        0.366875
+      ]
+    },
+    {
+      "index": 86,
+      "name": "leaf_dark",
+      "col": 6,
+      "row": 5,
+      "hex": "#2A6A2C",
+      "base_rgb": [
+        42,
+        106,
+        44
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.3125,
+        0.4375,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.320625,
+        0.429375,
+        0.366875
+      ]
+    },
+    {
+      "index": 87,
+      "name": "cabbage",
+      "col": 7,
+      "row": 5,
+      "hex": "#A9D573",
+      "base_rgb": [
+        169,
+        213,
+        115
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.3125,
+        0.5,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.320625,
+        0.491875,
+        0.366875
+      ]
+    },
+    {
+      "index": 88,
+      "name": "cabbage_dark",
+      "col": 8,
+      "row": 5,
+      "hex": "#7FAF4F",
+      "base_rgb": [
+        127,
+        175,
+        79
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.3125,
+        0.5625,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.320625,
+        0.554375,
+        0.366875
+      ]
+    },
+    {
+      "index": 89,
+      "name": "plum_fruit",
+      "col": 9,
+      "row": 5,
+      "hex": "#6B3FA2",
+      "base_rgb": [
+        107,
+        63,
+        162
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.3125,
+        0.625,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.320625,
+        0.616875,
+        0.366875
+      ]
+    },
+    {
+      "index": 90,
+      "name": "grape",
+      "col": 10,
+      "row": 5,
+      "hex": "#8450CC",
+      "base_rgb": [
+        132,
+        80,
+        204
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.3125,
+        0.6875,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.320625,
+        0.679375,
+        0.366875
+      ]
+    },
+    {
+      "index": 91,
+      "name": "banana",
+      "col": 11,
+      "row": 5,
+      "hex": "#F6D250",
+      "base_rgb": [
+        246,
+        210,
+        80
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.3125,
+        0.75,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.320625,
+        0.741875,
+        0.366875
+      ]
+    },
+    {
+      "index": 92,
+      "name": "pumpkin",
+      "col": 12,
+      "row": 5,
+      "hex": "#F27B24",
+      "base_rgb": [
+        242,
+        123,
+        36
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.3125,
+        0.8125,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.320625,
+        0.804375,
+        0.366875
+      ]
+    },
+    {
+      "index": 93,
+      "name": "pumpkin_dark",
+      "col": 13,
+      "row": 5,
+      "hex": "#C55812",
+      "base_rgb": [
+        197,
+        88,
+        18
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.3125,
+        0.875,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.320625,
+        0.866875,
+        0.366875
+      ]
+    },
+    {
+      "index": 94,
+      "name": "stem_green",
+      "col": 14,
+      "row": 5,
+      "hex": "#5B7A2E",
+      "base_rgb": [
+        91,
+        122,
+        46
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.3125,
+        0.9375,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.320625,
+        0.929375,
+        0.366875
+      ]
+    },
+    {
+      "index": 95,
+      "name": "melon_rind",
+      "col": 15,
+      "row": 5,
+      "hex": "#2F7D46",
+      "base_rgb": [
+        47,
+        125,
+        70
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.3125,
+        1.0,
+        0.375
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.320625,
+        0.991875,
+        0.366875
+      ]
+    },
+    {
+      "index": 96,
+      "name": "melon_flesh",
+      "col": 0,
+      "row": 6,
+      "hex": "#E8475A",
+      "base_rgb": [
+        232,
+        71,
+        90
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.375,
+        0.0625,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.383125,
+        0.054375,
+        0.429375
+      ]
+    },
+    {
+      "index": 97,
+      "name": "carrot",
+      "col": 1,
+      "row": 6,
+      "hex": "#EE7A22",
+      "base_rgb": [
+        238,
+        122,
+        34
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.375,
+        0.125,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.383125,
+        0.116875,
+        0.429375
+      ]
+    },
+    {
+      "index": 98,
+      "name": "sausage",
+      "col": 2,
+      "row": 6,
+      "hex": "#B9543C",
+      "base_rgb": [
+        185,
+        84,
+        60
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.375,
+        0.1875,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.383125,
+        0.179375,
+        0.429375
+      ]
+    },
+    {
+      "index": 99,
+      "name": "sausage_dark",
+      "col": 3,
+      "row": 6,
+      "hex": "#8A3A2A",
+      "base_rgb": [
+        138,
+        58,
+        42
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.375,
+        0.25,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.383125,
+        0.241875,
+        0.429375
+      ]
+    },
+    {
+      "index": 100,
+      "name": "sausage_light",
+      "col": 4,
+      "row": 6,
+      "hex": "#D27C5C",
+      "base_rgb": [
+        210,
+        124,
+        92
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.375,
+        0.3125,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.383125,
+        0.304375,
+        0.429375
+      ]
+    },
+    {
+      "index": 101,
+      "name": "cured_red",
+      "col": 5,
+      "row": 6,
+      "hex": "#A3322B",
+      "base_rgb": [
+        163,
+        50,
+        43
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.375,
+        0.375,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.383125,
+        0.366875,
+        0.429375
+      ]
+    },
+    {
+      "index": 102,
+      "name": "cured_dark",
+      "col": 6,
+      "row": 6,
+      "hex": "#7A221E",
+      "base_rgb": [
+        122,
+        34,
+        30
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.375,
+        0.4375,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.383125,
+        0.429375,
+        0.429375
+      ]
+    },
+    {
+      "index": 103,
+      "name": "ham_pink",
+      "col": 7,
+      "row": 6,
+      "hex": "#E6958A",
+      "base_rgb": [
+        230,
+        149,
+        138
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.375,
+        0.5,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.383125,
+        0.491875,
+        0.429375
+      ]
+    },
+    {
+      "index": 104,
+      "name": "twine_pale",
+      "col": 8,
+      "row": 6,
+      "hex": "#E2D2AE",
+      "base_rgb": [
+        226,
+        210,
+        174
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.375,
+        0.5625,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.383125,
+        0.554375,
+        0.429375
+      ]
+    },
+    {
+      "index": 105,
+      "name": "hook_steel",
+      "col": 9,
+      "row": 6,
+      "hex": "#A6AEB8",
+      "base_rgb": [
+        166,
+        174,
+        184
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.375,
+        0.625,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.383125,
+        0.616875,
+        0.429375
+      ]
+    },
+    {
+      "index": 106,
+      "name": "glass_teal",
+      "col": 10,
+      "row": 6,
+      "hex": "#1E6E78",
+      "base_rgb": [
+        30,
+        110,
+        120
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.375,
+        0.6875,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.383125,
+        0.679375,
+        0.429375
+      ]
+    },
+    {
+      "index": 107,
+      "name": "glass_teal_light",
+      "col": 11,
+      "row": 6,
+      "hex": "#A6E0E2",
+      "base_rgb": [
+        166,
+        224,
+        226
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.375,
+        0.75,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.383125,
+        0.741875,
+        0.429375
+      ]
+    },
+    {
+      "index": 108,
+      "name": "glass_pale",
+      "col": 12,
+      "row": 6,
+      "hex": "#CFE9E6",
+      "base_rgb": [
+        207,
+        233,
+        230
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.375,
+        0.8125,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.383125,
+        0.804375,
+        0.429375
+      ]
+    },
+    {
+      "index": 109,
+      "name": "cork",
+      "col": 13,
+      "row": 6,
+      "hex": "#C9A06A",
+      "base_rgb": [
+        201,
+        160,
+        106
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.375,
+        0.875,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.383125,
+        0.866875,
+        0.429375
+      ]
+    },
+    {
+      "index": 110,
+      "name": "label_parchment",
+      "col": 14,
+      "row": 6,
+      "hex": "#EADCB8",
+      "base_rgb": [
+        234,
+        220,
+        184
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.375,
+        0.9375,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.383125,
+        0.929375,
+        0.429375
+      ]
+    },
+    {
+      "index": 111,
+      "name": "label_wax",
+      "col": 15,
+      "row": 6,
+      "hex": "#B33A3A",
+      "base_rgb": [
+        179,
+        58,
+        58
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.375,
+        1.0,
+        0.4375
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.383125,
+        0.991875,
+        0.429375
+      ]
+    },
+    {
+      "index": 112,
+      "name": "bottle_blue",
+      "col": 0,
+      "row": 7,
+      "hex": "#2F5FA8",
+      "base_rgb": [
+        47,
+        95,
+        168
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.4375,
+        0.0625,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.445625,
+        0.054375,
+        0.491875
+      ]
+    },
+    {
+      "index": 113,
+      "name": "bottle_green",
+      "col": 1,
+      "row": 7,
+      "hex": "#2E7D4F",
+      "base_rgb": [
+        46,
+        125,
+        79
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.4375,
+        0.125,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.445625,
+        0.116875,
+        0.491875
+      ]
+    },
+    {
+      "index": 114,
+      "name": "steel_bright",
+      "col": 2,
+      "row": 7,
+      "hex": "#CDD6E0",
+      "base_rgb": [
+        205,
+        214,
+        224
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.4375,
+        0.1875,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.445625,
+        0.179375,
+        0.491875
+      ]
+    },
+    {
+      "index": 115,
+      "name": "steel_mid",
+      "col": 3,
+      "row": 7,
+      "hex": "#9AA5B4",
+      "base_rgb": [
+        154,
+        165,
+        180
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.4375,
+        0.25,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.445625,
+        0.241875,
+        0.491875
+      ]
+    },
+    {
+      "index": 116,
+      "name": "steel_dark",
+      "col": 4,
+      "row": 7,
+      "hex": "#6B7482",
+      "base_rgb": [
+        107,
+        116,
+        130
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.4375,
+        0.3125,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.445625,
+        0.304375,
+        0.491875
+      ]
+    },
+    {
+      "index": 117,
+      "name": "steel_edge",
+      "col": 5,
+      "row": 7,
+      "hex": "#EEF3F8",
+      "base_rgb": [
+        238,
+        243,
+        248
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.4375,
+        0.375,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.445625,
+        0.366875,
+        0.491875
+      ]
+    },
+    {
+      "index": 118,
+      "name": "blade_blue",
+      "col": 6,
+      "row": 7,
+      "hex": "#A9C4E8",
+      "base_rgb": [
+        169,
+        196,
+        232
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.4375,
+        0.4375,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.445625,
+        0.429375,
+        0.491875
+      ]
+    },
+    {
+      "index": 119,
+      "name": "grip_purple",
+      "col": 7,
+      "row": 7,
+      "hex": "#5A3A6B",
+      "base_rgb": [
+        90,
+        58,
+        107
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.4375,
+        0.5,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.445625,
+        0.491875,
+        0.491875
+      ]
+    },
+    {
+      "index": 120,
+      "name": "grip_red",
+      "col": 8,
+      "row": 7,
+      "hex": "#8E2F2F",
+      "base_rgb": [
+        142,
+        47,
+        47
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.4375,
+        0.5625,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.445625,
+        0.554375,
+        0.491875
+      ]
+    },
+    {
+      "index": 121,
+      "name": "shield_red",
+      "col": 9,
+      "row": 7,
+      "hex": "#C8302E",
+      "base_rgb": [
+        200,
+        48,
+        46
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.4375,
+        0.625,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.445625,
+        0.616875,
+        0.491875
+      ]
+    },
+    {
+      "index": 122,
+      "name": "shield_blue",
+      "col": 10,
+      "row": 7,
+      "hex": "#2F5FA8",
+      "base_rgb": [
+        47,
+        95,
+        168
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.4375,
+        0.6875,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.445625,
+        0.679375,
+        0.491875
+      ]
+    },
+    {
+      "index": 123,
+      "name": "shield_wood",
+      "col": 11,
+      "row": 7,
+      "hex": "#A6743E",
+      "base_rgb": [
+        166,
+        116,
+        62
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.4375,
+        0.75,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.445625,
+        0.741875,
+        0.491875
+      ]
+    },
+    {
+      "index": 124,
+      "name": "shield_rim",
+      "col": 12,
+      "row": 7,
+      "hex": "#D9B45A",
+      "base_rgb": [
+        217,
+        180,
+        90
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.4375,
+        0.8125,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.445625,
+        0.804375,
+        0.491875
+      ]
+    },
+    {
+      "index": 125,
+      "name": "wood_shaft",
+      "col": 13,
+      "row": 7,
+      "hex": "#8F6238",
+      "base_rgb": [
+        143,
+        98,
+        56
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.4375,
+        0.875,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.445625,
+        0.866875,
+        0.491875
+      ]
+    },
+    {
+      "index": 126,
+      "name": "axe_bronze",
+      "col": 14,
+      "row": 7,
+      "hex": "#B98545",
+      "base_rgb": [
+        185,
+        133,
+        69
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.4375,
+        0.9375,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.445625,
+        0.929375,
+        0.491875
+      ]
+    },
+    {
+      "index": 127,
+      "name": "hammer_stone",
+      "col": 15,
+      "row": 7,
+      "hex": "#7C8088",
+      "base_rgb": [
+        124,
+        128,
+        136
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.4375,
+        1.0,
+        0.5
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.445625,
+        0.991875,
+        0.491875
+      ]
+    },
+    {
+      "index": 128,
+      "name": "emit_lantern_gold",
+      "col": 0,
+      "row": 8,
+      "hex": "#FFC85A",
+      "base_rgb": [
+        255,
+        200,
+        90
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.0,
+        0.5,
+        0.0625,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.508125,
+        0.054375,
+        0.554375
+      ]
+    },
+    {
+      "index": 129,
+      "name": "emit_lantern_amber",
+      "col": 1,
+      "row": 8,
+      "hex": "#FF9E3D",
+      "base_rgb": [
+        255,
+        158,
+        61
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.0625,
+        0.5,
+        0.125,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.508125,
+        0.116875,
+        0.554375
+      ]
+    },
+    {
+      "index": 130,
+      "name": "emit_lantern_coral",
+      "col": 2,
+      "row": 8,
+      "hex": "#FF7048",
+      "base_rgb": [
+        255,
+        112,
+        72
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.125,
+        0.5,
+        0.1875,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.508125,
+        0.179375,
+        0.554375
+      ]
+    },
+    {
+      "index": 131,
+      "name": "emit_lantern_pale",
+      "col": 3,
+      "row": 8,
+      "hex": "#FFE08F",
+      "base_rgb": [
+        255,
+        224,
+        143
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.1875,
+        0.5,
+        0.25,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.508125,
+        0.241875,
+        0.554375
+      ]
+    },
+    {
+      "index": 132,
+      "name": "emit_flame_orange",
+      "col": 4,
+      "row": 8,
+      "hex": "#FF7A1E",
+      "base_rgb": [
+        255,
+        122,
+        30
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.25,
+        0.5,
+        0.3125,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.508125,
+        0.304375,
+        0.554375
+      ]
+    },
+    {
+      "index": 133,
+      "name": "emit_flame_yellow",
+      "col": 5,
+      "row": 8,
+      "hex": "#FFC12E",
+      "base_rgb": [
+        255,
+        193,
+        46
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.3125,
+        0.5,
+        0.375,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.508125,
+        0.366875,
+        0.554375
+      ]
+    },
+    {
+      "index": 134,
+      "name": "emit_flame_core",
+      "col": 6,
+      "row": 8,
+      "hex": "#FFF2B0",
+      "base_rgb": [
+        255,
+        242,
+        176
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.375,
+        0.5,
+        0.4375,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.508125,
+        0.429375,
+        0.554375
+      ]
+    },
+    {
+      "index": 135,
+      "name": "emit_ember",
+      "col": 7,
+      "row": 8,
+      "hex": "#FF5A1A",
+      "base_rgb": [
+        255,
+        90,
+        26
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.4375,
+        0.5,
+        0.5,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.508125,
+        0.491875,
+        0.554375
+      ]
+    },
+    {
+      "index": 136,
+      "name": "emit_potion_green",
+      "col": 8,
+      "row": 8,
+      "hex": "#52F26E",
+      "base_rgb": [
+        82,
+        242,
+        110
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.5,
+        0.5,
+        0.5625,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.508125,
+        0.554375,
+        0.554375
+      ]
+    },
+    {
+      "index": 137,
+      "name": "emit_potion_cyan",
+      "col": 9,
+      "row": 8,
+      "hex": "#3FE0FF",
+      "base_rgb": [
+        63,
+        224,
+        255
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.5625,
+        0.5,
+        0.625,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.508125,
+        0.616875,
+        0.554375
+      ]
+    },
+    {
+      "index": 138,
+      "name": "emit_potion_magenta",
+      "col": 10,
+      "row": 8,
+      "hex": "#FF4FD0",
+      "base_rgb": [
+        255,
+        79,
+        208
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.625,
+        0.5,
+        0.6875,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.508125,
+        0.679375,
+        0.554375
+      ]
+    },
+    {
+      "index": 139,
+      "name": "emit_potion_amber",
+      "col": 11,
+      "row": 8,
+      "hex": "#FFB340",
+      "base_rgb": [
+        255,
+        179,
+        64
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.6875,
+        0.5,
+        0.75,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.508125,
+        0.741875,
+        0.554375
+      ]
+    },
+    {
+      "index": 140,
+      "name": "emit_eye",
+      "col": 12,
+      "row": 8,
+      "hex": "#FFE04A",
+      "base_rgb": [
+        255,
+        224,
+        74
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.75,
+        0.5,
+        0.8125,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.508125,
+        0.804375,
+        0.554375
+      ]
+    },
+    {
+      "index": 141,
+      "name": "emit_glow_cyan",
+      "col": 13,
+      "row": 8,
+      "hex": "#7FEAFF",
+      "base_rgb": [
+        127,
+        234,
+        255
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.8125,
+        0.5,
+        0.875,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.508125,
+        0.866875,
+        0.554375
+      ]
+    },
+    {
+      "index": 142,
+      "name": "emit_glow_magenta",
+      "col": 14,
+      "row": 8,
+      "hex": "#FF7AE0",
+      "base_rgb": [
+        255,
+        122,
+        224
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.875,
+        0.5,
+        0.9375,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.508125,
+        0.929375,
+        0.554375
+      ]
+    },
+    {
+      "index": 143,
+      "name": "emit_glow_gold",
+      "col": 15,
+      "row": 8,
+      "hex": "#FFD466",
+      "base_rgb": [
+        255,
+        212,
+        102
+      ],
+      "emissive": true,
+      "uv_rect": [
+        0.9375,
+        0.5,
+        1.0,
+        0.5625
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.508125,
+        0.991875,
+        0.554375
+      ]
+    },
+    {
+      "index": 144,
+      "name": "sack_burlap",
+      "col": 0,
+      "row": 9,
+      "hex": "#C2A06B",
+      "base_rgb": [
+        194,
+        160,
+        107
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.5625,
+        0.0625,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.570625,
+        0.054375,
+        0.616875
+      ]
+    },
+    {
+      "index": 145,
+      "name": "sack_dark",
+      "col": 1,
+      "row": 9,
+      "hex": "#9A7B4C",
+      "base_rgb": [
+        154,
+        123,
+        76
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.5625,
+        0.125,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.570625,
+        0.116875,
+        0.616875
+      ]
+    },
+    {
+      "index": 146,
+      "name": "sack_patch",
+      "col": 2,
+      "row": 9,
+      "hex": "#8A6A44",
+      "base_rgb": [
+        138,
+        106,
+        68
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.5625,
+        0.1875,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.570625,
+        0.179375,
+        0.616875
+      ]
+    },
+    {
+      "index": 147,
+      "name": "hay",
+      "col": 3,
+      "row": 9,
+      "hex": "#E9C766",
+      "base_rgb": [
+        233,
+        199,
+        102
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.5625,
+        0.25,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.570625,
+        0.241875,
+        0.616875
+      ]
+    },
+    {
+      "index": 148,
+      "name": "hay_dark",
+      "col": 4,
+      "row": 9,
+      "hex": "#C6A043",
+      "base_rgb": [
+        198,
+        160,
+        67
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.5625,
+        0.3125,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.570625,
+        0.304375,
+        0.616875
+      ]
+    },
+    {
+      "index": 149,
+      "name": "cat_orange",
+      "col": 5,
+      "row": 9,
+      "hex": "#E8913A",
+      "base_rgb": [
+        232,
+        145,
+        58
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.5625,
+        0.375,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.570625,
+        0.366875,
+        0.616875
+      ]
+    },
+    {
+      "index": 150,
+      "name": "cat_dark",
+      "col": 6,
+      "row": 9,
+      "hex": "#B5672A",
+      "base_rgb": [
+        181,
+        103,
+        42
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.5625,
+        0.4375,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.570625,
+        0.429375,
+        0.616875
+      ]
+    },
+    {
+      "index": 151,
+      "name": "cat_cream",
+      "col": 7,
+      "row": 9,
+      "hex": "#F4E3C8",
+      "base_rgb": [
+        244,
+        227,
+        200
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.5625,
+        0.5,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.570625,
+        0.491875,
+        0.616875
+      ]
+    },
+    {
+      "index": 152,
+      "name": "cat_eye",
+      "col": 8,
+      "row": 9,
+      "hex": "#A8E05A",
+      "base_rgb": [
+        168,
+        224,
+        90
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.5625,
+        0.5625,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.570625,
+        0.554375,
+        0.616875
+      ]
+    },
+    {
+      "index": 153,
+      "name": "cat_nose",
+      "col": 9,
+      "row": 9,
+      "hex": "#E88A8A",
+      "base_rgb": [
+        232,
+        138,
+        138
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.5625,
+        0.625,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.570625,
+        0.616875,
+        0.616875
+      ]
+    },
+    {
+      "index": 154,
+      "name": "garlic_white",
+      "col": 10,
+      "row": 9,
+      "hex": "#F2EAD8",
+      "base_rgb": [
+        242,
+        234,
+        216
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.5625,
+        0.6875,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.570625,
+        0.679375,
+        0.616875
+      ]
+    },
+    {
+      "index": 155,
+      "name": "herb_green",
+      "col": 11,
+      "row": 9,
+      "hex": "#6E9A46",
+      "base_rgb": [
+        110,
+        154,
+        70
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.5625,
+        0.75,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.570625,
+        0.741875,
+        0.616875
+      ]
+    },
+    {
+      "index": 156,
+      "name": "herb_dry",
+      "col": 12,
+      "row": 9,
+      "hex": "#A89A4E",
+      "base_rgb": [
+        168,
+        154,
+        78
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.5625,
+        0.8125,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.570625,
+        0.804375,
+        0.616875
+      ]
+    },
+    {
+      "index": 157,
+      "name": "bread_crust",
+      "col": 13,
+      "row": 9,
+      "hex": "#D9A24E",
+      "base_rgb": [
+        217,
+        162,
+        78
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.5625,
+        0.875,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.570625,
+        0.866875,
+        0.616875
+      ]
+    },
+    {
+      "index": 158,
+      "name": "bread_crumb",
+      "col": 14,
+      "row": 9,
+      "hex": "#F0D08A",
+      "base_rgb": [
+        240,
+        208,
+        138
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.5625,
+        0.9375,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.570625,
+        0.929375,
+        0.616875
+      ]
+    },
+    {
+      "index": 159,
+      "name": "cheese_yellow",
+      "col": 15,
+      "row": 9,
+      "hex": "#F6C93C",
+      "base_rgb": [
+        246,
+        201,
+        60
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.5625,
+        1.0,
+        0.625
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.570625,
+        0.991875,
+        0.616875
+      ]
+    },
+    {
+      "index": 160,
+      "name": "coin_edge",
+      "col": 0,
+      "row": 10,
+      "hex": "#C9932E",
+      "base_rgb": [
+        201,
+        147,
+        46
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.625,
+        0.0625,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.633125,
+        0.054375,
+        0.679375
+      ]
+    },
+    {
+      "index": 161,
+      "name": "bell_gold",
+      "col": 1,
+      "row": 10,
+      "hex": "#FFD35A",
+      "base_rgb": [
+        255,
+        211,
+        90
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.625,
+        0.125,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.633125,
+        0.116875,
+        0.679375
+      ]
+    },
+    {
+      "index": 162,
+      "name": "moss_green",
+      "col": 2,
+      "row": 10,
+      "hex": "#5E8A3E",
+      "base_rgb": [
+        94,
+        138,
+        62
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.625,
+        0.1875,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.633125,
+        0.179375,
+        0.679375
+      ]
+    },
+    {
+      "index": 163,
+      "name": "water_blue",
+      "col": 3,
+      "row": 10,
+      "hex": "#3E8FB8",
+      "base_rgb": [
+        62,
+        143,
+        184
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.625,
+        0.25,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.633125,
+        0.241875,
+        0.679375
+      ]
+    },
+    {
+      "index": 164,
+      "name": "spare_01",
+      "col": 4,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.625,
+        0.3125,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.633125,
+        0.304375,
+        0.679375
+      ]
+    },
+    {
+      "index": 165,
+      "name": "spare_02",
+      "col": 5,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.625,
+        0.375,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.633125,
+        0.366875,
+        0.679375
+      ]
+    },
+    {
+      "index": 166,
+      "name": "spare_03",
+      "col": 6,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.625,
+        0.4375,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.633125,
+        0.429375,
+        0.679375
+      ]
+    },
+    {
+      "index": 167,
+      "name": "spare_04",
+      "col": 7,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.625,
+        0.5,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.633125,
+        0.491875,
+        0.679375
+      ]
+    },
+    {
+      "index": 168,
+      "name": "spare_05",
+      "col": 8,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.625,
+        0.5625,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.633125,
+        0.554375,
+        0.679375
+      ]
+    },
+    {
+      "index": 169,
+      "name": "spare_06",
+      "col": 9,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.625,
+        0.625,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.633125,
+        0.616875,
+        0.679375
+      ]
+    },
+    {
+      "index": 170,
+      "name": "spare_07",
+      "col": 10,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.625,
+        0.6875,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.633125,
+        0.679375,
+        0.679375
+      ]
+    },
+    {
+      "index": 171,
+      "name": "spare_08",
+      "col": 11,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.625,
+        0.75,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.633125,
+        0.741875,
+        0.679375
+      ]
+    },
+    {
+      "index": 172,
+      "name": "spare_09",
+      "col": 12,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.625,
+        0.8125,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.633125,
+        0.804375,
+        0.679375
+      ]
+    },
+    {
+      "index": 173,
+      "name": "spare_10",
+      "col": 13,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.625,
+        0.875,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.633125,
+        0.866875,
+        0.679375
+      ]
+    },
+    {
+      "index": 174,
+      "name": "spare_11",
+      "col": 14,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.625,
+        0.9375,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.633125,
+        0.929375,
+        0.679375
+      ]
+    },
+    {
+      "index": 175,
+      "name": "spare_12",
+      "col": 15,
+      "row": 10,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.625,
+        1.0,
+        0.6875
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.633125,
+        0.991875,
+        0.679375
+      ]
+    },
+    {
+      "index": 176,
+      "name": "spare_13",
+      "col": 0,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.6875,
+        0.0625,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.695625,
+        0.054375,
+        0.741875
+      ]
+    },
+    {
+      "index": 177,
+      "name": "spare_14",
+      "col": 1,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.6875,
+        0.125,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.695625,
+        0.116875,
+        0.741875
+      ]
+    },
+    {
+      "index": 178,
+      "name": "spare_15",
+      "col": 2,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.6875,
+        0.1875,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.695625,
+        0.179375,
+        0.741875
+      ]
+    },
+    {
+      "index": 179,
+      "name": "spare_16",
+      "col": 3,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.6875,
+        0.25,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.695625,
+        0.241875,
+        0.741875
+      ]
+    },
+    {
+      "index": 180,
+      "name": "spare_17",
+      "col": 4,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.6875,
+        0.3125,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.695625,
+        0.304375,
+        0.741875
+      ]
+    },
+    {
+      "index": 181,
+      "name": "spare_18",
+      "col": 5,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.6875,
+        0.375,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.695625,
+        0.366875,
+        0.741875
+      ]
+    },
+    {
+      "index": 182,
+      "name": "spare_19",
+      "col": 6,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.6875,
+        0.4375,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.695625,
+        0.429375,
+        0.741875
+      ]
+    },
+    {
+      "index": 183,
+      "name": "spare_20",
+      "col": 7,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.6875,
+        0.5,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.695625,
+        0.491875,
+        0.741875
+      ]
+    },
+    {
+      "index": 184,
+      "name": "spare_21",
+      "col": 8,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.6875,
+        0.5625,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.695625,
+        0.554375,
+        0.741875
+      ]
+    },
+    {
+      "index": 185,
+      "name": "spare_22",
+      "col": 9,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.6875,
+        0.625,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.695625,
+        0.616875,
+        0.741875
+      ]
+    },
+    {
+      "index": 186,
+      "name": "spare_23",
+      "col": 10,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.6875,
+        0.6875,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.695625,
+        0.679375,
+        0.741875
+      ]
+    },
+    {
+      "index": 187,
+      "name": "spare_24",
+      "col": 11,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.6875,
+        0.75,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.695625,
+        0.741875,
+        0.741875
+      ]
+    },
+    {
+      "index": 188,
+      "name": "spare_25",
+      "col": 12,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.6875,
+        0.8125,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.695625,
+        0.804375,
+        0.741875
+      ]
+    },
+    {
+      "index": 189,
+      "name": "spare_26",
+      "col": 13,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.6875,
+        0.875,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.695625,
+        0.866875,
+        0.741875
+      ]
+    },
+    {
+      "index": 190,
+      "name": "spare_27",
+      "col": 14,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.6875,
+        0.9375,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.695625,
+        0.929375,
+        0.741875
+      ]
+    },
+    {
+      "index": 191,
+      "name": "spare_28",
+      "col": 15,
+      "row": 11,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.6875,
+        1.0,
+        0.75
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.695625,
+        0.991875,
+        0.741875
+      ]
+    },
+    {
+      "index": 192,
+      "name": "spare_29",
+      "col": 0,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.75,
+        0.0625,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.758125,
+        0.054375,
+        0.804375
+      ]
+    },
+    {
+      "index": 193,
+      "name": "spare_30",
+      "col": 1,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.75,
+        0.125,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.758125,
+        0.116875,
+        0.804375
+      ]
+    },
+    {
+      "index": 194,
+      "name": "spare_31",
+      "col": 2,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.75,
+        0.1875,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.758125,
+        0.179375,
+        0.804375
+      ]
+    },
+    {
+      "index": 195,
+      "name": "spare_32",
+      "col": 3,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.75,
+        0.25,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.758125,
+        0.241875,
+        0.804375
+      ]
+    },
+    {
+      "index": 196,
+      "name": "spare_33",
+      "col": 4,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.75,
+        0.3125,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.758125,
+        0.304375,
+        0.804375
+      ]
+    },
+    {
+      "index": 197,
+      "name": "spare_34",
+      "col": 5,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.75,
+        0.375,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.758125,
+        0.366875,
+        0.804375
+      ]
+    },
+    {
+      "index": 198,
+      "name": "spare_35",
+      "col": 6,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.75,
+        0.4375,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.758125,
+        0.429375,
+        0.804375
+      ]
+    },
+    {
+      "index": 199,
+      "name": "spare_36",
+      "col": 7,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.75,
+        0.5,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.758125,
+        0.491875,
+        0.804375
+      ]
+    },
+    {
+      "index": 200,
+      "name": "spare_37",
+      "col": 8,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.75,
+        0.5625,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.758125,
+        0.554375,
+        0.804375
+      ]
+    },
+    {
+      "index": 201,
+      "name": "spare_38",
+      "col": 9,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.75,
+        0.625,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.758125,
+        0.616875,
+        0.804375
+      ]
+    },
+    {
+      "index": 202,
+      "name": "spare_39",
+      "col": 10,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.75,
+        0.6875,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.758125,
+        0.679375,
+        0.804375
+      ]
+    },
+    {
+      "index": 203,
+      "name": "spare_40",
+      "col": 11,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.75,
+        0.75,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.758125,
+        0.741875,
+        0.804375
+      ]
+    },
+    {
+      "index": 204,
+      "name": "spare_41",
+      "col": 12,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.75,
+        0.8125,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.758125,
+        0.804375,
+        0.804375
+      ]
+    },
+    {
+      "index": 205,
+      "name": "spare_42",
+      "col": 13,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.75,
+        0.875,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.758125,
+        0.866875,
+        0.804375
+      ]
+    },
+    {
+      "index": 206,
+      "name": "spare_43",
+      "col": 14,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.75,
+        0.9375,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.758125,
+        0.929375,
+        0.804375
+      ]
+    },
+    {
+      "index": 207,
+      "name": "spare_44",
+      "col": 15,
+      "row": 12,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.75,
+        1.0,
+        0.8125
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.758125,
+        0.991875,
+        0.804375
+      ]
+    },
+    {
+      "index": 208,
+      "name": "spare_45",
+      "col": 0,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.8125,
+        0.0625,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.820625,
+        0.054375,
+        0.866875
+      ]
+    },
+    {
+      "index": 209,
+      "name": "spare_46",
+      "col": 1,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.8125,
+        0.125,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.820625,
+        0.116875,
+        0.866875
+      ]
+    },
+    {
+      "index": 210,
+      "name": "spare_47",
+      "col": 2,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.8125,
+        0.1875,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.820625,
+        0.179375,
+        0.866875
+      ]
+    },
+    {
+      "index": 211,
+      "name": "spare_48",
+      "col": 3,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.8125,
+        0.25,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.820625,
+        0.241875,
+        0.866875
+      ]
+    },
+    {
+      "index": 212,
+      "name": "spare_49",
+      "col": 4,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.8125,
+        0.3125,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.820625,
+        0.304375,
+        0.866875
+      ]
+    },
+    {
+      "index": 213,
+      "name": "spare_50",
+      "col": 5,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.8125,
+        0.375,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.820625,
+        0.366875,
+        0.866875
+      ]
+    },
+    {
+      "index": 214,
+      "name": "spare_51",
+      "col": 6,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.8125,
+        0.4375,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.820625,
+        0.429375,
+        0.866875
+      ]
+    },
+    {
+      "index": 215,
+      "name": "spare_52",
+      "col": 7,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.8125,
+        0.5,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.820625,
+        0.491875,
+        0.866875
+      ]
+    },
+    {
+      "index": 216,
+      "name": "spare_53",
+      "col": 8,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.8125,
+        0.5625,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.820625,
+        0.554375,
+        0.866875
+      ]
+    },
+    {
+      "index": 217,
+      "name": "spare_54",
+      "col": 9,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.8125,
+        0.625,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.820625,
+        0.616875,
+        0.866875
+      ]
+    },
+    {
+      "index": 218,
+      "name": "spare_55",
+      "col": 10,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.8125,
+        0.6875,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.820625,
+        0.679375,
+        0.866875
+      ]
+    },
+    {
+      "index": 219,
+      "name": "spare_56",
+      "col": 11,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.8125,
+        0.75,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.820625,
+        0.741875,
+        0.866875
+      ]
+    },
+    {
+      "index": 220,
+      "name": "spare_57",
+      "col": 12,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.8125,
+        0.8125,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.820625,
+        0.804375,
+        0.866875
+      ]
+    },
+    {
+      "index": 221,
+      "name": "spare_58",
+      "col": 13,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.8125,
+        0.875,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.820625,
+        0.866875,
+        0.866875
+      ]
+    },
+    {
+      "index": 222,
+      "name": "spare_59",
+      "col": 14,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.8125,
+        0.9375,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.820625,
+        0.929375,
+        0.866875
+      ]
+    },
+    {
+      "index": 223,
+      "name": "spare_60",
+      "col": 15,
+      "row": 13,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.8125,
+        1.0,
+        0.875
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.820625,
+        0.991875,
+        0.866875
+      ]
+    },
+    {
+      "index": 224,
+      "name": "spare_61",
+      "col": 0,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.875,
+        0.0625,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.883125,
+        0.054375,
+        0.929375
+      ]
+    },
+    {
+      "index": 225,
+      "name": "spare_62",
+      "col": 1,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.875,
+        0.125,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.883125,
+        0.116875,
+        0.929375
+      ]
+    },
+    {
+      "index": 226,
+      "name": "spare_63",
+      "col": 2,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.875,
+        0.1875,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.883125,
+        0.179375,
+        0.929375
+      ]
+    },
+    {
+      "index": 227,
+      "name": "spare_64",
+      "col": 3,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.875,
+        0.25,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.883125,
+        0.241875,
+        0.929375
+      ]
+    },
+    {
+      "index": 228,
+      "name": "spare_65",
+      "col": 4,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.875,
+        0.3125,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.883125,
+        0.304375,
+        0.929375
+      ]
+    },
+    {
+      "index": 229,
+      "name": "spare_66",
+      "col": 5,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.875,
+        0.375,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.883125,
+        0.366875,
+        0.929375
+      ]
+    },
+    {
+      "index": 230,
+      "name": "spare_67",
+      "col": 6,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.875,
+        0.4375,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.883125,
+        0.429375,
+        0.929375
+      ]
+    },
+    {
+      "index": 231,
+      "name": "spare_68",
+      "col": 7,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.875,
+        0.5,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.883125,
+        0.491875,
+        0.929375
+      ]
+    },
+    {
+      "index": 232,
+      "name": "spare_69",
+      "col": 8,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.875,
+        0.5625,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.883125,
+        0.554375,
+        0.929375
+      ]
+    },
+    {
+      "index": 233,
+      "name": "spare_70",
+      "col": 9,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.875,
+        0.625,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.883125,
+        0.616875,
+        0.929375
+      ]
+    },
+    {
+      "index": 234,
+      "name": "spare_71",
+      "col": 10,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.875,
+        0.6875,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.883125,
+        0.679375,
+        0.929375
+      ]
+    },
+    {
+      "index": 235,
+      "name": "spare_72",
+      "col": 11,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.875,
+        0.75,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.883125,
+        0.741875,
+        0.929375
+      ]
+    },
+    {
+      "index": 236,
+      "name": "spare_73",
+      "col": 12,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.875,
+        0.8125,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.883125,
+        0.804375,
+        0.929375
+      ]
+    },
+    {
+      "index": 237,
+      "name": "spare_74",
+      "col": 13,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.875,
+        0.875,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.883125,
+        0.866875,
+        0.929375
+      ]
+    },
+    {
+      "index": 238,
+      "name": "spare_75",
+      "col": 14,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.875,
+        0.9375,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.883125,
+        0.929375,
+        0.929375
+      ]
+    },
+    {
+      "index": 239,
+      "name": "spare_76",
+      "col": 15,
+      "row": 14,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.875,
+        1.0,
+        0.9375
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.883125,
+        0.991875,
+        0.929375
+      ]
+    },
+    {
+      "index": 240,
+      "name": "spare_77",
+      "col": 0,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0,
+        0.9375,
+        0.0625,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.008125,
+        0.945625,
+        0.054375,
+        0.991875
+      ]
+    },
+    {
+      "index": 241,
+      "name": "spare_78",
+      "col": 1,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.0625,
+        0.9375,
+        0.125,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.070625,
+        0.945625,
+        0.116875,
+        0.991875
+      ]
+    },
+    {
+      "index": 242,
+      "name": "spare_79",
+      "col": 2,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.125,
+        0.9375,
+        0.1875,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.133125,
+        0.945625,
+        0.179375,
+        0.991875
+      ]
+    },
+    {
+      "index": 243,
+      "name": "spare_80",
+      "col": 3,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.1875,
+        0.9375,
+        0.25,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.195625,
+        0.945625,
+        0.241875,
+        0.991875
+      ]
+    },
+    {
+      "index": 244,
+      "name": "spare_81",
+      "col": 4,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.25,
+        0.9375,
+        0.3125,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.258125,
+        0.945625,
+        0.304375,
+        0.991875
+      ]
+    },
+    {
+      "index": 245,
+      "name": "spare_82",
+      "col": 5,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.3125,
+        0.9375,
+        0.375,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.320625,
+        0.945625,
+        0.366875,
+        0.991875
+      ]
+    },
+    {
+      "index": 246,
+      "name": "spare_83",
+      "col": 6,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.375,
+        0.9375,
+        0.4375,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.383125,
+        0.945625,
+        0.429375,
+        0.991875
+      ]
+    },
+    {
+      "index": 247,
+      "name": "spare_84",
+      "col": 7,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.4375,
+        0.9375,
+        0.5,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.445625,
+        0.945625,
+        0.491875,
+        0.991875
+      ]
+    },
+    {
+      "index": 248,
+      "name": "spare_85",
+      "col": 8,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5,
+        0.9375,
+        0.5625,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.508125,
+        0.945625,
+        0.554375,
+        0.991875
+      ]
+    },
+    {
+      "index": 249,
+      "name": "spare_86",
+      "col": 9,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.5625,
+        0.9375,
+        0.625,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.570625,
+        0.945625,
+        0.616875,
+        0.991875
+      ]
+    },
+    {
+      "index": 250,
+      "name": "spare_87",
+      "col": 10,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.625,
+        0.9375,
+        0.6875,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.633125,
+        0.945625,
+        0.679375,
+        0.991875
+      ]
+    },
+    {
+      "index": 251,
+      "name": "spare_88",
+      "col": 11,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.6875,
+        0.9375,
+        0.75,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.695625,
+        0.945625,
+        0.741875,
+        0.991875
+      ]
+    },
+    {
+      "index": 252,
+      "name": "spare_89",
+      "col": 12,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.75,
+        0.9375,
+        0.8125,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.758125,
+        0.945625,
+        0.804375,
+        0.991875
+      ]
+    },
+    {
+      "index": 253,
+      "name": "spare_90",
+      "col": 13,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.8125,
+        0.9375,
+        0.875,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.820625,
+        0.945625,
+        0.866875,
+        0.991875
+      ]
+    },
+    {
+      "index": 254,
+      "name": "spare_91",
+      "col": 14,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.875,
+        0.9375,
+        0.9375,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.883125,
+        0.945625,
+        0.929375,
+        0.991875
+      ]
+    },
+    {
+      "index": 255,
+      "name": "spare_92",
+      "col": 15,
+      "row": 15,
+      "hex": "#2B2B36",
+      "base_rgb": [
+        43,
+        43,
+        54
+      ],
+      "emissive": false,
+      "uv_rect": [
+        0.9375,
+        0.9375,
+        1.0,
+        1.0
+      ],
+      "uv_inset_rect": [
+        0.945625,
+        0.945625,
+        0.991875,
+        0.991875
+      ]
+    }
+  ]
+}

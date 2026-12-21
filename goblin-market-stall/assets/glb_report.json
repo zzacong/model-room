@@ -1,0 +1,541 @@
+{
+  "file": "model.glb",
+  "bytes": 1691924,
+  "mb": 1.614,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "gltf_version": "2.0",
+  "scene_roots": [
+    "Diorama"
+  ],
+  "nodes": 164,
+  "mesh_nodes": 163,
+  "meshes": 163,
+  "primitives": 182,
+  "attributes": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0"
+  ],
+  "triangles": 20814,
+  "triangles_blend_scope": 20814,
+  "triangles_static": 15076,
+  "triangles_goods_realized": 5738,
+  "goods_realized_triangles": {
+    "Goods_PotionJar_01": 180,
+    "Goods_PotionJar_02": 140,
+    "Goods_PotionJar_03": 176,
+    "Goods_PotionJar_04": 140,
+    "Goods_PotionJar_05": 180,
+    "Goods_PotionJar_06": 206,
+    "Goods_CrateFruit_01": 388,
+    "Goods_CrateFruit_02": 464,
+    "Goods_CrateFruit_03": 486,
+    "Goods_CrateFruit_04": 388,
+    "Goods_CrateFruit_05": 464,
+    "Goods_Sausages_01": 482,
+    "Goods_Sausages_02": 410,
+    "Goods_Sausages_03": 482,
+    "Goods_WeaponStack_01": 360,
+    "Goods_WeaponStack_02": 232,
+    "Goods_WeaponStack_03": 200,
+    "Goods_WeaponStack_04": 360
+  },
+  "materials": [
+    {
+      "name": "M_Palette",
+      "baseColorTexture": {
+        "index": 0
+      },
+      "baseColorFactor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8199999928474426,
+      "emissiveTexture": null,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "emissiveStrength": 1.0,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE"
+    },
+    {
+      "name": "M_Palette_Emissive",
+      "baseColorTexture": {
+        "index": 2
+      },
+      "baseColorFactor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallicFactor": 0,
+      "roughnessFactor": 0.550000011920929,
+      "emissiveTexture": {
+        "index": 1
+      },
+      "emissiveFactor": [
+        1,
+        1,
+        1
+      ],
+      "emissiveStrength": 2.5999999046325684,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "palette_atlas",
+      "mimeType": "image/png",
+      "embedded_bytes": 10599,
+      "width": 256,
+      "height": 256,
+      "bit_depth": 8,
+      "png_colour_type": 2,
+      "sha_matches_atlas_file": true
+    }
+  ],
+  "animations": [
+    {
+      "name": "Campfire_Flicker_48f",
+      "duration_s": 2.0,
+      "channel_count": 9,
+      "key_counts": [
+        49
+      ],
+      "interpolations": [
+        "LINEAR"
+      ],
+      "max_first_last_diff": 0.0,
+      "channels": [
+        {
+          "node": "Campfire_Flame_Inner",
+          "path": "translation",
+          "interpolation": "LINEAR",
+          "keys": 49,
+          "t_min": 0.0,
+          "t_max": 2.0,
+          "first_last_abs_diff": 0.0,
+          "value_min": [
+            0.55105,
+            0.14611,
+            0.587
+          ],
+          "value_max": [
+            0.56495,
+            0.15389,
+            0.597
+          ]
+        },
+        {
+          "node": "Campfire_Flame_Inner",
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keys": 49,
+          "t_min": 0.0,
+          "t_max": 2.0,
+          "first_last_abs_diff": 0.0,
+          "value_min": [
+            -0.0405,
+            -0.08058,
+            -0.04733,
+            0.99504
+          ],
+          "value_max": [
+            0.04295,
+            0.08086,
+            0.04452,
+            0.99985
+          ]
+        },
+        {
+          "node": "Campfire_Flame_Inner",
+          "path": "scale",
+          "interpolation": "LINEAR",
+          "keys": 49,
+          "t_min": 0.0,
+          "t_max": 2.0,
+          "first_last_abs_diff": 0.0,
+          "value_min": [
+            0.89519,
+            0.71151,
+            0.86965
+          ],
+          "value_max": [
+            1.15107,
+            1.22585,
+            1.13406
+          ]
+        },
+        {
+          "node": "Campfire_Flame_Mid",
+          "path": "translation",
+          "interpolation": "LINEAR",
+          "keys": 49,
+          "t_min": 0.0,
+          "t_max": 2.0,
+          "first_last_abs_diff": 0.0,
+          "value_min": [
+            0.53101,
+            0.144,
+            0.56703
+          ],
+          "value_max": [
+            0.54499,
+            0.152,
+            0.57697
+          ]
+        },
+        {
+          "node": "Campfire_Flame_Mid",
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keys": 49,
+          "t_min": 0.0,
+          "t_max": 2.0,
+          "first_last_abs_diff": 0.0,
+          "value_min": [
+            -0.04216,
+            -0.08068,
+            -0.04679,
+            0.99512
+          ],
+          "value_max": [
+            0.04249,
+            0.08023,
+            0.04421,
+            0.99989
+          ]
+        },
+        {
+          "node": "Campfire_Flame_Mid",
+          "path": "scale",
+          "interpolation": "LINEAR",
+          "keys": 49,
+          "t_min": 0.0,
+          "t_max": 2.0,
+          "first_last_abs_diff": 0.0,
+          "value_min": [
+            0.85294,
+            0.80467,
+            0.83763
+          ],
+          "value_max": [
+            1.11116,
+            1.29441,
+            1.11705
+          ]
+        },
+        {
+          "node": "Campfire_Flame_Outer",
+          "path": "translation",
+          "interpolation": "LINEAR",
+          "keys": 49,
+          "t_min": 0.0,
+          "t_max": 2.0,
+          "first_last_abs_diff": 0.0,
+          "value_min": [
+            0.543,
+            0.14006,
+            0.54509
+          ],
+          "value_max": [
+            0.557,
+            0.14794,
+            0.55491
+          ]
+        },
+        {
+          "node": "Campfire_Flame_Outer",
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keys": 49,
+          "t_min": 0.0,
+          "t_max": 2.0,
+          "first_last_abs_diff": 0.0,
+          "value_min": [
+            -0.04311,
+            -0.08135,
+            -0.04757,
+            0.99493
+          ],
+          "value_max": [
+            0.04077,
+            0.07991,
+            0.04411,
+            0.99962
+          ]
+        },
+        {
+          "node": "Campfire_Flame_Outer",
+          "path": "scale",
+          "interpolation": "LINEAR",
+          "keys": 49,
+          "t_min": 0.0,
+          "t_max": 2.0,
+          "first_last_abs_diff": 0.0,
+          "value_min": [
+            0.86113,
+            0.73042,
+            0.86458
+          ],
+          "value_max": [
+            1.14988,
+            1.24816,
+            1.12438
+          ]
+        }
+      ]
+    }
+  ],
+  "extensionsUsed": [
+    "KHR_materials_emissive_strength",
+    "KHR_materials_specular"
+  ],
+  "extensionsRequired": [],
+  "bounds_gltf_y_up_min": [
+    -1.0,
+    0.0,
+    -0.75
+  ],
+  "bounds_gltf_y_up_max": [
+    1.0,
+    1.655,
+    0.76827
+  ],
+  "bounds_blender_z_up_min": [
+    -1.0,
+    -0.76827,
+    0.0
+  ],
+  "bounds_blender_z_up_max": [
+    1.0,
+    0.75,
+    1.655
+  ],
+  "flat_shading": {
+    "triangles_checked": 20814,
+    "normal_vertex_mismatches": 0,
+    "min_normal_dot": 0.99983
+  },
+  "uv_range": {
+    "u_min": 0.00812,
+    "u_max": 0.99187,
+    "outside_unit_square": 0
+  },
+  "node_triangles": {
+    "Base_Mortar": 28,
+    "Campfire_Flame_Inner": 58,
+    "Campfire_Flame_Mid": 58,
+    "Campfire_Flame_Outer": 58,
+    "Campfire_Logs": 100,
+    "Campfire_Ring": 310,
+    "Cobble_001": 44,
+    "Cobble_002": 44,
+    "Cobble_003": 44,
+    "Cobble_004": 44,
+    "Cobble_005": 44,
+    "Cobble_006": 44,
+    "Cobble_007": 44,
+    "Cobble_008": 44,
+    "Cobble_009": 44,
+    "Cobble_010": 44,
+    "Cobble_011": 44,
+    "Cobble_012": 44,
+    "Cobble_013": 44,
+    "Cobble_014": 44,
+    "Cobble_015": 44,
+    "Cobble_016": 44,
+    "Cobble_017": 44,
+    "Cobble_018": 44,
+    "Cobble_019": 44,
+    "Cobble_020": 44,
+    "Cobble_021": 44,
+    "Cobble_022": 44,
+    "Cobble_023": 44,
+    "Cobble_024": 44,
+    "Cobble_025": 44,
+    "Cobble_026": 44,
+    "Cobble_027": 44,
+    "Cobble_028": 44,
+    "Cobble_029": 44,
+    "Cobble_030": 44,
+    "Cobble_031": 44,
+    "Cobble_032": 44,
+    "Cobble_033": 44,
+    "Cobble_034": 44,
+    "Cobble_035": 44,
+    "Cobble_036": 44,
+    "Cobble_037": 44,
+    "Cobble_038": 44,
+    "Cobble_039": 44,
+    "Cobble_040": 44,
+    "Cobble_041": 44,
+    "Cobble_042": 44,
+    "Cobble_043": 44,
+    "Cobble_044": 44,
+    "Cobble_045": 44,
+    "Cobble_046": 44,
+    "Cobble_047": 44,
+    "Cobble_048": 44,
+    "Cobble_049": 44,
+    "Cobble_050": 44,
+    "Cobble_051": 44,
+    "Cobble_052": 44,
+    "Cobble_053": 44,
+    "Cobble_054": 44,
+    "Cobble_055": 44,
+    "Cobble_056": 44,
+    "Cobble_057": 44,
+    "Cobble_058": 44,
+    "Cobble_059": 44,
+    "Cobble_060": 44,
+    "Cobble_061": 44,
+    "Cobble_062": 44,
+    "Cobble_063": 44,
+    "Cobble_064": 44,
+    "Cobble_065": 44,
+    "Cobble_066": 44,
+    "Cobble_067": 44,
+    "Cobble_068": 44,
+    "Cobble_069": 44,
+    "Cobble_070": 44,
+    "Cobble_071": 44,
+    "Cobble_072": 44,
+    "Cobble_073": 44,
+    "Cobble_074": 44,
+    "Cobble_075": 44,
+    "Cobble_076": 44,
+    "Cobble_077": 44,
+    "Cobble_078": 44,
+    "Cobble_079": 44,
+    "Cobble_080": 44,
+    "Cobble_081": 44,
+    "Cobble_082": 44,
+    "Cobble_083": 44,
+    "Cobble_084": 44,
+    "Cobble_085": 44,
+    "Cobble_086": 44,
+    "Cobble_087": 44,
+    "Cobble_088": 44,
+    "Cobble_089": 44,
+    "Cobble_090": 44,
+    "Cobble_091": 44,
+    "Cobble_092": 44,
+    "Cobble_093": 44,
+    "Cobble_094": 44,
+    "Cobble_095": 44,
+    "Cobble_096": 44,
+    "Cobble_097": 44,
+    "Cobble_098": 44,
+    "Cobble_099": 44,
+    "Cobble_100": 44,
+    "Cobble_101": 44,
+    "Cobble_102": 44,
+    "Cobble_103": 44,
+    "Cobble_104": 44,
+    "Cobble_105": 44,
+    "Cobble_106": 44,
+    "Cobble_107": 44,
+    "Cobble_108": 44,
+    "Cobble_109": 44,
+    "Cobble_110": 44,
+    "Cobble_111": 44,
+    "Cobble_112": 44,
+    "Cobble_113": 44,
+    "Cobble_114": 44,
+    "Cobble_115": 44,
+    "Goblin_Merchant": 2880,
+    "Goods_CrateFruit_01": 388,
+    "Goods_CrateFruit_02": 464,
+    "Goods_CrateFruit_03": 486,
+    "Goods_CrateFruit_04": 388,
+    "Goods_CrateFruit_05": 464,
+    "Goods_PotionJar_01": 180,
+    "Goods_PotionJar_02": 140,
+    "Goods_PotionJar_03": 176,
+    "Goods_PotionJar_04": 140,
+    "Goods_PotionJar_05": 180,
+    "Goods_PotionJar_06": 206,
+    "Goods_Sausages_01": 482,
+    "Goods_Sausages_02": 410,
+    "Goods_Sausages_03": 482,
+    "Goods_WeaponStack_01": 360,
+    "Goods_WeaponStack_02": 232,
+    "Goods_WeaponStack_03": 200,
+    "Goods_WeaponStack_04": 360,
+    "LanternCord": 484,
+    "LanternPole_L": 247,
+    "LanternPole_R": 247,
+    "Lantern_01": 191,
+    "Lantern_02": 191,
+    "Lantern_03": 191,
+    "Lantern_04": 191,
+    "Lantern_05": 191,
+    "Lantern_06": 191,
+    "Lantern_07": 191,
+    "Lantern_08": 191,
+    "Lantern_09": 191,
+    "Lantern_10": 191,
+    "Prop_Barrel_L": 148,
+    "Prop_Cat": 424,
+    "Prop_Coins": 326,
+    "Prop_Herbs_Garlic": 204,
+    "Prop_Herbs_Herbs": 150,
+    "Prop_Pumpkins": 366,
+    "Prop_Sacks": 322,
+    "Stall_01_Apothecary": 530,
+    "Stall_02_Orchard": 614,
+    "Stall_03_Bladesmith": 552
+  },
+  "notes": [
+    "Blender collection instances cannot be stored in glTF; the 18 Goods_* instances are realised in memory only into snapshot meshes of the same name.",
+    "Light_Campfire and its keyframed energy/colour flicker stay in scene.blend (glTF lights are not exported); the flames' flicker is exported as clip Campfire_Flicker_48f.",
+    "Both materials reference the single embedded PNG palette atlas (256 x 256)."
+  ],
+  "checks": {
+    "glb_container_v2": true,
+    "single_digit_mb": true,
+    "single_root_Diorama": true,
+    "triangles_match_blend_scope": true,
+    "all_triangle_primitives": true,
+    "every_primitive_has_uv": true,
+    "uvs_inside_unit_square": true,
+    "flat_shaded_normals_match_faces": true,
+    "two_palette_materials_only": true,
+    "both_materials_use_basecolour_texture": true,
+    "emissive_material_uses_atlas": true,
+    "one_embedded_256px_png": true,
+    "all_18_goods_instances_realized": true,
+    "lanterns_present_10": true,
+    "cobbles_present_115": true,
+    "one_flicker_clip": true,
+    "clip_duration_2s": true,
+    "clip_linear_49_samples": true,
+    "clip_channel_coverage": true,
+    "clip_loops_seamlessly": true,
+    "no_cameras_skins_lights": true
+  },
+  "all_passed": true
+}
