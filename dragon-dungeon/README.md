@@ -13,6 +13,7 @@ A low-poly dungeon diorama: a jewel-green dragon guards a pot of gold inside a r
 | `renders/hero.png` | Final still |
 | `model.json` · `thumbnail.webp` | Gallery metadata and card image |
 | `scripts/build_dungeon.py` | Procedural scene builder |
+| `scripts/render_hero.py` | Headless hero renderer (GPU with CPU fallback) |
 | `scripts/export_glb.py` | Headless GLB exporter for collections `01`–`06` |
 
 ## Rebuild
@@ -25,8 +26,8 @@ BLENDER="/Applications/Blender.app/Contents/MacOS/Blender"
 # 1. Rebuild scene.blend (also sets the render output to renders/hero.png)
 "$BLENDER" -b --python scripts/build_dungeon.py
 
-# 2. Render the still (writes the saved output path, renders/hero.png)
-"$BLENDER" -b scene.blend --python-expr "import bpy; bpy.ops.render.render(write_still=True)"
+# 2. Render the still on GPU (writes renders/hero.png)
+"$BLENDER" -b scene.blend --python scripts/render_hero.py
 
 # 3. Export model.glb from the six diorama collections
 "$BLENDER" -b scene.blend --python scripts/export_glb.py -- model.glb
@@ -42,5 +43,5 @@ dragon-dungeon/
 ├── scene.blend
 ├── README.md
 ├── renders/hero.png
-└── scripts/{build_dungeon.py, export_glb.py}
+└── scripts/{build_dungeon.py, render_hero.py, export_glb.py}
 ```
