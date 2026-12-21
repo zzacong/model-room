@@ -1,0 +1,656 @@
+{
+  "file": "model.glb",
+  "bytes": 1195840,
+  "mb": 1.14,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "gltf_version": "2.0",
+  "scene_roots": [
+    "KunlunGate"
+  ],
+  "root_children": [
+    "Cloud_01",
+    "Cloud_02",
+    "Cloud_03",
+    "Cloud_04",
+    "Cloud_05",
+    "Cloud_06",
+    "Cloud_07",
+    "Cloud_08",
+    "Cloud_09",
+    "Cloud_10",
+    "Cloud_11",
+    "Cloud_12",
+    "Cloud_13",
+    "Cloud_14",
+    "Cloud_15",
+    "Cloud_16",
+    "Cloud_17",
+    "Cloud_18",
+    "Cloud_19",
+    "Cloud_20",
+    "Cloud_21",
+    "Cloud_22",
+    "Cloud_23",
+    "Cloud_24",
+    "Dougong_C1",
+    "Dougong_C2",
+    "Dougong_C3",
+    "Dougong_C4",
+    "Dougong_C5",
+    "Dougong_L1",
+    "Dougong_L2",
+    "Dougong_L3",
+    "Dougong_R1",
+    "Dougong_R2",
+    "Dougong_R3",
+    "Hall_Body",
+    "Hall_Entry_Steps",
+    "Hall_Plinth",
+    "Hall_Roof",
+    "Hall_Terrace",
+    "Hall_Terrace_Rail",
+    "Paifang_Beams",
+    "Paifang_Columns",
+    "Paifang_Plaque_Board",
+    "Paifang_Plinths",
+    "Paifang_Roof_Centre",
+    "Paifang_Roof_L",
+    "Paifang_Roof_R",
+    "Pine_Needles",
+    "Pine_Rock_Pocket",
+    "Pine_Trunk",
+    "Plaque_Text",
+    "Rock_Base",
+    "Shelf_Boulders",
+    "Shelf_Lantern",
+    "Stair_Cheek_L",
+    "Stair_Cheek_R",
+    "Step_01",
+    "Step_02",
+    "Step_03",
+    "Step_04",
+    "Step_05",
+    "Step_06",
+    "Step_07",
+    "Step_08",
+    "Step_09",
+    "Step_10",
+    "Step_11",
+    "Step_12",
+    "Step_13",
+    "Step_14",
+    "Step_15",
+    "Step_16",
+    "Step_17",
+    "Step_18",
+    "Stream_Bed",
+    "Stream_Pebbles",
+    "Stream_Water",
+    "Waterfall",
+    "Waterfall_Mist"
+  ],
+  "root_children_count": 80,
+  "nodes": 81,
+  "mesh_nodes": 80,
+  "meshes": 57,
+  "primitives": 308,
+  "primitive_modes": [
+    4
+  ],
+  "attributes": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0"
+  ],
+  "triangles": 19578,
+  "unique_mesh_triangles": 14518,
+  "triangles_blend_evaluated": 19578,
+  "text_triangles": 2072,
+  "cloud_instances": 24,
+  "cloud_proto_triangles": 220,
+  "cloud_instance_triangles": 5280,
+  "materials": 65,
+  "materials_used_by_primitives": 65,
+  "material_names": [
+    "Bark_A",
+    "Bark_B",
+    "Bark_Light",
+    "Beam_Blue",
+    "Beam_Green",
+    "Beam_Red",
+    "Beam_Teal",
+    "Cloud_Light",
+    "Cloud_Mid",
+    "Cloud_Shadow",
+    "Dg_Gold",
+    "Dg_Red",
+    "Dg_Teal",
+    "Gold",
+    "Gold_Bright",
+    "Gold_Ridge",
+    "Hall_Gable",
+    "Hall_Glow",
+    "Hall_Glow_Soft",
+    "Hall_Plinth",
+    "Hall_Red",
+    "Hall_Wall",
+    "Hall_Wall_Shade",
+    "Hall_Wood",
+    "Pine_Deep",
+    "Pine_Light",
+    "Pine_Mid",
+    "Plaque_Frame",
+    "Plaque_Navy",
+    "Plaque_Text_Gold",
+    "Rock_Deep",
+    "Rock_GreyViolet_A",
+    "Rock_GreyViolet_B",
+    "Rock_GreyViolet_C",
+    "Rock_Indigo",
+    "Rock_Moss",
+    "Rock_Moss_Deep",
+    "Rock_Moss_Light",
+    "Rock_Peach",
+    "Rock_Pebble",
+    "Rock_Shelf",
+    "Rock_Shelf_Moss",
+    "Rock_Warm",
+    "Rock_WetBank",
+    "Roof_Soffit",
+    "Stone_A",
+    "Stone_B",
+    "Stone_Cheek",
+    "Stone_Cheek_Cap",
+    "Stone_Dark",
+    "Stone_Mossy",
+    "Stone_Step_Front",
+    "Stone_Step_Side",
+    "Stone_Step_Top",
+    "Tile_Deep",
+    "Tile_Highlight",
+    "Tile_Jade",
+    "Tile_Ridge",
+    "Tile_Teal",
+    "Vermilion",
+    "Vermilion_Deep",
+    "Water_Basin",
+    "Water_Fall_Static",
+    "Water_Mist",
+    "Water_Stream"
+  ],
+  "emissive_materials": [
+    {
+      "name": "Cloud_Mid",
+      "emissiveFactor": [
+        0.1434,
+        0.1042,
+        0.1241
+      ],
+      "strength": 1.0,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Cloud_Light",
+      "emissiveFactor": [
+        0.28,
+        0.2216,
+        0.1923
+      ],
+      "strength": 1.0,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Cloud_Shadow",
+      "emissiveFactor": [
+        0.0202,
+        0.0157,
+        0.0378
+      ],
+      "strength": 1.0,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Hall_Glow_Soft",
+      "emissiveFactor": [
+        1,
+        0.552,
+        0.147
+      ],
+      "strength": 2.2,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Hall_Glow",
+      "emissiveFactor": [
+        1,
+        0.4678,
+        0.1022
+      ],
+      "strength": 3.2,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Gold_Ridge",
+      "emissiveFactor": [
+        0.18,
+        0.0863,
+        0.0123
+      ],
+      "strength": 1.0,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Tile_Highlight",
+      "emissiveFactor": [
+        0.005,
+        0.0479,
+        0.0323
+      ],
+      "strength": 1.0,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Gold_Bright",
+      "emissiveFactor": [
+        0.3,
+        0.1618,
+        0.0223
+      ],
+      "strength": 1.0,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Plaque_Frame",
+      "emissiveFactor": [
+        0.15,
+        0.0728,
+        0.0103
+      ],
+      "strength": 1.0,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Plaque_Text_Gold",
+      "emissiveFactor": [
+        1,
+        0.5395,
+        0.063
+      ],
+      "strength": 1.35,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Water_Stream",
+      "emissiveFactor": [
+        0.006,
+        0.0458,
+        0.0633
+      ],
+      "strength": 1.0,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Water_Basin",
+      "emissiveFactor": [
+        0.0033,
+        0.0325,
+        0.0495
+      ],
+      "strength": 1.0,
+      "has_emissive_texture": false
+    },
+    {
+      "name": "Water_Fall_Static",
+      "emissiveFactor": [
+        0.32,
+        0.32,
+        0.32
+      ],
+      "strength": 1.0,
+      "has_emissive_texture": true
+    },
+    {
+      "name": "Water_Mist",
+      "emissiveFactor": [
+        0.1752,
+        0.2516,
+        0.3
+      ],
+      "strength": 1.0,
+      "has_emissive_texture": false
+    }
+  ],
+  "textures": 2,
+  "images": 1,
+  "image_names": [
+    "waterfall_streaks"
+  ],
+  "image_mime_types": [
+    "image/png"
+  ],
+  "animation_rows": [
+    {
+      "name": "Clouds_Drift_120f",
+      "channels": 72,
+      "samplers": 72,
+      "keys_per_channel": [
+        121
+      ],
+      "interpolation": [
+        "LINEAR"
+      ],
+      "time_start_s": 0.0,
+      "time_end_s": 5.0,
+      "duration_s": 5.0,
+      "animated_nodes": [
+        "Cloud_01",
+        "Cloud_02",
+        "Cloud_03",
+        "Cloud_04",
+        "Cloud_05",
+        "Cloud_06",
+        "Cloud_07",
+        "Cloud_08",
+        "Cloud_09",
+        "Cloud_10",
+        "Cloud_11",
+        "Cloud_12",
+        "Cloud_13",
+        "Cloud_14",
+        "Cloud_15",
+        "Cloud_16",
+        "Cloud_17",
+        "Cloud_18",
+        "Cloud_19",
+        "Cloud_20",
+        "Cloud_21",
+        "Cloud_22",
+        "Cloud_23",
+        "Cloud_24"
+      ],
+      "channel_paths": [
+        "rotation",
+        "scale",
+        "translation"
+      ]
+    }
+  ],
+  "cloud_clip": {
+    "name": "Clouds_Drift_120f",
+    "channels": 72,
+    "keys_per_channel": [
+      121
+    ],
+    "duration_s": 5.0,
+    "max_translation_loop_error_m": 0.0,
+    "min_lap_travel_m": 0.1622,
+    "max_lap_travel_m": 0.2784,
+    "shared_mesh_index": 0,
+    "frame1_translations": {
+      "Cloud_01": [
+        0.85334,
+        -0.56,
+        0.61833
+      ],
+      "Cloud_02": [
+        0.85268,
+        -0.53,
+        0.61295
+      ],
+      "Cloud_03": [
+        0.91127,
+        -0.5,
+        0.61582
+      ],
+      "Cloud_04": [
+        0.84724,
+        -0.472,
+        0.61838
+      ],
+      "Cloud_05": [
+        0.84201,
+        -0.443,
+        0.61668
+      ],
+      "Cloud_06": [
+        0.7776,
+        -0.414,
+        0.59547
+      ],
+      "Cloud_07": [
+        0.79864,
+        -0.386,
+        0.58653
+      ],
+      "Cloud_08": [
+        0.8042,
+        -0.357,
+        0.56526
+      ],
+      "Cloud_09": [
+        0.8148,
+        -0.33,
+        0.58455
+      ],
+      "Cloud_10": [
+        -0.68221,
+        -0.505,
+        0.53245
+      ],
+      "Cloud_11": [
+        -0.37587,
+        -0.514,
+        0.54399
+      ],
+      "Cloud_12": [
+        -0.06214,
+        -0.518,
+        0.54805
+      ],
+      "Cloud_13": [
+        0.23023,
+        -0.52,
+        0.569
+      ],
+      "Cloud_14": [
+        0.48455,
+        -0.626,
+        0.58337
+      ],
+      "Cloud_15": [
+        0.68276,
+        -0.649,
+        0.57377
+      ],
+      "Cloud_16": [
+        -0.59479,
+        -0.51,
+        0.37784
+      ],
+      "Cloud_17": [
+        -0.33074,
+        -0.514,
+        0.35889
+      ],
+      "Cloud_18": [
+        -0.03434,
+        -0.516,
+        0.33871
+      ],
+      "Cloud_19": [
+        0.27987,
+        -0.562,
+        0.3326
+      ],
+      "Cloud_20": [
+        0.58052,
+        -0.622,
+        0.33775
+      ],
+      "Cloud_21": [
+        -0.44132,
+        -0.51,
+        -0.04364
+      ],
+      "Cloud_22": [
+        -0.06388,
+        -0.51,
+        -0.05726
+      ],
+      "Cloud_23": [
+        0.33086,
+        -0.512,
+        -0.06499
+      ],
+      "Cloud_24": [
+        0.6645,
+        -0.577,
+        -0.03176
+      ]
+    }
+  },
+  "waterfall_material": {
+    "export_material": "Water_Fall_Static",
+    "baseColorTexture": {
+      "index": 1
+    },
+    "emissiveTexture": {
+      "index": 0
+    },
+    "note": "Blend keeps the keyframed Mapping scroll on Water_Fall_Scroll; the GLB carries the tileable streak PNG as a static base-colour/emissive texture."
+  },
+  "bounds_gltf_y_up_min": [
+    -1.0,
+    -0.69392,
+    -0.75
+  ],
+  "bounds_gltf_y_up_max": [
+    1.0,
+    1.84,
+    0.75
+  ],
+  "bounds_blender_z_up_min": [
+    -1.0,
+    -0.75,
+    -0.69392
+  ],
+  "bounds_blender_z_up_max": [
+    1.0,
+    0.75,
+    1.84
+  ],
+  "flat_shading": {
+    "triangles_checked": 19578,
+    "mismatches": 0,
+    "min_normal_dot": 1.0
+  },
+  "node_triangles": {
+    "Cloud_01": 220,
+    "Cloud_02": 220,
+    "Cloud_03": 220,
+    "Cloud_04": 220,
+    "Cloud_05": 220,
+    "Cloud_06": 220,
+    "Cloud_07": 220,
+    "Cloud_08": 220,
+    "Cloud_09": 220,
+    "Cloud_10": 220,
+    "Cloud_11": 220,
+    "Cloud_12": 220,
+    "Cloud_13": 220,
+    "Cloud_14": 220,
+    "Cloud_15": 220,
+    "Cloud_16": 220,
+    "Cloud_17": 220,
+    "Cloud_18": 220,
+    "Cloud_19": 220,
+    "Cloud_20": 220,
+    "Cloud_21": 220,
+    "Cloud_22": 220,
+    "Cloud_23": 220,
+    "Cloud_24": 220,
+    "Dougong_C1": 144,
+    "Dougong_C2": 144,
+    "Dougong_C3": 144,
+    "Dougong_C4": 144,
+    "Dougong_C5": 144,
+    "Dougong_L1": 144,
+    "Dougong_L2": 144,
+    "Dougong_L3": 144,
+    "Dougong_R1": 144,
+    "Dougong_R2": 144,
+    "Dougong_R3": 144,
+    "Hall_Body": 900,
+    "Hall_Entry_Steps": 24,
+    "Hall_Plinth": 24,
+    "Hall_Roof": 1240,
+    "Hall_Terrace": 24,
+    "Hall_Terrace_Rail": 96,
+    "Paifang_Beams": 452,
+    "Paifang_Columns": 144,
+    "Paifang_Plaque_Board": 92,
+    "Paifang_Plinths": 96,
+    "Paifang_Roof_Centre": 820,
+    "Paifang_Roof_L": 732,
+    "Paifang_Roof_R": 732,
+    "Pine_Needles": 1000,
+    "Pine_Rock_Pocket": 320,
+    "Pine_Trunk": 692,
+    "Plaque_Text": 2072,
+    "Rock_Base": 526,
+    "Shelf_Boulders": 240,
+    "Shelf_Lantern": 128,
+    "Stair_Cheek_L": 268,
+    "Stair_Cheek_R": 268,
+    "Step_01": 24,
+    "Step_02": 24,
+    "Step_03": 24,
+    "Step_04": 24,
+    "Step_05": 24,
+    "Step_06": 24,
+    "Step_07": 24,
+    "Step_08": 24,
+    "Step_09": 24,
+    "Step_10": 24,
+    "Step_11": 24,
+    "Step_12": 24,
+    "Step_13": 24,
+    "Step_14": 24,
+    "Step_15": 24,
+    "Step_16": 24,
+    "Step_17": 24,
+    "Step_18": 24,
+    "Stream_Bed": 20,
+    "Stream_Pebbles": 720,
+    "Stream_Water": 22,
+    "Waterfall": 150,
+    "Waterfall_Mist": 480
+  },
+  "checks": {
+    "glb_magic_v2": true,
+    "single_digit_mb": true,
+    "under_40k": true,
+    "triangles_match_blend": true,
+    "single_root_kunlun_gate": true,
+    "root_children_complete": true,
+    "no_studio_or_proto_nodes": true,
+    "no_cameras_skins_lights": true,
+    "opaque_materials_only": true,
+    "extensions_only_emissive_strength": true,
+    "all_materials_used": true,
+    "triangles_only": true,
+    "flat_shading_normals": true,
+    "textures_only_for_waterfall": true,
+    "waterfall_material_has_streak_texture": true,
+    "plaque_text_mesh_exported": true,
+    "plaque_text_glyphs_two_islands": true,
+    "clouds_share_one_mesh": true,
+    "cloud_nodes_24_each_proto_tris": true,
+    "one_clip_named_clouds_drift_120f": true,
+    "clip_channels_24_cloud_translations": true,
+    "clip_121_linear_keys_5s": true,
+    "clip_loop_closure_translation": true,
+    "clip_non_trivial_travel": true
+  },
+  "all_passed": true
+}

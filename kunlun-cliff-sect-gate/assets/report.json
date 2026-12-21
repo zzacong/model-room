@@ -1,0 +1,773 @@
+{
+  "project": "kunlun-cliff-sect-gate",
+  "title": "Kunlun Cliff Sect Gate",
+  "generated_by": "scripts/check_scene.py (read-only)",
+  "blender_version": "5.3.1",
+  "audit_seconds": 1.11,
+  "summary": {
+    "passed": 101,
+    "failed": 0,
+    "total": 101,
+    "all_passed": true,
+    "by_group": {
+      "base": {
+        "passed": 4,
+        "total": 4
+      },
+      "rock": {
+        "passed": 10,
+        "total": 10
+      },
+      "paifang": {
+        "passed": 8,
+        "total": 8
+      },
+      "plaque": {
+        "passed": 10,
+        "total": 10
+      },
+      "stairs": {
+        "passed": 7,
+        "total": 7
+      },
+      "hall": {
+        "passed": 9,
+        "total": 9
+      },
+      "pine": {
+        "passed": 8,
+        "total": 8
+      },
+      "clouds": {
+        "passed": 8,
+        "total": 8
+      },
+      "waterfall": {
+        "passed": 9,
+        "total": 9
+      },
+      "studio": {
+        "passed": 10,
+        "total": 10
+      },
+      "artifacts": {
+        "passed": 6,
+        "total": 6
+      },
+      "glb": {
+        "passed": 12,
+        "total": 12
+      }
+    }
+  },
+  "failed_checks": [],
+  "checks": [
+    {
+      "id": "scene_collections",
+      "group": "base",
+      "desc": "KunlunGate, Studio and Cloud_Protos collections with root empty",
+      "passed": true,
+      "measured": "KunlunGate=yes, root=KunlunGate/EMPTY, Studio=yes, Cloud_Protos=yes"
+    },
+    {
+      "id": "diorama_root_hierarchy",
+      "group": "base",
+      "desc": "only root KunlunGate + 24 cloud empties; every other diorama object parented to root",
+      "passed": true,
+      "measured": "diorama objects 81, empties 24 (all Cloud_xx), parent errors 0"
+    },
+    {
+      "id": "studio_separate_from_diorama",
+      "group": "base",
+      "desc": "Studio (backdrop, lights, cameras) is a separate collection; no Studio object in KunlunGate",
+      "passed": true,
+      "measured": "Studio objects {'CAMERA': 4, 'MESH': 1, 'LIGHT': 8}; zero Studio objects in KunlunGate"
+    },
+    {
+      "id": "scene_loop_range_24fps",
+      "group": "base",
+      "desc": "scene frame range 1..121 at 24 fps (5.0 s loop)",
+      "passed": true,
+      "measured": "fps 24, frames 1..121, duration 5.00 s"
+    },
+    {
+      "id": "rock_plan_2p0x1p5",
+      "group": "rock",
+      "desc": "rock base plan 2.00 m x 1.50 m (+-0.02) from its own world bounds",
+      "passed": true,
+      "measured": "X 2.0000 m (-1.000..1.000), Y 1.5000 m (-0.750..0.750)"
+    },
+    {
+      "id": "everything_inside_footprint",
+      "group": "rock",
+      "desc": "all diorama geometry incl. clouds, pine and text stays inside the 2.0 x 1.5 footprint over the loop",
+      "passed": true,
+      "measured": "overall x -1.0000..1.0000, y -0.7500..0.7500, z -0.6939..1.8400"
+    },
+    {
+      "id": "overall_bounds",
+      "group": "rock",
+      "desc": "diorama overall bounds tidy (x/y = rock footprint, z from cloud/cliff base to gate finial)",
+      "passed": true,
+      "measured": "x -1.0000..1.0000, y -0.7500..0.7500, z -0.6939..1.8400"
+    },
+    {
+      "id": "rock_closed_manifold",
+      "group": "rock",
+      "desc": "Rock_Base is one closed manifold shell (every edge has 2 faces, positive signed volume)",
+      "passed": true,
+      "measured": "265 verts, 526 tris, 789 edges, non-manifold edges 0, boundary edges 0, loose verts 0, signed volume 1.5504 m3"
+    },
+    {
+      "id": "rock_faceted_low_poly",
+      "group": "rock",
+      "desc": "Rock_Base flat shaded low-poly (all polygons triangles, none smooth)",
+      "passed": true,
+      "measured": "526 flat triangles, 0 smooth faces"
+    },
+    {
+      "id": "rock_rises_shelf_to_plateau",
+      "group": "rock",
+      "desc": "faceted rock rises from the low mossy left shelf to the flat plateau",
+      "passed": true,
+      "measured": "plateau top z 0.4400 (spread 0.0000 over 204 faces), shelf top mean z 0.1521 (0.137..0.179, 30 faces), rise 0.2879 m"
+    },
+    {
+      "id": "cliff_sheer_face",
+      "group": "rock",
+      "desc": "sheer cliff face on the front-right: large outward faces within 15 deg of vertical",
+      "passed": true,
+      "measured": "steep outward faces 27, total area 0.939 m2, worst tilt from vertical 3.32 deg (mean 1.48 deg)"
+    },
+    {
+      "id": "cliff_drop",
+      "group": "rock",
+      "desc": "cliff drop from lip (z 0.44) to cliff bottom in 0.90..1.40 m",
+      "passed": true,
+      "measured": "lip z 0.440 -> cliff bottom z -0.6000, drop 1.0400 m"
+    },
+    {
+      "id": "rock_strata_bands",
+      "group": "rock",
+      "desc": "layered strata materials: peach rim -> warm grey-violet -> deep indigo underside with monotone darkening",
+      "passed": true,
+      "measured": "13 rock materials; mean linear luminance upper 0.1791 > mid 0.0559 > low 0.0422 (delta 0.1369); Rock_Deep, Rock_GreyViolet_A, Rock_GreyViolet_B, Rock_GreyViolet_C, Rock_Indigo, Rock_Moss, Rock_Moss_Deep, Rock_Moss_Light, Rock_Peach, Rock_Shelf, Rock_Shelf_Moss, Rock_Warm, Rock_WetBank"
+    },
+    {
+      "id": "rock_moss_cap",
+      "group": "rock",
+      "desc": "mossy green cap covers the plateau top",
+      "passed": true,
+      "measured": "plateau top area 2.377 m2, Rock_Moss* 2.242 m2 (94.3%), Rock_Moss #4F7F4A"
+    },
+    {
+      "id": "paifang_height_1p400",
+      "group": "paifang",
+      "desc": "three-bay paifang 1.400 m tall (+-0.005) from column-plinth foot to highest central roof ornament",
+      "passed": true,
+      "measured": "foot z 0.44000, finial z 1.84000, height 1.40000 m"
+    },
+    {
+      "id": "paifang_top_is_centre_finial",
+      "group": "paifang",
+      "desc": "highest point is the central roof jewel/ridge ornament",
+      "passed": true,
+      "measured": "highest vertex belongs to Paifang_Roof_Centre"
+    },
+    {
+      "id": "paifang_four_columns_three_bays",
+      "group": "paifang",
+      "desc": "4 vermilion columns -> 3 bays; centre bay wider than both side bays",
+      "passed": true,
+      "measured": "columns at x = [-0.63, -0.33, 0.07, 0.37], bays: left 0.300, centre 0.400, right 0.300 m"
+    },
+    {
+      "id": "paifang_three_roof_caps",
+      "group": "paifang",
+      "desc": "3 glazed roof caps: centre roof higher/taller than the two lower side roofs",
+      "passed": true,
+      "measured": "centre roof z 1.4860..1.8400; left 1.1360..1.4061; right 1.1360..1.4061"
+    },
+    {
+      "id": "paifang_roofs_tiles_ridges_upturned",
+      "group": "paifang",
+      "desc": "every roof cap has glazed teal/jade tile slopes, gold ridge + ornaments and upturned corners",
+      "passed": true,
+      "measured": "Paifang_Roof_Centre: tiles 0.477 m2, gold 0.154 m2, corner lift +0.099 m; Paifang_Roof_L: tiles 0.216 m2, gold 0.102 m2, corner lift +0.093 m; Paifang_Roof_R: tiles 0.216 m2, gold 0.102 m2, corner lift +0.093 m"
+    },
+    {
+      "id": "paifang_dougong_sets",
+      "group": "paifang",
+      "desc": ">= 8 dougong bracket sets under the eaves (capital block + 2 tiers of perpendicular arms + bearing blocks)",
+      "passed": true,
+      "measured": "11 sets (5 centre at z 1.433, 6 side at z 1.083); each [12] boxes, [2] arm tiers, height 0.064 m; sets: Dougong_C1, Dougong_C2, Dougong_C3, Dougong_C4, Dougong_C5, Dougong_L1, Dougong_L2, Dougong_L3, Dougong_R1, Dougong_R2, Dougong_R3"
+    },
+    {
+      "id": "paifang_painted_beams_palette",
+      "group": "paifang",
+      "desc": "blue-green painted beams with gold accents and vermilion lacquered columns",
+      "passed": true,
+      "measured": "beams: Beam_Blue 0.254 m2, Beam_Green 0.084 m2, Beam_Red 0.153 m2, Beam_Teal 0.336 m2, Dg_Gold 0.117 m2, Gold 0.215 m2, Gold_Bright 0.023 m2, Gold_Ridge 0.171 m2, Vermilion_Deep 0.244 m2; columns 83.8% vermilion family (Vermilion #D6402A)"
+    },
+    {
+      "id": "paifang_stone_plinths",
+      "group": "paifang",
+      "desc": "four faceted stone plinth blocks under the columns",
+      "passed": true,
+      "measured": "Paifang_Plinths 64 verts / 96 tris, z 0.4400..0.5290"
+    },
+    {
+      "id": "plaque_text_live_font_object",
+      "group": "plaque",
+      "desc": "Plaque_Text is a live FONT object in the diorama collection (not converted to mesh)",
+      "passed": true,
+      "measured": "object Plaque_Text, type FONT, data Plaque_Text (TextCurve), in KunlunGate: True"
+    },
+    {
+      "id": "plaque_text_body_kunlun",
+      "group": "plaque",
+      "desc": "plaque body is exactly \u6606\u4ed1 (U+6606 U+4ED1)",
+      "passed": true,
+      "measured": "body='\u6606\u4ed1', codepoints ['U+6606', 'U+4ED1'], len 2"
+    },
+    {
+      "id": "plaque_font_songti_packed",
+      "group": "plaque",
+      "desc": "font datablock is Songti SC Black (CJK serif subset from Songti.ttc) and is packed into scene.blend",
+      "passed": true,
+      "measured": "font 'Songti SC Black', filepath '//assets/SongtiSC-Black-Kunlun.ttf', packed_file 2516 bytes, asset 2516 bytes"
+    },
+    {
+      "id": "plaque_text_extrude_and_size",
+      "group": "plaque",
+      "desc": "text curve is extruded and sized for the plaque",
+      "passed": true,
+      "measured": "extrude 0.0100 m, size 0.15361, resolution_u 4, align CENTER/CENTER"
+    },
+    {
+      "id": "plaque_text_eval_geometry",
+      "group": "plaque",
+      "desc": "evaluated Text mesh carries substantial glyph geometry: 2 connected character islands",
+      "passed": true,
+      "measured": "2072 tris, 2072 verts, 2 connected islands: 594 verts, 0.1508 x 0.1536 m; 442 verts, 0.1584 x 0.1526 m"
+    },
+    {
+      "id": "plaque_text_sits_on_board",
+      "group": "plaque",
+      "desc": "glyphs sit inside the navy board bounds and stand proud of its front face",
+      "passed": true,
+      "measured": "text bbox x -0.2900..0.0300 z 1.1582..1.3118 (width 0.3200, height 0.1536); board x -0.3300..0.0700 z 1.1150..1.3550; navy front y -0.6930, glyph front y -0.7000 (proud 7.0 mm), gold frame front y -0.7020"
+    },
+    {
+      "id": "plaque_text_faces_hero_camera",
+      "group": "plaque",
+      "desc": "glyph extrusion axis faces the hero camera (front of plaque)",
+      "passed": true,
+      "measured": "text local +Z in world = (0.0000, -1.0000, -0.0000); dot with hidden-hero direction 0.7543 (cos 41.0 deg off the horizontal hero axis)"
+    },
+    {
+      "id": "plaque_gold_on_navy_emission",
+      "group": "plaque",
+      "desc": "warm gold emissive glyphs on deep navy board (emission 1.0..1.6)",
+      "passed": true,
+      "measured": "text gold base #FFD35E, emission #FFC247 x 1.35; board navy #111F47 (luminance 0.0155); frame gold #E9B545"
+    },
+    {
+      "id": "plaque_text_material_assigned",
+      "group": "plaque",
+      "desc": "evaluated text mesh uses the gold emissive material",
+      "passed": true,
+      "measured": "curve materials ['Plaque_Text_Gold']"
+    },
+    {
+      "id": "plaque_legible_in_hero",
+      "group": "plaque",
+      "desc": "plaque pair projects at least ~90 px wide in the 1600 x 1000 hero",
+      "passed": true,
+      "measured": "projected pair width 0.2820 m -> 94.3 px at 334.5 px/m (glyph height 0.1536 m = 51.4 px)"
+    },
+    {
+      "id": "stairs_exactly_18_objects",
+      "group": "stairs",
+      "desc": "stairway is exactly 18 discrete stone step objects Step_01..Step_18",
+      "passed": true,
+      "measured": "18 objects: Step_01..Step_18"
+    },
+    {
+      "id": "stairs_monotonic_constant_rise",
+      "group": "stairs",
+      "desc": "18 tops rise monotonically; per-step rise 0.020..0.030 m; total rise 0.36..0.54 m",
+      "passed": true,
+      "measured": "first rise 0.0220 m (above plateau z 0.44), then 0.0220..0.0220 m/step (mean 0.0220); tops 0.4620 -> 0.8360; total rise 0.3960 m"
+    },
+    {
+      "id": "stairs_contiguous_run",
+      "group": "stairs",
+      "desc": "each step begins where the previous ends: run 0.050..0.075 m, zero gaps",
+      "passed": true,
+      "measured": "run 0.0500..0.0500 m/step (total 0.9000 m), max |gap| 0.000000 m, flight y -0.5350..0.3650"
+    },
+    {
+      "id": "stairs_width_uniform",
+      "group": "stairs",
+      "desc": "all 18 treads share one width",
+      "passed": true,
+      "measured": "tread width 0.3000 m; x -0.2800..0.0200"
+    },
+    {
+      "id": "stairs_under_central_bay",
+      "group": "stairs",
+      "desc": "flight is centred on the central bay and passes under/behind the paifang, climbing away from the hero",
+      "passed": true,
+      "measured": "flight centre x -0.1300 vs gate centre -0.1300; foot y -0.5350 (inside the gate's inner-column line), climbs to y 0.3650"
+    },
+    {
+      "id": "stairs_meet_terrace",
+      "group": "stairs",
+      "desc": "top step meets the hall terrace at the same height; hall plinth sits above it; 2 entry steps",
+      "passed": true,
+      "measured": "step 18 top z 0.8360, terrace top z 0.8360 (delta 0.00000), hall plinth top z 0.9030; Hall_Entry_Steps components 2 (z 0.828..0.8720)"
+    },
+    {
+      "id": "stairs_cheek_walls",
+      "group": "stairs",
+      "desc": "stepped stone cheek walls with newel posts flank the flight",
+      "passed": true,
+      "measured": "objects ['Stair_Cheek_L', 'Stair_Cheek_R'], each 268 tris"
+    },
+    {
+      "id": "hall_xieshan_gable_ends",
+      "group": "hall",
+      "desc": "xieshan roof has 2 near-vertical gable-end faces whose normals are parallel to the ridge axis (+-X) at the two ridge ends",
+      "passed": true,
+      "measured": "20 gable triangles (16 main + 4 apex slivers) forming 2 faces at x = -0.3310 (outward normal -X) and x = 0.0710 (outward normal +X), y span +-0.0780 m, z 1.3070..1.4300 world, main area 0.0192 m2, max |n.z| 0.00000, inward main faces 0"
+    },
+    {
+      "id": "hall_xieshan_ridge_and_spans",
+      "group": "hall",
+      "desc": "xieshan proportions: main ridge shorter than the lower eave span; roof has >= 2 tiers (eave ring, gable break line, ridge)",
+      "passed": true,
+      "measured": "main ridge length 0.4020 m, lower eave span 0.7069 m (X) x 0.2743 m (Y); tiers: eave bottom z 1.2030 -> gable break line z 1.3070 -> main ridge z 1.4300 (world); roof top (jewel / chiwen) z 1.5011 world"
+    },
+    {
+      "id": "hall_four_hip_ridges",
+      "group": "hall",
+      "desc": "4 gold hip ridges wrap the lower hipped skirt from the four eave corners up to the gable-break corners",
+      "passed": true,
+      "measured": "LF: corner (-0.479, 0.427, z 1.245) -> break (-0.331, 0.482, z 1.307), gold verts 8/8; LB: corner (-0.479, 0.693, z 1.245) -> break (-0.331, 0.638, z 1.307), gold verts 8/8; RF: corner (0.219, 0.427, z 1.245) -> break (0.071, 0.482, z 1.307), gold verts 8/8; RB: corner (0.219, 0.693, z 1.245) -> break (0.071, 0.638, z 1.307), gold verts 8/8"
+    },
+    {
+      "id": "hall_upturned_eave_corners",
+      "group": "hall",
+      "desc": "hip-and-gable eave corners curl upward above the mid-eave (lifted eave ring + corner horns)",
+      "passed": true,
+      "measured": "mid-eave top z 1.2250 -> eave ring corner top z 1.2670 (upturn +0.0420 m); gold corner horn tips reach z 1.3143 (+0.0893 m)"
+    },
+    {
+      "id": "hall_roof_ornaments",
+      "group": "hall",
+      "desc": "gold main ridge with chiwen end ornaments, center jewel, bargeboards and a pendant on each gable",
+      "passed": true,
+      "measured": "gable ridge apex z 1.4300 -> ridge beam + chiwen horns + center jewel reach z 1.5011 (+0.0711 m); gable pendants (octahedra): left 6 / right 6 gold verts; chiwen horn tips: left 6 / right 6 verts at the crest, center jewel 1 verts"
+    },
+    {
+      "id": "hall_glowing_door_and_windows",
+      "group": "hall",
+      "desc": "hall body has a warm emissive doorway and glowing lattice windows (Hall_Glow / Hall_Glow_Soft strength >= 2.0)",
+      "passed": true,
+      "measured": "emissive faces 0.1438 m2, strengths {'Hall_Glow_Soft': 2.2, 'Hall_Glow': 3.2}, colours #FFB65A / #FFC46B"
+    },
+    {
+      "id": "hall_red_columns_cream_walls",
+      "group": "hall",
+      "desc": "hall has red columns/frames, cream plaster walls and dark timber sills",
+      "passed": true,
+      "measured": "materials Beam_Teal, Dg_Gold, Gold_Ridge, Hall_Glow, Hall_Glow_Soft, Hall_Red, Hall_Wall, Hall_Wall_Shade, Hall_Wood, Vermilion_Deep; red frame area 0.774 m2; wall cream #F2E8D4, red #C53B28"
+    },
+    {
+      "id": "hall_stone_plinth",
+      "group": "hall",
+      "desc": "hall stands on a stone plinth with moulded cap above the terrace",
+      "passed": true,
+      "measured": "plinth z 0.8360..0.9030, 24 tris"
+    },
+    {
+      "id": "hall_rises_behind_gate",
+      "group": "hall",
+      "desc": "hall roof crowns the terrace above the stair top and behind the gate",
+      "passed": true,
+      "measured": "hall roof top world z 1.5011 (gate top z 1.8400), roof x -0.532..0.272, y 0.374..0.746"
+    },
+    {
+      "id": "pine_sideways_trunk_angle",
+      "group": "pine",
+      "desc": "first trunk segment (root -> first bend) heads outward over the drop nearly horizontally: angle from horizontal <= 35 deg",
+      "passed": true,
+      "measured": "root ring (0.7217, -0.1093, 0.4174) -> first bend (0.8629, -0.2447, 0.5123): horizontal run 0.1957 m, rise 0.0949 m, elevation 25.88 deg; heading (0.722, -0.692) dot lip outward normal (0.856, -0.517) = 0.9756"
+    },
+    {
+      "id": "pine_bend_over_the_void",
+      "group": "pine",
+      "desc": "the first bend lies past the cliff lip, hanging over the drop outside the plateau",
+      "passed": true,
+      "measured": "bend (0.8629, -0.2447); cliff lip at that y is x = 0.8431 -> +0.0197 m beyond the lip; outward offset +0.0173 m"
+    },
+    {
+      "id": "pine_root_on_lip",
+      "group": "pine",
+      "desc": "trunk is rooted in the cliff-lip pocket on the plateau",
+      "passed": true,
+      "measured": "root (0.7220, -0.1050, 0.4050), 0.171 m inside the lip; root toes + trunk 692 tris"
+    },
+    {
+      "id": "pine_needle_clusters_ge_15",
+      "group": "pine",
+      "desc": "Pine_Needles: >= 15 separate faceted flattened needle clusters",
+      "passed": true,
+      "measured": "20 connected clusters, 1000 tris total ([20, 80] tris each), flatten ratio rz/mean(rxy) 0.375..0.489, all flat shaded"
+    },
+    {
+      "id": "pine_needles_three_green_shades",
+      "group": "pine",
+      "desc": "needle clusters use 2-3 deep pine-green shades (green-dominant)",
+      "passed": true,
+      "measured": "Pine_Deep 456 tris #1B4E46; Pine_Light 267 tris #5CB08C; Pine_Mid 277 tris #31806C"
+    },
+    {
+      "id": "pine_crown_reaches_over_void",
+      "group": "pine",
+      "desc": "pine crown spreads sideways/upward and reaches out past the plateau rim over the void",
+      "passed": true,
+      "measured": "crown x 0.677..0.995, z 0.447..0.950; top cluster at (0.884, -0.452, 0.921); 15/20 clusters lie beyond the cliff lip"
+    },
+    {
+      "id": "pine_reddish_bark_branches",
+      "group": "pine",
+      "desc": "twisting reddish-brown bark trunk with side branches and raised bark plates",
+      "passed": true,
+      "measured": "bark materials Bark_A, Bark_B, Bark_Light (#6B3E2D, #88553A, #A56A45); 692 tris in trunk + branches + root toes + bark plates, 400 verts"
+    },
+    {
+      "id": "pine_inside_footprint",
+      "group": "pine",
+      "desc": "pine trunk and needles stay inside the 2.0 x 1.5 footprint",
+      "passed": true,
+      "measured": "trunk x 0.647..0.958 y -0.610..-0.035; needle crown x 0.677..0.995"
+    },
+    {
+      "id": "clouds_24_collection_instances",
+      "group": "clouds",
+      "desc": "24 collection instances Cloud_01..Cloud_24 of one merged Cloud_Proto mesh",
+      "passed": true,
+      "measured": "24 realised instances, each 1 instance of Cloud_Protos (mesh ['Cloud_Proto']), proto 220 tris; proto collection excluded from view layer: True"
+    },
+    {
+      "id": "clouds_below_cliff_edge",
+      "group": "clouds",
+      "desc": "all 24 clouds float below the cliff lip over the whole loop (top >= 0.50 m under the plateau edge)",
+      "passed": true,
+      "measured": "highest cloud vertex z -0.3064 at frames 1..121 vs plateau lip z 0.440: margin 0.7464 m"
+    },
+    {
+      "id": "cloud_proto_faceted",
+      "group": "clouds",
+      "desc": "Cloud_Proto is a merged faceted puff cluster in three dawn shades (light/mid/shadow)",
+      "passed": true,
+      "measured": "220 flat tris, 120 verts, materials ['Cloud_Light', 'Cloud_Mid', 'Cloud_Shadow'], colours #FFF3F0, #F0DDEC, #C3B2E2"
+    },
+    {
+      "id": "clouds_outside_rock",
+      "group": "clouds",
+      "desc": "no cloud vertex lies inside the closed rock shell (parity ray test, frames 1 and 61)",
+      "passed": true,
+      "measured": "0 / 5760 tested cloud vertices inside Rock_Base"
+    },
+    {
+      "id": "cloud_keys_121_linear_loop",
+      "group": "clouds",
+      "desc": "every cloud has 121 consecutive LINEAR location keys (frames 1..121) with f(121) == f(1)",
+      "passed": true,
+      "measured": "72 location fcurves x 121 keys, non-linear keys 0, max |loc(121) - loc(1)| 0.000e+00 m, all 24 clouds on closed horizontal ellipses (fit residual <= 2%)"
+    },
+    {
+      "id": "cloud_drift_travel",
+      "group": "clouds",
+      "desc": "each cloud runs a non-trivial closed horizontal ellipse: > 4 cm travel and visible mid-loop displacement",
+      "passed": true,
+      "measured": "lap travel 0.1622..0.2784 m, |loc(61) - loc(1)| 0.0356..0.1158 m; frame-61 scene evaluation moves all 24 instances"
+    },
+    {
+      "id": "cloud_instances_move_in_scene",
+      "group": "clouds",
+      "desc": "evaluated depsgraph instance transforms drift at frame 61 and return at frame 121",
+      "passed": true,
+      "measured": "min |pos(61) - pos(1)| = 0.0356 m, max |pos(121) - pos(1)| = 0.00e+00 m across 24 instances"
+    },
+    {
+      "id": "clouds_banked_at_cliff_foot",
+      "group": "clouds",
+      "desc": "clouds are banked at the cliff foot / waterfall base (wedge plume) and drifting under the rock",
+      "passed": true,
+      "measured": "9 plume clouds in the cliff-foot wedge (x > 0.70, y < -0.45) incl. the waterfall base, 15 cloud-sea puffs under the rock; cloud z centres -0.649..-0.330"
+    },
+    {
+      "id": "waterfall_material_assigned",
+      "group": "waterfall",
+      "desc": "Waterfall ribbon uses the scrolling Water_Fall_Scroll material",
+      "passed": true,
+      "measured": "material Water_Fall_Scroll, 150 tris, 1 UV layer(s)"
+    },
+    {
+      "id": "waterfall_scroll_node_tree",
+      "group": "waterfall",
+      "desc": "Principled material fed by UV -> Mapping ('Waterfall_Scroll') -> Image Texture (REPEAT) -> Base Color and Emission Color",
+      "passed": true,
+      "measured": "nodes ['Principled BSDF', 'Texture Coordinate', 'Waterfall_Scroll', 'Streak_Texture']; links UV->Mapping True, Mapping->Image True, Image->Base Color True, Image->Emission Color True, extension REPEAT, roughness 0.62, emission strength 0.32"
+    },
+    {
+      "id": "waterfall_streak_texture",
+      "group": "waterfall",
+      "desc": "tileable 64 x 256 foam-streak PNG generated by the scripts, packed in the blend and present in assets/",
+      "passed": true,
+      "measured": "image T_WaterfallStreaks (64, 256), packed 23621 bytes, asset file 23621 bytes"
+    },
+    {
+      "id": "waterfall_scroll_fcurve",
+      "group": "waterfall",
+      "desc": "Mapping Location V is keyframed LINEAR over frames 1..121 by a non-zero integer number of texture periods",
+      "passed": true,
+      "measured": "fcurve nodes[\"Waterfall_Scroll\"].inputs[1].default_value[1]: 2 keys (LINEAR), V(1) 0.0000 -> V(121) -3.0000: -3.0000 = 3.000 periods per 120 frames"
+    },
+    {
+      "id": "waterfall_scroll_seamless_and_moving",
+      "group": "waterfall",
+      "desc": "offset is 0 at frame 1, a non-integer number of periods at mid-loop and a full integer at frame 121 (seamless, visibly scrolling)",
+      "passed": true,
+      "measured": "offsets from frame 1: frame 31 -0.7500, frame 61 -1.5000 (non-integer), frame 121 -3.0000 (=-3.0 periods; f(121) == f(1) modulo the 2-period UV repeat)"
+    },
+    {
+      "id": "waterfall_drop_height",
+      "group": "waterfall",
+      "desc": "waterfall drop height (world top - bottom of the Waterfall mesh) is clear and substantial",
+      "passed": true,
+      "measured": "top z 0.4440 -> bottom z -0.6000: drop 1.0440 m (150 tris, 450 verts)"
+    },
+    {
+      "id": "waterfall_at_lip_and_flares",
+      "group": "waterfall",
+      "desc": "ribbon starts in the notch at the cliff lip (lip vertex L2), falls in a faceted curve and flares toward the mist at the bottom",
+      "passed": true,
+      "measured": "top centre (0.7720, -0.4167) vs lip notch (0.755, -0.405) offset 0.0206 m; 16 z rows x 30 columns; top width 0.101 m -> bottom width 0.190 m (flare x1.87)"
+    },
+    {
+      "id": "waterfall_mist_puffs",
+      "group": "waterfall",
+      "desc": "faceted mist / foam puffs flare around the waterfall base",
+      "passed": true,
+      "measured": "6 mist puffs, 480 tris, z -0.633..-0.513"
+    },
+    {
+      "id": "stream_from_basin_to_lip",
+      "group": "waterfall",
+      "desc": "a stream runs across the plateau from a spring basin to the lip notch and feeds the waterfall",
+      "passed": true,
+      "measured": "Stream_Water 22 tris, x 0.512..0.811, y -0.405..0.344, z 0.444..0.447"
+    },
+    {
+      "id": "backdrop_dawn_gradient",
+      "group": "studio",
+      "desc": "Studio_Backdrop emission plane with multi-stop vertical dawn gradient: cold indigo/violet zenith -> rose/mauve -> peach -> warm gold horizon band",
+      "passed": true,
+      "measured": "11 colour stops (EASE); zenith #11103F at 1.00, bottom #6E2F5E at 0.00, warmest #F9B86E at 0.31; emission strength 1.00; stops: 0.00 #6E2F5E, 0.08 #B2486A, 0.16 #E56E63, 0.24 #F08E5E, 0.31 #F9B86E, 0.38 #EC886C, 0.48 #B85A8C, 0.60 #7C459C, 0.74 #4A3088, 0.88 #271F62, 1.00 #11103F"
+    },
+    {
+      "id": "backdrop_sun_halo",
+      "group": "studio",
+      "desc": "warm sun halo mixed into the backdrop low behind the cliff / waterfall",
+      "passed": true,
+      "measured": "halo colour #FFE2A2 mixed by a radial falloff around hero-frame (0.60, 0.42)"
+    },
+    {
+      "id": "dawn_key_sun",
+      "group": "studio",
+      "desc": "warm low-angle dawn key sun (18..28 deg elevation, golden-peach, from front-right)",
+      "passed": true,
+      "measured": "SUN energy 5.40 W/m2, colour #FFC48A (1.0, 0.552, 0.254), measured elevation 24.00 deg, azimuth -22.0 deg (front-right), disc angle 2.40 deg"
+    },
+    {
+      "id": "cool_blue_violet_fill_rim",
+      "group": "studio",
+      "desc": "cool blue-violet fill and rim area lights from the opposite side",
+      "passed": true,
+      "measured": "Light_Fill_BlueViolet: 72 W #8FA8FF at (-3.4, -3.1, 2.4); Light_Rim_Violet: 140 W #A79BFF at (2.8, 3.2, 2.9); warm bounce Light_Bounce_Warm: 22 W #FFD3A2"
+    },
+    {
+      "id": "warm_point_lights",
+      "group": "studio",
+      "desc": "warm point lights at the glowing hall doorway, waterfall mist and shelf lantern",
+      "passed": true,
+      "measured": "Light_Hall_Glow: 4.5 W #FFB25C, soft radius 0.050 m, at (-0.130, 0.370, 1.036); Light_Mist_Glow: 4.0 W #CFEAFF, soft radius 0.080 m, at (0.800, -0.520, -0.460); Light_Lantern_Glow: 2.6 W #FFB25C, soft radius 0.030 m, at (-0.865, -0.535, 0.312)"
+    },
+    {
+      "id": "plaque_accent_spot",
+      "group": "studio",
+      "desc": "subtle warm accent spot picking out the gold plaque from the hero side",
+      "passed": true,
+      "measured": "SPOT 10.0 W #FFE6BC, cone 15.0 deg, location (0.29, -1.59, 1.54)"
+    },
+    {
+      "id": "world_ambient_blue_violet",
+      "group": "studio",
+      "desc": "deep blue-violet world ambient",
+      "passed": true,
+      "measured": "world colour #2A2458 (0.0232, 0.0176, 0.0976), strength 0.42"
+    },
+    {
+      "id": "camera_hero_orthographic",
+      "group": "studio",
+      "desc": "Cam_Hero is ORTHO 1600 x 1000 with elevation 26..34 deg and a 3/4 front azimuth",
+      "passed": true,
+      "measured": "type ORTHO, ortho_scale 4.7835 m, 1600 x 1000, measured elevation 27.0000 deg, azimuth -58.0000 deg, rotation_euler XYZ (63.000, -0.000, 32.000) deg, clip 0.10000000149011612..200.0"
+    },
+    {
+      "id": "camera_hero_framing",
+      "group": "studio",
+      "desc": "hero auto-fitted to all evaluated diorama geometry (text + 24 clouds over the loop): subject fills ~82-90% of the frame, nothing clipped",
+      "passed": true,
+      "measured": "content 2.4910 x 2.6832 m in 4.7835 x 2.9897 m frame: fills 52.1% wide x 89.7% tall (height-constrained), centre offset (+0.00%, -0.03%), margins L/R 23.96/23.96% B/T 5.16/5.09%"
+    },
+    {
+      "id": "supporting_cameras",
+      "group": "studio",
+      "desc": "supporting cameras: Cam_Plaque (1500x1000), Cam_Cliff (1400x1000) and Cam_Waterfall (640x960) perspective lenses",
+      "passed": true,
+      "measured": "Cam_Plaque: PERSP 62 mm at (0.52, -2.82, 1.62) -> 1500 x 1000, az -73 el 5; Cam_Cliff: PERSP 50 mm at (3.53, -1.97, 0.47) -> 1400 x 1000, az -30 el 8; Cam_Waterfall: PERSP 70 mm at (2.42, -2.94, 0.19) -> 640 x 960, az -58 el 5"
+    },
+    {
+      "id": "render_hero_png",
+      "group": "artifacts",
+      "desc": "renders/hero.png: 1600 x 1000 Cycles dawn hero, readable exposure, subject not clipped and filling the frame's constraining axis",
+      "passed": true,
+      "measured": "1600 x 1000, 1634 KB, mean luminance 0.3654, mean chroma 0.3278, corner luminance 0.1900; pixel subject margins L/R 24.0/24.0% B/T 5.4/5.1% (fills 52.0% wide x 89.5% tall)"
+    },
+    {
+      "id": "render_supporting_stills",
+      "group": "artifacts",
+      "desc": "supporting stills rendered: plaque close-up, cliff-side view and waterfall scroll strip at the specified sizes",
+      "passed": true,
+      "measured": "plaque.png 1500 x 1000 (1605 KB); cliff.png 1400 x 1000 (1368 KB); waterfall_scroll.png 1288 x 960 (1267 KB)"
+    },
+    {
+      "id": "waterfall_scroll_diagnostic_pixels",
+      "group": "artifacts",
+      "desc": "waterfall scroll strip: frame 1 vs frame 61 of Cam_Waterfall differ along the waterfall ribbon (renders/waterfall_scroll.png)",
+      "passed": true,
+      "measured": "band at 15..58% from the top of the ribbon (clear of the drifting mist clouds): 9.24% pixels changed (|diff| > 0.03), mean |diff| 0.121, changed columns x 254..344 of 0..639 (ribbon at x ~ 250..380); whole panel 13.09% incl. drifting clouds at the bottom"
+    },
+    {
+      "id": "thumbnail_wide_card",
+      "group": "artifacts",
+      "desc": "thumbnail.webp is a 1600 x 1000 WebP card compressed from renders/hero.png",
+      "passed": true,
+      "measured": "1600 x 1000 (VP8 ), 86.0 KB"
+    },
+    {
+      "id": "manifest_fields_and_viewer",
+      "group": "artifacts",
+      "desc": "model.json: exact key set, description 200..320 chars, 4..6 tags, shape wide, viewer keys exact, heroDirection = camera axis in Three.js Y-up",
+      "passed": true,
+      "measured": "title 'Kunlun Cliff Sect Gate', description 255 chars, tags 6 ['Low-poly diorama', 'Chinese paifang', 'Cliff gate', 'Dawn', 'Waterfall', 'Xieshan hall'], shape wide, accent #2FA98D; viewer {'defaultView': 'hero', 'exposure': 1.05, 'bloom': 0.34, 'bloomThreshold': 0.82, 'environmentIntensity': 0.9, 'heroDirection': [0.4722, 0.454, 0.7556]}; heroDirection [0.4722, 0.454, 0.7556] vs camera-derived [0.4722, 0.454, 0.7556] (error 4.29e-05)"
+    },
+    {
+      "id": "docs_readme_gitignore_clean",
+      "group": "artifacts",
+      "desc": "README has overview/Files/The build/Report/Verification/Rebuild/Layout, mentions \u6606\u4ed1 and the measured figures; .gitignore complete; no scratch or __pycache__ left",
+      "passed": true,
+      "measured": "README 31478 chars, sections present: ['## Files', '## The build', '## Report', '## Verification', '## Rebuild', '## Layout']; .gitignore entries missing: []; stray dirs: []"
+    },
+    {
+      "id": "glb_binary_header",
+      "group": "glb",
+      "desc": "model.glb: valid glTF 2.0 binary, single-digit MB",
+      "passed": true,
+      "measured": "1195840 bytes (1.140 MB), JSON chunk 169424, BIN chunk 1026388, generator Khronos glTF Blender I/O v5.3.43"
+    },
+    {
+      "id": "glb_single_root_hierarchy",
+      "group": "glb",
+      "desc": "GLB has one root KunlunGate whose children are exactly the blend's diorama objects (Cloud_01..24 as mesh nodes, Plaque_Text as mesh, no Studio/proto)",
+      "passed": true,
+      "measured": "roots ['KunlunGate']; 81 nodes, root has 80 children: 24 clouds, Plaque_Text, 55 other diorama meshes; unexpected [] / missing []"
+    },
+    {
+      "id": "glb_triangles_match_blend",
+      "group": "glb",
+      "desc": "GLB node-instanced triangles == evaluated .blend triangles (static meshes + live text mesh + 24 cloud instances) and under 40,000",
+      "passed": true,
+      "measured": "GLB 19578 tris == blend evaluated 19578 tris (20422 under the 40,000 budget); 57 meshes, 239 primitives, modes [4]"
+    },
+    {
+      "id": "glb_flat_normals",
+      "group": "glb",
+      "desc": "GLB normals are flat-shaded (face normal == every vertex normal)",
+      "passed": true,
+      "measured": "19578 triangles checked, 0 mismatches, min dot 1.000"
+    },
+    {
+      "id": "glb_materials_viewer_safe",
+      "group": "glb",
+      "desc": "GLB materials: all OPAQUE, all used, only KHR_materials_emissive_strength extension, no cameras/lights/skins",
+      "passed": true,
+      "measured": "65 materials, 65 used, alphaModes ['OPAQUE'], extensionsUsed ['KHR_materials_emissive_strength'], cameras 0, skins 0"
+    },
+    {
+      "id": "glb_bounds_match_footprint",
+      "group": "glb",
+      "desc": "GLB bounds (converted back to Z-up) span the 2.0 x 1.5 footprint, nothing outside",
+      "passed": true,
+      "measured": "blender-space bounds x -1.0000..1.0000, y -0.7500..0.7500, z -0.6939..1.8400 (glTF Y-up bounds [-1.0, -0.6939, -0.75]..[1.0, 1.84, 0.75])"
+    },
+    {
+      "id": "glb_plaque_text_mesh",
+      "group": "glb",
+      "desc": "GLB carries Plaque_Text as a gold-emissive mesh with the baked \u6606\u4ed1 glyph geometry matching the blend's evaluated text bounds",
+      "passed": true,
+      "measured": "node tris 2072 (blend text 2072), material ['Plaque_Text_Gold']; GLB bbox x -0.2900..0.0300, z 1.1582..1.3118"
+    },
+    {
+      "id": "glb_clouds_shared_mesh_24_nodes",
+      "group": "glb",
+      "desc": "GLB: 24 Cloud_xx nodes referencing one shared 220-triangle cloud mesh",
+      "passed": true,
+      "measured": "cloud mesh index [0], 220 tris per node, 24 nodes sharing it, total 5280 tris"
+    },
+    {
+      "id": "glb_clouds_drift_clip",
+      "group": "glb",
+      "desc": "GLB clip Clouds_Drift_120f: one animation, 24 cloud nodes, 121 LINEAR keys over 5.0 s, first == last, non-trivial travel",
+      "passed": true,
+      "measured": "1 animation: Clouds_Drift_120f, 72 channels (['rotation', 'scale', 'translation']) over 24 cloud nodes, [121] ['LINEAR'] keys, t 0.000..5.000 s; max |first - last| 0.00e+00 m; lap travel 0.1622..0.2784 m"
+    },
+    {
+      "id": "glb_waterfall_static_streak_texture",
+      "group": "glb",
+      "desc": "GLB Waterfall node carries UVs and a Water_Fall_Static material with the tileable 64 x 256 streak PNG embedded as base-colour + emissive texture",
+      "passed": true,
+      "measured": "material Water_Fall_Static: baseColorTexture {'index': 1}, emissiveTexture {'index': 0}; textures 2, images 1: 64 x 256 PNG, 23621 bytes embedded; nodes with TEXCOORD_0: ['Waterfall']"
+    },
+    {
+      "id": "glb_emissive_materials",
+      "group": "glb",
+      "desc": "GLB emissive materials export with sensible base colours, textured waterfall emission and KHR_materials_emissive_strength on the glowing plaque/windows",
+      "passed": true,
+      "measured": "14 emissive materials; strengths: Cloud_Light x1.0, Gold_Bright x1.0, Hall_Glow x3.2, Hall_Glow_Soft x2.2, Plaque_Text_Gold x1.35, Water_Fall_Static x1.0, Water_Mist x1.0"
+    },
+    {
+      "id": "glb_report_present_and_passing",
+      "group": "glb",
+      "desc": "assets/glb_report.json written by export_glb.py records the same read-back figures and all exporter checks passing",
+      "passed": true,
+      "measured": "glb_report: bytes 1195840, triangles 19578 (blend 19578), checks passed 24/24"
+    }
+  ]
+}

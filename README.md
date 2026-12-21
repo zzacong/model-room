@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Thirty-seven procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Thirty-eight procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -43,6 +43,7 @@ Thirty-seven procedurally built 3D scenes, each in its own top-level folder and 
 | [azure-dragon-pillar](azure-dragon-pillar) | `/models/azure-dragon-pillar` | `model.glb` · 1.6 MB | Azure Dragon Pillar: an azure dragon coils 2.5 turns up a 1.8 m red lacquer pillar on a 2 m white-jade octagon — 52 body segments, 20 gold claws, a pearl pulsing on a 72-frame loop, four smoke-trailing bronze censers and 50 seeded yuanbao, 21,930 tris |
 | [nine-bend-lotus-pavilion](nine-bend-lotus-pavilion) | `/models/nine-bend-lotus-pavilion` | `model.glb` · 1.4 MB | Nine-Bend Lotus Pavilion: Jiangnan garden on a 2.5 × 2 m stone tray — nine-slab zigzag bridge with alternating ±45° turns, hexagonal double-eaved pavilion, live-Boolean moon gate (Ø 0.58 m, 0 non-manifold edges), 40 GN lotus leaves + 12 flowers clear of the bridge, 8 koi looping a closed curve over 120 frames, 17,004 tris |
 | [bagua-formation-altar](bagua-formation-altar) | `/models/bagua-formation-altar` | `model.glb` · 1.3 MB | Bagua Formation Altar: xianxia night ritual rig — three celadon tiers (r 1.2 / 0.9 / 0.6 m, 0.15 m each) with four cardinal stairs, a 0.8 m glowing gold-and-azure taiji ringed by eight decoded King Wen trigrams, three counter-rotating rune rings (+1×, −2×, +3× over 120 frames), nine bobbing sword satellites and a two-pass compositor glare, 15,810 tris |
+| [kunlun-cliff-sect-gate](kunlun-cliff-sect-gate) | `/models/kunlun-cliff-sect-gate` | `model.glb` · 1.1 MB | Kunlun Cliff Sect Gate: dawn diorama on a 2 × 1.5 m sheer-drop cliff — a 1.4 m three-bay paifang with 11 dougong sets and a gold 昆仑 plaque (Songti SC Black text object), 18 steps to a glowing xieshan-roofed hall, a 20-cluster pine reaching sideways over a 1.044 m scrolling waterfall, and 24 drifting cloud instances, 19,578 tris |
 
 ## Shared project layout
 

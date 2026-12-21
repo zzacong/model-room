@@ -1,0 +1,26 @@
+{
+  "title": "Kunlun Cliff Sect Gate",
+  "description": "A low-poly dawn diorama on a 2 x 1.5 m cliff: a vermilion three-bay paifang with a gold 昆仑 plaque and 11 dougong sets, 18 stone steps to a glowing hall with a teal hip-and-gable roof, a sideways pine over the drop and a waterfall above 24 drifting clouds.",
+  "tags": [
+    "Low-poly diorama",
+    "Chinese paifang",
+    "Cliff gate",
+    "Dawn",
+    "Waterfall",
+    "Xieshan hall"
+  ],
+  "shape": "wide",
+  "accent": "#2FA98D",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.05,
+    "bloom": 0.34,
+    "bloomThreshold": 0.82,
+    "environmentIntensity": 0.9,
+    "heroDirection": [
+      0.4722,
+      0.454,
+      0.7556
+    ]
+  }
+}
