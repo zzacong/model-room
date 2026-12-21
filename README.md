@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Thirty-four procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Thirty-five procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -40,6 +40,7 @@ Thirty-four procedurally built 3D scenes, each in its own top-level folder and e
 | [wizard-tower-cutaway](wizard-tower-cutaway) | `/models/wizard-tower-cutaway` | `model.glb` · 1.1 MB | The Cutaway Spire: 3 m × R1 m wizard tower opened by a live 90° Exact Boolean — three lit floors (library, telescope + star charts, levitating orb bobbing 0.05 m over a 48-frame loop), spiral stair, 12-segment tiled cone roof, 0 non-manifold shell edges, 18,191 tris |
 | [goblin-market-stall](goblin-market-stall) | `/models/goblin-market-stall` | `model.glb` · 1.7 MB | Twilight Bazaar: low-poly goblin market on 115 individually beveled cobbles — three striped stalls with 18 collection-instance goods, a 2,880-tri goblin merchant, 10 emissive lanterns on an exact catenary (sag 0.259 m), an animated campfire and one 256² palette atlas, 20,814 tris |
 | [demon-sealing-pagoda](demon-sealing-pagoda) | `/models/demon-sealing-pagoda` | `model.glb` · 1.8 MB | Demon-Sealing Pagoda: 2.4 m seven-storey octagonal pagoda on a cracked 2 m stone base — radii shrink 10% per storey, 56 bronze bells sway on a 60-frame loop, 36 glowing talismans, four catenary iron chains (sag 0.124 m), violet crack energy and a 2.4× bloom-lit night hero, 25,516 tris |
+| [azure-dragon-pillar](azure-dragon-pillar) | `/models/azure-dragon-pillar` | `model.glb` · 1.6 MB | Azure Dragon Pillar: an azure dragon coils 2.5 turns up a 1.8 m red lacquer pillar on a 2 m white-jade octagon — 52 body segments, 20 gold claws, a pearl pulsing on a 72-frame loop, four smoke-trailing bronze censers and 50 seeded yuanbao, 21,930 tris |
 
 ## Shared project layout
 

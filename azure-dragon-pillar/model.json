@@ -1,0 +1,25 @@
+{
+  "title": "Azure Dragon Pillar",
+  "description": "An imperial treasure diorama: an azure dragon coils exactly 2.5 turns up a red lacquered pillar on a carved white-jade octagon, cradling a pulsing pearl in one gold-clawed foot while four bronze censers trail smoke and fifty gold yuanbao glint below.",
+  "tags": [
+    "Low-poly diorama",
+    "Chinese dragon",
+    "White jade",
+    "Gold ingots",
+    "Animated"
+  ],
+  "shape": "wide",
+  "accent": "#28A6E8",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.1,
+    "bloom": 0.42,
+    "bloomThreshold": 0.82,
+    "environmentIntensity": 0.72,
+    "heroDirection": [
+      0.5675,
+      0.5299,
+      -0.6302
+    ]
+  }
+}

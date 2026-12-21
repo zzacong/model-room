@@ -1,0 +1,2089 @@
+{
+ "project": "azure-dragon-pillar",
+ "title": "Azure Dragon Pillar",
+ "generated_by": "scripts/check_scene.py (read-only, nothing saved)",
+ "summary": {
+  "passed": 61,
+  "failed": 0,
+  "total": 61,
+  "all_passed": true,
+  "failed_checks": []
+ },
+ "checks": [
+  {
+   "name": "artifacts_present",
+   "description": "every canonical deliverable exists",
+   "passed": true,
+   "measured": "15 files present"
+  },
+  {
+   "name": "diorama_single_root",
+   "description": "AzureDragonPillar collection holds one root empty at the origin and every diorama object is parented to it",
+   "passed": true,
+   "measured": "objects 83 (mesh 82, empty 1), root children 82, stray []"
+  },
+  {
+   "name": "studio_separate",
+   "description": "Studio collection (not exported) holds the backdrop, cameras and lights",
+   "passed": true,
+   "measured": "studio ['Cam_Detail', 'Cam_Diag', 'Cam_Hero']... lights 9 cameras ['Cam_Detail', 'Cam_Diag', 'Cam_Hero', 'Cam_Low']; diorama has no lights/cameras"
+  },
+  {
+   "name": "base_octagon_2m_plan",
+   "description": "octagonal jade base spans 2.00 m +/- 0.01 in X and Y (corners on the axes)",
+   "passed": true,
+   "measured": "X 2.0000 m, Y 2.0000 m; across corners 2.0000 m, across flats 1.8478 m (8 sides x 0.7654 m)"
+  },
+  {
+   "name": "base_rim_band_0p12_beveled",
+   "description": "beveled rim band is 0.12 m tall (chamfered top and bottom), base rests on z=0, top deck at z=0.14",
+   "passed": true,
+   "measured": "rim z 0.0000..0.1200 m (height 0.1200 m); bottom chamfer inset 0.0150 m, top chamfer inset 0.0240 m; base z 0.0000..0.1400 m; deck flat radius 0.9320 m"
+  },
+  {
+   "name": "jade_palette_glossy_pale",
+   "description": "base uses glossy pale celadon/white jade tones (#CFE0D3..#E2EEE4, relief #F3F9F2) with soft green veins/trims and no non-jade surface materials",
+   "passed": true,
+   "measured": "Jade_Celadon #CFE0D3 (r 0.28, 19%); Jade_Deck #D6E6DA (r 0.28, 2%); Jade_Deep #92C1AD (r 0.34, 44%); Jade_Trim #B2D2C0 (r 0.26, 28%); Jade_Vein #A4CCB8 (r 0.32, 2%); Jade_White #E3EFE5 (r 0.24, 5%)"
+  },
+  {
+   "name": "cloud_scrolls_real_geometry",
+   "description": "rim faces carry real carved ruyi cloud-scroll reliefs: equal repeats per face, protruding geometry (not a texture)",
+   "passed": true,
+   "measured": "24 repeats (3 per face on all 8 faces, each a ribbon + centre bud = 2 islands -> 48 islands), 2352 tris, relief protrudes 0.0220 m, material Jade_Relief #F3F9F2"
+  },
+  {
+   "name": "pillar_1p80m_tall_r0p20",
+   "description": "lacquered pillar shaft is 1.800 m tall from the base top and 0.200 m in radius",
+   "passed": true,
+   "measured": "shaft z 0.1400..1.9400 m (height 1.8000 m), radius 0.2000..0.2000 m (24-gon), centroid xy (-0.0000, 0.0000)"
+  },
+  {
+   "name": "pillar_red_lacquer",
+   "description": "pillar shaft uses deep glossy red lacquer (#A8201A family)",
+   "passed": true,
+   "measured": "lacquer covers 100.0% of shaft area; Lacquer_Bright #B3261E, Lacquer_Deep #7E1512, Lacquer_Red #A8201A"
+  },
+  {
+   "name": "pillar_gold_bands_cap",
+   "description": "gold collars, lotus-petal capital and jade-bead finial dress the pillar without changing the measured 1.800 m lacquer shaft",
+   "passed": true,
+   "measured": "4 gold band objects + lotus cap + finial (2416 tris), collar radius 0.2340 m, capital top z 2.0788 m, finial tip z 2.2000 m"
+  },
+  {
+   "name": "dragon_body_segments",
+   "description": "at least 40 named faceted body segments Dragon_Body_01..NN (single-island ring meshes with dorsal fins)",
+   "passed": true,
+   "measured": "52 segments (>= 40), contiguous names, 1 island each, [40] tris each (2080 total), 4 fin tris per segment (heights 0.030..0.093 m)"
+  },
+  {
+   "name": "dragon_helix_sweep_2p5_turns",
+   "description": "helix fitted to the actual segment centres sweeps 2.500 turns (900.0 deg) rising from near the base to near the pillar top",
+   "passed": true,
+   "measured": "sweep 900.12 deg = 2.5003 turns over 52 centres; centre radius 0.3658..0.4048 m (mean 0.3841 m incl. fins); z 0.4201 -> 1.7800 m, rising at all 51 steps"
+  },
+  {
+   "name": "dragon_body_radius_graded",
+   "description": "body segments are slightly graded in radius (slender tail, heavy mid-body, tapered neck) with clear pillar standoff",
+   "passed": true,
+   "measured": "ring radius tail 0.0482 m -> mid-body 0.0980 m -> neck 0.0740 m (grade x2.03); helix radius 0.3658 m vs pillar radius 0.200 m + bands 0.234 m"
+  },
+  {
+   "name": "dragon_palette_azure_cyan_pale_gold_cream",
+   "description": "dragon uses deep azure, bright cyan-blue, pale belly, gold horns/claws and white-cream mane materials",
+   "passed": true,
+   "measured": "Dragon_Azure #1360B8, Dragon_Cyan #28A6E8, Dragon_Belly #CFEAFF, Dragon_Gold #FFC64A, Dragon_Mane_White #FFF7EA, Dragon_Azure_Deep #0D4690"
+  },
+  {
+   "name": "dragon_head_three_quarter_on_camera",
+   "description": "head with snout, open jaw, teeth, glowing eyes and nose faces the hero camera three-quarter on, pitched slightly down",
+   "passed": true,
+   "measured": "facing azimuth 48.0 deg vs hero camera 48.0 deg (diff 0.0 deg); nose pitched -14.7 deg; 900 tris, 14 materials, eyes emissive x4.5, 224 tooth faces"
+  },
+  {
+   "name": "dragon_gold_antler_horns",
+   "description": "a mirrored pair of branched gold antler horns (three gold beam/tine islands per side) crowns the head",
+   "passed": true,
+   "measured": "6 gold islands (3 per side: beam + 2 tines), 240 tris, gold covers 100.0%, top z 2.3531 m"
+  },
+  {
+   "name": "dragon_two_long_curved_whiskers",
+   "description": "two separate long, curved whiskers sweep from the snout (left and right)",
+   "passed": true,
+   "measured": "Dragon_Whisker_L 56 tris, span 0.412 m, bow 0.278 m; Dragon_Whisker_R 56 tris, span 0.412 m, bow 0.282 m"
+  },
+  {
+   "name": "dragon_flowing_mane",
+   "description": "flowing mane of at least 6 swept-back flame-like tufts (connected islands) in white/cream/gold",
+   "passed": true,
+   "measured": "8 tufts ([50, 50, 50, 50, 50, 50, 50, 50] tris each; 400 total); every tuft streams back from its attachment along -facing ([-0.4434, -0.4015, -0.3996, -0.3893, -0.3938, -0.3661, -0.3665, -0.3588] m); lengths 0.36..0.59 m; Dragon_Mane_Cream #FFE6BC, Dragon_Mane_Gold #F6C97A, Dragon_Mane_White #FFF7EA"
+  },
+  {
+   "name": "dragon_tail_flame_tuft",
+   "description": "tail ends in a five-blade cyan flame tuft",
+   "passed": true,
+   "measured": "250 tris, 5 blades"
+  },
+  {
+   "name": "dragon_four_legs_two_upper_two_lower",
+   "description": "four legs: two upper/front legs high on the coil and two lower/hind legs reaching toward the jade deck",
+   "passed": true,
+   "measured": "upper ['Dragon_Leg_FL', 'Dragon_Leg_FR'] (min z 1.194 m); lower ['Dragon_Leg_HL', 'Dragon_Leg_HR'] (max z 0.948 m)"
+  },
+  {
+   "name": "dragon_five_claws_per_foot",
+   "description": "every foot ends in exactly five distinct gold claw islands (20 claws total)",
+   "passed": true,
+   "measured": "claws per foot Dragon_Leg_FL: 5, Dragon_Leg_FR: 5, Dragon_Leg_HL: 5, Dragon_Leg_HR: 5 -> 20 total"
+  },
+  {
+   "name": "pearl_radius_0p085_emissive",
+   "description": "pearl core is a faceted warm luminous sphere of radius ~0.085 m (diameter ~0.17 m) with an emissive Principled material",
+   "passed": true,
+   "measured": "core mesh radius 0.0850 m (diameter 0.1700 m in 0.14-0.18 range), base #FFF0D2, emission #FFC56B strength 1.80 at frame 1; halo cage 0.180 m rest radius"
+  },
+  {
+   "name": "pearl_faces_hero_camera",
+   "description": "pearl sits on the camera-facing flank above the lower coils",
+   "passed": true,
+   "measured": "pearl centre (0.397, 0.383, 1.600) m, azimuth 44.0 deg vs camera 48.0 deg (diff 4.0 deg)"
+  },
+  {
+   "name": "pearl_held_in_front_claw",
+   "description": "the FL foot cradles the pearl: all five claw islands curl around it past its centre and the palm touches its surface",
+   "passed": true,
+   "measured": "5 gold claw islands; the forward-most point of each talon is 0.023..0.024 m off the pearl surface and +0.082..+0.083 m past the pearl centre along the palm axis (mean +0.082 m); palm/limb nearest surface gap 0.0080 m"
+  },
+  {
+   "name": "loop_range_72_intervals_24fps",
+   "description": "scene loop is frames 1..73 at 24 fps = 72 intervals = 3.0 s",
+   "passed": true,
+   "measured": "frames 1..73, fps 24, 72 intervals = 3.0 s; saved current frame 1"
+  },
+  {
+   "name": "pulse_pearl_emission_fcurve",
+   "description": "pearl material Emission Strength is keyed on every frame 1..73 with linear keys, one sinusoid 1.8 -> 12.0 -> 1.8, f(73)==f(1)",
+   "passed": true,
+   "measured": "path nodes[\"Principled BSDF\"].inputs[31].default_value: 73 keys, ['LINEAR'], f(1)=1.8, f(37)=12.0, f(73)=1.8, |f1-f73|=0.00e+00"
+  },
+  {
+   "name": "pulse_pearl_light_fcurve",
+   "description": "Studio point light Light_Pearl near the pearl is keyed in sync: energy 4 -> 24 -> 4 W on frames 1..73, f(73)==f(1)",
+   "passed": true,
+   "measured": "POINT light 0.087 m from pearl centre; 73 linear keys, f(1)=4.0 W, f(37)=24.0 W, f(73)=4.0 W, |f1-f73|=0.00e+00"
+  },
+  {
+   "name": "pulse_halo_scale_fcurve",
+   "description": "emissive halo corona Pearl_Halo scale pulses 0.84 -> 1.18 -> 0.84 on frames 1..73 (X/Y/Z, linear, closed) for the exported clip",
+   "passed": true,
+   "measured": "3 scale fcurves; f(1)=0.84, f(37)=1.1799999, f(73)=0.84; |f1-f73|=0.00e+00"
+  },
+  {
+   "name": "pulse_core_scale_fcurve",
+   "description": "pearl core Pearl_Core scale breathes 1.00 -> 1.06 -> 1.00 in sync (also exported in the clip)",
+   "passed": true,
+   "measured": "3 scale fcurves; f(1)=1.0, f(37)=1.0599999, f(73)=1.0; |f1-f73|=0.00e+00"
+  },
+  {
+   "name": "pulse_frame1_matches_frame73",
+   "description": "frame 1 matches frame 73 for pearl emission, pearl light, halo scale and core scale (exact loop closure)",
+   "passed": true,
+   "measured": "frame 1 == frame 73: emission |diff| 0.0, light |diff| 0.0, halo 0.0, core 0.0"
+  },
+  {
+   "name": "four_bronze_burners_90deg",
+   "description": "four faceted bronze tripod censers at 90-degree spacing, radius 0.66 m, standing on the jade deck",
+   "passed": true,
+   "measured": "Burner_01: az 0.0 deg, r 0.660 m, bounds r 0.192 m, h 0.353 m, 624 tris, ember 16.6%; Burner_02: az 90.0 deg, r 0.660 m, bounds r 0.192 m, h 0.353 m, 624 tris, ember 16.3%; Burner_03: az 180.0 deg, r 0.660 m, bounds r 0.192 m, h 0.353 m, 624 tris, ember 16.3%; Burner_04: az 270.0 deg, r 0.660 m, bounds r 0.192 m, h 0.353 m, 624 tris, ember 16.4%"
+  },
+  {
+   "name": "burners_bronze_materials_ember_glow",
+   "description": "censers are bronze (bright/mid/dark + patina) with glowing ember beds and gold rim studs",
+   "passed": true,
+   "measured": "materials Bronze_Bright, Bronze_Dark, Bronze_Mid, Bronze_Patina, Coal_Dark, Ember_Deep, Ember_Glow, Gold_Bright; Ember_Glow emission strength 5.50, base #FF8A3A"
+  },
+  {
+   "name": "smoke_live_particle_systems",
+   "description": "each Smoke_Emitter_01..04 carries a live, baked PARTICLE_SYSTEM (collection instancing, Newtonian rise, brownian turbulence, drag, zero gravity)",
+   "passed": true,
+   "measured": "Smoke_Emitter_01: count 80, life 64.0f, emit -84..136, normal 0.13, brownian 0.07, drag 0.2, seed 11, cache 73 frames in memory (91 KiB).; Smoke_Emitter_02: count 80, life 64.0f, emit -84..136, normal 0.13, brownian 0.07, drag 0.2, seed 18, cache 73 frames in memory (90 KiB).; Smoke_Emitter_03: count 80, life 64.0f, emit -84..136, normal 0.13, brownian 0.07, drag 0.2, seed 25, cache 73 frames in memory (91 KiB).; Smoke_Emitter_04: count 80, life 64.0f, emit -84..136, normal 0.13, brownian 0.07, drag 0.2, seed 32, cache 73 frames in memory (91 KiB)."
+  },
+  {
+   "name": "smoke_wisps_rise_at_frame1",
+   "description": "evaluated particle instances at frame 1 rise above every ember bed (pre-rolled baked cache) with lateral billow; 3 puff prototypes",
+   "passed": true,
+   "measured": "Smoke_Emitter_01: 20 puffs, z 0.373..0.889 m (emitter 0.346), x span 0.150 m; Smoke_Emitter_02: 19 puffs, z 0.367..0.921 m (emitter 0.346), x span 0.152 m; Smoke_Emitter_03: 20 puffs, z 0.369..0.904 m (emitter 0.346), x span 0.123 m; Smoke_Emitter_04: 21 puffs, z 0.371..1.006 m (emitter 0.346), x span 0.172 m; prototypes tris [20, 20, 80], realised smoke 80 puffs / 3100 tris"
+  },
+  {
+   "name": "smoke_soft_shaders_and_web_standin",
+   "description": "Cycles smoke uses soft Emission/Transparent/Layer-Weight puff shaders; the opaque pale blue-grey emissive Smoke_Web material is reserved for the GLB wisp stand-in",
+   "passed": true,
+   "measured": "Smoke_Wisp nodes ['BSDF_TRANSPARENT', 'EMISSION', 'LAYER_WEIGHT', 'MATH', 'MIX_RGB', 'MIX_SHADER', 'OUTPUT_MATERIAL']; Smoke_Web #6F89A8 alpha 1.0 emission x0.85 (opaque stand-in, 120 tris across 3 prototypes)"
+  },
+  {
+   "name": "ingots_live_gn_modifier",
+   "description": "Gold_Ingots carries exactly one live Geometry Nodes modifier 'Ingot Scatter (GN)' (group GN Ingot Scatter), enabled for render",
+   "passed": true,
+   "measured": "modifiers [('Ingot Scatter (GN)', 'NODES', True)]; node group GN Ingot Scatter, 14 nodes"
+  },
+  {
+   "name": "ingots_gn_exposed_inputs",
+   "description": "node group exposes Seed and Count (plus Density and Spacing); saved modifier values are Seed 4507, Count 50",
+   "passed": true,
+   "measured": "interface {'Geometry': {'identifier': 'Socket_0', 'socket': 'NodeSocketGeometry', 'default': None}, 'Density': {'identifier': 'Socket_1', 'socket': 'NodeSocketFloat', 'default': 1.0}, 'Spacing': {'identifier': 'Socket_2', 'socket': 'NodeSocketFloat', 'default': 0.097}, 'Seed': {'identifier': 'Socket_3', 'socket': 'NodeSocketInt', 'default': 4507}, 'Count': {'identifier': 'Socket_4', 'socket': 'NodeSocketInt', 'default': 50}}; modifier values {'Density': 1.0, 'Spacing': 0.097, 'Seed': 4507, 'Count': 50}"
+  },
+  {
+   "name": "ingots_gn_poisson_pick_instance_random",
+   "description": "graph: Distribute Points on Faces (Poisson, Spacing + Seed inputs) -> index<Count -> Instance on Points with Pick Instance, seeded yaw rotation and scale, Collection Info on Gold_Protos",
+   "passed": true,
+   "measured": "{'FunctionNodeCompare': 1, 'FunctionNodeEulerToRotation': 1, 'FunctionNodeIntegerMath': 2, 'FunctionNodeRandomValue': 2, 'GeometryNodeCollectionInfo': 1, 'GeometryNodeDistributePointsOnFaces': 1, 'GeometryNodeInputIndex': 1, 'GeometryNodeInstanceOnPoints': 1, 'NodeGroupInput': 1, 'NodeGroupOutput': 1, 'ShaderNodeCombineXYZ': 2}; method POISSON, pick instance True, collection Gold_Protos, Spacing<-(input), Seed<-(input)"
+  },
+  {
+   "name": "ingots_exactly_50_instances",
+   "description": "evaluated depsgraph realises exactly 50 instances, all of the single Gold_Yuanbao yuanbao prototype",
+   "passed": true,
+   "measured": "50 realised instances of Gold_Yuanbao (100 tris each, 5000 tris total); horizontal reach 0.0630 m; Gold_Ingot_Deep #DFA033, Gold_Ingot #FFD05C"
+  },
+  {
+   "name": "ingots_clear_of_pillar",
+   "description": "no ingot overlaps the pillar footprint: minimum horizontal clearance from every scaled, rotated instance to the pillar shaft surface exceeds 0.02 m",
+   "passed": true,
+   "measured": "min clearance = origin radius - scaled ingot reach 0.0630 m - obstacle radius: to shaft (r 0.200) 0.0617 m, to base gold collar (r 0.2340) 0.0277 m; origin radius 0.3273..0.7813 m"
+  },
+  {
+   "name": "ingots_clear_of_burners_and_rim",
+   "description": "no ingot overlaps a censer or the rim: all instances keep positive clearance from the four burner bounds and stay inside the jade deck",
+   "passed": true,
+   "measured": "min clearance to burner bounds (r 0.1919) 0.0458 m; min clearance to deck octagon edge (R 0.9320) 0.0322 m; all origin z [0.14] m (deck top 0.1400 m) and all ingot vertices on the deck"
+  },
+  {
+   "name": "ingots_on_jade_deck",
+   "description": "every yuanbao instance sits at deck height and every ingot vertex rests on the jade top inside the rim",
+   "passed": true,
+   "measured": "origins at z [0.14] m; deck top 0.1400 m"
+  },
+  {
+   "name": "ingots_seed_fixed_effective_restorable",
+   "description": "with fixed Seed 4507 the 50 ingots are deterministic: Seed 1234 relocates them, restoring 4507 reproduces every origin exactly; Count 30 yields 30, restoring 50 yields the original 50",
+   "passed": true,
+   "measured": "Seed 1234: 49/50 instances relocated (mean shift 0.462 m); Seed 4507 restored: 50/50 origins identical; Count 30 -> 30 instances; Count 50 restored -> 50/50 identical"
+  },
+  {
+   "name": "triangles_blend_under_45000",
+   "description": "evaluated .blend triangles (static surface meshes + 50 GN ingot instances + live smoke particle instances at frame 1) stay under 45,000",
+   "passed": true,
+   "measured": "21930 tris = 13830 static (77 meshes) + 5000 ingots (50 x 100) + 3100 smoke (80 puffs); headroom 23070 under 45,000"
+  },
+  {
+   "name": "glb_valid_single_digit_mb_single_root",
+   "description": "model.glb is valid glTF 2.0 binary, single-digit MB, single root AzureDragonPillar with all 82 exported meshes as children and no Studio/prototype nodes",
+   "passed": true,
+   "measured": "1637012 bytes (1.56 MB), roots ['AzureDragonPillar'], root children 82 (expected 82), nodes 83, meshes 82"
+  },
+  {
+   "name": "glb_triangles_equal_blend_under_45k",
+   "description": "GLB triangle count equals the evaluated .blend census and stays under 45,000",
+   "passed": true,
+   "measured": "GLB 21930 tris == blend 21930 tris; headroom 23070 under 45,000; primitive modes [4]"
+  },
+  {
+   "name": "glb_realised_instances_nodes",
+   "description": "GLB realises the GN ingots and live smoke as snapshot meshes: Gold_Ingots = 50 x prototype tris, Smoke_Wisp_01..04 equal to live particle triangles, plus all 52 body segments (40 tris each)",
+   "passed": true,
+   "measured": "Gold_Ingots 5000 tris; Smoke_Wisp_01..04 [760, 740, 760, 840] tris vs live [760, 740, 760, 840]; Dragon_Body_01..52 all 40 tris"
+  },
+  {
+   "name": "glb_materials_opaque_emissive_only",
+   "description": "GLB materials are all OPAQUE, no textures/images/cameras/lights/skins, only KHR_materials_emissive_strength is used, and emissive materials carry base colour + emission strength > 1",
+   "passed": true,
+   "measured": "42 materials, alpha modes ['OPAQUE'], extensions ['KHR_materials_emissive_strength'], textures 0, images 0, emissives Dragon_Eye x4.5, Dragon_Fin x1.0, Dragon_Fin_Tip x1.0, Ember_Deep x1.64, Ember_Glow x5.5, Pearl_Glow x1.8, Pearl_Halo x2.3, Smoke_Web x1.0"
+  },
+  {
+   "name": "glb_flat_shaded_normals",
+   "description": "every GLB triangle carries flat facet normals (zero mismatches between geometric and vertex normals)",
+   "passed": true,
+   "measured": "21930 triangles checked, 0 mismatches, min normal dot 1.000000"
+  },
+  {
+   "name": "glb_clip_pearl_pulse_72f_loop",
+   "description": "GLB carries exactly one clip Pearl_Pulse_72f: sampled TRS channels for Pearl_Halo and Pearl_Core, 73 LINEAR keys, 0..3.0 s, first sample == last sample, halo scale 0.84->1.18->0.84 and core scale 1.00->1.06->1.00",
+   "passed": true,
+   "measured": "clips ['Pearl_Pulse_72f']; channels [('Pearl_Core', 'translation'), ('Pearl_Core', 'rotation'), ('Pearl_Core', 'scale'), ('Pearl_Halo', 'translation'), ('Pearl_Halo', 'rotation'), ('Pearl_Halo', 'scale')]; keys [73], t [[0.0, 3.0]]; halo scale [0.84, 1.18, 0.84], core scale [1.0, 1.06, 1.0]; max |first-last| 0.0"
+  },
+  {
+   "name": "glb_export_report_all_passed",
+   "description": "scripts/export_glb.py read-back report agrees: 21/21 exporter checks passed on the same model.glb",
+   "passed": true,
+   "measured": "report checks 21/21, bytes 1637012, triangles 21930"
+  },
+  {
+   "name": "studio_lights_full_set",
+   "description": "Studio has 4 area lights (key, cool fill, teal rim, warm rim), 4 burner ember point lights and the keyed pearl point light within 0.15 m of the pearl",
+   "passed": true,
+   "measured": "areas Light_Key 430 W, Light_Fill 115 W, Light_Rim_Teal 500 W, Light_Rim_Warm 125 W; burner points Light_Burner_01 5.0 W, Light_Burner_02 5.0 W, Light_Burner_03 5.0 W, Light_Burner_04 5.0 W; Light_Pearl 4..24 W keyed"
+  },
+  {
+   "name": "night_backdrop_gradient_world",
+   "description": "dark indigo/teal night studio: emission backdrop with a vertical ColorRamp, radial halo mix, edge fade and camera-facing orientation; dim teal-indigo world ambient",
+   "passed": true,
+   "measured": "backdrop 64 x 40 m emission plane (8 node types incl. ColorRamp + halo + fade), normal parallel to hero axis; world ambient [0.012, 0.03, 0.06] x 0.42"
+  },
+  {
+   "name": "hero_camera_orthographic_isometric",
+   "description": "Cam_Hero is an orthographic 1600 x 1000 isometric-style camera at azimuth 48 deg / elevation 32 deg with a three-quarter-on view of the dragon",
+   "passed": true,
+   "measured": "ORTHO, ortho_scale 4.5904 m, 1600 x 1000, azimuth 48.000 deg, elevation 32.000 deg, exposure -0.1; target->camera axis [0.56746, 0.63022, 0.52992] -> Three.js heroDirection [0.56746, 0.52992, -0.63022]"
+  },
+  {
+   "name": "supporting_cameras",
+   "description": "three supporting cameras exist for close-up, low censer view and the scatter diagnostic",
+   "passed": true,
+   "measured": "Cam_Detail 56 mm persp 1500x1000, Cam_Low 44 mm persp 1500x1000, Cam_Diag ortho 2.62 m 1400x1100"
+  },
+  {
+   "name": "hero_framing_fills_80_90_percent",
+   "description": "hero framing is auto-fitted to every evaluated diorama vertex, particle puff and ingot instance: subject fills 80-95% of frame height, nothing clipped",
+   "passed": true,
+   "measured": "content 2.009 x 2.608 m in frame 4.590 x 2.869 m -> height fill 90.9%, width fill 43.8%; margins L 28.1%, R 28.1%, T 4.5%, B 4.5% (12553 projected points)"
+  },
+  {
+   "name": "manifest_model_json",
+   "description": "model.json has exactly the allowed keys, title 'Azure Dragon Pillar', 200-320 char description, 4-6 tags, shape wide, and heroDirection equal to the saved hero camera axis converted to Three.js Y-up",
+   "passed": true,
+   "measured": "title 'Azure Dragon Pillar', description 250 chars, 5 tags, shape wide, accent #28A6E8, viewer {'defaultView': 'hero', 'exposure': 1.1, 'bloom': 0.42, 'bloomThreshold': 0.82, 'environmentIntensity': 0.72, 'heroDirection': [0.5675, 0.5299, -0.6302]} (heroDirection matches camera: max abs diff 0.00004)"
+  },
+  {
+   "name": "hero_png_1600x1000_composition",
+   "description": "renders/hero.png is a 1600 x 1000 Cycles hero: subject fills 80-95% of frame height with clear dark margins, azure dragon + gold + red lacquer all read, corners dark",
+   "passed": true,
+   "measured": "1600x1000, mean luminance 0.2708, corners [0.0505, 0.0507, 0.1312, 0.1311]; subject vertical fill 90.9% (margins T 4.5% B 4.6% L 25.6% R 25.7%); pixel fractions azure 22.8%, gold 4.5%, red 1.7%, bright 9.0%"
+  },
+  {
+   "name": "supporting_stills_rendered",
+   "description": "supporting renders present at full resolution: detail 1500x1000 close-up (bright pearl, gold + azure present), low 1500x1000 censer/rim view (gold + red present), diagnostic 1400x1100 scatter view",
+   "passed": true,
+   "measured": "detail: bright 9.7%, azure 10.0%, gold 9.1%; low: gold 9.1%, red 5.0%, azure 6.3%; diagnostic: lit scatter fraction 20.5%"
+  },
+  {
+   "name": "thumbnail_webp_wide_card",
+   "description": "thumbnail.webp is a 1600 x 1000 (16:10 wide card) WebP compressed from renders/hero.png and reasonably sized",
+   "passed": true,
+   "measured": "1600 x 1000, 100784 bytes (98 KB)"
+  },
+  {
+   "name": "docs_readme_and_gitignore",
+   "description": "README.md documents the build, measured report, verification and rebuild steps with the real measured figures; .gitignore covers caches, backups, scratch and tmp",
+   "passed": true,
+   "measured": "README 33206 chars with Report / Rebuild / Verification / AUDIT SUMMARY and measured figures; .gitignore contains ['__pycache__/', '*.pyc', '*.blend1', '*.blend2', 'scratch/', 'tmp/']"
+  }
+ ],
+ "measurements": {
+  "files": {
+   "scene.blend": 495670,
+   "model.glb": 1637012,
+   "model.json": 684,
+   "thumbnail.webp": 100784,
+   "README.md": 33638,
+   ".gitignore": 218,
+   "renders/hero.png": 1701701,
+   "renders/detail.png": 1574492,
+   "renders/low.png": 1688660,
+   "renders/diagnostic.png": 887978,
+   "scripts/build_scene.py": 87175,
+   "scripts/render_views.py": 7959,
+   "scripts/export_glb.py": 21434,
+   "scripts/check_scene.py": 92712,
+   "assets/glb_report.json": 13390
+  },
+  "studio": {
+   "objects": [
+    "Cam_Detail",
+    "Cam_Diag",
+    "Cam_Hero",
+    "Cam_Low",
+    "Light_Burner_01",
+    "Light_Burner_02",
+    "Light_Burner_03",
+    "Light_Burner_04",
+    "Light_Fill",
+    "Light_Key",
+    "Light_Pearl",
+    "Light_Rim_Teal",
+    "Light_Rim_Warm",
+    "Studio_Backdrop"
+   ],
+   "lights": [
+    [
+     "Light_Key",
+     "AREA",
+     430.0
+    ],
+    [
+     "Light_Fill",
+     "AREA",
+     115.0
+    ],
+    [
+     "Light_Rim_Teal",
+     "AREA",
+     500.0
+    ],
+    [
+     "Light_Rim_Warm",
+     "AREA",
+     125.0
+    ],
+    [
+     "Light_Burner_01",
+     "POINT",
+     5.0
+    ],
+    [
+     "Light_Burner_02",
+     "POINT",
+     5.0
+    ],
+    [
+     "Light_Burner_03",
+     "POINT",
+     5.0
+    ],
+    [
+     "Light_Burner_04",
+     "POINT",
+     5.0
+    ],
+    [
+     "Light_Pearl",
+     "POINT",
+     4.0
+    ]
+   ],
+   "cameras": [
+    "Cam_Detail",
+    "Cam_Diag",
+    "Cam_Hero",
+    "Cam_Low"
+   ]
+  },
+  "base": {
+   "tris": 236,
+   "width_x_m": 2.0,
+   "width_y_m": 2.0,
+   "across_corners_m": 2.0,
+   "across_flats_m": 1.84776,
+   "z_min_m": 0.0,
+   "top_z_m": 0.14,
+   "deck_top_radius_m": 0.932,
+   "highest_vertex_z_m": 0.14,
+   "materials": {
+    "Jade_Celadon": {
+     "hex": "#CFE0D3",
+     "roughness": 0.28,
+     "area_frac": 0.189
+    },
+    "Jade_Deck": {
+     "hex": "#D6E6DA",
+     "roughness": 0.28,
+     "area_frac": 0.017
+    },
+    "Jade_Deep": {
+     "hex": "#92C1AD",
+     "roughness": 0.34,
+     "area_frac": 0.436
+    },
+    "Jade_Trim": {
+     "hex": "#B2D2C0",
+     "roughness": 0.26,
+     "area_frac": 0.285
+    },
+    "Jade_Vein": {
+     "hex": "#A4CCB8",
+     "roughness": 0.32,
+     "area_frac": 0.022
+    },
+    "Jade_White": {
+     "hex": "#E3EFE5",
+     "roughness": 0.24,
+     "area_frac": 0.051
+    }
+   }
+  },
+  "cloud_scrolls": {
+   "object_tris": 2352,
+   "islands": 48,
+   "repeats": 24,
+   "repeats_per_face": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "relief_protrusion_m": 0.022,
+   "materials": {
+    "Jade_Relief": "#F3F9F2"
+   }
+  },
+  "pillar": {
+   "z_min": 0.14,
+   "z_max": 1.94,
+   "height_m": 1.8,
+   "radius_min_m": 0.2,
+   "radius_max_m": 0.2,
+   "lacquer_area_frac": 1.0,
+   "materials": {
+    "Lacquer_Bright": "#B3261E",
+    "Lacquer_Deep": "#7E1512",
+    "Lacquer_Red": "#A8201A"
+   }
+  },
+  "pillar_ornaments": {
+   "band_objects": [
+    "Pillar_Band_Base",
+    "Pillar_Band_Lower",
+    "Pillar_Band_Top",
+    "Pillar_Band_Upper"
+   ],
+   "tris": 2416,
+   "band_base_radius_m": 0.234,
+   "cap_top_z_m": 2.07882
+  },
+  "dragon_body": {
+   "segment_count": 52,
+   "contiguous_names": true,
+   "tris_per_segment": [
+    40
+   ],
+   "total_tris": 2080,
+   "single_island_per_segment": true,
+   "fin_faces_per_segment": [
+    4
+   ],
+   "sweep_deg": 900.12,
+   "turns": 2.50033,
+   "centre_radius_mean_m": 0.38408,
+   "centre_radius_min_m": 0.36584,
+   "centre_radius_max_m": 0.40478,
+   "ring_radius_tail_m": 0.04824,
+   "ring_radius_mid_m": 0.098,
+   "ring_radius_neck_m": 0.07398,
+   "centre_z_first_m": 0.42008,
+   "centre_z_last_m": 1.77998,
+   "z_rises_every_step": true,
+   "fin_height_min_m": 0.02964,
+   "fin_height_max_m": 0.09298
+  },
+  "dragon_materials": {
+   "Dragon_Azure": "#1360B8",
+   "Dragon_Cyan": "#28A6E8",
+   "Dragon_Belly": "#CFEAFF",
+   "Dragon_Gold": "#FFC64A",
+   "Dragon_Mane_White": "#FFF7EA",
+   "Dragon_Azure_Deep": "#0D4690"
+  },
+  "dragon_head": {
+   "tris": 900,
+   "bounds_min": [
+    0.2104,
+    -0.1765,
+    1.5572
+   ],
+   "bounds_max": [
+    0.7007,
+    0.3341,
+    2.0297
+   ],
+   "facing_azimuth_deg": 48.0,
+   "hero_azimuth_deg": 48.0,
+   "azimuth_diff_deg": 0.0,
+   "pitch_deg": -14.72,
+   "materials": [
+    "Dragon_Azure",
+    "Dragon_Azure_Deep",
+    "Dragon_Azure_Light",
+    "Dragon_Belly",
+    "Dragon_Cyan",
+    "Dragon_Eye",
+    "Dragon_Fin",
+    "Dragon_Fin_Tip",
+    "Dragon_Mane_Cream",
+    "Dragon_Mane_Gold",
+    "Dragon_Mane_White",
+    "Dragon_Mouth",
+    "Dragon_Pupil",
+    "Dragon_Tooth"
+   ],
+   "eye_emission_strength": 4.5,
+   "tooth_tris": 224
+  },
+  "dragon_horns": {
+   "tris": 240,
+   "islands": 6,
+   "islands_per_side": [
+    3,
+    3
+   ],
+   "gold_area_frac": 1.0,
+   "materials": [
+    "Dragon_Gold",
+    "Gold_Bright"
+   ],
+   "top_z_m": 2.3531
+  },
+  "dragon_whiskers": [
+   {
+    "name": "Dragon_Whisker_L",
+    "tris": 56,
+    "span_m": 0.4119,
+    "chord_m": 0.5427,
+    "max_bow_m": 0.2779,
+    "materials": [
+     "Dragon_Mane_Cream",
+     "Dragon_Mane_White",
+     "Gold_Bright"
+    ]
+   },
+   {
+    "name": "Dragon_Whisker_R",
+    "tris": 56,
+    "span_m": 0.4119,
+    "chord_m": 0.5172,
+    "max_bow_m": 0.2823,
+    "materials": [
+     "Dragon_Mane_Cream",
+     "Dragon_Mane_White",
+     "Gold_Bright"
+    ]
+   }
+  ],
+  "dragon_mane": {
+   "islands": 8,
+   "tris": 400,
+   "materials": {
+    "Dragon_Mane_Cream": "#FFE6BC",
+    "Dragon_Mane_Gold": "#F6C97A",
+    "Dragon_Mane_White": "#FFF7EA"
+   },
+   "tuft_tris": [
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+   ],
+   "tuft_sweep_back_m": [
+    -0.4434,
+    -0.4015,
+    -0.3996,
+    -0.3893,
+    -0.3938,
+    -0.3661,
+    -0.3665,
+    -0.3588
+   ],
+   "tuft_length_m": [
+    0.5877,
+    0.5035,
+    0.505,
+    0.4578,
+    0.4558,
+    0.4033,
+    0.3995,
+    0.3602
+   ]
+  },
+  "dragon_tail": {
+   "tris": 250,
+   "islands": 5
+  },
+  "dragon_legs": {
+   "Dragon_Leg_FL": {
+    "tris": 466,
+    "z_min": 1.4646,
+    "z_max": 1.8015,
+    "claw_islands": 5
+   },
+   "Dragon_Leg_FR": {
+    "tris": 426,
+    "z_min": 1.1935,
+    "z_max": 1.5622,
+    "claw_islands": 5
+   },
+   "Dragon_Leg_HL": {
+    "tris": 426,
+    "z_min": 0.2635,
+    "z_max": 0.7501,
+    "claw_islands": 5
+   },
+   "Dragon_Leg_HR": {
+    "tris": 426,
+    "z_min": 0.2635,
+    "z_max": 0.9476,
+    "claw_islands": 5
+   }
+  },
+  "pearl": {
+   "centre": [
+    0.3971,
+    0.3835,
+    1.6
+   ],
+   "core_mesh_radius_m": 0.085,
+   "core_diameter_m": 0.17,
+   "core_tris": 80,
+   "halo_tris": 336,
+   "halo_rest_radius_m": 0.18001,
+   "core_base_hex": "#FFF0D2",
+   "emission_hex": "#FFC56B",
+   "emission_strength_at_f1": 1.8
+  },
+  "pearl_grip": {
+   "palm_ref": [
+    0.4116,
+    0.2655,
+    1.6323
+   ],
+   "axis_palm_to_pearl": [
+    -0.1179,
+    0.9577,
+    -0.2627
+   ],
+   "claw_rows": [
+    {
+     "tip_surface_gap_m": 0.0233,
+     "tip_forward_m": 0.0825,
+     "tip_dist_m": 0.1083
+    },
+    {
+     "tip_surface_gap_m": 0.0232,
+     "tip_forward_m": 0.0822,
+     "tip_dist_m": 0.1082
+    },
+    {
+     "tip_surface_gap_m": 0.0233,
+     "tip_forward_m": 0.0821,
+     "tip_dist_m": 0.1083
+    },
+    {
+     "tip_surface_gap_m": 0.0235,
+     "tip_forward_m": 0.0825,
+     "tip_dist_m": 0.1085
+    },
+    {
+     "tip_surface_gap_m": 0.0233,
+     "tip_forward_m": 0.0825,
+     "tip_dist_m": 0.1083
+    }
+   ],
+   "limb_min_surface_gap_m": 0.008,
+   "mean_tip_forward_m": 0.0824
+  },
+  "pulse": {
+   "emission": {
+    "data_path": "nodes[\"Principled BSDF\"].inputs[31].default_value",
+    "array_index": 0,
+    "keys": 73,
+    "frames": [
+     1.0,
+     73.0
+    ],
+    "every_integer_frame": true,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "eval": [
+     1.8,
+     12.0,
+     1.8
+    ],
+    "first_last_abs_diff": 0.0,
+    "min": 1.7999999523162842,
+    "max": 12.0
+   },
+   "light_energy": {
+    "data_path": "energy",
+    "array_index": 0,
+    "keys": 73,
+    "frames": [
+     1.0,
+     73.0
+    ],
+    "every_integer_frame": true,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "eval": [
+     4.0,
+     24.0,
+     4.0
+    ],
+    "first_last_abs_diff": 0.0,
+    "min": 4.0,
+    "max": 24.0
+   },
+   "halo_scale": {
+    "data_path": "scale",
+    "array_index": 0,
+    "keys": 73,
+    "frames": [
+     1.0,
+     73.0
+    ],
+    "every_integer_frame": true,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "eval": [
+     0.84,
+     1.1799999,
+     0.84
+    ],
+    "first_last_abs_diff": 0.0,
+    "min": 0.8399999737739563,
+    "max": 1.1799999475479126
+   },
+   "core_scale": {
+    "data_path": "scale",
+    "array_index": 0,
+    "keys": 73,
+    "frames": [
+     1.0,
+     73.0
+    ],
+    "every_integer_frame": true,
+    "interpolation": [
+     "LINEAR"
+    ],
+    "eval": [
+     1.0,
+     1.0599999,
+     1.0
+    ],
+    "first_last_abs_diff": 0.0,
+    "min": 1.0,
+    "max": 1.059999942779541
+   },
+   "frame1_vs_frame73": {
+    "emission_abs_diff": 0.0,
+    "light_abs_diff": 0.0,
+    "halo_max_abs_diff": 0.0,
+    "core_max_abs_diff": 0.0
+   }
+  },
+  "burners": {
+   "Burner_01": {
+    "origin": [
+     0.66,
+     0.0,
+     0.14
+    ],
+    "axes_radius_m": 0.66,
+    "azimuth_deg": 0.0,
+    "bounds_radius_m": 0.1919,
+    "height_m": 0.3526,
+    "tris": 624,
+    "ember_area_frac": 0.166,
+    "materials": {
+     "Bronze_Bright": "#D09252",
+     "Bronze_Dark": "#5A3A26",
+     "Bronze_Mid": "#A0653A",
+     "Bronze_Patina": "#4F8C7C",
+     "Coal_Dark": "#2A1D19",
+     "Ember_Deep": "#C2431C",
+     "Ember_Glow": "#FF8A3A",
+     "Gold_Bright": "#FFCF5A"
+    }
+   },
+   "Burner_02": {
+    "origin": [
+     0.0,
+     0.66,
+     0.14
+    ],
+    "axes_radius_m": 0.66,
+    "azimuth_deg": 90.0,
+    "bounds_radius_m": 0.1919,
+    "height_m": 0.3526,
+    "tris": 624,
+    "ember_area_frac": 0.163,
+    "materials": {
+     "Bronze_Bright": "#D09252",
+     "Bronze_Dark": "#5A3A26",
+     "Bronze_Mid": "#A0653A",
+     "Bronze_Patina": "#4F8C7C",
+     "Coal_Dark": "#2A1D19",
+     "Ember_Deep": "#C2431C",
+     "Ember_Glow": "#FF8A3A",
+     "Gold_Bright": "#FFCF5A"
+    }
+   },
+   "Burner_03": {
+    "origin": [
+     -0.66,
+     0.0,
+     0.14
+    ],
+    "axes_radius_m": 0.66,
+    "azimuth_deg": 180.0,
+    "bounds_radius_m": 0.1919,
+    "height_m": 0.3526,
+    "tris": 624,
+    "ember_area_frac": 0.163,
+    "materials": {
+     "Bronze_Bright": "#D09252",
+     "Bronze_Dark": "#5A3A26",
+     "Bronze_Mid": "#A0653A",
+     "Bronze_Patina": "#4F8C7C",
+     "Coal_Dark": "#2A1D19",
+     "Ember_Deep": "#C2431C",
+     "Ember_Glow": "#FF8A3A",
+     "Gold_Bright": "#FFCF5A"
+    }
+   },
+   "Burner_04": {
+    "origin": [
+     -0.0,
+     -0.66,
+     0.14
+    ],
+    "axes_radius_m": 0.66,
+    "azimuth_deg": 270.0,
+    "bounds_radius_m": 0.1919,
+    "height_m": 0.3526,
+    "tris": 624,
+    "ember_area_frac": 0.164,
+    "materials": {
+     "Bronze_Bright": "#D09252",
+     "Bronze_Dark": "#5A3A26",
+     "Bronze_Mid": "#A0653A",
+     "Bronze_Patina": "#4F8C7C",
+     "Coal_Dark": "#2A1D19",
+     "Ember_Deep": "#C2431C",
+     "Ember_Glow": "#FF8A3A",
+     "Gold_Bright": "#FFCF5A"
+    }
+   }
+  },
+  "smoke_systems": [
+   {
+    "name": "Smoke_Emitter_01",
+    "modifiers": [
+     [
+      "Smoke",
+      "PARTICLE_SYSTEM",
+      true
+     ]
+    ],
+    "particle_count_setting": 80,
+    "physics_type": "NEWTON",
+    "render_type": "COLLECTION",
+    "instance_collection": "Smoke_Protos",
+    "pick_random": true,
+    "lifetime": 64.0,
+    "frame_start": -84.0,
+    "frame_end": 136.0,
+    "normal_factor": 0.13,
+    "brownian_factor": 0.07,
+    "drag_factor": 0.2,
+    "gravity_weight": 0.0,
+    "seed": 11,
+    "cache_baked": true,
+    "cache_frames": 73,
+    "cache_info": "73 frames in memory (91 KiB).",
+    "alive_at_f1": 20,
+    "alive_z_min": 0.3733,
+    "alive_z_max": 0.889,
+    "alive_x_range": 0.1498,
+    "emitter_z": 0.346,
+    "protos": [
+     "Smoke_Puff_A",
+     "Smoke_Puff_B",
+     "Smoke_Wisp_C"
+    ],
+    "proto_tris": [
+     20,
+     20,
+     80
+    ]
+   },
+   {
+    "name": "Smoke_Emitter_02",
+    "modifiers": [
+     [
+      "Smoke",
+      "PARTICLE_SYSTEM",
+      true
+     ]
+    ],
+    "particle_count_setting": 80,
+    "physics_type": "NEWTON",
+    "render_type": "COLLECTION",
+    "instance_collection": "Smoke_Protos",
+    "pick_random": true,
+    "lifetime": 64.0,
+    "frame_start": -84.0,
+    "frame_end": 136.0,
+    "normal_factor": 0.13,
+    "brownian_factor": 0.07,
+    "drag_factor": 0.2,
+    "gravity_weight": 0.0,
+    "seed": 18,
+    "cache_baked": true,
+    "cache_frames": 73,
+    "cache_info": "73 frames in memory (90 KiB).",
+    "alive_at_f1": 19,
+    "alive_z_min": 0.3668,
+    "alive_z_max": 0.9213,
+    "alive_x_range": 0.1524,
+    "emitter_z": 0.346,
+    "protos": [
+     "Smoke_Puff_A",
+     "Smoke_Puff_B",
+     "Smoke_Wisp_C"
+    ],
+    "proto_tris": [
+     20,
+     20,
+     80
+    ]
+   },
+   {
+    "name": "Smoke_Emitter_03",
+    "modifiers": [
+     [
+      "Smoke",
+      "PARTICLE_SYSTEM",
+      true
+     ]
+    ],
+    "particle_count_setting": 80,
+    "physics_type": "NEWTON",
+    "render_type": "COLLECTION",
+    "instance_collection": "Smoke_Protos",
+    "pick_random": true,
+    "lifetime": 64.0,
+    "frame_start": -84.0,
+    "frame_end": 136.0,
+    "normal_factor": 0.13,
+    "brownian_factor": 0.07,
+    "drag_factor": 0.2,
+    "gravity_weight": 0.0,
+    "seed": 25,
+    "cache_baked": true,
+    "cache_frames": 73,
+    "cache_info": "73 frames in memory (91 KiB).",
+    "alive_at_f1": 20,
+    "alive_z_min": 0.3693,
+    "alive_z_max": 0.904,
+    "alive_x_range": 0.1227,
+    "emitter_z": 0.346,
+    "protos": [
+     "Smoke_Puff_A",
+     "Smoke_Puff_B",
+     "Smoke_Wisp_C"
+    ],
+    "proto_tris": [
+     20,
+     20,
+     80
+    ]
+   },
+   {
+    "name": "Smoke_Emitter_04",
+    "modifiers": [
+     [
+      "Smoke",
+      "PARTICLE_SYSTEM",
+      true
+     ]
+    ],
+    "particle_count_setting": 80,
+    "physics_type": "NEWTON",
+    "render_type": "COLLECTION",
+    "instance_collection": "Smoke_Protos",
+    "pick_random": true,
+    "lifetime": 64.0,
+    "frame_start": -84.0,
+    "frame_end": 136.0,
+    "normal_factor": 0.13,
+    "brownian_factor": 0.07,
+    "drag_factor": 0.2,
+    "gravity_weight": 0.0,
+    "seed": 32,
+    "cache_baked": true,
+    "cache_frames": 73,
+    "cache_info": "73 frames in memory (91 KiB).",
+    "alive_at_f1": 21,
+    "alive_z_min": 0.3712,
+    "alive_z_max": 1.0061,
+    "alive_x_range": 0.1725,
+    "emitter_z": 0.346,
+    "protos": [
+     "Smoke_Puff_A",
+     "Smoke_Puff_B",
+     "Smoke_Wisp_C"
+    ],
+    "proto_tris": [
+     20,
+     20,
+     80
+    ]
+   }
+  ],
+  "smoke_materials": {
+   "Smoke_Wisp": {
+    "node_types": [
+     "BSDF_TRANSPARENT",
+     "EMISSION",
+     "LAYER_WEIGHT",
+     "MATH",
+     "MIX_RGB",
+     "MIX_SHADER",
+     "OUTPUT_MATERIAL"
+    ],
+    "alpha": null,
+    "emission_strength": null,
+    "hex": null
+   },
+   "Smoke_Wisp_Dense": {
+    "node_types": [
+     "BSDF_TRANSPARENT",
+     "EMISSION",
+     "LAYER_WEIGHT",
+     "MATH",
+     "MIX_RGB",
+     "MIX_SHADER",
+     "OUTPUT_MATERIAL"
+    ],
+    "alpha": null,
+    "emission_strength": null,
+    "hex": null
+   },
+   "Smoke_Web": {
+    "node_types": [
+     "BSDF_PRINCIPLED",
+     "OUTPUT_MATERIAL"
+    ],
+    "alpha": 1.0,
+    "emission_strength": 0.85,
+    "hex": "#6F89A8"
+   }
+  },
+  "ingot_gn": {
+   "node_types": {
+    "FunctionNodeCompare": 1,
+    "FunctionNodeEulerToRotation": 1,
+    "FunctionNodeIntegerMath": 2,
+    "FunctionNodeRandomValue": 2,
+    "GeometryNodeCollectionInfo": 1,
+    "GeometryNodeDistributePointsOnFaces": 1,
+    "GeometryNodeInputIndex": 1,
+    "GeometryNodeInstanceOnPoints": 1,
+    "NodeGroupInput": 1,
+    "NodeGroupOutput": 1,
+    "ShaderNodeCombineXYZ": 2
+   },
+   "exposed_inputs": {
+    "Geometry": {
+     "identifier": "Socket_0",
+     "socket": "NodeSocketGeometry",
+     "default": null
+    },
+    "Density": {
+     "identifier": "Socket_1",
+     "socket": "NodeSocketFloat",
+     "default": 1.0
+    },
+    "Spacing": {
+     "identifier": "Socket_2",
+     "socket": "NodeSocketFloat",
+     "default": 0.097
+    },
+    "Seed": {
+     "identifier": "Socket_3",
+     "socket": "NodeSocketInt",
+     "default": 4507
+    },
+    "Count": {
+     "identifier": "Socket_4",
+     "socket": "NodeSocketInt",
+     "default": 50
+    }
+   },
+   "modifier_values": {
+    "Density": 1.0,
+    "Spacing": 0.097,
+    "Seed": 4507,
+    "Count": 50
+   },
+   "distribute_method": "POISSON",
+   "pick_instance": true,
+   "collection": "Gold_Protos"
+  },
+  "ingots": {
+   "count": 50,
+   "proto": "Gold_Yuanbao",
+   "proto_tris": 100,
+   "proto_horizontal_reach_m": 0.06297,
+   "proto_materials": {
+    "Gold_Ingot_Deep": "#DFA033",
+    "Gold_Ingot": "#FFD05C"
+   },
+   "total_tris": 5000,
+   "all_same_proto": true,
+   "min_clearance_to_pillar_shaft_m": 0.0617,
+   "min_clearance_to_pillar_collar_m": 0.0277,
+   "min_clearance_to_burners_m": 0.0458,
+   "min_clearance_to_rim_m": 0.0322,
+   "origin_r_min_m": 0.3273,
+   "origin_r_max_m": 0.7813,
+   "origin_z_set": [
+    0.14
+   ],
+   "perturbation": {
+    "seed_1234_instances": 49,
+    "seed_1234_relocated": 49,
+    "seed_1234_mean_shift_m": 0.4621,
+    "seed_restored_exact": true,
+    "count_30_instances": 30,
+    "count_restored_50_exact": true
+   }
+  },
+  "triangles": {
+   "static_surface_meshes": 13830,
+   "static_mesh_count": 77,
+   "gn_ingot_instances": 5000,
+   "live_smoke_particles": 3100,
+   "smoke_puff_count": 80,
+   "blend_total": 21930,
+   "budget": 45000,
+   "headroom": 23070
+  },
+  "glb": {
+   "file": "model.glb",
+   "bytes": 1637012,
+   "mb": 1.561,
+   "magic": "glTF",
+   "version": 2,
+   "nodes": 83,
+   "mesh_nodes": 82,
+   "meshes": 82,
+   "materials": 42,
+   "material_names": [
+    "Bronze_Bright",
+    "Bronze_Dark",
+    "Bronze_Mid",
+    "Bronze_Patina",
+    "Coal_Dark",
+    "Dragon_Azure",
+    "Dragon_Azure_Deep",
+    "Dragon_Azure_Light",
+    "Dragon_Belly",
+    "Dragon_Belly_Deep",
+    "Dragon_Claw_Tip",
+    "Dragon_Cyan",
+    "Dragon_Eye",
+    "Dragon_Fin",
+    "Dragon_Fin_Tip",
+    "Dragon_Gold",
+    "Dragon_Mane_Cream",
+    "Dragon_Mane_Gold",
+    "Dragon_Mane_White",
+    "Dragon_Mouth",
+    "Dragon_Pupil",
+    "Dragon_Tooth",
+    "Ember_Deep",
+    "Ember_Glow",
+    "Gold_Bright",
+    "Gold_Deep",
+    "Gold_Ingot",
+    "Gold_Ingot_Deep",
+    "Gold_Warm",
+    "Jade_Celadon",
+    "Jade_Deck",
+    "Jade_Deep",
+    "Jade_Relief",
+    "Jade_Trim",
+    "Jade_Vein",
+    "Jade_White",
+    "Lacquer_Bright",
+    "Lacquer_Deep",
+    "Lacquer_Red",
+    "Pearl_Glow",
+    "Pearl_Halo",
+    "Smoke_Web"
+   ],
+   "triangles": 21930,
+   "scene_roots": [
+    "AzureDragonPillar"
+   ],
+   "root_children": 82,
+   "alpha_modes": [
+    "OPAQUE"
+   ],
+   "extensionsUsed": [
+    "KHR_materials_emissive_strength"
+   ],
+   "textures": 0,
+   "images": 0,
+   "animations": [
+    {
+     "name": "Pearl_Pulse_72f",
+     "channels": [
+      {
+       "node": "Pearl_Core",
+       "path": "translation",
+       "interp": "LINEAR",
+       "keys": 73,
+       "t_first": 0.0,
+       "t_last": 3.0,
+       "first": [
+        0.397076,
+        1.6,
+        -0.383451
+       ],
+       "last": [
+        0.397076,
+        1.6,
+        -0.383451
+       ],
+       "close_diff": 0.0,
+       "min": 0.397076,
+       "max": 0.397076
+      },
+      {
+       "node": "Pearl_Core",
+       "path": "rotation",
+       "interp": "LINEAR",
+       "keys": 73,
+       "t_first": 0.0,
+       "t_last": 3.0,
+       "first": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+       ],
+       "last": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+       ],
+       "close_diff": 0.0,
+       "min": 0.0,
+       "max": 0.0
+      },
+      {
+       "node": "Pearl_Core",
+       "path": "scale",
+       "interp": "LINEAR",
+       "keys": 73,
+       "t_first": 0.0,
+       "t_last": 3.0,
+       "first": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "last": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "close_diff": 0.0,
+       "min": 1.0,
+       "max": 1.06
+      },
+      {
+       "node": "Pearl_Halo",
+       "path": "translation",
+       "interp": "LINEAR",
+       "keys": 73,
+       "t_first": 0.0,
+       "t_last": 3.0,
+       "first": [
+        0.397076,
+        1.6,
+        -0.383451
+       ],
+       "last": [
+        0.397076,
+        1.6,
+        -0.383451
+       ],
+       "close_diff": 0.0,
+       "min": 0.397076,
+       "max": 0.397076
+      },
+      {
+       "node": "Pearl_Halo",
+       "path": "rotation",
+       "interp": "LINEAR",
+       "keys": 73,
+       "t_first": 0.0,
+       "t_last": 3.0,
+       "first": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+       ],
+       "last": [
+        0.0,
+        0.0,
+        -0.0,
+        1.0
+       ],
+       "close_diff": 0.0,
+       "min": 0.0,
+       "max": 0.0
+      },
+      {
+       "node": "Pearl_Halo",
+       "path": "scale",
+       "interp": "LINEAR",
+       "keys": 73,
+       "t_first": 0.0,
+       "t_last": 3.0,
+       "first": [
+        0.84,
+        0.84,
+        0.84
+       ],
+       "last": [
+        0.84,
+        0.84,
+        0.84
+       ],
+       "close_diff": 0.0,
+       "min": 0.84,
+       "max": 1.18
+      }
+     ],
+     "channel_count": 6
+    }
+   ],
+   "cameras": 0,
+   "skins": 0,
+   "bounds_gltf_y_up_min": [
+    -1.00377,
+    0.0,
+    -1.00377
+   ],
+   "bounds_gltf_y_up_max": [
+    1.03666,
+    2.35332,
+    1.00377
+   ],
+   "bounds_blender_z_up_min": [
+    -1.00377,
+    -1.00377,
+    0.0
+   ],
+   "bounds_blender_z_up_max": [
+    1.03666,
+    1.00377,
+    2.35332
+   ],
+   "flat_shading": {
+    "triangles_checked": 21930,
+    "mismatches": 0,
+    "min_normal_dot": 1.0
+   },
+   "emissive_materials": {
+    "Ember_Glow": {
+     "factor": [
+      1.0,
+      0.1441,
+      0.016
+     ],
+     "strength": 5.5,
+     "baseColor": [
+      1.0,
+      0.2542,
+      0.0423
+     ]
+    },
+    "Ember_Deep": {
+     "factor": [
+      1.0,
+      0.0919,
+      0.0123
+     ],
+     "strength": 1.64,
+     "baseColor": [
+      0.5395,
+      0.0561,
+      0.0116
+     ]
+    },
+    "Dragon_Fin": {
+     "factor": [
+      0.0049,
+      0.1236,
+      0.3354
+     ],
+     "strength": 1.0,
+     "baseColor": [
+      0.0232,
+      0.3968,
+      0.855
+     ]
+    },
+    "Dragon_Fin_Tip": {
+     "factor": [
+      0.0829,
+      0.4909,
+      0.85
+     ],
+     "strength": 1.0,
+     "baseColor": [
+      0.2086,
+      0.6867,
+      1.0
+     ]
+    },
+    "Dragon_Eye": {
+     "factor": [
+      1.0,
+      0.5395,
+      0.0423
+     ],
+     "strength": 4.5,
+     "baseColor": [
+      1.0,
+      0.6584,
+      0.1022
+     ]
+    },
+    "Pearl_Glow": {
+     "factor": [
+      1.0,
+      0.5583,
+      0.147
+     ],
+     "strength": 1.8,
+     "baseColor": [
+      1.0,
+      0.8714,
+      0.6445
+     ]
+    },
+    "Pearl_Halo": {
+     "factor": [
+      1.0,
+      0.4179,
+      0.0844
+     ],
+     "strength": 2.3,
+     "baseColor": [
+      1.0,
+      0.6724,
+      0.2623
+     ]
+    },
+    "Smoke_Web": {
+     "factor": [
+      0.0869,
+      0.1713,
+      0.3328
+     ],
+     "strength": 1.0,
+     "baseColor": [
+      0.159,
+      0.2502,
+      0.3916
+     ]
+    }
+   },
+   "key_nodes": {
+    "Gold_Ingots": {
+     "tris": 5000,
+     "materials": [
+      "Gold_Ingot",
+      "Gold_Ingot_Deep"
+     ]
+    },
+    "Smoke_Wisp_01": {
+     "tris": 760,
+     "materials": [
+      "Smoke_Web"
+     ]
+    },
+    "Smoke_Wisp_02": {
+     "tris": 740,
+     "materials": [
+      "Smoke_Web"
+     ]
+    },
+    "Smoke_Wisp_03": {
+     "tris": 760,
+     "materials": [
+      "Smoke_Web"
+     ]
+    },
+    "Smoke_Wisp_04": {
+     "tris": 840,
+     "materials": [
+      "Smoke_Web"
+     ]
+    },
+    "Pearl_Core": {
+     "tris": 80,
+     "materials": [
+      "Pearl_Glow"
+     ]
+    },
+    "Pearl_Halo": {
+     "tris": 336,
+     "materials": [
+      "Pearl_Halo"
+     ]
+    },
+    "Jade_Base": {
+     "tris": 236,
+     "materials": [
+      "Gold_Bright",
+      "Jade_Celadon",
+      "Jade_Deck",
+      "Jade_Deep",
+      "Jade_Trim",
+      "Jade_Vein",
+      "Jade_White"
+     ]
+    },
+    "Base_CloudScrolls": {
+     "tris": 2352,
+     "materials": [
+      "Jade_Relief"
+     ]
+    },
+    "Pillar_Shaft": {
+     "tris": 188,
+     "materials": [
+      "Lacquer_Bright",
+      "Lacquer_Deep",
+      "Lacquer_Red"
+     ]
+    },
+    "Dragon_Head": {
+     "tris": 900,
+     "materials": [
+      "Dragon_Azure",
+      "Dragon_Azure_Deep",
+      "Dragon_Azure_Light",
+      "Dragon_Belly",
+      "Dragon_Cyan",
+      "Dragon_Eye",
+      "Dragon_Fin",
+      "Dragon_Fin_Tip",
+      "Dragon_Mane_Cream",
+      "Dragon_Mane_Gold",
+      "Dragon_Mane_White",
+      "Dragon_Mouth",
+      "Dragon_Pupil",
+      "Dragon_Tooth"
+     ]
+    },
+    "Dragon_Horns": {
+     "tris": 240,
+     "materials": [
+      "Dragon_Gold",
+      "Gold_Bright"
+     ]
+    },
+    "Dragon_Whisker_L": {
+     "tris": 56,
+     "materials": [
+      "Dragon_Mane_Cream",
+      "Dragon_Mane_White",
+      "Gold_Bright"
+     ]
+    },
+    "Dragon_Whisker_R": {
+     "tris": 56,
+     "materials": [
+      "Dragon_Mane_Cream",
+      "Dragon_Mane_White",
+      "Gold_Bright"
+     ]
+    },
+    "Dragon_Mane": {
+     "tris": 400,
+     "materials": [
+      "Dragon_Mane_Cream",
+      "Dragon_Mane_Gold",
+      "Dragon_Mane_White"
+     ]
+    },
+    "Dragon_Leg_FL": {
+     "tris": 466,
+     "materials": [
+      "Dragon_Azure",
+      "Dragon_Azure_Light",
+      "Dragon_Claw_Tip",
+      "Dragon_Cyan",
+      "Dragon_Gold"
+     ]
+    }
+   },
+   "clip_summary": {
+    "name": "Pearl_Pulse_72f",
+    "channels": [
+     [
+      "Pearl_Core",
+      "translation"
+     ],
+     [
+      "Pearl_Core",
+      "rotation"
+     ],
+     [
+      "Pearl_Core",
+      "scale"
+     ],
+     [
+      "Pearl_Halo",
+      "translation"
+     ],
+     [
+      "Pearl_Halo",
+      "rotation"
+     ],
+     [
+      "Pearl_Halo",
+      "scale"
+     ]
+    ],
+    "keys": [
+     73
+    ],
+    "times": [
+     [
+      0.0,
+      3.0
+     ]
+    ],
+    "halo_scale": [
+     0.84,
+     1.18,
+     0.84
+    ],
+    "core_scale": [
+     1.0,
+     1.06,
+     1.0
+    ],
+    "max_first_last_diff": 0.0
+   }
+  },
+  "lighting": {
+   "area_lights": {
+    "Light_Key": {
+     "energy_w": 430.0,
+     "size_m": 3.2,
+     "color": [
+      1.0,
+      0.88,
+      0.73
+     ]
+    },
+    "Light_Fill": {
+     "energy_w": 115.0,
+     "size_m": 4.0,
+     "color": [
+      0.275,
+      0.485,
+      1.0
+     ]
+    },
+    "Light_Rim_Teal": {
+     "energy_w": 500.0,
+     "size_m": 2.2,
+     "color": [
+      0.078,
+      0.631,
+      0.839
+     ]
+    },
+    "Light_Rim_Warm": {
+     "energy_w": 125.0,
+     "size_m": 2.0,
+     "color": [
+      1.0,
+      0.451,
+      0.144
+     ]
+    }
+   },
+   "burner_point_lights": {
+    "Light_Burner_01": {
+     "energy_w": 5.0,
+     "location": [
+      0.66,
+      0.0,
+      0.407
+     ]
+    },
+    "Light_Burner_02": {
+     "energy_w": 5.0,
+     "location": [
+      0.0,
+      0.66,
+      0.407
+     ]
+    },
+    "Light_Burner_03": {
+     "energy_w": 5.0,
+     "location": [
+      -0.66,
+      0.0,
+      0.407
+     ]
+    },
+    "Light_Burner_04": {
+     "energy_w": 5.0,
+     "location": [
+      -0.0,
+      -0.66,
+      0.407
+     ]
+    }
+   },
+   "pearl_light": {
+    "name": "Light_Pearl",
+    "energy_range_w": [
+     4.0,
+     24.0
+    ],
+    "distance_to_pearl_m": 0.0873
+   },
+   "world": {
+    "color": [
+     0.012,
+     0.03,
+     0.06
+    ],
+    "strength": 0.42
+   },
+   "backdrop": {
+    "object": "Studio_Backdrop",
+    "material": "Studio_Night_Backdrop",
+    "node_types": [
+     "EMISSION",
+     "MAP_RANGE",
+     "MATH",
+     "MIX_RGB",
+     "OUTPUT_MATERIAL",
+     "SEPXYZ",
+     "TEX_COORD",
+     "VALTORGB"
+    ],
+    "dimensions_m": [
+     64.0,
+     40.0
+    ]
+   }
+  },
+  "cameras": {
+   "Cam_Hero": {
+    "type": "ORTHO",
+    "ortho_scale_m": 4.5904,
+    "res": [
+     1600,
+     1000
+    ],
+    "exposure": -0.1,
+    "azimuth_deg": 48.0,
+    "elevation_deg": 32.0,
+    "view_axis_blender": [
+     0.56746,
+     0.63022,
+     0.52992
+    ],
+    "heroDirection_three": [
+     0.56746,
+     0.52992,
+     -0.63022
+    ],
+    "framing": {
+     "points": 12553,
+     "content_w_m": 2.0085,
+     "content_h_m": 2.6082,
+     "frame_w_m": 4.5904,
+     "frame_h_m": 2.869,
+     "fill_w": 0.4376,
+     "fill_h": 0.9091,
+     "margins": {
+      "left": 0.2812,
+      "right": 0.2812,
+      "bottom": 0.0455,
+      "top": 0.0455
+     }
+    }
+   },
+   "Cam_Detail": {
+    "lens_mm": 56.0,
+    "res": [
+     1500,
+     1000
+    ]
+   },
+   "Cam_Low": {
+    "lens_mm": 44.0,
+    "res": [
+     1500,
+     1000
+    ]
+   },
+   "Cam_Diag": {
+    "type": "ORTHO",
+    "ortho_scale_m": 2.62,
+    "res": [
+     1400,
+     1100
+    ]
+   }
+  },
+  "manifest": {
+   "title": "Azure Dragon Pillar",
+   "description_chars": 250,
+   "tags": [
+    "Low-poly diorama",
+    "Chinese dragon",
+    "White jade",
+    "Gold ingots",
+    "Animated"
+   ],
+   "shape": "wide",
+   "accent": "#28A6E8",
+   "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.1,
+    "bloom": 0.42,
+    "bloomThreshold": 0.82,
+    "environmentIntensity": 0.72,
+    "heroDirection": [
+     0.5675,
+     0.5299,
+     -0.6302
+    ]
+   }
+  },
+  "renders": {
+   "hero": {
+    "width": 1600,
+    "height": 1000,
+    "mean_luminance": 0.2708,
+    "corner_luminance": [
+     0.0505,
+     0.0507,
+     0.1312,
+     0.1311
+    ],
+    "azure_frac": 0.2283,
+    "gold_frac": 0.0445,
+    "red_frac": 0.0174,
+    "bright_frac": 0.0901,
+    "subject_frac": 0.3059,
+    "subject_bbox_margins": {
+     "left": 0.2562,
+     "right": 0.2569,
+     "bottom": 0.046,
+     "top": 0.045
+    }
+   },
+   "detail": {
+    "width": 1500,
+    "height": 1000,
+    "mean_luminance": 0.2458,
+    "corner_luminance": [
+     0.0807,
+     0.1963,
+     0.0805,
+     0.0807
+    ],
+    "azure_frac": 0.1,
+    "gold_frac": 0.0909,
+    "red_frac": 0.0345,
+    "bright_frac": 0.0965,
+    "subject_frac": 0.349,
+    "subject_bbox_margins": {
+     "left": 0.156,
+     "right": 0.0413,
+     "bottom": 0.0,
+     "top": 0.0
+    }
+   },
+   "low": {
+    "width": 1500,
+    "height": 1000,
+    "mean_luminance": 0.3255,
+    "corner_luminance": [
+     0.1879,
+     0.0762,
+     0.0758,
+     0.0759
+    ],
+    "azure_frac": 0.0631,
+    "gold_frac": 0.0909,
+    "red_frac": 0.0504,
+    "bright_frac": 0.18,
+    "subject_frac": 0.4698,
+    "subject_bbox_margins": {
+     "left": 0.05,
+     "right": 0.1593,
+     "bottom": 0.0,
+     "top": 0.0
+    }
+   },
+   "diagnostic": {
+    "width": 1400,
+    "height": 1100,
+    "mean_luminance": 0.1929,
+    "corner_luminance": [
+     0.0766,
+     0.0767,
+     0.0765,
+     0.0765
+    ],
+    "azure_frac": 0.2889,
+    "gold_frac": 0.0482,
+    "red_frac": 0.0,
+    "bright_frac": 0.087,
+    "subject_frac": 0.2049,
+    "subject_bbox_margins": {
+     "left": 0.1993,
+     "right": 0.1893,
+     "bottom": 0.1609,
+     "top": 0.0227
+    }
+   }
+  },
+  "thumbnail": {
+   "width": 1600,
+   "height": 1000,
+   "bytes": 100784
+  },
+  "docs": {
+   "readme_chars": 33206,
+   "gitignore_rules": [
+    "__pycache__/",
+    "*.pyc",
+    "*.blend1",
+    "*.blend2",
+    "scratch/",
+    "tmp/"
+   ],
+   "gitignore_ok": true
+  }
+ }
+}
