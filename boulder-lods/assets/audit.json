@@ -1,0 +1,2387 @@
+{
+  "generator": "scripts/check_scene.py",
+  "blender": "5.3.1",
+  "scene_blend": "scene.blend",
+  "read_only": true,
+  "seconds": 5.17,
+  "summary": {
+    "checks_total": 168,
+    "checks_passed": 168,
+    "checks_failed": 0,
+    "failed_labels": []
+  },
+  "requested": {
+    "high_poly_min_triangles": 500000,
+    "lod_targets": {
+      "Boulder_LOD1": 20000,
+      "Boulder_LOD2": 5000,
+      "Boulder_LOD3": 1000
+    },
+    "lod_tolerance_percent": 5.0,
+    "aabb_tolerance_percent_per_axis": 2.0,
+    "normal_map": {
+      "target": "Boulder_LOD2",
+      "path": "assets/boulder_lod2_normal_2048.png",
+      "resolution": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "measurements": {
+    "lods": [
+      {
+        "index": 0,
+        "name": "Boulder_LOD0",
+        "mesh": "Boulder_LOD0_Mesh",
+        "transform": {
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation_euler": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "matrix_world_identity": true,
+          "parent": null,
+          "modifiers": [],
+          "hide_render": false,
+          "display_type": "TEXTURED"
+        },
+        "triangles": {
+          "raw": 529200,
+          "evaluated": 529200,
+          "vertices": 264602,
+          "evaluated_vertices": 264602,
+          "edges": 793800,
+          "polygons": 529200,
+          "all_triangles": true
+        },
+        "bounds": {
+          "min_m": [
+            -1.0,
+            -0.75,
+            -0.6
+          ],
+          "max_m": [
+            1.0,
+            0.75,
+            0.6
+          ],
+          "size_m": [
+            2.0,
+            1.5,
+            1.2
+          ],
+          "centre_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "size_vs_nominal": {
+          "nominal_m": [
+            2.0,
+            1.5,
+            1.2
+          ],
+          "delta_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "delta_percent": [
+            0.0,
+            0.0,
+            4e-06
+          ]
+        },
+        "topology": {
+          "vertices": 264602,
+          "edges": 793800,
+          "faces": 529200,
+          "triangles": 529200,
+          "non_triangle_faces": 0,
+          "components": 1,
+          "component_vertex_sizes": [
+            264602
+          ],
+          "non_manifold_edges": 0,
+          "boundary_edges": 0,
+          "wire_edges": 0,
+          "multi_face_edges": 0,
+          "inconsistent_orientation_edges": 0,
+          "non_manifold_vertices": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "euler_characteristic": 2,
+          "genus": 0,
+          "signed_volume_m3": 1.886932085160821,
+          "validate_clean": true
+        }
+      },
+      {
+        "index": 1,
+        "name": "Boulder_LOD1",
+        "mesh": "Boulder_LOD1_Mesh",
+        "transform": {
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation_euler": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "matrix_world_identity": true,
+          "parent": null,
+          "modifiers": [],
+          "hide_render": true,
+          "display_type": "WIRE"
+        },
+        "triangles": {
+          "raw": 20000,
+          "evaluated": 20000,
+          "vertices": 10002,
+          "evaluated_vertices": 10002,
+          "edges": 30000,
+          "polygons": 20000,
+          "all_triangles": true
+        },
+        "triangle_target": {
+          "target": 20000,
+          "triangles": 20000,
+          "delta": 0,
+          "deviation_percent": 0.0,
+          "tolerance_percent": 5.0
+        },
+        "bounds": {
+          "min_m": [
+            -1.0,
+            -0.75,
+            -0.6
+          ],
+          "max_m": [
+            1.0,
+            0.75,
+            0.6
+          ],
+          "size_m": [
+            2.0,
+            1.5,
+            1.2
+          ],
+          "centre_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "size_vs_lod0": {
+          "signed_delta_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "signed_delta_percent": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "abs_percent": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "topology": {
+          "vertices": 10002,
+          "edges": 30000,
+          "faces": 20000,
+          "triangles": 20000,
+          "non_triangle_faces": 0,
+          "components": 1,
+          "component_vertex_sizes": [
+            10002
+          ],
+          "non_manifold_edges": 0,
+          "boundary_edges": 0,
+          "wire_edges": 0,
+          "multi_face_edges": 0,
+          "inconsistent_orientation_edges": 0,
+          "non_manifold_vertices": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "euler_characteristic": 2,
+          "genus": 0,
+          "signed_volume_m3": 1.8855367825480842,
+          "validate_clean": true
+        }
+      },
+      {
+        "index": 2,
+        "name": "Boulder_LOD2",
+        "mesh": "Boulder_LOD2_Mesh",
+        "transform": {
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation_euler": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "matrix_world_identity": true,
+          "parent": null,
+          "modifiers": [],
+          "hide_render": true,
+          "display_type": "WIRE"
+        },
+        "triangles": {
+          "raw": 5000,
+          "evaluated": 5000,
+          "vertices": 2502,
+          "evaluated_vertices": 2502,
+          "edges": 7500,
+          "polygons": 5000,
+          "all_triangles": true
+        },
+        "triangle_target": {
+          "target": 5000,
+          "triangles": 5000,
+          "delta": 0,
+          "deviation_percent": 0.0,
+          "tolerance_percent": 5.0
+        },
+        "bounds": {
+          "min_m": [
+            -1.0,
+            -0.75,
+            -0.6
+          ],
+          "max_m": [
+            1.0,
+            0.75,
+            0.6
+          ],
+          "size_m": [
+            2.0,
+            1.5,
+            1.2
+          ],
+          "centre_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "size_vs_lod0": {
+          "signed_delta_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "signed_delta_percent": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "abs_percent": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "topology": {
+          "vertices": 2502,
+          "edges": 7500,
+          "faces": 5000,
+          "triangles": 5000,
+          "non_triangle_faces": 0,
+          "components": 1,
+          "component_vertex_sizes": [
+            2502
+          ],
+          "non_manifold_edges": 0,
+          "boundary_edges": 0,
+          "wire_edges": 0,
+          "multi_face_edges": 0,
+          "inconsistent_orientation_edges": 0,
+          "non_manifold_vertices": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "euler_characteristic": 2,
+          "genus": 0,
+          "signed_volume_m3": 1.884359489238502,
+          "validate_clean": true
+        },
+        "uv": {
+          "layer": "UVMap",
+          "uv_min": [
+            0.006287,
+            0.006015
+          ],
+          "uv_max": [
+            0.99247,
+            0.983958
+          ],
+          "uv_bounds_within_0_1": true,
+          "border_clearance_px": 12.32,
+          "triangles": 5000,
+          "zero_area_uv_triangles": 0,
+          "non_positive_orientation_uv_triangles": 0,
+          "uv_area_total": 0.549051,
+          "island_count": 6,
+          "island_face_counts": [
+            891,
+            1072,
+            708,
+            934,
+            849,
+            546
+          ],
+          "island_uv_areas": [
+            0.090473,
+            0.128656,
+            0.072702,
+            0.111765,
+            0.086875,
+            0.05858
+          ],
+          "raster": {
+            "1x1": {
+              "size": 2048,
+              "sample_grid": 2048,
+              "coverage_fraction": 0.549047,
+              "covered_texels": 2302872,
+              "overlap_texels": 0,
+              "overlap_area_fraction_of_atlas": 0.0
+            },
+            "2x2": {
+              "size": 2048,
+              "sample_grid": 4096,
+              "coverage_fraction": 0.550587,
+              "covered_texels": 2309328,
+              "overlap_texels": 0,
+              "overlap_area_fraction_of_atlas": 0.0
+            },
+            "4x4": {
+              "size": 2048,
+              "sample_grid": 8192,
+              "coverage_fraction": 0.551333,
+              "covered_texels": 2312458,
+              "overlap_texels": 0,
+              "overlap_area_fraction_of_atlas": 0.0
+            }
+          },
+          "island_margin_texels_4neighbour_bfs": 30,
+          "distortion": {
+            "area_distortion_ratio": {
+              "mean": 1.0208,
+              "median": 1.0129,
+              "p05": 0.676,
+              "p95": 1.3621,
+              "min": 0.3577,
+              "max": 1.8229
+            },
+            "linear_stretch": {
+              "mean": 1.0056,
+              "p05": 0.8222,
+              "p95": 1.1671,
+              "min": 0.598,
+              "max": 1.3501
+            },
+            "texel_density_px_per_m_at_2048": {
+              "mean": 524.35,
+              "median": 524.77,
+              "p05": 428.71,
+              "p95": 608.53,
+              "min": 311.83,
+              "max": 703.99
+            },
+            "note": "area ratio = (UV area share) / (3D area share); 1.0 is uniform texel density"
+          }
+        }
+      },
+      {
+        "index": 3,
+        "name": "Boulder_LOD3",
+        "mesh": "Boulder_LOD3_Mesh",
+        "transform": {
+          "location": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation_euler": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "matrix_world_identity": true,
+          "parent": null,
+          "modifiers": [],
+          "hide_render": true,
+          "display_type": "WIRE"
+        },
+        "triangles": {
+          "raw": 1000,
+          "evaluated": 1000,
+          "vertices": 502,
+          "evaluated_vertices": 502,
+          "edges": 1500,
+          "polygons": 1000,
+          "all_triangles": true
+        },
+        "triangle_target": {
+          "target": 1000,
+          "triangles": 1000,
+          "delta": 0,
+          "deviation_percent": 0.0,
+          "tolerance_percent": 5.0
+        },
+        "bounds": {
+          "min_m": [
+            -1.0,
+            -0.75,
+            -0.6
+          ],
+          "max_m": [
+            1.0,
+            0.75,
+            0.6
+          ],
+          "size_m": [
+            2.0,
+            1.5,
+            1.2
+          ],
+          "centre_m": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "size_vs_lod0": {
+          "signed_delta_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "signed_delta_percent": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "abs_percent": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "topology": {
+          "vertices": 502,
+          "edges": 1500,
+          "faces": 1000,
+          "triangles": 1000,
+          "non_triangle_faces": 0,
+          "components": 1,
+          "component_vertex_sizes": [
+            502
+          ],
+          "non_manifold_edges": 0,
+          "boundary_edges": 0,
+          "wire_edges": 0,
+          "multi_face_edges": 0,
+          "inconsistent_orientation_edges": 0,
+          "non_manifold_vertices": 0,
+          "loose_vertices": 0,
+          "loose_edges": 0,
+          "degenerate_faces": 0,
+          "zero_length_edges": 0,
+          "euler_characteristic": 2,
+          "genus": 0,
+          "signed_volume_m3": 1.904662836612279,
+          "validate_clean": true
+        }
+      }
+    ],
+    "origin": {
+      "shared_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_transform_deviation": 0.0,
+      "policy": "AABB centre; boulder spans [-1,1] x [-0.75,0.75] x [-0.6,0.6] m"
+    },
+    "lod2_uv": {
+      "layer": "UVMap",
+      "uv_min": [
+        0.006287,
+        0.006015
+      ],
+      "uv_max": [
+        0.99247,
+        0.983958
+      ],
+      "uv_bounds_within_0_1": true,
+      "border_clearance_px": 12.32,
+      "triangles": 5000,
+      "zero_area_uv_triangles": 0,
+      "non_positive_orientation_uv_triangles": 0,
+      "uv_area_total": 0.549051,
+      "island_count": 6,
+      "island_face_counts": [
+        891,
+        1072,
+        708,
+        934,
+        849,
+        546
+      ],
+      "island_uv_areas": [
+        0.090473,
+        0.128656,
+        0.072702,
+        0.111765,
+        0.086875,
+        0.05858
+      ],
+      "raster": {
+        "1x1": {
+          "size": 2048,
+          "sample_grid": 2048,
+          "coverage_fraction": 0.549047,
+          "covered_texels": 2302872,
+          "overlap_texels": 0,
+          "overlap_area_fraction_of_atlas": 0.0
+        },
+        "2x2": {
+          "size": 2048,
+          "sample_grid": 4096,
+          "coverage_fraction": 0.550587,
+          "covered_texels": 2309328,
+          "overlap_texels": 0,
+          "overlap_area_fraction_of_atlas": 0.0
+        },
+        "4x4": {
+          "size": 2048,
+          "sample_grid": 8192,
+          "coverage_fraction": 0.551333,
+          "covered_texels": 2312458,
+          "overlap_texels": 0,
+          "overlap_area_fraction_of_atlas": 0.0
+        }
+      },
+      "island_margin_texels_4neighbour_bfs": 30,
+      "distortion": {
+        "area_distortion_ratio": {
+          "mean": 1.0208,
+          "median": 1.0129,
+          "p05": 0.676,
+          "p95": 1.3621,
+          "min": 0.3577,
+          "max": 1.8229
+        },
+        "linear_stretch": {
+          "mean": 1.0056,
+          "p05": 0.8222,
+          "p95": 1.1671,
+          "min": 0.598,
+          "max": 1.3501
+        },
+        "texel_density_px_per_m_at_2048": {
+          "mean": 524.35,
+          "median": 524.77,
+          "p05": 428.71,
+          "p95": 608.53,
+          "min": 311.83,
+          "max": 703.99
+        },
+        "note": "area ratio = (UV area share) / (3D area share); 1.0 is uniform texel density"
+      }
+    },
+    "normal_map": {
+      "datablock": {
+        "name": "Boulder_LOD2_Normal",
+        "size": [
+          2048,
+          2048
+        ],
+        "channels": 4,
+        "depth": 24,
+        "colorspace": "Non-Color",
+        "source": "FILE",
+        "filepath": "//assets/boulder_lod2_normal_2048.png",
+        "packed": true,
+        "packed_bytes": 5108491,
+        "alpha_mode": "STRAIGHT"
+      },
+      "file": {
+        "path": "assets/boulder_lod2_normal_2048.png",
+        "bytes": 5108491,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "png_color_type": 2
+      },
+      "packed_vs_file_max_abs_diff": 0.0,
+      "stats_atlas": {
+        "mean_rgb": [
+          0.50135,
+          0.5002,
+          0.98625
+        ],
+        "std_rgb": [
+          0.08014,
+          0.08048,
+          0.02405
+        ],
+        "min_rgb": [
+          0.03137,
+          0.05098,
+          0.54902
+        ],
+        "max_rgb": [
+          0.96471,
+          0.95686,
+          1.0
+        ],
+        "mean_abs_xy_deviation_from_flat": 0.04954,
+        "normal_length_mean": 0.99984,
+        "normal_length_p01": 0.99093,
+        "neutral_texel_fraction_atlas": 0.387196,
+        "black_texel_fraction_atlas": 0.0,
+        "blue_below_0_5_fraction_atlas": 0.0,
+        "extreme_magenta_green_fraction_atlas": 0.0,
+        "blue_mean": 0.98625
+      },
+      "stats_within_uv_coverage": {
+        "covered_texels": 2302872,
+        "covered_fraction_of_atlas": 0.549047,
+        "std_r_within_coverage": 0.10295,
+        "std_g_within_coverage": 0.10332,
+        "std_b_within_coverage": 0.02768,
+        "prefill_valued_texels_within_coverage": 2755,
+        "prefill_valued_fraction_within_coverage": 0.001196,
+        "prefill_clusters_within_coverage": 2660,
+        "prefill_max_cluster_texels": 3,
+        "prefill_cluster_singletons": 2570,
+        "near_flat_loose_fraction_within_coverage": 0.01091,
+        "black_texels_within_coverage": 0,
+        "blue_below_0_5_within_coverage": 0,
+        "extreme_magenta_green_within_coverage": 0,
+        "normal_length_p01_within_coverage": 0.99576,
+        "normal_length_below_0_7_fraction_within_coverage": 0.0,
+        "fraction_covered_with_tilt_over_2deg": 0.99511
+      },
+      "bake_material": {
+        "slots": [
+          "Boulder_Granite_Baked"
+        ],
+        "image_node": "Image_Baked_LOD2",
+        "normal_map_node": "Normal_Map_Baked",
+        "principled": "Principled_BSDF",
+        "normal_map_space": "TANGENT",
+        "normal_map_uv_map": "UVMap",
+        "normal_path": "Bump_MicroGrain -> Normal_Map_Baked",
+        "active_node": "Image_Baked_LOD2"
+      },
+      "bake_report": {
+        "source": "Boulder_LOD0",
+        "target": "Boulder_LOD2",
+        "cage_extrusion_m": 0.075,
+        "max_ray_distance_m": 0.15,
+        "margin_px": 16,
+        "normal_space": "TANGENT",
+        "bake_seconds": 1.21
+      }
+    },
+    "studio": {
+      "Cam_Hero": {
+        "exists": true,
+        "lens_mm": 72.0,
+        "resolution": [
+          1200,
+          1500
+        ],
+        "exposure": 0.0
+      },
+      "Cam_Close": {
+        "exists": true,
+        "lens_mm": 85.0,
+        "resolution": [
+          1600,
+          1000
+        ],
+        "exposure": 0.1
+      },
+      "Cam_Lineup": {
+        "exists": true,
+        "lens_mm": 80.0,
+        "resolution": [
+          1600,
+          1000
+        ],
+        "exposure": 0.0
+      }
+    },
+    "manifest": {
+      "title": "Fourfold Granite",
+      "description": "One 2.0 \u00d7 1.5 \u00d7 1.2 m granite boulder ground to 529,200 triangles by layered fracture, crack and pit displacement, then decimated to 20,000, 5,000 and 1,000 triangles. A 2048 px tangent-space normal map baked from the high-poly lets the 5k LOD keep every crack; all four stand side by side on slate plinths.",
+      "tags": [
+        "LOD ladder",
+        "Procedural granite",
+        "Baked normal map",
+        "Game asset"
+      ],
+      "shape": "tall",
+      "accent": "#D6A461",
+      "viewer": {
+        "defaultView": "hero",
+        "exposure": 1.05,
+        "bloom": 0,
+        "environmentIntensity": 0.92,
+        "heroDirection": [
+          -0.4472,
+          0.1736,
+          0.8775
+        ]
+      },
+      "_description_length": 307,
+      "_hero_direction_check": {
+        "camera_forward_to_viewer_blender": [
+          -0.447093,
+          -0.87747,
+          0.173648
+        ],
+        "camera_direction_gltf_y_up": [
+          -0.447093,
+          0.173648,
+          0.87747
+        ],
+        "hero_direction_gltf_y_up": [
+          -0.447171,
+          0.173589,
+          0.877442
+        ],
+        "dot": 1.0,
+        "angle_deg": 0.008
+      }
+    },
+    "files": {
+      "renders/hero.png": {
+        "width": 1200,
+        "height": 1500,
+        "bit_depth": 8,
+        "color_type": 2,
+        "bytes": 1745802
+      },
+      "renders/lineup.png": {
+        "width": 1600,
+        "height": 1000,
+        "bit_depth": 8,
+        "color_type": 2,
+        "bytes": 1424134
+      },
+      "renders/closeup.png": {
+        "width": 1600,
+        "height": 1000,
+        "bit_depth": 8,
+        "color_type": 2,
+        "bytes": 2086479
+      },
+      "renders/normal_map.png": {
+        "width": 1600,
+        "height": 1000,
+        "bit_depth": 8,
+        "color_type": 2,
+        "bytes": 1651803
+      },
+      "thumbnail.webp": {
+        "width": 1200,
+        "height": 1500,
+        "bytes": 66352,
+        "chunk": "VP8 "
+      }
+    },
+    "web_masters": {
+      "boulder_lod0web_normal_2048.jpg": {
+        "kind": "normal",
+        "slot": 0,
+        "relpath": "assets/web/boulder_lod0web_normal_2048.jpg",
+        "bytes": 726714,
+        "width": 2048,
+        "height": 2048
+      },
+      "boulder_lod0web_basecolor_1024.jpg": {
+        "kind": "basecolor",
+        "slot": 0,
+        "relpath": "assets/web/boulder_lod0web_basecolor_1024.jpg",
+        "bytes": 121527,
+        "width": 1024,
+        "height": 1024
+      },
+      "boulder_lod1_normal_1024.jpg": {
+        "kind": "normal",
+        "slot": 1,
+        "relpath": "assets/web/boulder_lod1_normal_1024.jpg",
+        "bytes": 232273,
+        "width": 1024,
+        "height": 1024
+      },
+      "boulder_lod1_basecolor_1024.jpg": {
+        "kind": "basecolor",
+        "slot": 1,
+        "relpath": "assets/web/boulder_lod1_basecolor_1024.jpg",
+        "bytes": 120591,
+        "width": 1024,
+        "height": 1024
+      },
+      "boulder_lod2_normal_2048.jpg": {
+        "kind": "normal",
+        "slot": 2,
+        "relpath": "assets/web/boulder_lod2_normal_2048.jpg",
+        "bytes": 743806,
+        "width": 2048,
+        "height": 2048
+      },
+      "boulder_lod2_basecolor_1024.jpg": {
+        "kind": "basecolor",
+        "slot": 2,
+        "relpath": "assets/web/boulder_lod2_basecolor_1024.jpg",
+        "bytes": 118370,
+        "width": 1024,
+        "height": 1024
+      },
+      "boulder_lod3_normal_1024.jpg": {
+        "kind": "normal",
+        "slot": 3,
+        "relpath": "assets/web/boulder_lod3_normal_1024.jpg",
+        "bytes": 233330,
+        "width": 1024,
+        "height": 1024
+      },
+      "boulder_lod3_basecolor_512.jpg": {
+        "kind": "basecolor",
+        "slot": 3,
+        "relpath": "assets/web/boulder_lod3_basecolor_512.jpg",
+        "bytes": 38762,
+        "width": 512,
+        "height": 512
+      }
+    }
+  },
+  "glb": {
+    "header": {
+      "magic": "glTF",
+      "version": 2,
+      "declared_length": 5995004,
+      "actual_bytes": 5995004,
+      "length_matches": true
+    },
+    "asset": {
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "version": "2.0"
+    },
+    "chunk_layout": [
+      {
+        "type": "JSON",
+        "bytes": 9212
+      },
+      {
+        "type": "BIN",
+        "bytes": 5985764
+      }
+    ],
+    "extensions_used": [],
+    "extensions_required": [],
+    "counts": {
+      "nodes": 13,
+      "meshes": 7,
+      "materials": 7,
+      "textures": 8,
+      "images": 8,
+      "animations": 0,
+      "cameras": 0,
+      "skins": 0,
+      "scenes": 1,
+      "samplers": 1
+    },
+    "node_names": [
+      "Boulder_LOD0_Web",
+      "Boulder_LOD1",
+      "Boulder_LOD2",
+      "Boulder_LOD3",
+      "Display_Slab",
+      "Plaque_LOD0",
+      "Plaque_LOD1",
+      "Plaque_LOD2",
+      "Plaque_LOD3",
+      "Plinth_LOD0",
+      "Plinth_LOD1",
+      "Plinth_LOD2",
+      "Plinth_LOD3"
+    ],
+    "meshes": [
+      {
+        "name": "Boulder_LOD0_Web_Mesh",
+        "triangles": 92000,
+        "vertices": 47160,
+        "material": "Boulder_Rock_LOD0Web",
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ],
+        "pos_min": [
+          -1,
+          -0.6000000238418579,
+          -0.75
+        ],
+        "pos_max": [
+          1,
+          0.6000000238418579,
+          0.75
+        ]
+      },
+      {
+        "name": "Boulder_LOD1_Mesh",
+        "triangles": 20000,
+        "vertices": 10557,
+        "material": "Boulder_Rock_LOD1",
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ],
+        "pos_min": [
+          -1,
+          -0.6000000238418579,
+          -0.75
+        ],
+        "pos_max": [
+          1,
+          0.6000000238418579,
+          0.75
+        ]
+      },
+      {
+        "name": "Boulder_LOD2_Mesh",
+        "triangles": 5000,
+        "vertices": 2801,
+        "material": "Boulder_Rock_LOD2",
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ],
+        "pos_min": [
+          -1,
+          -0.6000000238418579,
+          -0.75
+        ],
+        "pos_max": [
+          1,
+          0.6000000238418579,
+          0.75
+        ]
+      },
+      {
+        "name": "Boulder_LOD3_Mesh",
+        "triangles": 1000,
+        "vertices": 632,
+        "material": "Boulder_Rock_LOD3",
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ],
+        "pos_min": [
+          -1,
+          -0.6000000238418579,
+          -0.75
+        ],
+        "pos_max": [
+          1,
+          0.6000000238418579,
+          0.75
+        ]
+      },
+      {
+        "name": "Display_Slab_Mesh",
+        "triangles": 44,
+        "vertices": 96,
+        "material": "Display_Slab_Graphite",
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "pos_min": [
+          -5.400000095367432,
+          -0.03500000014901161,
+          -1.149999976158142
+        ],
+        "pos_max": [
+          5.400000095367432,
+          0.03500000014901161,
+          1.149999976158142
+        ]
+      },
+      {
+        "name": "Display_Plaque_Mesh",
+        "triangles": 44,
+        "vertices": 96,
+        "material": "Display_Plaque_Brass",
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "pos_min": [
+          -0.18000000715255737,
+          -0.042500000447034836,
+          -0.006000000052154064
+        ],
+        "pos_max": [
+          0.18000000715255737,
+          0.042500000447034836,
+          0.006000000052154064
+        ]
+      },
+      {
+        "name": "Display_Plinth_Mesh",
+        "triangles": 44,
+        "vertices": 96,
+        "material": "Display_Plinth_Slate",
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "pos_min": [
+          -1.1200000047683716,
+          -0.11999999731779099,
+          -0.8899999856948853
+        ],
+        "pos_max": [
+          1.1200000047683716,
+          0.11999999731779099,
+          0.8899999856948853
+        ]
+      }
+    ],
+    "total_triangles": 118132,
+    "total_vertices": 61438,
+    "images": [
+      {
+        "name": "boulder_lod0web_normal_2048",
+        "mimeType": "image/jpeg",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 726714
+      },
+      {
+        "name": "boulder_lod0web_basecolor_1024",
+        "mimeType": "image/jpeg",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 121527
+      },
+      {
+        "name": "boulder_lod1_normal_1024",
+        "mimeType": "image/jpeg",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 232273
+      },
+      {
+        "name": "boulder_lod1_basecolor_1024",
+        "mimeType": "image/jpeg",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 120591
+      },
+      {
+        "name": "boulder_lod2_normal_2048",
+        "mimeType": "image/jpeg",
+        "width": 2048,
+        "height": 2048,
+        "bytes": 743806
+      },
+      {
+        "name": "boulder_lod2_basecolor_1024",
+        "mimeType": "image/jpeg",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 118370
+      },
+      {
+        "name": "boulder_lod3_normal_1024",
+        "mimeType": "image/jpeg",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 233330
+      },
+      {
+        "name": "boulder_lod3_basecolor_512",
+        "mimeType": "image/jpeg",
+        "width": 512,
+        "height": 512,
+        "bytes": 38762
+      }
+    ],
+    "materials": [
+      {
+        "name": "Boulder_Rock_LOD0Web",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.86,
+        "baseColorTexture": "boulder_lod0web_basecolor_1024",
+        "normalTexture": "boulder_lod0web_normal_2048",
+        "doubleSided": false,
+        "alphaMode": "OPAQUE"
+      },
+      {
+        "name": "Boulder_Rock_LOD1",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.86,
+        "baseColorTexture": "boulder_lod1_basecolor_1024",
+        "normalTexture": "boulder_lod1_normal_1024",
+        "doubleSided": false,
+        "alphaMode": "OPAQUE"
+      },
+      {
+        "name": "Boulder_Rock_LOD2",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.86,
+        "baseColorTexture": "boulder_lod2_basecolor_1024",
+        "normalTexture": "boulder_lod2_normal_2048",
+        "doubleSided": false,
+        "alphaMode": "OPAQUE"
+      },
+      {
+        "name": "Boulder_Rock_LOD3",
+        "baseColorFactor": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.86,
+        "baseColorTexture": "boulder_lod3_basecolor_512",
+        "normalTexture": "boulder_lod3_normal_1024",
+        "doubleSided": false,
+        "alphaMode": "OPAQUE"
+      },
+      {
+        "name": "Display_Slab_Graphite",
+        "baseColorFactor": [
+          0.009999999776482582,
+          0.012000000104308128,
+          0.017999999225139618,
+          1
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.5,
+        "baseColorTexture": null,
+        "normalTexture": null,
+        "doubleSided": false,
+        "alphaMode": "OPAQUE"
+      },
+      {
+        "name": "Display_Plaque_Brass",
+        "baseColorFactor": [
+          0.7200000286102295,
+          0.5,
+          0.20000000298023224,
+          1
+        ],
+        "metallicFactor": 1.0,
+        "roughnessFactor": 0.34,
+        "baseColorTexture": null,
+        "normalTexture": null,
+        "doubleSided": false,
+        "alphaMode": "OPAQUE"
+      },
+      {
+        "name": "Display_Plinth_Slate",
+        "baseColorFactor": [
+          0.01600000075995922,
+          0.01899999938905239,
+          0.027000000700354576,
+          1
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.42,
+        "baseColorTexture": null,
+        "normalTexture": null,
+        "doubleSided": false,
+        "alphaMode": "OPAQUE"
+      }
+    ],
+    "boulder_nodes": {
+      "Boulder_LOD0_Web": {
+        "node": "Boulder_LOD0_Web",
+        "mesh": "Boulder_LOD0_Web_Mesh",
+        "translation": [
+          -4.02,
+          0.91,
+          0.0
+        ],
+        "triangles": 92000,
+        "vertices": 47160,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ],
+        "material": "Boulder_Rock_LOD0Web",
+        "normal_texture": "boulder_lod0web_normal_2048",
+        "basecolor_texture": "boulder_lod0web_basecolor_1024",
+        "mesh_bounds_min_yup_m": [
+          -1.0,
+          -0.6,
+          -0.75
+        ],
+        "mesh_bounds_max_yup_m": [
+          1.0,
+          0.6,
+          0.75
+        ],
+        "mesh_size_yup_m": [
+          2.0,
+          1.2,
+          1.5
+        ]
+      },
+      "Boulder_LOD1": {
+        "node": "Boulder_LOD1",
+        "mesh": "Boulder_LOD1_Mesh",
+        "translation": [
+          -1.34,
+          0.91,
+          0.0
+        ],
+        "triangles": 20000,
+        "vertices": 10557,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ],
+        "material": "Boulder_Rock_LOD1",
+        "normal_texture": "boulder_lod1_normal_1024",
+        "basecolor_texture": "boulder_lod1_basecolor_1024",
+        "mesh_bounds_min_yup_m": [
+          -1.0,
+          -0.6,
+          -0.75
+        ],
+        "mesh_bounds_max_yup_m": [
+          1.0,
+          0.6,
+          0.75
+        ],
+        "mesh_size_yup_m": [
+          2.0,
+          1.2,
+          1.5
+        ]
+      },
+      "Boulder_LOD2": {
+        "node": "Boulder_LOD2",
+        "mesh": "Boulder_LOD2_Mesh",
+        "translation": [
+          1.34,
+          0.91,
+          0.0
+        ],
+        "triangles": 5000,
+        "vertices": 2801,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ],
+        "material": "Boulder_Rock_LOD2",
+        "normal_texture": "boulder_lod2_normal_2048",
+        "basecolor_texture": "boulder_lod2_basecolor_1024",
+        "mesh_bounds_min_yup_m": [
+          -1.0,
+          -0.6,
+          -0.75
+        ],
+        "mesh_bounds_max_yup_m": [
+          1.0,
+          0.6,
+          0.75
+        ],
+        "mesh_size_yup_m": [
+          2.0,
+          1.2,
+          1.5
+        ]
+      },
+      "Boulder_LOD3": {
+        "node": "Boulder_LOD3",
+        "mesh": "Boulder_LOD3_Mesh",
+        "translation": [
+          4.02,
+          0.91,
+          0.0
+        ],
+        "triangles": 1000,
+        "vertices": 632,
+        "attributes": [
+          "NORMAL",
+          "POSITION",
+          "TANGENT",
+          "TEXCOORD_0"
+        ],
+        "material": "Boulder_Rock_LOD3",
+        "normal_texture": "boulder_lod3_normal_1024",
+        "basecolor_texture": "boulder_lod3_basecolor_512",
+        "mesh_bounds_min_yup_m": [
+          -1.0,
+          -0.6,
+          -0.75
+        ],
+        "mesh_bounds_max_yup_m": [
+          1.0,
+          0.6,
+          0.75
+        ],
+        "mesh_size_yup_m": [
+          2.0,
+          1.2,
+          1.5
+        ]
+      }
+    },
+    "web_master_jpeg_stats": {
+      "slot0_normal": {
+        "mean_rgb": [
+          0.50094,
+          0.49953,
+          0.9924
+        ],
+        "std_rgb": [
+          0.03323,
+          0.03379,
+          0.01059
+        ],
+        "normal_length_mean": 0.98939
+      },
+      "slot0_basecolor": {
+        "mean_rgb": [
+          0.41087,
+          0.36937,
+          0.33006
+        ],
+        "std_rgb": [
+          0.0556,
+          0.05531,
+          0.05314
+        ],
+        "magenta_atlas_fraction": 0.0
+      },
+      "slot1_normal": {
+        "mean_rgb": [
+          0.50148,
+          0.49995,
+          0.98647
+        ],
+        "std_rgb": [
+          0.0589,
+          0.0621,
+          0.01927
+        ],
+        "normal_length_mean": 0.98821
+      },
+      "slot1_basecolor": {
+        "mean_rgb": [
+          0.41092,
+          0.36921,
+          0.32985
+        ],
+        "std_rgb": [
+          0.05504,
+          0.05489,
+          0.05284
+        ],
+        "magenta_atlas_fraction": 0.0
+      },
+      "slot2_normal": {
+        "mean_rgb": [
+          0.50142,
+          0.49874,
+          0.98327
+        ],
+        "std_rgb": [
+          0.07726,
+          0.0781,
+          0.02401
+        ],
+        "normal_length_mean": 0.9921
+      },
+      "slot2_basecolor": {
+        "mean_rgb": [
+          0.41051,
+          0.36834,
+          0.32885
+        ],
+        "std_rgb": [
+          0.05409,
+          0.05412,
+          0.05215
+        ],
+        "magenta_atlas_fraction": 0.0
+      },
+      "slot3_normal": {
+        "mean_rgb": [
+          0.5016,
+          0.50042,
+          0.97747
+        ],
+        "std_rgb": [
+          0.09017,
+          0.08918,
+          0.03076
+        ],
+        "normal_length_mean": 0.98945
+      },
+      "slot3_basecolor": {
+        "mean_rgb": [
+          0.41143,
+          0.37074,
+          0.33166
+        ],
+        "std_rgb": [
+          0.05612,
+          0.05577,
+          0.05356
+        ],
+        "magenta_atlas_fraction": 0.0
+      }
+    },
+    "bounds_y_up_m": {
+      "min": [
+        -5.4,
+        0.0,
+        -1.15
+      ],
+      "max": [
+        5.4,
+        1.51,
+        1.15
+      ],
+      "size": [
+        10.8,
+        1.51,
+        2.3
+      ]
+    },
+    "bytes": 5995004,
+    "megabytes_decimal": 5.995
+  },
+  "checks": [
+    {
+      "label": "scene.collection Boulder exists",
+      "pass": true,
+      "detail": "objects: ['Boulder_LOD0', 'Boulder_LOD1', 'Boulder_LOD2', 'Boulder_LOD3']"
+    },
+    {
+      "label": "scene.collection Studio exists",
+      "pass": true,
+      "detail": "19 studio objects"
+    },
+    {
+      "label": "Boulder collection holds exactly Boulder_LOD0..3",
+      "pass": true,
+      "detail": "['Boulder_LOD0', 'Boulder_LOD1', 'Boulder_LOD2', 'Boulder_LOD3']"
+    },
+    {
+      "label": "Boulder_LOD0.exists",
+      "pass": true,
+      "detail": "type=MESH"
+    },
+    {
+      "label": "Boulder_LOD0.identity_transform",
+      "pass": true,
+      "detail": "location=(0.0, 0.0, 0.0), rotation=(0.0, 0.0, 0.0), scale=(1.0, 1.0, 1.0), parent=None, modifiers=[], matrix_world identity=True"
+    },
+    {
+      "label": "Boulder_LOD0.raw_equals_evaluated_triangles",
+      "pass": true,
+      "detail": "raw 529200 tris / 264602 verts, evaluated 529200 tris / 264602 verts"
+    },
+    {
+      "label": "Boulder_LOD0.high_poly_at_least_500000",
+      "pass": true,
+      "detail": "529,200 triangles >= 500,000 (+29,200)"
+    },
+    {
+      "label": "Boulder_LOD0.all_faces_triangles",
+      "pass": true,
+      "detail": "529,200 polygons == 529,200 triangles"
+    },
+    {
+      "label": "Boulder_LOD0.size_is_2.000x1.500x1.200m",
+      "pass": true,
+      "detail": "2.000000 x 1.500000 x 1.200000 m (delta [0.0, 0.0, 0.0] m)"
+    },
+    {
+      "label": "Boulder_LOD0.origin_is_aabb_centre",
+      "pass": true,
+      "detail": "bounds [[-1.0, -0.75, -0.6]] .. [[1.0, 0.75, 0.6]] m, centre [0.0, 0.0, 0.0]"
+    },
+    {
+      "label": "Boulder_LOD0.topology.single_component",
+      "pass": true,
+      "detail": "1 connected component(s), vertex sizes [264602]"
+    },
+    {
+      "label": "Boulder_LOD0.topology.zero_non_manifold_edges",
+      "pass": true,
+      "detail": "0 of 793,800 edges have link_faces != 2 (boundary 0, wire 0, >2 faces 0)"
+    },
+    {
+      "label": "Boulder_LOD0.topology.zero_boundary_edges",
+      "pass": true,
+      "detail": "0 boundary edges"
+    },
+    {
+      "label": "Boulder_LOD0.topology.zero_wire_and_multi_face_edges",
+      "pass": true,
+      "detail": "wire 0, multi-face 0"
+    },
+    {
+      "label": "Boulder_LOD0.topology.consistent_edge_orientation",
+      "pass": true,
+      "detail": "0 edges whose two faces traverse them in the same direction"
+    },
+    {
+      "label": "Boulder_LOD0.topology.zero_non_manifold_vertices",
+      "pass": true,
+      "detail": "0 non-manifold vertices"
+    },
+    {
+      "label": "Boulder_LOD0.topology.zero_loose_vertices_and_edges",
+      "pass": true,
+      "detail": "loose vertices 0, loose edges 0"
+    },
+    {
+      "label": "Boulder_LOD0.topology.zero_degenerate_faces_and_edges",
+      "pass": true,
+      "detail": "zero-area faces 0, zero-length edges 0"
+    },
+    {
+      "label": "Boulder_LOD0.topology.outward_normals_positive_volume",
+      "pass": true,
+      "detail": "signed volume 1.886932 m3, Euler V-E+F = 2 (genus 0)"
+    },
+    {
+      "label": "Boulder_LOD0.topology.mesh_validate_clean",
+      "pass": true,
+      "detail": "mesh.validate() on a copy changed nothing: True"
+    },
+    {
+      "label": "Boulder_LOD1.exists",
+      "pass": true,
+      "detail": "type=MESH"
+    },
+    {
+      "label": "Boulder_LOD1.identity_transform",
+      "pass": true,
+      "detail": "location=(0.0, 0.0, 0.0), rotation=(0.0, 0.0, 0.0), scale=(1.0, 1.0, 1.0), parent=None, modifiers=[], matrix_world identity=True"
+    },
+    {
+      "label": "Boulder_LOD1.raw_equals_evaluated_triangles",
+      "pass": true,
+      "detail": "raw 20000 tris / 10002 verts, evaluated 20000 tris / 10002 verts"
+    },
+    {
+      "label": "Boulder_LOD1.triangles_within_5pct_of_target",
+      "pass": true,
+      "detail": "20,000 triangles vs target 20,000 (+0, +0.0000 %, allowed \u00b15 %)"
+    },
+    {
+      "label": "Boulder_LOD1.all_faces_triangles",
+      "pass": true,
+      "detail": "20,000 polygons == 20,000 triangles"
+    },
+    {
+      "label": "Boulder_LOD1.bbox_within_2pct_of_lod0",
+      "pass": true,
+      "detail": "dims 2.0000 x 1.5000 x 1.2000 m; delta X +0.00 mm (+0.000 %), Y +0.00 mm (+0.000 %), Z +0.00 mm (+0.000 %)"
+    },
+    {
+      "label": "Boulder_LOD1.topology.single_component",
+      "pass": true,
+      "detail": "1 connected component(s), vertex sizes [10002]"
+    },
+    {
+      "label": "Boulder_LOD1.topology.zero_non_manifold_edges",
+      "pass": true,
+      "detail": "0 of 30,000 edges have link_faces != 2 (boundary 0, wire 0, >2 faces 0)"
+    },
+    {
+      "label": "Boulder_LOD1.topology.zero_boundary_edges",
+      "pass": true,
+      "detail": "0 boundary edges"
+    },
+    {
+      "label": "Boulder_LOD1.topology.zero_wire_and_multi_face_edges",
+      "pass": true,
+      "detail": "wire 0, multi-face 0"
+    },
+    {
+      "label": "Boulder_LOD1.topology.consistent_edge_orientation",
+      "pass": true,
+      "detail": "0 edges whose two faces traverse them in the same direction"
+    },
+    {
+      "label": "Boulder_LOD1.topology.zero_non_manifold_vertices",
+      "pass": true,
+      "detail": "0 non-manifold vertices"
+    },
+    {
+      "label": "Boulder_LOD1.topology.zero_loose_vertices_and_edges",
+      "pass": true,
+      "detail": "loose vertices 0, loose edges 0"
+    },
+    {
+      "label": "Boulder_LOD1.topology.zero_degenerate_faces_and_edges",
+      "pass": true,
+      "detail": "zero-area faces 0, zero-length edges 0"
+    },
+    {
+      "label": "Boulder_LOD1.topology.outward_normals_positive_volume",
+      "pass": true,
+      "detail": "signed volume 1.885537 m3, Euler V-E+F = 2 (genus 0)"
+    },
+    {
+      "label": "Boulder_LOD1.topology.mesh_validate_clean",
+      "pass": true,
+      "detail": "mesh.validate() on a copy changed nothing: True"
+    },
+    {
+      "label": "Boulder_LOD2.exists",
+      "pass": true,
+      "detail": "type=MESH"
+    },
+    {
+      "label": "Boulder_LOD2.identity_transform",
+      "pass": true,
+      "detail": "location=(0.0, 0.0, 0.0), rotation=(0.0, 0.0, 0.0), scale=(1.0, 1.0, 1.0), parent=None, modifiers=[], matrix_world identity=True"
+    },
+    {
+      "label": "Boulder_LOD2.raw_equals_evaluated_triangles",
+      "pass": true,
+      "detail": "raw 5000 tris / 2502 verts, evaluated 5000 tris / 2502 verts"
+    },
+    {
+      "label": "Boulder_LOD2.triangles_within_5pct_of_target",
+      "pass": true,
+      "detail": "5,000 triangles vs target 5,000 (+0, +0.0000 %, allowed \u00b15 %)"
+    },
+    {
+      "label": "Boulder_LOD2.all_faces_triangles",
+      "pass": true,
+      "detail": "5,000 polygons == 5,000 triangles"
+    },
+    {
+      "label": "Boulder_LOD2.bbox_within_2pct_of_lod0",
+      "pass": true,
+      "detail": "dims 2.0000 x 1.5000 x 1.2000 m; delta X +0.00 mm (+0.000 %), Y +0.00 mm (+0.000 %), Z +0.00 mm (+0.000 %)"
+    },
+    {
+      "label": "Boulder_LOD2.topology.single_component",
+      "pass": true,
+      "detail": "1 connected component(s), vertex sizes [2502]"
+    },
+    {
+      "label": "Boulder_LOD2.topology.zero_non_manifold_edges",
+      "pass": true,
+      "detail": "0 of 7,500 edges have link_faces != 2 (boundary 0, wire 0, >2 faces 0)"
+    },
+    {
+      "label": "Boulder_LOD2.topology.zero_boundary_edges",
+      "pass": true,
+      "detail": "0 boundary edges"
+    },
+    {
+      "label": "Boulder_LOD2.topology.zero_wire_and_multi_face_edges",
+      "pass": true,
+      "detail": "wire 0, multi-face 0"
+    },
+    {
+      "label": "Boulder_LOD2.topology.consistent_edge_orientation",
+      "pass": true,
+      "detail": "0 edges whose two faces traverse them in the same direction"
+    },
+    {
+      "label": "Boulder_LOD2.topology.zero_non_manifold_vertices",
+      "pass": true,
+      "detail": "0 non-manifold vertices"
+    },
+    {
+      "label": "Boulder_LOD2.topology.zero_loose_vertices_and_edges",
+      "pass": true,
+      "detail": "loose vertices 0, loose edges 0"
+    },
+    {
+      "label": "Boulder_LOD2.topology.zero_degenerate_faces_and_edges",
+      "pass": true,
+      "detail": "zero-area faces 0, zero-length edges 0"
+    },
+    {
+      "label": "Boulder_LOD2.topology.outward_normals_positive_volume",
+      "pass": true,
+      "detail": "signed volume 1.884359 m3, Euler V-E+F = 2 (genus 0)"
+    },
+    {
+      "label": "Boulder_LOD2.topology.mesh_validate_clean",
+      "pass": true,
+      "detail": "mesh.validate() on a copy changed nothing: True"
+    },
+    {
+      "label": "Boulder_LOD3.exists",
+      "pass": true,
+      "detail": "type=MESH"
+    },
+    {
+      "label": "Boulder_LOD3.identity_transform",
+      "pass": true,
+      "detail": "location=(0.0, 0.0, 0.0), rotation=(0.0, 0.0, 0.0), scale=(1.0, 1.0, 1.0), parent=None, modifiers=[], matrix_world identity=True"
+    },
+    {
+      "label": "Boulder_LOD3.raw_equals_evaluated_triangles",
+      "pass": true,
+      "detail": "raw 1000 tris / 502 verts, evaluated 1000 tris / 502 verts"
+    },
+    {
+      "label": "Boulder_LOD3.triangles_within_5pct_of_target",
+      "pass": true,
+      "detail": "1,000 triangles vs target 1,000 (+0, +0.0000 %, allowed \u00b15 %)"
+    },
+    {
+      "label": "Boulder_LOD3.all_faces_triangles",
+      "pass": true,
+      "detail": "1,000 polygons == 1,000 triangles"
+    },
+    {
+      "label": "Boulder_LOD3.bbox_within_2pct_of_lod0",
+      "pass": true,
+      "detail": "dims 2.0000 x 1.5000 x 1.2000 m; delta X +0.00 mm (+0.000 %), Y +0.00 mm (+0.000 %), Z +0.00 mm (+0.000 %)"
+    },
+    {
+      "label": "Boulder_LOD3.topology.single_component",
+      "pass": true,
+      "detail": "1 connected component(s), vertex sizes [502]"
+    },
+    {
+      "label": "Boulder_LOD3.topology.zero_non_manifold_edges",
+      "pass": true,
+      "detail": "0 of 1,500 edges have link_faces != 2 (boundary 0, wire 0, >2 faces 0)"
+    },
+    {
+      "label": "Boulder_LOD3.topology.zero_boundary_edges",
+      "pass": true,
+      "detail": "0 boundary edges"
+    },
+    {
+      "label": "Boulder_LOD3.topology.zero_wire_and_multi_face_edges",
+      "pass": true,
+      "detail": "wire 0, multi-face 0"
+    },
+    {
+      "label": "Boulder_LOD3.topology.consistent_edge_orientation",
+      "pass": true,
+      "detail": "0 edges whose two faces traverse them in the same direction"
+    },
+    {
+      "label": "Boulder_LOD3.topology.zero_non_manifold_vertices",
+      "pass": true,
+      "detail": "0 non-manifold vertices"
+    },
+    {
+      "label": "Boulder_LOD3.topology.zero_loose_vertices_and_edges",
+      "pass": true,
+      "detail": "loose vertices 0, loose edges 0"
+    },
+    {
+      "label": "Boulder_LOD3.topology.zero_degenerate_faces_and_edges",
+      "pass": true,
+      "detail": "zero-area faces 0, zero-length edges 0"
+    },
+    {
+      "label": "Boulder_LOD3.topology.outward_normals_positive_volume",
+      "pass": true,
+      "detail": "signed volume 1.904663 m3, Euler V-E+F = 2 (genus 0)"
+    },
+    {
+      "label": "Boulder_LOD3.topology.mesh_validate_clean",
+      "pass": true,
+      "detail": "mesh.validate() on a copy changed nothing: True"
+    },
+    {
+      "label": "all_lods.share_identical_origin",
+      "pass": true,
+      "detail": "max transform deviation from identity across the four LODs: 0.0"
+    },
+    {
+      "label": "saved_scene.default_render_visibility",
+      "pass": true,
+      "detail": "{'Boulder_LOD0': {'hide_render': False, 'hide_viewport': False, 'display_type': 'TEXTURED'}, 'Boulder_LOD1': {'hide_render': True, 'hide_viewport': False, 'display_type': 'WIRE'}, 'Boulder_LOD2': {'hide_render': True, 'hide_viewport': False, 'display_type': 'WIRE'}, 'Boulder_LOD3': {'hide_render': True, 'hide_viewport': False, 'display_type': 'WIRE'}} (LOD0 renders by default; LOD1-3 are render-muted in the saved scene and toggled in memory by render_views.py / export_glb.py)"
+    },
+    {
+      "label": "Boulder_LOD2.single_uv_layer",
+      "pass": true,
+      "detail": "UV layers: ['UVMap']"
+    },
+    {
+      "label": "LOD2_uv.within_0_1_bounds",
+      "pass": true,
+      "detail": "UV range [[0.00629, 0.00601]] .. [[0.99247, 0.98396]], border clearance 12.3 px at 2048"
+    },
+    {
+      "label": "LOD2_uv.no_zero_area_triangles",
+      "pass": true,
+      "detail": "0 zero-area UV triangles (minimum UV area 6.769e-06)"
+    },
+    {
+      "label": "LOD2_uv.six_islands",
+      "pass": true,
+      "detail": "6 islands from 5000 triangles, faces per island [546, 708, 849, 891, 934, 1072]"
+    },
+    {
+      "label": "LOD2_uv.island_orientations_consistent",
+      "pass": true,
+      "detail": "0 triangles with non-positive signed UV area (all islands share one winding)"
+    },
+    {
+      "label": "LOD2_uv.no_overlap_at_1x1_subtexel_grid",
+      "pass": true,
+      "detail": "integer top-left rasterisation, 2048 texels, 1x1 samples per texel (2048 grid): 0 texels/sample points claimed by two triangles; coverage 54.90 %"
+    },
+    {
+      "label": "LOD2_uv.no_overlap_at_2x2_subtexel_grid",
+      "pass": true,
+      "detail": "integer top-left rasterisation, 2048 texels, 2x2 samples per texel (4096 grid): 0 texels/sample points claimed by two triangles; coverage 55.06 %"
+    },
+    {
+      "label": "LOD2_uv.no_overlap_at_4x4_subtexel_grid",
+      "pass": true,
+      "detail": "integer top-left rasterisation, 2048 texels, 4x4 samples per texel (8192 grid): 0 texels/sample points claimed by two triangles; coverage 55.13 %"
+    },
+    {
+      "label": "LOD2_uv.island_margin_at_least_8px",
+      "pass": true,
+      "detail": "minimum gap between different islands: 30 texels at 2048 (4-neighbour BFS on island labels; pack margin 0.006 FRACTION)"
+    },
+    {
+      "label": "LOD2_uv.border_clearance_at_least_8px",
+      "pass": true,
+      "detail": "closest UV coordinate to the 0..1 border: 12.32 px"
+    },
+    {
+      "label": "LOD2_uv.area_distortion_mean_within_20pct",
+      "pass": true,
+      "detail": "area distortion ratio mean 1.0208, median 1.0129, p05 0.676, p95 1.362, max 1.823"
+    },
+    {
+      "label": "LOD2_uv.area_distortion_p95_below_2x",
+      "pass": true,
+      "detail": "p95 area ratio 1.362 (linear stretch p95 1.167x)"
+    },
+    {
+      "label": "normal_map.datablock_exists",
+      "pass": true,
+      "detail": "bpy.data.images['Boulder_LOD2_Normal'] = Boulder_LOD2_Normal"
+    },
+    {
+      "label": "normal_map.datablock_is_2048x2048",
+      "pass": true,
+      "detail": "size 2048 x 2048"
+    },
+    {
+      "label": "normal_map.datablock_is_non_color",
+      "pass": true,
+      "detail": "colorspace Non-Color"
+    },
+    {
+      "label": "normal_map.datablock_points_at_saved_png",
+      "pass": true,
+      "detail": "filepath '//assets/boulder_lod2_normal_2048.png' -> /Users/zacong/Developer/sandbox/3d-blender/boulder-lods/assets/boulder_lod2_normal_2048.png"
+    },
+    {
+      "label": "normal_map.datablock_is_packed",
+      "pass": true,
+      "detail": "packed 5,108,491 bytes"
+    },
+    {
+      "label": "normal_map.file_is_2048x2048_rgb8_png",
+      "pass": true,
+      "detail": "assets/boulder_lod2_normal_2048.png: 2048 x 2048, 8-bit, PNG colour type 2 (RGB), 5,108,491 bytes"
+    },
+    {
+      "label": "normal_map.packed_matches_saved_file",
+      "pass": true,
+      "detail": "max |packed - file| over all channels: 0.000 / 255"
+    },
+    {
+      "label": "normal_map.non_trivial_variation",
+      "pass": true,
+      "detail": "std R 0.0801, std G 0.0805, std B 0.0240, mean |R-0.5|,|G-0.5| 0.0495"
+    },
+    {
+      "label": "normal_map.unit_length_normals",
+      "pass": true,
+      "detail": "|decoded normal| mean 0.9998, p01 0.9909"
+    },
+    {
+      "label": "normal_map.no_ray_miss_holes_inside_uv_coverage",
+      "pass": true,
+      "detail": "2755 of 2,302,872 covered texels (0.1196 %) sit within one 8-bit step of the (0.5, 0.5, 1.0) prefill; they form 2660 isolated 8-connected clusters (2570 singletons, largest 3 texels) -> near-flat tangent normals, no contiguous missed-ray hole"
+    },
+    {
+      "label": "normal_map.no_black_or_magenta_holes",
+      "pass": true,
+      "detail": "inside coverage: black 0, extreme magenta/green 0, B<0.5 0"
+    },
+    {
+      "label": "normal_map.valid_tangent_normals_within_coverage",
+      "pass": true,
+      "detail": "|n| p01 0.9958, fraction with |n|<0.7: 0.000000"
+    },
+    {
+      "label": "normal_map.detail_covers_surface",
+      "pass": true,
+      "detail": "within coverage std R 0.1029, std G 0.1033; 99.5 % of covered texels tilt more than 2 deg; near-flat loose fraction 0.0109"
+    },
+    {
+      "label": "LOD2.material_is_bake_material",
+      "pass": true,
+      "detail": "material slots: ['Boulder_Granite_Baked'] (expected ['Boulder_Granite_Baked'])"
+    },
+    {
+      "label": "LOD2.bake_image_node_wired_to_normal_datablock",
+      "pass": true,
+      "detail": "Image_Baked_LOD2 -> image Boulder_LOD2_Normal (colour space Non-Color)"
+    },
+    {
+      "label": "LOD2.normal_map_node_is_tangent_on_uvmap",
+      "pass": true,
+      "detail": "Normal_Map_Baked: space=TANGENT, uv_map=UVMap"
+    },
+    {
+      "label": "LOD2.normal_map_feeds_principled_normal",
+      "pass": true,
+      "detail": "links: Image_Baked_LOD2.Color -> Normal_Map_Baked.Color; traced from Principled_BSDF.Normal upstream: Bump_MicroGrain -> Normal_Map_Baked"
+    },
+    {
+      "label": "LOD2.bake_image_node_is_active",
+      "pass": true,
+      "detail": "active material node: Image_Baked_LOD2"
+    },
+    {
+      "label": "Boulder_LOD0.uses_render_granite_material",
+      "pass": true,
+      "detail": "materials: ['Boulder_Granite']"
+    },
+    {
+      "label": "Boulder_LOD1.uses_render_granite_material",
+      "pass": true,
+      "detail": "materials: ['Boulder_Granite']"
+    },
+    {
+      "label": "Boulder_LOD3.uses_render_granite_material",
+      "pass": true,
+      "detail": "materials: ['Boulder_Granite']"
+    },
+    {
+      "label": "bake_report.matches_measured_file",
+      "pass": true,
+      "detail": "bake_report: Boulder_LOD0 -> Boulder_LOD2, extrusion 0.075 m, max ray 0.15 m, bytes 5,108,491 == measured 5,108,491"
+    },
+    {
+      "label": "model_json.title",
+      "pass": true,
+      "detail": "title 'Fourfold Granite'"
+    },
+    {
+      "label": "model_json.description_length_200_320",
+      "pass": true,
+      "detail": "307 characters"
+    },
+    {
+      "label": "model_json.tags_non_empty",
+      "pass": true,
+      "detail": "tags ['LOD ladder', 'Procedural granite', 'Baked normal map', 'Game asset']"
+    },
+    {
+      "label": "model_json.shape_is_tall",
+      "pass": true,
+      "detail": "shape 'tall'"
+    },
+    {
+      "label": "model_json.accent_is_hex",
+      "pass": true,
+      "detail": "accent '#D6A461'"
+    },
+    {
+      "label": "model_json.viewer_keys_allowed",
+      "pass": true,
+      "detail": "viewer keys ['bloom', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection'] (allowed ['bloom', 'bloomThreshold', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection', 'hideNodes'])"
+    },
+    {
+      "label": "model_json.viewer_default_view_valid",
+      "pass": true,
+      "detail": "defaultView 'hero'"
+    },
+    {
+      "label": "model_json.viewer_hero_direction_valid",
+      "pass": true,
+      "detail": "heroDirection [-0.4472, 0.1736, 0.8775]"
+    },
+    {
+      "label": "model_json.heroDirection_matches_Cam_Hero",
+      "pass": true,
+      "detail": "camera direction (glTF Y-up) [-0.4471, 0.1736, 0.8775] vs heroDirection [-0.4472, 0.1736, 0.8774]: 0.008 deg apart"
+    },
+    {
+      "label": "studio.camera_Cam_Hero",
+      "pass": true,
+      "detail": "{'exists': True, 'lens_mm': 72.0, 'resolution': [1200, 1500], 'exposure': 0.0}"
+    },
+    {
+      "label": "studio.camera_Cam_Close",
+      "pass": true,
+      "detail": "{'exists': True, 'lens_mm': 85.0, 'resolution': [1600, 1000], 'exposure': 0.1}"
+    },
+    {
+      "label": "studio.camera_Cam_Lineup",
+      "pass": true,
+      "detail": "{'exists': True, 'lens_mm': 80.0, 'resolution': [1600, 1000], 'exposure': 0.0}"
+    },
+    {
+      "label": "studio.active_camera_is_Cam_Hero",
+      "pass": true,
+      "detail": "scene.camera = Cam_Hero"
+    },
+    {
+      "label": "studio.render_engine_cycles",
+      "pass": true,
+      "detail": "engine CYCLES, samples 128, denoise True, view AgX / AgX - Medium High Contrast"
+    },
+    {
+      "label": "studio.render_defaults_saved_for_production",
+      "pass": true,
+      "detail": "saved Cycles defaults: samples 128, adaptive True (threshold 0.012), denoise True (OPENIMAGEDENOISE), view AgX / AgX - Medium High Contrast"
+    },
+    {
+      "label": "studio.Cam_Hero_resolution_matches_hero_card",
+      "pass": true,
+      "detail": "Cam_Hero res 1200 x 1500"
+    },
+    {
+      "label": "studio.at_least_four_area_lights",
+      "pass": true,
+      "detail": "6 lights: [('Light_Key_Warm', 1250), ('Light_Fill_Cool', 240), ('Light_Rim_Warm', 1450), ('Light_Rim_Cool', 1050), ('Light_Top_Strip', 230), ('Light_Backdrop_Wash', 330)]"
+    },
+    {
+      "label": "studio.cyclorama_exists",
+      "pass": true,
+      "detail": "Studio_Cyclorama present"
+    },
+    {
+      "label": "render.renders/hero.png_is_1200x1500",
+      "pass": true,
+      "detail": "1200 x 1500, 1,745,802 bytes"
+    },
+    {
+      "label": "render.renders/lineup.png_is_1600x1000",
+      "pass": true,
+      "detail": "1600 x 1000, 1,424,134 bytes"
+    },
+    {
+      "label": "render.renders/closeup.png_is_1600x1000",
+      "pass": true,
+      "detail": "1600 x 1000, 2,086,479 bytes"
+    },
+    {
+      "label": "render.renders/normal_map.png_is_1600x1000",
+      "pass": true,
+      "detail": "1600 x 1000, 1,651,803 bytes"
+    },
+    {
+      "label": "thumbnail.webp_is_1200x1500",
+      "pass": true,
+      "detail": "1200 x 1500 (VP8 ), 66,352 bytes"
+    },
+    {
+      "label": "web_masters.eight_jpeg_files_exist",
+      "pass": true,
+      "detail": "8 files in assets/web/: ['boulder_lod0web_basecolor_1024.jpg', 'boulder_lod0web_normal_2048.jpg', 'boulder_lod1_basecolor_1024.jpg', 'boulder_lod1_normal_1024.jpg', 'boulder_lod2_basecolor_1024.jpg', 'boulder_lod2_normal_2048.jpg', 'boulder_lod3_basecolor_512.jpg', 'boulder_lod3_normal_1024.jpg']"
+    },
+    {
+      "label": "web_masters.slot0_resolutions",
+      "pass": true,
+      "detail": "normal 2048x2048 (710 KiB), base colour 1024x1024 (119 KiB)"
+    },
+    {
+      "label": "web_masters.slot1_resolutions",
+      "pass": true,
+      "detail": "normal 1024x1024 (227 KiB), base colour 1024x1024 (118 KiB)"
+    },
+    {
+      "label": "web_masters.slot2_resolutions",
+      "pass": true,
+      "detail": "normal 2048x2048 (726 KiB), base colour 1024x1024 (116 KiB)"
+    },
+    {
+      "label": "web_masters.slot3_resolutions",
+      "pass": true,
+      "detail": "normal 1024x1024 (228 KiB), base colour 512x512 (38 KiB)"
+    },
+    {
+      "label": "glb.valid_header_and_size",
+      "pass": true,
+      "detail": "glTF v2, 5,995,004 bytes, chunks [('JSON', 9212), ('BIN', 5985764)]"
+    },
+    {
+      "label": "glb.asset_is_gltf_2_0",
+      "pass": true,
+      "detail": "asset {'generator': 'Khronos glTF Blender I/O v5.3.43', 'version': '2.0'}"
+    },
+    {
+      "label": "glb.node_names",
+      "pass": true,
+      "detail": "nodes: ['Boulder_LOD0_Web', 'Boulder_LOD1', 'Boulder_LOD2', 'Boulder_LOD3', 'Display_Slab', 'Plaque_LOD0', 'Plaque_LOD1', 'Plaque_LOD2', 'Plaque_LOD3', 'Plinth_LOD0', 'Plinth_LOD1', 'Plinth_LOD2', 'Plinth_LOD3']"
+    },
+    {
+      "label": "glb.no_animations_cameras_lights_skins",
+      "pass": true,
+      "detail": "animations 0, cameras 0, skins 0, extensionsUsed []"
+    },
+    {
+      "label": "glb.extensions_none_required",
+      "pass": true,
+      "detail": "extensionsRequired [] (core glTF 2.0 only)"
+    },
+    {
+      "label": "glb.mesh_count_and_total_triangles",
+      "pass": true,
+      "detail": "7 meshes, 118,132 triangles total, 61,438 vertices: [('Boulder_LOD0_Web_Mesh', 92000), ('Boulder_LOD1_Mesh', 20000), ('Boulder_LOD2_Mesh', 5000), ('Boulder_LOD3_Mesh', 1000), ('Display_Slab_Mesh', 44), ('Display_Plaque_Mesh', 44), ('Display_Plinth_Mesh', 44)]"
+    },
+    {
+      "label": "glb.materials_seven_expected",
+      "pass": true,
+      "detail": "materials: ['Boulder_Rock_LOD0Web', 'Boulder_Rock_LOD1', 'Boulder_Rock_LOD2', 'Boulder_Rock_LOD3', 'Display_Slab_Graphite', 'Display_Plaque_Brass', 'Display_Plinth_Slate']"
+    },
+    {
+      "label": "glb.Boulder_LOD0_Web.triangle_count",
+      "pass": true,
+      "detail": "92,000 triangles (expected 92,000)"
+    },
+    {
+      "label": "glb.Boulder_LOD0_Web.attributes",
+      "pass": true,
+      "detail": "attributes ['NORMAL', 'POSITION', 'TANGENT', 'TEXCOORD_0']"
+    },
+    {
+      "label": "glb.Boulder_LOD0_Web.is_80k_to_120k_standin",
+      "pass": true,
+      "detail": "stand-in for the 529,200-triangle Boulder_LOD0 has 92,000 triangles (allowed 80,000-120,000)"
+    },
+    {
+      "label": "glb.Boulder_LOD0_Web.mesh_bbox_matches_lod0",
+      "pass": true,
+      "detail": "glTF Y-up mesh bounds [2.0, 1.2, 1.5] m (expected [2.0, 1.2, 1.5])"
+    },
+    {
+      "label": "glb.Boulder_LOD1.triangle_count",
+      "pass": true,
+      "detail": "20,000 triangles (expected 20,000)"
+    },
+    {
+      "label": "glb.Boulder_LOD1.attributes",
+      "pass": true,
+      "detail": "attributes ['NORMAL', 'POSITION', 'TANGENT', 'TEXCOORD_0']"
+    },
+    {
+      "label": "glb.Boulder_LOD1.mesh_bbox_matches_lod0",
+      "pass": true,
+      "detail": "glTF Y-up mesh bounds [2.0, 1.2, 1.5] m (expected [2.0, 1.2, 1.5])"
+    },
+    {
+      "label": "glb.Boulder_LOD2.triangle_count",
+      "pass": true,
+      "detail": "5,000 triangles (expected 5,000)"
+    },
+    {
+      "label": "glb.Boulder_LOD2.attributes",
+      "pass": true,
+      "detail": "attributes ['NORMAL', 'POSITION', 'TANGENT', 'TEXCOORD_0']"
+    },
+    {
+      "label": "glb.Boulder_LOD2.normal_texture_is_2048px",
+      "pass": true,
+      "detail": "normalTexture -> boulder_lod2_normal_2048 (2048 x 2048)"
+    },
+    {
+      "label": "glb.Boulder_LOD2.mesh_bbox_matches_lod0",
+      "pass": true,
+      "detail": "glTF Y-up mesh bounds [2.0, 1.2, 1.5] m (expected [2.0, 1.2, 1.5])"
+    },
+    {
+      "label": "glb.Boulder_LOD3.triangle_count",
+      "pass": true,
+      "detail": "1,000 triangles (expected 1,000)"
+    },
+    {
+      "label": "glb.Boulder_LOD3.attributes",
+      "pass": true,
+      "detail": "attributes ['NORMAL', 'POSITION', 'TANGENT', 'TEXCOORD_0']"
+    },
+    {
+      "label": "glb.Boulder_LOD3.mesh_bbox_matches_lod0",
+      "pass": true,
+      "detail": "glTF Y-up mesh bounds [2.0, 1.2, 1.5] m (expected [2.0, 1.2, 1.5])"
+    },
+    {
+      "label": "glb.boulders_offset_side_by_side_on_plinths",
+      "pass": true,
+      "detail": "glTF translations: X [-4.02, -1.34, 1.34, 4.02] (pitch 2.68 m), height Y [0.91, 0.91, 0.91, 0.91], Z [0.0, 0.0, 0.0, 0.0]"
+    },
+    {
+      "label": "glb.eight_embedded_jpeg_images",
+      "pass": true,
+      "detail": "8 images, 8 textures; boulder_lod0web_normal_2048 2048x2048 710 KiB, boulder_lod0web_basecolor_1024 1024x1024 119 KiB, boulder_lod1_normal_1024 1024x1024 227 KiB, boulder_lod1_basecolor_1024 1024x1024 118 KiB, boulder_lod2_normal_2048 2048x2048 726 KiB, boulder_lod2_basecolor_1024 1024x1024 116 KiB, boulder_lod3_normal_1024 1024x1024 228 KiB, boulder_lod3_basecolor_512 512x512 38 KiB"
+    },
+    {
+      "label": "glb.embedded_images_equal_assets_web_masters",
+      "pass": true,
+      "detail": "8 / 8 embedded image blobs are byte-identical to assets/web/*.jpg"
+    },
+    {
+      "label": "glb.web_slot0_maps_non_blank",
+      "pass": true,
+      "detail": "slot 0: normal std RGB [0.03323, 0.03379, 0.01059], base colour mean RGB [0.41087, 0.36937, 0.33006], std 0.056"
+    },
+    {
+      "label": "glb.web_slot0_basecolor_has_no_magenta_gutter",
+      "pass": true,
+      "detail": "magenta-like texels in base-colour master: 0.0000 % (gutters filled with neutral stone tone for mip safety)"
+    },
+    {
+      "label": "glb.web_slot1_maps_non_blank",
+      "pass": true,
+      "detail": "slot 1: normal std RGB [0.0589, 0.0621, 0.01927], base colour mean RGB [0.41092, 0.36921, 0.32985], std 0.055"
+    },
+    {
+      "label": "glb.web_slot1_basecolor_has_no_magenta_gutter",
+      "pass": true,
+      "detail": "magenta-like texels in base-colour master: 0.0000 % (gutters filled with neutral stone tone for mip safety)"
+    },
+    {
+      "label": "glb.web_slot2_maps_non_blank",
+      "pass": true,
+      "detail": "slot 2: normal std RGB [0.07726, 0.0781, 0.02401], base colour mean RGB [0.41051, 0.36834, 0.32885], std 0.054"
+    },
+    {
+      "label": "glb.web_slot2_basecolor_has_no_magenta_gutter",
+      "pass": true,
+      "detail": "magenta-like texels in base-colour master: 0.0000 % (gutters filled with neutral stone tone for mip safety)"
+    },
+    {
+      "label": "glb.web_slot3_maps_non_blank",
+      "pass": true,
+      "detail": "slot 3: normal std RGB [0.09017, 0.08918, 0.03076], base colour mean RGB [0.41143, 0.37074, 0.33166], std 0.056"
+    },
+    {
+      "label": "glb.web_slot3_basecolor_has_no_magenta_gutter",
+      "pass": true,
+      "detail": "magenta-like texels in base-colour master: 0.0000 % (gutters filled with neutral stone tone for mip safety)"
+    },
+    {
+      "label": "glb.budget_single_digit_mb",
+      "pass": true,
+      "detail": "5,995,004 bytes = 5.995 MB (decimal), 5.717 MiB; budget < 8,500,000 bytes"
+    },
+    {
+      "label": "glb_report.matches_readback",
+      "pass": true,
+      "detail": "glb_report.json: 5,995,004 bytes, {'nodes': 13, 'meshes': 7, 'triangles': 118132, 'vertices': 61438, 'materials': 7, 'textures': 8, 'images': 8, 'samplers': 1, 'animations': 0, 'cameras': 0, 'skins': 0} == measured 5,995,004 bytes, 118,132 tris, 13 nodes, 8 images"
+    },
+    {
+      "label": "report_json.triangle_counts_match_measured",
+      "pass": true,
+      "detail": "Boulder_LOD0 report 529200 vs measured 529200; Boulder_LOD1 report 20000 vs measured 20000; Boulder_LOD2 report 5000 vs measured 5000; Boulder_LOD3 report 1000 vs measured 1000"
+    },
+    {
+      "label": "readme.contains_audited_figures",
+      "pass": true,
+      "detail": "checked 14 tokens: ['529,200', '20,000', '5,000', '1,000', 'assets/boulder_lod2_normal_2048.png', '2048 \u00d7 2048', '5,995,004 bytes', 'Boulder_LOD0', 'Boulder_LOD1', 'Boulder_LOD2', 'Boulder_LOD3', '1200 \u00d7 1500', '1600 \u00d7 1000', '0 non-manifold edges']; missing []"
+    }
+  ]
+}

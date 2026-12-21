@@ -1,0 +1,91 @@
+{
+  "generator": "scripts/bake_normals.py",
+  "blender": "5.3.1",
+  "cycles_device": "GPU",
+  "source": "Boulder_LOD0",
+  "target": "Boulder_LOD2",
+  "target_material": "Boulder_Granite_Baked",
+  "target_image_node": "Image_Baked_LOD2",
+  "uv_layer": "UVMap",
+  "bake_type": "NORMAL",
+  "normal_space": "TANGENT",
+  "axes": {
+    "R": "POS_X",
+    "G": "POS_Y",
+    "B": "POS_Z"
+  },
+  "cage_extrusion_m": 0.075,
+  "max_ray_distance_m": 0.15,
+  "margin_px": 16,
+  "margin_type": "EXTEND",
+  "bake_seconds": 1.21,
+  "datablock": {
+    "name": "Boulder_LOD2_Normal",
+    "size": [
+      2048,
+      2048
+    ],
+    "channels": 4,
+    "alpha": true,
+    "colorspace": "Non-Color",
+    "source": "FILE",
+    "filepath": "//assets/boulder_lod2_normal_2048.png",
+    "packed": true,
+    "packed_bytes": 5108491
+  },
+  "saved_file": {
+    "path": "assets/boulder_lod2_normal_2048.png",
+    "bytes": 5108491,
+    "png_width": 2048,
+    "png_height": 2048,
+    "bit_depth": 8,
+    "png_color_type": 2
+  },
+  "stats_baked_buffer": {
+    "mean_rgb": [
+      0.5013461441541613,
+      0.500198415962533,
+      0.986251538101115
+    ],
+    "std_rgb": [
+      0.08014174474326977,
+      0.08047942925689919,
+      0.02405446778785781
+    ],
+    "min_rgb": [
+      0.0313725508749485,
+      0.05098039656877518,
+      0.5490196347236633
+    ],
+    "max_rgb": [
+      0.9647059440612793,
+      0.9568628072738647,
+      1.0
+    ],
+    "mean_xy_deviation_from_flat": 0.04953728910299526,
+    "std_xy_deviation_from_flat": 0.08031281474339129,
+    "neutral_texel_fraction": 1.9311904907226562e-05,
+    "black_texel_fraction": 0.0,
+    "magenta_texel_fraction": 0.0,
+    "blue_below_0_5_fraction": 0.0,
+    "blue_mean": 0.986251538101115
+  },
+  "stats_saved_file": {
+    "mean_rgb": [
+      0.5013461441541613,
+      0.500198415962533,
+      0.986251538101115
+    ],
+    "std_rgb": [
+      0.08014174474326977,
+      0.08047942925689919,
+      0.02405446778785781
+    ],
+    "neutral_texel_fraction": 1.9311904907226562e-05
+  },
+  "miss_estimate": {
+    "neutral_texels": 81,
+    "neutral_fraction_of_all_texels": 1.9311904907226562e-05,
+    "note": "texels left at the neutral prefill; includes gutters outside UV islands and any missed rays inside islands (coverage-aware miss rate is measured in check_scene.py)"
+  }
+}

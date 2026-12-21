@@ -1,0 +1,694 @@
+{
+  "project": "boulder-lods",
+  "generator": "scripts/build_boulder_lods.py",
+  "blender": "5.3.1",
+  "cycles_device": "GPU",
+  "seed": 20261221,
+  "requested": {
+    "high_poly_min_triangles": 500000,
+    "lod_target_triangles": {
+      "Boulder_LOD1": 20000,
+      "Boulder_LOD2": 5000,
+      "Boulder_LOD3": 1000
+    },
+    "lod_tolerance_fraction": 0.05,
+    "aabb_target_m_xyz": [
+      2.0,
+      1.5,
+      1.2
+    ],
+    "aabb_fit_tolerance_fraction": 0.02,
+    "normal_map": {
+      "source": "Boulder_LOD0",
+      "target": "Boulder_LOD2",
+      "resolution": [
+        2048,
+        2048
+      ],
+      "path": "assets/boulder_lod2_normal_2048.png",
+      "space": "tangent",
+      "colour_space": "Non-Color"
+    }
+  },
+  "origin_policy": "All four Boulder_LOD objects use the AABB centre as origin: location (0,0,0), identity rotation and unit scale; the boulder spans [-1,1] x [-0.75,0.75] x [-0.6,0.6] m.",
+  "shape": {
+    "cube_n": 210,
+    "topology": {
+      "vertices": 264602,
+      "triangles": 529200,
+      "edges": 793800
+    },
+    "base_axes_m": [
+      1.0,
+      0.76,
+      0.62
+    ],
+    "base_exponent": 3.0,
+    "macro_displacement_m": [
+      -0.10234955084918917,
+      0.08879468001060549
+    ],
+    "macro_normal_amplitude_m": 0.118,
+    "macro_medium_amplitude_m": 0.036,
+    "facet_planes": {
+      "count": 27,
+      "clipped_vertex_fraction": 0.8451599005298523,
+      "max_cut_m": 0.23424663208934193,
+      "mean_cut_on_clipped_m": 0.08462477219916391,
+      "factors": [
+        0.8587540677888935,
+        0.8636720587057581,
+        0.8706697463999802,
+        0.882236120552774,
+        0.8862382809863831,
+        0.8958501936787414,
+        0.9011795708355027,
+        0.9044064769777959,
+        0.9131133580299553,
+        0.9214148193788371,
+        0.9293265314253567,
+        0.9376187242535287,
+        0.9432068876542786,
+        0.9503334166064326,
+        0.9530272782080054,
+        0.9626794964408409,
+        0.9697584334785277,
+        0.974829096678781,
+        0.9845424806324281,
+        0.9928517882688488,
+        0.9953939498122893,
+        1.0022987011997724,
+        1.0122753066390757,
+        1.016881402977561,
+        1.0232073101178514,
+        1.0293944017639343,
+        0.935
+      ]
+    },
+    "raw_aabb_size_m": [
+      2.0193778529576307,
+      1.5206800908994844,
+      1.2969115640651168
+    ],
+    "raw_aabb_centre_m": [
+      -0.024859429888197726,
+      0.026102677771366878,
+      0.05315195348297097
+    ],
+    "aabb_normalise_scale": [
+      0.9904040479946586,
+      0.9864007617228341,
+      0.9252751176330394
+    ],
+    "final_aabb_min_m": [
+      -1.0,
+      -0.75,
+      -0.6
+    ],
+    "final_aabb_max_m": [
+      1.0,
+      0.75,
+      0.6
+    ],
+    "final_size_m": [
+      2.0,
+      1.5,
+      1.2
+    ],
+    "seconds": 2.259495973587036
+  },
+  "noise_layers_m": {
+    "medium_rough": [
+      -0.00688442770291179,
+      0.006406221611619469
+    ],
+    "medium_ridged": [
+      -0.008638791849344412,
+      0.012921635596110825
+    ],
+    "major_cracks": [
+      -0.025999999798374054,
+      -0.0
+    ],
+    "minor_cracks_and_chips": [
+      -0.009483467777728334,
+      0.009383113503954581
+    ],
+    "pits": [
+      -0.009,
+      -0.0
+    ],
+    "micro_pits": [
+      -0.003,
+      -0.0
+    ],
+    "fine_rough": [
+      -0.0028969647312244006,
+      0.0030779507857768016
+    ],
+    "grain": [
+      -0.0038122402209055306,
+      0.003898137934423048
+    ]
+  },
+  "displacement_config": {
+    "macro": {
+      "freq": 1.25,
+      "normal_amp": 0.118,
+      "octaves": 3,
+      "gain": 0.5,
+      "lacunarity": 2.03,
+      "seed_offset": 11
+    },
+    "macro_medium": {
+      "freq": 2.55,
+      "amp": 0.036,
+      "octaves": 2,
+      "gain": 0.5,
+      "seed_offset": 47
+    },
+    "facet_planes": {
+      "count": 26,
+      "seed_offset": 101,
+      "min_factor": 0.855,
+      "max_factor": 1.035,
+      "twist": 0.55,
+      "bottom_factor": 0.935
+    },
+    "warp": {
+      "freq": 1.35,
+      "amp": 0.2,
+      "seed_offset": 211
+    },
+    "medium_rough": {
+      "freq": 8.2,
+      "amp": 0.0078,
+      "octaves": 3,
+      "gain": 0.52,
+      "seed_offset": 251
+    },
+    "medium_ridged": {
+      "freq": 3.9,
+      "amp": 0.026,
+      "octaves": 3,
+      "gain": 0.52,
+      "seed_offset": 307
+    },
+    "major_cracks": {
+      "scale": 1.72,
+      "width": 0.115,
+      "depth": 0.026,
+      "fade_freq": 1.5,
+      "fade_lo": 0.44,
+      "fade_hi": 0.64,
+      "seed_offset": 401,
+      "warp": 0.21
+    },
+    "minor_cracks": {
+      "scale": 4.0,
+      "width": 0.088,
+      "depth": 0.0085,
+      "step": 0.0095,
+      "fade_freq": 2.7,
+      "fade_lo": 0.52,
+      "fade_hi": 0.7,
+      "seed_offset": 503,
+      "jitter": 0.92,
+      "warp": 0.075
+    },
+    "pits": {
+      "scale": 15.0,
+      "radius": 0.34,
+      "depth": 0.009,
+      "mask_freq": 1.9,
+      "mask_lo": 0.38,
+      "mask_hi": 0.62,
+      "seed_offset": 601
+    },
+    "micro_pits": {
+      "scale": 33.0,
+      "radius": 0.32,
+      "depth": 0.003,
+      "mask_lo": 0.38,
+      "mask_hi": 0.62,
+      "seed_offset": 701
+    },
+    "fine_rough": {
+      "freq": 29.0,
+      "amp": 0.0028,
+      "octaves": 2,
+      "gain": 0.5,
+      "seed_offset": 733
+    },
+    "grain": {
+      "freq": 21.0,
+      "amp": 0.0038,
+      "octaves": 3,
+      "gain": 0.55,
+      "seed_offset": 809
+    },
+    "grain_fine": {
+      "freq": 46.0,
+      "amp": 0.0014,
+      "seed_offset": 907
+    }
+  },
+  "lods": [
+    {
+      "index": 0,
+      "name": "Boulder_LOD0",
+      "mesh": "Boulder_LOD0_Mesh",
+      "role": "high-poly displaced reference",
+      "triangles": 529200,
+      "vertices": 264602,
+      "edges": 793800,
+      "bounds_min_m": [
+        -1.0,
+        -0.75,
+        -0.6
+      ],
+      "bounds_max_m": [
+        1.0,
+        0.75,
+        0.6
+      ],
+      "size_m": [
+        2.0,
+        1.5,
+        1.2
+      ],
+      "material": "Boulder_Granite",
+      "topology": {
+        "vertices": 264602,
+        "edges": 793800,
+        "faces": 529200,
+        "triangles": 529200,
+        "components": 1,
+        "component_vertex_sizes": [
+          264602
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "multi_face_edges": 0,
+        "inconsistent_orientation_edges": 0,
+        "non_manifold_vertices": 0,
+        "loose_vertices": 0,
+        "loose_edges": 0,
+        "degenerate_faces": 0,
+        "signed_volume_m3": 1.886932085160821,
+        "validate_clean": true
+      }
+    },
+    {
+      "index": 1,
+      "name": "Boulder_LOD1",
+      "mesh": "Boulder_LOD1_Mesh",
+      "role": "COLLAPSE decimation of Boulder_LOD0 to 20000 triangles",
+      "target_triangles": 20000,
+      "triangles": 20000,
+      "deviation_from_target_fraction": 0.0,
+      "decimate_ratio": 0.03779289493575208,
+      "post_fit": {
+        "scale": [
+          0.9996457163435591,
+          1.0000640989697631,
+          0.9996301410285316
+        ],
+        "translation_m": [
+          -0.0003720395477324237,
+          -0.0009073898641209137,
+          -8.553082152881963e-05
+        ]
+      },
+      "vertices": 10002,
+      "edges": 30000,
+      "bounds_min_m": [
+        -1.0,
+        -0.75,
+        -0.6
+      ],
+      "bounds_max_m": [
+        1.0,
+        0.75,
+        0.6
+      ],
+      "size_m": [
+        2.0,
+        1.5,
+        1.2
+      ],
+      "material": "Boulder_Granite",
+      "topology": {
+        "vertices": 10002,
+        "edges": 30000,
+        "faces": 20000,
+        "triangles": 20000,
+        "components": 1,
+        "component_vertex_sizes": [
+          10002
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "multi_face_edges": 0,
+        "inconsistent_orientation_edges": 0,
+        "non_manifold_vertices": 0,
+        "loose_vertices": 0,
+        "loose_edges": 0,
+        "degenerate_faces": 0,
+        "signed_volume_m3": 1.8855367825480842
+      },
+      "validate_clean": true
+    },
+    {
+      "index": 2,
+      "name": "Boulder_LOD2",
+      "mesh": "Boulder_LOD2_Mesh",
+      "role": "COLLAPSE decimation of Boulder_LOD0 to 5000 triangles",
+      "target_triangles": 5000,
+      "triangles": 5000,
+      "deviation_from_target_fraction": 0.0,
+      "decimate_ratio": 0.00944822373393802,
+      "post_fit": {
+        "scale": [
+          1.0006562006186965,
+          0.9985048509320548,
+          1.000033379713916
+        ],
+        "translation_m": [
+          0.0021904766335441024,
+          0.002085513337489104,
+          0.0016385267719600104
+        ]
+      },
+      "vertices": 2502,
+      "edges": 7500,
+      "bounds_min_m": [
+        -1.0,
+        -0.75,
+        -0.6
+      ],
+      "bounds_max_m": [
+        1.0,
+        0.75,
+        0.6
+      ],
+      "size_m": [
+        2.0,
+        1.5,
+        1.2
+      ],
+      "material": "Boulder_Granite_Baked",
+      "topology": {
+        "vertices": 2502,
+        "edges": 7500,
+        "faces": 5000,
+        "triangles": 5000,
+        "components": 1,
+        "component_vertex_sizes": [
+          2502
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "multi_face_edges": 0,
+        "inconsistent_orientation_edges": 0,
+        "non_manifold_vertices": 0,
+        "loose_vertices": 0,
+        "loose_edges": 0,
+        "degenerate_faces": 0,
+        "signed_volume_m3": 1.884359489238502
+      },
+      "validate_clean": true
+    },
+    {
+      "index": 3,
+      "name": "Boulder_LOD3",
+      "mesh": "Boulder_LOD3_Mesh",
+      "role": "COLLAPSE decimation of Boulder_LOD0 to 1000 triangles",
+      "target_triangles": 1000,
+      "triangles": 1000,
+      "deviation_from_target_fraction": 0.0,
+      "decimate_ratio": 0.001889644746787604,
+      "post_fit": {
+        "scale": [
+          1.0040066993559587,
+          1.0023456869340184,
+          1.0074400098198661
+        ],
+        "translation_m": [
+          0.000848879517934577,
+          0.0033442856874860575,
+          0.0022989116344421306
+        ]
+      },
+      "vertices": 502,
+      "edges": 1500,
+      "bounds_min_m": [
+        -1.0,
+        -0.75,
+        -0.6
+      ],
+      "bounds_max_m": [
+        1.0,
+        0.75,
+        0.6
+      ],
+      "size_m": [
+        2.0,
+        1.5,
+        1.2
+      ],
+      "material": "Boulder_Granite",
+      "topology": {
+        "vertices": 502,
+        "edges": 1500,
+        "faces": 1000,
+        "triangles": 1000,
+        "components": 1,
+        "component_vertex_sizes": [
+          502
+        ],
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "wire_edges": 0,
+        "multi_face_edges": 0,
+        "inconsistent_orientation_edges": 0,
+        "non_manifold_vertices": 0,
+        "loose_vertices": 0,
+        "loose_edges": 0,
+        "degenerate_faces": 0,
+        "signed_volume_m3": 1.904662836612279
+      },
+      "validate_clean": true
+    }
+  ],
+  "uv_lod2": {
+    "method": "seam-based ANGLE_BASED unwrap, 6 cube-face islands, packed",
+    "seams": "edges between faces assigned to different dominant-axis cube patches",
+    "seam_edges_marked": 295,
+    "patch_face_counts": [
+      934,
+      1072,
+      891,
+      849,
+      708,
+      546
+    ],
+    "pack": {
+      "margin_method": "FRACTION",
+      "margin": 0.006,
+      "rotate": true,
+      "shape_method": "CONCAVE"
+    },
+    "uv_layer": "UVMap"
+  },
+  "normal_map": {
+    "datablock": "Boulder_LOD2_Normal",
+    "resolution": [
+      2048,
+      2048
+    ],
+    "colour_space": "Non-Color",
+    "initial_state": "neutral (0.5, 0.5, 1.0) pending scripts/bake_normals.py",
+    "baked_file": "assets/boulder_lod2_normal_2048.png"
+  },
+  "materials": {
+    "granite": {
+      "name": "Boulder_Granite",
+      "nodes": 35,
+      "image_textures": 0
+    },
+    "granite_baked": {
+      "name": "Boulder_Granite_Baked",
+      "nodes": 37,
+      "image_texture": "Boulder_LOD2_Normal",
+      "normal_map_node": "Normal_Map_Baked",
+      "space": "TANGENT"
+    },
+    "studio_slate": {
+      "name": "Studio_Slate",
+      "nodes": 8
+    }
+  },
+  "studio": {
+    "collection": "Studio",
+    "cyclorama": "Studio_Cyclorama",
+    "floor_z_m": -0.6,
+    "pebbles": [
+      "Studio_Pebble_01",
+      "Studio_Pebble_02",
+      "Studio_Pebble_03",
+      "Studio_Pebble_04",
+      "Studio_Pebble_05",
+      "Studio_Pebble_06",
+      "Studio_Pebble_07",
+      "Studio_Pebble_08",
+      "Studio_Pebble_09"
+    ],
+    "lights": {
+      "Light_Key_Warm": {
+        "watts": 1250.0,
+        "shape": "RECTANGLE",
+        "size_m": [
+          2.0999999046325684,
+          1.600000023841858
+        ],
+        "colour": [
+          1.0,
+          0.88,
+          0.75
+        ]
+      },
+      "Light_Fill_Cool": {
+        "watts": 240.0,
+        "shape": "RECTANGLE",
+        "size_m": [
+          3.200000047683716,
+          2.4000000953674316
+        ],
+        "colour": [
+          0.58,
+          0.75,
+          1.0
+        ]
+      },
+      "Light_Rim_Warm": {
+        "watts": 1450.0,
+        "shape": "RECTANGLE",
+        "size_m": [
+          1.399999976158142,
+          1.0
+        ],
+        "colour": [
+          1.0,
+          0.74,
+          0.52
+        ]
+      },
+      "Light_Rim_Cool": {
+        "watts": 1050.0,
+        "shape": "RECTANGLE",
+        "size_m": [
+          1.2999999523162842,
+          1.100000023841858
+        ],
+        "colour": [
+          0.54,
+          0.74,
+          1.0
+        ]
+      },
+      "Light_Top_Strip": {
+        "watts": 230.0,
+        "shape": "RECTANGLE",
+        "size_m": [
+          3.200000047683716,
+          0.5
+        ],
+        "colour": [
+          1.0,
+          0.94,
+          0.86
+        ]
+      },
+      "Light_Backdrop_Wash": {
+        "watts": 330.0,
+        "shape": "RECTANGLE",
+        "size_m": [
+          4.599999904632568,
+          1.7999999523162842
+        ],
+        "colour": [
+          0.36,
+          0.52,
+          0.96
+        ]
+      }
+    },
+    "world": {
+      "colour": [
+        0.012,
+        0.017,
+        0.03
+      ],
+      "strength": 0.42
+    },
+    "cameras": {
+      "Cam_Hero": {
+        "lens_mm": 72.0,
+        "resolution": [
+          1200,
+          1500
+        ],
+        "azimuth_deg": -27.0,
+        "elevation_deg": 10.0,
+        "distance_m": 6.328706913667223,
+        "target_m": [
+          0.0,
+          0.0,
+          0.135
+        ],
+        "exposure": 0.0
+      },
+      "Cam_Close": {
+        "lens_mm": 85.0,
+        "resolution": [
+          1600,
+          1000
+        ],
+        "azimuth_deg": -20.0,
+        "elevation_deg": 23.0,
+        "distance_m": 1.78,
+        "target_m": [
+          0.2,
+          -0.6,
+          0.065
+        ],
+        "exposure": 0.1,
+        "aperture_fstop": 11.0
+      },
+      "Cam_Lineup": {
+        "lens_mm": 80.0,
+        "resolution": [
+          1600,
+          1000
+        ],
+        "azimuth_deg": -11.0,
+        "elevation_deg": 12.5,
+        "distance_m": 25.491319955396804,
+        "target_m": [
+          0.0,
+          0.0,
+          -0.1
+        ],
+        "exposure": 0.0,
+        "note": "boulders are staged on the plinth row by render_views.py in memory"
+      }
+    }
+  },
+  "timing_seconds": {
+    "build": 9.97
+  }
+}

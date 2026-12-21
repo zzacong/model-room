@@ -1,0 +1,23 @@
+{
+  "title": "Fourfold Granite",
+  "description": "One 2.0 × 1.5 × 1.2 m granite boulder ground to 529,200 triangles by layered fracture, crack and pit displacement, then decimated to 20,000, 5,000 and 1,000 triangles. A 2048 px tangent-space normal map baked from the high-poly lets the 5k LOD keep every crack; all four stand side by side on slate plinths.",
+  "tags": [
+    "LOD ladder",
+    "Procedural granite",
+    "Baked normal map",
+    "Game asset"
+  ],
+  "shape": "tall",
+  "accent": "#D6A461",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.05,
+    "bloom": 0,
+    "environmentIntensity": 0.92,
+    "heroDirection": [
+      -0.4472,
+      0.1736,
+      0.8775
+    ]
+  }
+}

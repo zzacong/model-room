@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Blender backups and autosaves
+*.blend1
+*.blend2
+*.blend3
+
+# macOS / editor noise
+.DS_Store
+*.swp
+*.swo
+*~
+
+# scratch output
+scratch/

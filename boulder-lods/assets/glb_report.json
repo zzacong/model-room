@@ -1,0 +1,1666 @@
+{
+  "generator": "scripts/export_glb.py",
+  "file": "model.glb",
+  "bytes": 5995004,
+  "megabytes_decimal": 5.995,
+  "megabytes_binary": 5.717,
+  "max_budget_bytes": 8500000,
+  "header": {
+    "magic": "glTF",
+    "version": 2,
+    "declared_length": 5995004,
+    "length_matches_file": true,
+    "chunks": [
+      {
+        "type": "JSON",
+        "length": 9212
+      },
+      {
+        "type": "BIN",
+        "length": 5985764
+      }
+    ]
+  },
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v5.3.43",
+    "version": "2.0"
+  },
+  "extensionsUsed": [],
+  "extensionsRequired": [],
+  "scene_count": 1,
+  "scene_roots": [
+    "Boulder_LOD0_Web",
+    "Boulder_LOD1",
+    "Boulder_LOD2",
+    "Boulder_LOD3",
+    "Display_Slab",
+    "Plaque_LOD0",
+    "Plaque_LOD1",
+    "Plaque_LOD2",
+    "Plaque_LOD3",
+    "Plinth_LOD0",
+    "Plinth_LOD1",
+    "Plinth_LOD2",
+    "Plinth_LOD3"
+  ],
+  "counts": {
+    "nodes": 13,
+    "meshes": 7,
+    "triangles": 118132,
+    "vertices": 61438,
+    "materials": 7,
+    "textures": 8,
+    "images": 8,
+    "samplers": 1,
+    "animations": 0,
+    "cameras": 0,
+    "skins": 0
+  },
+  "bounds_y_up_m": {
+    "min": [
+      -5.4,
+      0.0,
+      -1.15
+    ],
+    "max": [
+      5.4,
+      1.51,
+      1.15
+    ]
+  },
+  "bounds_y_up_size_m": [
+    10.8,
+    1.51,
+    2.3
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "name": "Boulder_LOD0_Web",
+      "mesh": 0,
+      "mesh_name": "Boulder_LOD0_Web_Mesh",
+      "translation": [
+        -4.02,
+        0.91,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 92000,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        -5.02,
+        0.31,
+        -0.75
+      ],
+      "y_up_world_bounds_max": [
+        -3.02,
+        1.51,
+        0.75
+      ],
+      "normal_map": "boulder_lod0web_normal_2048",
+      "base_color_map": "boulder_lod0web_basecolor_1024"
+    },
+    {
+      "index": 1,
+      "name": "Boulder_LOD1",
+      "mesh": 1,
+      "mesh_name": "Boulder_LOD1_Mesh",
+      "translation": [
+        -1.34,
+        0.91,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 20000,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        -2.34,
+        0.31,
+        -0.75
+      ],
+      "y_up_world_bounds_max": [
+        -0.34,
+        1.51,
+        0.75
+      ],
+      "normal_map": "boulder_lod1_normal_1024",
+      "base_color_map": "boulder_lod1_basecolor_1024"
+    },
+    {
+      "index": 2,
+      "name": "Boulder_LOD2",
+      "mesh": 2,
+      "mesh_name": "Boulder_LOD2_Mesh",
+      "translation": [
+        1.34,
+        0.91,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 5000,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        0.34,
+        0.31,
+        -0.75
+      ],
+      "y_up_world_bounds_max": [
+        2.34,
+        1.51,
+        0.75
+      ],
+      "normal_map": "boulder_lod2_normal_2048",
+      "base_color_map": "boulder_lod2_basecolor_1024"
+    },
+    {
+      "index": 3,
+      "name": "Boulder_LOD3",
+      "mesh": 3,
+      "mesh_name": "Boulder_LOD3_Mesh",
+      "translation": [
+        4.02,
+        0.91,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 1000,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        3.02,
+        0.31,
+        -0.75
+      ],
+      "y_up_world_bounds_max": [
+        5.02,
+        1.51,
+        0.75
+      ],
+      "normal_map": "boulder_lod3_normal_1024",
+      "base_color_map": "boulder_lod3_basecolor_512"
+    },
+    {
+      "index": 4,
+      "name": "Display_Slab",
+      "mesh": 4,
+      "mesh_name": "Display_Slab_Mesh",
+      "translation": [
+        0,
+        0.035,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 44,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        -5.4,
+        0.0,
+        -1.15
+      ],
+      "y_up_world_bounds_max": [
+        5.4,
+        0.07,
+        1.15
+      ]
+    },
+    {
+      "index": 5,
+      "name": "Plaque_LOD0",
+      "mesh": 5,
+      "mesh_name": "Display_Plaque_Mesh",
+      "translation": [
+        -4.02,
+        0.1756,
+        0.894
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 44,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        -4.2,
+        0.1331,
+        0.888
+      ],
+      "y_up_world_bounds_max": [
+        -3.84,
+        0.2181,
+        0.9
+      ]
+    },
+    {
+      "index": 6,
+      "name": "Plaque_LOD1",
+      "mesh": 5,
+      "mesh_name": "Display_Plaque_Mesh",
+      "translation": [
+        -1.34,
+        0.1756,
+        0.894
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 44,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        -1.52,
+        0.1331,
+        0.888
+      ],
+      "y_up_world_bounds_max": [
+        -1.16,
+        0.2181,
+        0.9
+      ]
+    },
+    {
+      "index": 7,
+      "name": "Plaque_LOD2",
+      "mesh": 5,
+      "mesh_name": "Display_Plaque_Mesh",
+      "translation": [
+        1.34,
+        0.1756,
+        0.894
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 44,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        1.16,
+        0.1331,
+        0.888
+      ],
+      "y_up_world_bounds_max": [
+        1.52,
+        0.2181,
+        0.9
+      ]
+    },
+    {
+      "index": 8,
+      "name": "Plaque_LOD3",
+      "mesh": 5,
+      "mesh_name": "Display_Plaque_Mesh",
+      "translation": [
+        4.02,
+        0.1756,
+        0.894
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 44,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        3.84,
+        0.1331,
+        0.888
+      ],
+      "y_up_world_bounds_max": [
+        4.2,
+        0.2181,
+        0.9
+      ]
+    },
+    {
+      "index": 9,
+      "name": "Plinth_LOD0",
+      "mesh": 6,
+      "mesh_name": "Display_Plinth_Mesh",
+      "translation": [
+        -4.02,
+        0.19,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 44,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        -5.14,
+        0.07,
+        -0.89
+      ],
+      "y_up_world_bounds_max": [
+        -2.9,
+        0.31,
+        0.89
+      ]
+    },
+    {
+      "index": 10,
+      "name": "Plinth_LOD1",
+      "mesh": 6,
+      "mesh_name": "Display_Plinth_Mesh",
+      "translation": [
+        -1.34,
+        0.19,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 44,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        -2.46,
+        0.07,
+        -0.89
+      ],
+      "y_up_world_bounds_max": [
+        -0.22,
+        0.31,
+        0.89
+      ]
+    },
+    {
+      "index": 11,
+      "name": "Plinth_LOD2",
+      "mesh": 6,
+      "mesh_name": "Display_Plinth_Mesh",
+      "translation": [
+        1.34,
+        0.19,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 44,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        0.22,
+        0.07,
+        -0.89
+      ],
+      "y_up_world_bounds_max": [
+        2.46,
+        0.31,
+        0.89
+      ]
+    },
+    {
+      "index": 12,
+      "name": "Plinth_LOD3",
+      "mesh": 6,
+      "mesh_name": "Display_Plinth_Mesh",
+      "translation": [
+        4.02,
+        0.19,
+        0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "triangles": 44,
+      "has_children": false,
+      "y_up_world_bounds_min": [
+        2.9,
+        0.07,
+        -0.89
+      ],
+      "y_up_world_bounds_max": [
+        5.14,
+        0.31,
+        0.89
+      ]
+    }
+  ],
+  "meshes": [
+    {
+      "index": 0,
+      "name": "Boulder_LOD0_Web_Mesh",
+      "primitives": [
+        {
+          "mode": 4,
+          "material": 0,
+          "material_name": "Boulder_Rock_LOD0Web",
+          "triangles": 92000,
+          "vertices": 47160,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "position_accessor": {
+            "count": 47160,
+            "type": "VEC3",
+            "componentType": 5126,
+            "min": [
+              -1,
+              -0.6000000238418579,
+              -0.75
+            ],
+            "max": [
+              1,
+              0.6000000238418579,
+              0.75
+            ],
+            "byte_offset": 0,
+            "byte_length": 565920
+          },
+          "index_component_type": 5123
+        }
+      ],
+      "triangles": 92000,
+      "vertices": 47160
+    },
+    {
+      "index": 1,
+      "name": "Boulder_LOD1_Mesh",
+      "primitives": [
+        {
+          "mode": 4,
+          "material": 1,
+          "material_name": "Boulder_Rock_LOD1",
+          "triangles": 20000,
+          "vertices": 10557,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "position_accessor": {
+            "count": 10557,
+            "type": "VEC3",
+            "componentType": 5126,
+            "min": [
+              -1,
+              -0.6000000238418579,
+              -0.75
+            ],
+            "max": [
+              1,
+              0.6000000238418579,
+              0.75
+            ],
+            "byte_offset": 3663924,
+            "byte_length": 126684
+          },
+          "index_component_type": 5123
+        }
+      ],
+      "triangles": 20000,
+      "vertices": 10557
+    },
+    {
+      "index": 2,
+      "name": "Boulder_LOD2_Mesh",
+      "primitives": [
+        {
+          "mode": 4,
+          "material": 2,
+          "material_name": "Boulder_Rock_LOD2",
+          "triangles": 5000,
+          "vertices": 2801,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "position_accessor": {
+            "count": 2801,
+            "type": "VEC3",
+            "componentType": 5126,
+            "min": [
+              -1,
+              -0.6000000238418579,
+              -0.75
+            ],
+            "max": [
+              1,
+              0.6000000238418579,
+              0.75
+            ],
+            "byte_offset": 4643528,
+            "byte_length": 33612
+          },
+          "index_component_type": 5123
+        }
+      ],
+      "triangles": 5000,
+      "vertices": 2801
+    },
+    {
+      "index": 3,
+      "name": "Boulder_LOD3_Mesh",
+      "primitives": [
+        {
+          "mode": 4,
+          "material": 3,
+          "material_name": "Boulder_Rock_LOD3",
+          "triangles": 1000,
+          "vertices": 632,
+          "attributes": [
+            "NORMAL",
+            "POSITION",
+            "TANGENT",
+            "TEXCOORD_0"
+          ],
+          "position_accessor": {
+            "count": 632,
+            "type": "VEC3",
+            "componentType": 5126,
+            "min": [
+              -1,
+              -0.6000000238418579,
+              -0.75
+            ],
+            "max": [
+              1,
+              0.6000000238418579,
+              0.75
+            ],
+            "byte_offset": 5670156,
+            "byte_length": 7584
+          },
+          "index_component_type": 5123
+        }
+      ],
+      "triangles": 1000,
+      "vertices": 632
+    },
+    {
+      "index": 4,
+      "name": "Display_Slab_Mesh",
+      "primitives": [
+        {
+          "mode": 4,
+          "material": 4,
+          "material_name": "Display_Slab_Graphite",
+          "triangles": 44,
+          "vertices": 96,
+          "attributes": [
+            "NORMAL",
+            "POSITION"
+          ],
+          "position_accessor": {
+            "count": 96,
+            "type": "VEC3",
+            "componentType": 5126,
+            "min": [
+              -5.400000095367432,
+              -0.03500000014901161,
+              -1.149999976158142
+            ],
+            "max": [
+              5.400000095367432,
+              0.03500000014901161,
+              1.149999976158142
+            ],
+            "byte_offset": 5978588,
+            "byte_length": 1152
+          },
+          "index_component_type": 5123
+        }
+      ],
+      "triangles": 44,
+      "vertices": 96
+    },
+    {
+      "index": 5,
+      "name": "Display_Plaque_Mesh",
+      "primitives": [
+        {
+          "mode": 4,
+          "material": 5,
+          "material_name": "Display_Plaque_Brass",
+          "triangles": 44,
+          "vertices": 96,
+          "attributes": [
+            "NORMAL",
+            "POSITION"
+          ],
+          "position_accessor": {
+            "count": 96,
+            "type": "VEC3",
+            "componentType": 5126,
+            "min": [
+              -0.18000000715255737,
+              -0.042500000447034836,
+              -0.006000000052154064
+            ],
+            "max": [
+              0.18000000715255737,
+              0.042500000447034836,
+              0.006000000052154064
+            ],
+            "byte_offset": 5981156,
+            "byte_length": 1152
+          },
+          "index_component_type": 5123
+        }
+      ],
+      "triangles": 44,
+      "vertices": 96
+    },
+    {
+      "index": 6,
+      "name": "Display_Plinth_Mesh",
+      "primitives": [
+        {
+          "mode": 4,
+          "material": 6,
+          "material_name": "Display_Plinth_Slate",
+          "triangles": 44,
+          "vertices": 96,
+          "attributes": [
+            "NORMAL",
+            "POSITION"
+          ],
+          "position_accessor": {
+            "count": 96,
+            "type": "VEC3",
+            "componentType": 5126,
+            "min": [
+              -1.1200000047683716,
+              -0.11999999731779099,
+              -0.8899999856948853
+            ],
+            "max": [
+              1.1200000047683716,
+              0.11999999731779099,
+              0.8899999856948853
+            ],
+            "byte_offset": 5983460,
+            "byte_length": 1152
+          },
+          "index_component_type": 5123
+        }
+      ],
+      "triangles": 44,
+      "vertices": 96
+    }
+  ],
+  "materials": [
+    {
+      "index": 0,
+      "name": "Boulder_Rock_LOD0Web",
+      "baseColorFactor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseColorTexture": {
+        "texture": 1,
+        "image": "boulder_lod0web_basecolor_1024",
+        "texCoord": 0,
+        "scale": 1.0
+      },
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8600000143051147,
+      "metallicRoughnessTexture": null,
+      "normalTexture": {
+        "texture": 0,
+        "image": "boulder_lod0web_normal_2048",
+        "texCoord": 0,
+        "scale": 1.0
+      },
+      "occlusionTexture": null,
+      "emissiveTexture": null,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "extensions": {}
+    },
+    {
+      "index": 1,
+      "name": "Boulder_Rock_LOD1",
+      "baseColorFactor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseColorTexture": {
+        "texture": 3,
+        "image": "boulder_lod1_basecolor_1024",
+        "texCoord": 0,
+        "scale": 1.0
+      },
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8600000143051147,
+      "metallicRoughnessTexture": null,
+      "normalTexture": {
+        "texture": 2,
+        "image": "boulder_lod1_normal_1024",
+        "texCoord": 0,
+        "scale": 1.0
+      },
+      "occlusionTexture": null,
+      "emissiveTexture": null,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "extensions": {}
+    },
+    {
+      "index": 2,
+      "name": "Boulder_Rock_LOD2",
+      "baseColorFactor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseColorTexture": {
+        "texture": 5,
+        "image": "boulder_lod2_basecolor_1024",
+        "texCoord": 0,
+        "scale": 1.0
+      },
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8600000143051147,
+      "metallicRoughnessTexture": null,
+      "normalTexture": {
+        "texture": 4,
+        "image": "boulder_lod2_normal_2048",
+        "texCoord": 0,
+        "scale": 1.0
+      },
+      "occlusionTexture": null,
+      "emissiveTexture": null,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "extensions": {}
+    },
+    {
+      "index": 3,
+      "name": "Boulder_Rock_LOD3",
+      "baseColorFactor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "baseColorTexture": {
+        "texture": 7,
+        "image": "boulder_lod3_basecolor_512",
+        "texCoord": 0,
+        "scale": 1.0
+      },
+      "metallicFactor": 0,
+      "roughnessFactor": 0.8600000143051147,
+      "metallicRoughnessTexture": null,
+      "normalTexture": {
+        "texture": 6,
+        "image": "boulder_lod3_normal_1024",
+        "texCoord": 0,
+        "scale": 1.0
+      },
+      "occlusionTexture": null,
+      "emissiveTexture": null,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "extensions": {}
+    },
+    {
+      "index": 4,
+      "name": "Display_Slab_Graphite",
+      "baseColorFactor": [
+        0.009999999776482582,
+        0.012000000104308128,
+        0.017999999225139618,
+        1
+      ],
+      "baseColorTexture": null,
+      "metallicFactor": 0,
+      "roughnessFactor": 0.5,
+      "metallicRoughnessTexture": null,
+      "normalTexture": null,
+      "occlusionTexture": null,
+      "emissiveTexture": null,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "extensions": {}
+    },
+    {
+      "index": 5,
+      "name": "Display_Plaque_Brass",
+      "baseColorFactor": [
+        0.7200000286102295,
+        0.5,
+        0.20000000298023224,
+        1
+      ],
+      "baseColorTexture": null,
+      "metallicFactor": 1.0,
+      "roughnessFactor": 0.3400000035762787,
+      "metallicRoughnessTexture": null,
+      "normalTexture": null,
+      "occlusionTexture": null,
+      "emissiveTexture": null,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "extensions": {}
+    },
+    {
+      "index": 6,
+      "name": "Display_Plinth_Slate",
+      "baseColorFactor": [
+        0.01600000075995922,
+        0.01899999938905239,
+        0.027000000700354576,
+        1
+      ],
+      "baseColorTexture": null,
+      "metallicFactor": 0,
+      "roughnessFactor": 0.41999998688697815,
+      "metallicRoughnessTexture": null,
+      "normalTexture": null,
+      "occlusionTexture": null,
+      "emissiveTexture": null,
+      "emissiveFactor": [
+        0,
+        0,
+        0
+      ],
+      "alphaMode": "OPAQUE",
+      "doubleSided": false,
+      "extensions": {}
+    }
+  ],
+  "textures": [
+    {
+      "index": 0,
+      "source": 0,
+      "image_name": "boulder_lod0web_normal_2048",
+      "sampler": 0
+    },
+    {
+      "index": 1,
+      "source": 1,
+      "image_name": "boulder_lod0web_basecolor_1024",
+      "sampler": 0
+    },
+    {
+      "index": 2,
+      "source": 2,
+      "image_name": "boulder_lod1_normal_1024",
+      "sampler": 0
+    },
+    {
+      "index": 3,
+      "source": 3,
+      "image_name": "boulder_lod1_basecolor_1024",
+      "sampler": 0
+    },
+    {
+      "index": 4,
+      "source": 4,
+      "image_name": "boulder_lod2_normal_2048",
+      "sampler": 0
+    },
+    {
+      "index": 5,
+      "source": 5,
+      "image_name": "boulder_lod2_basecolor_1024",
+      "sampler": 0
+    },
+    {
+      "index": 6,
+      "source": 6,
+      "image_name": "boulder_lod3_normal_1024",
+      "sampler": 0
+    },
+    {
+      "index": 7,
+      "source": 7,
+      "image_name": "boulder_lod3_basecolor_512",
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "index": 0,
+      "name": "boulder_lod0web_normal_2048",
+      "mimeType": "image/jpeg",
+      "kind": "jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 726714,
+      "bufferView": 5
+    },
+    {
+      "index": 1,
+      "name": "boulder_lod0web_basecolor_1024",
+      "mimeType": "image/jpeg",
+      "kind": "jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 121527,
+      "bufferView": 6
+    },
+    {
+      "index": 2,
+      "name": "boulder_lod1_normal_1024",
+      "mimeType": "image/jpeg",
+      "kind": "jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 232273,
+      "bufferView": 12
+    },
+    {
+      "index": 3,
+      "name": "boulder_lod1_basecolor_1024",
+      "mimeType": "image/jpeg",
+      "kind": "jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 120591,
+      "bufferView": 13
+    },
+    {
+      "index": 4,
+      "name": "boulder_lod2_normal_2048",
+      "mimeType": "image/jpeg",
+      "kind": "jpeg",
+      "width": 2048,
+      "height": 2048,
+      "bytes": 743806,
+      "bufferView": 19
+    },
+    {
+      "index": 5,
+      "name": "boulder_lod2_basecolor_1024",
+      "mimeType": "image/jpeg",
+      "kind": "jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 118370,
+      "bufferView": 20
+    },
+    {
+      "index": 6,
+      "name": "boulder_lod3_normal_1024",
+      "mimeType": "image/jpeg",
+      "kind": "jpeg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 233330,
+      "bufferView": 26
+    },
+    {
+      "index": 7,
+      "name": "boulder_lod3_basecolor_512",
+      "mimeType": "image/jpeg",
+      "kind": "jpeg",
+      "width": 512,
+      "height": 512,
+      "bytes": 38762,
+      "bufferView": 27
+    }
+  ],
+  "boulder_nodes_by_x": [
+    {
+      "name": "Boulder_LOD0_Web",
+      "x": -4.02,
+      "y_up_translation": [
+        -4.02,
+        0.91,
+        0
+      ],
+      "triangles": 92000
+    },
+    {
+      "name": "Boulder_LOD1",
+      "x": -1.34,
+      "y_up_translation": [
+        -1.34,
+        0.91,
+        0
+      ],
+      "triangles": 20000
+    },
+    {
+      "name": "Boulder_LOD2",
+      "x": 1.34,
+      "y_up_translation": [
+        1.34,
+        0.91,
+        0
+      ],
+      "triangles": 5000
+    },
+    {
+      "name": "Boulder_LOD3",
+      "x": 4.02,
+      "y_up_translation": [
+        4.02,
+        0.91,
+        0
+      ],
+      "triangles": 1000
+    }
+  ],
+  "display_nodes": [
+    "Display_Slab",
+    "Plaque_LOD0",
+    "Plaque_LOD1",
+    "Plaque_LOD2",
+    "Plaque_LOD3",
+    "Plinth_LOD0",
+    "Plinth_LOD1",
+    "Plinth_LOD2",
+    "Plinth_LOD3"
+  ],
+  "presentation_note": "The GLB is a viewer diorama: four presentation copies sit on plinths along +X. Boulder_LOD0_Web is a 92,000-triangle stand-in for the 529,200-triangle Boulder_LOD0 saved in scene.blend; the GLB boulders are offset from the shared scene origin on purpose.",
+  "layout": {
+    "plinth_pitch_m": 2.68,
+    "x_centres_m": [
+      -4.0200000000000005,
+      -1.34,
+      1.34,
+      4.0200000000000005
+    ],
+    "slab_size_m": [
+      10.8,
+      2.3,
+      0.07
+    ],
+    "plinth_size_m": [
+      2.24,
+      1.78,
+      0.24
+    ],
+    "boulder_centre_z_m": 0.9099999999999999,
+    "plinth_material": "Display_Plinth_Slate",
+    "plaque_material": "Display_Plaque_Brass",
+    "slab_material": "Display_Slab_Graphite"
+  },
+  "slots": [
+    {
+      "slot": 0,
+      "node": "Boulder_LOD0_Web",
+      "mesh": "Boulder_LOD0_Web_Mesh",
+      "source": "Boulder_LOD0",
+      "decimation": {
+        "from": "Boulder_LOD0",
+        "source_triangles": 529200,
+        "target_triangles": 92000,
+        "triangles": 92000,
+        "post_fit": {
+          "scale": [
+            1.0001869252982303,
+            0.9998277722441086,
+            0.9991841818427802
+          ],
+          "translation_m": [
+            -0.00018692529823020703,
+            -1.4928391989895653e-05,
+            -0.0001521060705439127
+          ]
+        }
+      },
+      "triangles": 92000,
+      "vertices": 46002,
+      "uv": {
+        "method": "seam-based ANGLE_BASED unwrap, 6 cube-face islands, packed",
+        "seams": "edges between faces assigned to different dominant-axis cube patches",
+        "seam_edges_marked": 1154,
+        "patch_face_counts": [
+          17350,
+          19947,
+          16641,
+          15409,
+          12666,
+          9987
+        ],
+        "pack": {
+          "margin_method": "FRACTION",
+          "margin": 0.006,
+          "rotate": true,
+          "shape_method": "CONCAVE"
+        },
+        "uv_layer": "UVMap"
+      },
+      "normal_bake": {
+        "size": [
+          2048,
+          2048
+        ],
+        "cage_extrusion_m": 0.035,
+        "max_ray_distance_m": 0.07,
+        "seconds": 1.62,
+        "buffer_stats": {
+          "mean_rgb": [
+            0.5008656134158631,
+            0.5008475431515635,
+            0.9971243588570076
+          ],
+          "std_rgb": [
+            0.037859207373819856,
+            0.0383015533960872,
+            0.005659796134807244
+          ],
+          "min_rgb": [
+            0.062745101749897,
+            0.01568627543747425,
+            0.29019609093666077
+          ],
+          "max_rgb": [
+            0.988235354423523,
+            0.988235354423523,
+            1.0
+          ],
+          "neutral_prefill_texel_fraction": 9.369850158691406e-05,
+          "blue_below_0_5_fraction": 5.0067901611328125e-06,
+          "note": "neutral_prefill counts texels still at the (0.5, 0.5, 1.0) prefill after margin extension (gutters + any misses)"
+        },
+        "master": {
+          "path": "/Users/zacong/Developer/sandbox/3d-blender/boulder-lods/assets/web/boulder_lod0web_normal_2048.jpg",
+          "relpath": "assets/web/boulder_lod0web_normal_2048.jpg",
+          "bytes": 726714,
+          "width": 2048,
+          "height": 2048,
+          "quality": 90
+        }
+      },
+      "basecolor_bake": {
+        "size": [
+          1024,
+          1024
+        ],
+        "cage_extrusion_m": 0.035,
+        "max_ray_distance_m": 0.07,
+        "seconds": 0.72,
+        "sentinel_gutter_texel_fraction_of_atlas": 0.2955150604248047,
+        "gutter_fill_srgb": [
+          0.4,
+          0.34,
+          0.3
+        ],
+        "master": {
+          "path": "/Users/zacong/Developer/sandbox/3d-blender/boulder-lods/assets/web/boulder_lod0web_basecolor_1024.jpg",
+          "relpath": "assets/web/boulder_lod0web_basecolor_1024.jpg",
+          "bytes": 121527,
+          "width": 1024,
+          "height": 1024,
+          "quality": 90
+        },
+        "island_buffer_stats_srgb": {
+          "mean": [
+            0.41699665784835815,
+            0.38151979446411133,
+            0.3442005217075348
+          ],
+          "std": [
+            0.06542593985795975,
+            0.062475889921188354,
+            0.057964254170656204
+          ],
+          "p99": [
+            0.5607843399047852,
+            0.5254902243614197,
+            0.4784314036369324
+          ]
+        },
+        "note": "unbaked texels were detected with a magenta sentinel, measured, then filled with the neutral stone gutter colour before JPEG encoding; misses inside islands are measured against the rasterised UV coverage in check_scene.py"
+      }
+    },
+    {
+      "slot": 1,
+      "node": "Boulder_LOD1",
+      "mesh": "Boulder_LOD1_Mesh",
+      "source": "Boulder_LOD1",
+      "triangles": 20000,
+      "vertices": 10002,
+      "uv": {
+        "method": "seam-based ANGLE_BASED unwrap, 6 cube-face islands, packed",
+        "seams": "edges between faces assigned to different dominant-axis cube patches",
+        "seam_edges_marked": 551,
+        "patch_face_counts": [
+          3715,
+          4275,
+          3648,
+          3397,
+          2763,
+          2202
+        ],
+        "pack": {
+          "margin_method": "FRACTION",
+          "margin": 0.006,
+          "rotate": true,
+          "shape_method": "CONCAVE"
+        },
+        "uv_layer": "UVMap"
+      },
+      "normal_bake": {
+        "size": [
+          1024,
+          1024
+        ],
+        "cage_extrusion_m": 0.05,
+        "max_ray_distance_m": 0.1,
+        "seconds": 0.77,
+        "buffer_stats": {
+          "mean_rgb": [
+            0.5013826695292138,
+            0.5010969972681991,
+            0.9907572810872125
+          ],
+          "std_rgb": [
+            0.06459141656396374,
+            0.06715530390006244,
+            0.015967578717421067
+          ],
+          "min_rgb": [
+            0.0784313753247261,
+            0.07450980693101883,
+            0.21176472306251526
+          ],
+          "max_rgb": [
+            0.8980392813682556,
+            0.9411765336990356,
+            1.0
+          ],
+          "neutral_prefill_texel_fraction": 9.441375732421875e-05,
+          "blue_below_0_5_fraction": 3.814697265625e-06,
+          "note": "neutral_prefill counts texels still at the (0.5, 0.5, 1.0) prefill after margin extension (gutters + any misses)"
+        },
+        "master": {
+          "path": "/Users/zacong/Developer/sandbox/3d-blender/boulder-lods/assets/web/boulder_lod1_normal_1024.jpg",
+          "relpath": "assets/web/boulder_lod1_normal_1024.jpg",
+          "bytes": 232273,
+          "width": 1024,
+          "height": 1024,
+          "quality": 90
+        }
+      },
+      "basecolor_bake": {
+        "size": [
+          1024,
+          1024
+        ],
+        "cage_extrusion_m": 0.05,
+        "max_ray_distance_m": 0.1,
+        "seconds": 0.7,
+        "sentinel_gutter_texel_fraction_of_atlas": 0.3070697784423828,
+        "gutter_fill_srgb": [
+          0.4,
+          0.34,
+          0.3
+        ],
+        "master": {
+          "path": "/Users/zacong/Developer/sandbox/3d-blender/boulder-lods/assets/web/boulder_lod1_basecolor_1024.jpg",
+          "relpath": "assets/web/boulder_lod1_basecolor_1024.jpg",
+          "bytes": 120591,
+          "width": 1024,
+          "height": 1024,
+          "quality": 90
+        },
+        "island_buffer_stats_srgb": {
+          "mean": [
+            0.41740167140960693,
+            0.381957083940506,
+            0.34463953971862793
+          ],
+          "std": [
+            0.06522666662931442,
+            0.06230274960398674,
+            0.05781501904129982
+          ],
+          "p99": [
+            0.5607843399047852,
+            0.5254902243614197,
+            0.48235297203063965
+          ]
+        },
+        "note": "unbaked texels were detected with a magenta sentinel, measured, then filled with the neutral stone gutter colour before JPEG encoding; misses inside islands are measured against the rasterised UV coverage in check_scene.py"
+      }
+    },
+    {
+      "slot": 2,
+      "node": "Boulder_LOD2",
+      "mesh": "Boulder_LOD2_Mesh",
+      "source": "Boulder_LOD2",
+      "triangles": 5000,
+      "vertices": 2502,
+      "uv": {
+        "layer": "UVMap",
+        "source": "saved Boulder_LOD2 UVMap (seam-based six-island unwrap from build_boulder_lods.py)"
+      },
+      "normal_bake": {
+        "size": [
+          2048,
+          2048
+        ],
+        "source": "assets/boulder_lod2_normal_2048.png",
+        "source_stats": {
+          "mean": [
+            0.5013461441541613,
+            0.500198415962533,
+            0.986251538101115
+          ],
+          "std": [
+            0.08014174474326977,
+            0.08047942925689919,
+            0.02405446778785781
+          ],
+          "min": [
+            0.0313725508749485,
+            0.05098039656877518,
+            0.5490196347236633
+          ],
+          "max": [
+            0.9647059440612793,
+            0.9568628072738647,
+            1.0
+          ]
+        },
+        "master": {
+          "path": "/Users/zacong/Developer/sandbox/3d-blender/boulder-lods/assets/web/boulder_lod2_normal_2048.jpg",
+          "relpath": "assets/web/boulder_lod2_normal_2048.jpg",
+          "bytes": 743806,
+          "width": 2048,
+          "height": 2048,
+          "quality": 90
+        }
+      },
+      "basecolor_bake": {
+        "size": [
+          1024,
+          1024
+        ],
+        "cage_extrusion_m": 0.075,
+        "max_ray_distance_m": 0.15,
+        "seconds": 0.69,
+        "sentinel_gutter_texel_fraction_of_atlas": 0.3326692581176758,
+        "gutter_fill_srgb": [
+          0.4,
+          0.34,
+          0.3
+        ],
+        "master": {
+          "path": "/Users/zacong/Developer/sandbox/3d-blender/boulder-lods/assets/web/boulder_lod2_basecolor_1024.jpg",
+          "relpath": "assets/web/boulder_lod2_basecolor_1024.jpg",
+          "bytes": 118370,
+          "width": 1024,
+          "height": 1024,
+          "quality": 90
+        },
+        "island_buffer_stats_srgb": {
+          "mean": [
+            0.41762080788612366,
+            0.382229208946228,
+            0.3449351489543915
+          ],
+          "std": [
+            0.06521008163690567,
+            0.062236230820417404,
+            0.05771005526185036
+          ],
+          "p99": [
+            0.5607843399047852,
+            0.5254902243614197,
+            0.4784314036369324
+          ]
+        },
+        "note": "unbaked texels were detected with a magenta sentinel, measured, then filled with the neutral stone gutter colour before JPEG encoding; misses inside islands are measured against the rasterised UV coverage in check_scene.py"
+      }
+    },
+    {
+      "slot": 3,
+      "node": "Boulder_LOD3",
+      "mesh": "Boulder_LOD3_Mesh",
+      "source": "Boulder_LOD3",
+      "triangles": 1000,
+      "vertices": 502,
+      "uv": {
+        "method": "seam-based ANGLE_BASED unwrap, 6 cube-face islands, packed",
+        "seams": "edges between faces assigned to different dominant-axis cube patches",
+        "seam_edges_marked": 126,
+        "patch_face_counts": [
+          190,
+          197,
+          174,
+          171,
+          154,
+          114
+        ],
+        "pack": {
+          "margin_method": "FRACTION",
+          "margin": 0.006,
+          "rotate": true,
+          "shape_method": "CONCAVE"
+        },
+        "uv_layer": "UVMap"
+      },
+      "normal_bake": {
+        "size": [
+          1024,
+          1024
+        ],
+        "cage_extrusion_m": 0.11,
+        "max_ray_distance_m": 0.22,
+        "seconds": 0.77,
+        "buffer_stats": {
+          "mean_rgb": [
+            0.5015378706371258,
+            0.5016189853751882,
+            0.9805276166115959
+          ],
+          "std_rgb": [
+            0.09498400296711852,
+            0.092923412282924,
+            0.031083763072306862
+          ],
+          "min_rgb": [
+            0.02352941408753395,
+            0.027450982481241226,
+            0.5882353186607361
+          ],
+          "max_rgb": [
+            0.9803922176361084,
+            0.9686275124549866,
+            1.0
+          ],
+          "neutral_prefill_texel_fraction": 3.814697265625e-06,
+          "blue_below_0_5_fraction": 0.0,
+          "note": "neutral_prefill counts texels still at the (0.5, 0.5, 1.0) prefill after margin extension (gutters + any misses)"
+        },
+        "master": {
+          "path": "/Users/zacong/Developer/sandbox/3d-blender/boulder-lods/assets/web/boulder_lod3_normal_1024.jpg",
+          "relpath": "assets/web/boulder_lod3_normal_1024.jpg",
+          "bytes": 233330,
+          "width": 1024,
+          "height": 1024,
+          "quality": 90
+        }
+      },
+      "basecolor_bake": {
+        "size": [
+          512,
+          512
+        ],
+        "cage_extrusion_m": 0.11,
+        "max_ray_distance_m": 0.22,
+        "seconds": 0.56,
+        "sentinel_gutter_texel_fraction_of_atlas": 0.2549171447753906,
+        "gutter_fill_srgb": [
+          0.4,
+          0.34,
+          0.3
+        ],
+        "master": {
+          "path": "/Users/zacong/Developer/sandbox/3d-blender/boulder-lods/assets/web/boulder_lod3_basecolor_512.jpg",
+          "relpath": "assets/web/boulder_lod3_basecolor_512.jpg",
+          "bytes": 38762,
+          "width": 512,
+          "height": 512,
+          "quality": 90
+        },
+        "island_buffer_stats_srgb": {
+          "mean": [
+            0.4165751039981842,
+            0.381155788898468,
+            0.34392479062080383
+          ],
+          "std": [
+            0.06453696638345718,
+            0.06166115403175354,
+            0.057234086096286774
+          ],
+          "p99": [
+            0.5568627715110779,
+            0.5215686559677124,
+            0.4784314036369324
+          ]
+        },
+        "note": "unbaked texels were detected with a magenta sentinel, measured, then filled with the neutral stone gutter colour before JPEG encoding; misses inside islands are measured against the rasterised UV coverage in check_scene.py"
+      }
+    }
+  ]
+}
