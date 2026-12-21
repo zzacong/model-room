@@ -1,0 +1,23 @@
+{
+  "title": "Sixty Percent",
+  "description": "A vermilion ball drops three metres and bounces five times along a lacquered midnight-teal runway, every rebound reaching exactly 60% of the height before. Hand-keyed Bezier arcs, linear 4 m travel, and a volume-preserving 20% squash at each contact.",
+  "tags": [
+    "Hand-keyframed animation",
+    "Squash and stretch",
+    "Procedural",
+    "Ball"
+  ],
+  "shape": "tall",
+  "accent": "#FF5A36",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.0,
+    "bloom": 0,
+    "environmentIntensity": 0.9,
+    "heroDirection": [
+      0.5876,
+      0.2164,
+      0.7797
+    ]
+  }
+}

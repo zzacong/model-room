@@ -1,0 +1,1894 @@
+{
+  "project": "bouncing-ball",
+  "title": "Sixty Percent",
+  "generator": "scripts/build_bouncing_ball.py",
+  "scene_file": "scene.blend",
+  "conventions": {
+    "ball_diameter_m": 0.3,
+    "ball_radius_m": 0.15,
+    "ground_plane": "top of Stage_Track at world z = 0.0 m",
+    "ground_plane_z_m": 0.0,
+    "height_definition": "bottom elevation above the ground plane: height(f) = origin_z(f) - 0.15 * scale_z(f)",
+    "origin_at_rest_contact_z_m": 0.12,
+    "origin_at_release_z_m": 3.15,
+    "x_convention": "world X is the travel axis; Y = 0 throughout; Z is up; X runs from -2.000 m at frame 1 to +2.000 m at frame 120",
+    "contact_count_note": "six ground touches: C1..C5 are the five impacts that rebound into bounces 1..5; C6 is the final landing after bounce 5 and starts the grounded settle",
+    "bounce_count_note": "five bounces = five rebound apexes A1..A5 after the release point A0; every apex is 60% of the previous apex height"
+  },
+  "timeline": {
+    "fps": 24,
+    "fps_base": 1.0,
+    "frame_start": 1,
+    "frame_end": 120,
+    "frame_count": 120,
+    "sampled_frames": 120,
+    "duration_s": 4.958333,
+    "clip_samples": 120,
+    "frames_at_24fps_note": "120 sampled frames, frame 1 at t=0 and frame 120 at t=119/24 s = 4.958333 s"
+  },
+  "fcurves": [
+    {
+      "data_path": "location",
+      "array_index": 0,
+      "label": "location X",
+      "interpolation": [
+        "LINEAR"
+      ],
+      "key_count": 2,
+      "key_frames": [
+        1,
+        120
+      ],
+      "extrapolation": "CONSTANT",
+      "modifiers": 0,
+      "keys": [
+        {
+          "frame": 1,
+          "value": -2.0
+        },
+        {
+          "frame": 120,
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "data_path": "location",
+      "array_index": 1,
+      "label": "location Y",
+      "interpolation": [
+        "LINEAR"
+      ],
+      "key_count": 2,
+      "key_frames": [
+        1,
+        120
+      ],
+      "extrapolation": "CONSTANT",
+      "modifiers": 0,
+      "keys": [
+        {
+          "frame": 1,
+          "value": 0.0
+        },
+        {
+          "frame": 120,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "data_path": "location",
+      "array_index": 2,
+      "label": "location Z",
+      "interpolation": [
+        "BEZIER"
+      ],
+      "key_count": 14,
+      "key_frames": [
+        1,
+        19,
+        33,
+        47,
+        58,
+        69,
+        77,
+        85,
+        91,
+        97,
+        102,
+        107,
+        111,
+        120
+      ],
+      "extrapolation": "CONSTANT",
+      "modifiers": 0,
+      "handle_types": [
+        "FREE"
+      ],
+      "keys": [
+        {
+          "frame": 1,
+          "value_m": 3.150000095,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            -5.0,
+            3.150000095
+          ],
+          "handle_right": [
+            7.0,
+            3.150000095
+          ]
+        },
+        {
+          "frame": 19,
+          "value_m": 0.119999997,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            13.0,
+            2.140000105
+          ],
+          "handle_right": [
+            23.666666031,
+            1.360000014
+          ]
+        },
+        {
+          "frame": 33,
+          "value_m": 1.980000019,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            28.333333969,
+            1.980000019
+          ],
+          "handle_right": [
+            37.666667938,
+            1.980000019
+          ]
+        },
+        {
+          "frame": 47,
+          "value_m": 0.119999997,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            42.333332062,
+            1.360000014
+          ],
+          "handle_right": [
+            50.666667938,
+            0.879999995
+          ]
+        },
+        {
+          "frame": 58,
+          "value_m": 1.25999999,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            54.333332062,
+            1.25999999
+          ],
+          "handle_right": [
+            61.666667938,
+            1.25999999
+          ]
+        },
+        {
+          "frame": 69,
+          "value_m": 0.119999997,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            65.333335876,
+            0.879999995
+          ],
+          "handle_right": [
+            71.666664124,
+            0.592000008
+          ]
+        },
+        {
+          "frame": 77,
+          "value_m": 0.828000009,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            74.333335876,
+            0.828000009
+          ],
+          "handle_right": [
+            79.666664124,
+            0.828000009
+          ]
+        },
+        {
+          "frame": 85,
+          "value_m": 0.119999997,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            82.333335876,
+            0.592000008
+          ],
+          "handle_right": [
+            87.0,
+            0.419200003
+          ]
+        },
+        {
+          "frame": 91,
+          "value_m": 0.568799973,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            89.0,
+            0.568799973
+          ],
+          "handle_right": [
+            93.0,
+            0.568799973
+          ]
+        },
+        {
+          "frame": 97,
+          "value_m": 0.119999997,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            95.0,
+            0.419200003
+          ],
+          "handle_right": [
+            98.666664124,
+            0.315519989
+          ]
+        },
+        {
+          "frame": 102,
+          "value_m": 0.41328001,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            100.333335876,
+            0.41328001
+          ],
+          "handle_right": [
+            103.666664124,
+            0.41328001
+          ]
+        },
+        {
+          "frame": 107,
+          "value_m": 0.119999997,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            105.333335876,
+            0.315519989
+          ],
+          "handle_right": [
+            108.333335876,
+            0.119999997
+          ]
+        },
+        {
+          "frame": 111,
+          "value_m": 0.150000006,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            109.666664124,
+            0.150000006
+          ],
+          "handle_right": [
+            114.0,
+            0.150000006
+          ]
+        },
+        {
+          "frame": 120,
+          "value_m": 0.150000006,
+          "interpolation": "BEZIER",
+          "handle_left_type": "FREE",
+          "handle_right_type": "FREE",
+          "handle_left": [
+            117.0,
+            0.150000006
+          ],
+          "handle_right": [
+            123.0,
+            0.150000006
+          ]
+        }
+      ]
+    },
+    {
+      "data_path": "scale",
+      "array_index": 0,
+      "label": "scale X",
+      "interpolation": [
+        "BEZIER"
+      ],
+      "key_count": 36,
+      "key_frames": [
+        1,
+        10,
+        15,
+        19,
+        26,
+        32,
+        33,
+        34,
+        40,
+        47,
+        53,
+        57,
+        58,
+        59,
+        63,
+        69,
+        73,
+        76,
+        77,
+        78,
+        81,
+        85,
+        88,
+        90,
+        91,
+        92,
+        94,
+        97,
+        100,
+        101,
+        102,
+        103,
+        104,
+        107,
+        111,
+        120
+      ],
+      "extrapolation": "CONSTANT",
+      "modifiers": 0,
+      "handle_types": [
+        "FREE"
+      ],
+      "keys": [
+        {
+          "frame": 1,
+          "value": 1.0
+        },
+        {
+          "frame": 10,
+          "value": 0.912870944
+        },
+        {
+          "frame": 15,
+          "value": 1.0
+        },
+        {
+          "frame": 19,
+          "value": 1.118034005
+        },
+        {
+          "frame": 26,
+          "value": 1.0
+        },
+        {
+          "frame": 32,
+          "value": 0.912870944
+        },
+        {
+          "frame": 33,
+          "value": 0.912870944
+        },
+        {
+          "frame": 34,
+          "value": 0.912870944
+        },
+        {
+          "frame": 40,
+          "value": 1.0
+        },
+        {
+          "frame": 47,
+          "value": 1.118034005
+        },
+        {
+          "frame": 53,
+          "value": 1.0
+        },
+        {
+          "frame": 57,
+          "value": 0.912870944
+        },
+        {
+          "frame": 58,
+          "value": 0.912870944
+        },
+        {
+          "frame": 59,
+          "value": 0.912870944
+        },
+        {
+          "frame": 63,
+          "value": 1.0
+        },
+        {
+          "frame": 69,
+          "value": 1.118034005
+        },
+        {
+          "frame": 73,
+          "value": 1.0
+        },
+        {
+          "frame": 76,
+          "value": 0.912870944
+        },
+        {
+          "frame": 77,
+          "value": 0.912870944
+        },
+        {
+          "frame": 78,
+          "value": 0.912870944
+        },
+        {
+          "frame": 81,
+          "value": 1.0
+        },
+        {
+          "frame": 85,
+          "value": 1.118034005
+        },
+        {
+          "frame": 88,
+          "value": 1.0
+        },
+        {
+          "frame": 90,
+          "value": 0.912870944
+        },
+        {
+          "frame": 91,
+          "value": 0.912870944
+        },
+        {
+          "frame": 92,
+          "value": 0.912870944
+        },
+        {
+          "frame": 94,
+          "value": 1.0
+        },
+        {
+          "frame": 97,
+          "value": 1.118034005
+        },
+        {
+          "frame": 100,
+          "value": 1.0
+        },
+        {
+          "frame": 101,
+          "value": 0.912870944
+        },
+        {
+          "frame": 102,
+          "value": 0.912870944
+        },
+        {
+          "frame": 103,
+          "value": 0.912870944
+        },
+        {
+          "frame": 104,
+          "value": 1.0
+        },
+        {
+          "frame": 107,
+          "value": 1.118034005
+        },
+        {
+          "frame": 111,
+          "value": 1.0
+        },
+        {
+          "frame": 120,
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "data_path": "scale",
+      "array_index": 1,
+      "label": "scale Y",
+      "interpolation": [
+        "BEZIER"
+      ],
+      "key_count": 36,
+      "key_frames": [
+        1,
+        10,
+        15,
+        19,
+        26,
+        32,
+        33,
+        34,
+        40,
+        47,
+        53,
+        57,
+        58,
+        59,
+        63,
+        69,
+        73,
+        76,
+        77,
+        78,
+        81,
+        85,
+        88,
+        90,
+        91,
+        92,
+        94,
+        97,
+        100,
+        101,
+        102,
+        103,
+        104,
+        107,
+        111,
+        120
+      ],
+      "extrapolation": "CONSTANT",
+      "modifiers": 0,
+      "handle_types": [
+        "FREE"
+      ],
+      "keys": [
+        {
+          "frame": 1,
+          "value": 1.0
+        },
+        {
+          "frame": 10,
+          "value": 0.912870944
+        },
+        {
+          "frame": 15,
+          "value": 1.0
+        },
+        {
+          "frame": 19,
+          "value": 1.118034005
+        },
+        {
+          "frame": 26,
+          "value": 1.0
+        },
+        {
+          "frame": 32,
+          "value": 0.912870944
+        },
+        {
+          "frame": 33,
+          "value": 0.912870944
+        },
+        {
+          "frame": 34,
+          "value": 0.912870944
+        },
+        {
+          "frame": 40,
+          "value": 1.0
+        },
+        {
+          "frame": 47,
+          "value": 1.118034005
+        },
+        {
+          "frame": 53,
+          "value": 1.0
+        },
+        {
+          "frame": 57,
+          "value": 0.912870944
+        },
+        {
+          "frame": 58,
+          "value": 0.912870944
+        },
+        {
+          "frame": 59,
+          "value": 0.912870944
+        },
+        {
+          "frame": 63,
+          "value": 1.0
+        },
+        {
+          "frame": 69,
+          "value": 1.118034005
+        },
+        {
+          "frame": 73,
+          "value": 1.0
+        },
+        {
+          "frame": 76,
+          "value": 0.912870944
+        },
+        {
+          "frame": 77,
+          "value": 0.912870944
+        },
+        {
+          "frame": 78,
+          "value": 0.912870944
+        },
+        {
+          "frame": 81,
+          "value": 1.0
+        },
+        {
+          "frame": 85,
+          "value": 1.118034005
+        },
+        {
+          "frame": 88,
+          "value": 1.0
+        },
+        {
+          "frame": 90,
+          "value": 0.912870944
+        },
+        {
+          "frame": 91,
+          "value": 0.912870944
+        },
+        {
+          "frame": 92,
+          "value": 0.912870944
+        },
+        {
+          "frame": 94,
+          "value": 1.0
+        },
+        {
+          "frame": 97,
+          "value": 1.118034005
+        },
+        {
+          "frame": 100,
+          "value": 1.0
+        },
+        {
+          "frame": 101,
+          "value": 0.912870944
+        },
+        {
+          "frame": 102,
+          "value": 0.912870944
+        },
+        {
+          "frame": 103,
+          "value": 0.912870944
+        },
+        {
+          "frame": 104,
+          "value": 1.0
+        },
+        {
+          "frame": 107,
+          "value": 1.118034005
+        },
+        {
+          "frame": 111,
+          "value": 1.0
+        },
+        {
+          "frame": 120,
+          "value": 1.0
+        }
+      ]
+    },
+    {
+      "data_path": "scale",
+      "array_index": 2,
+      "label": "scale Z",
+      "interpolation": [
+        "BEZIER"
+      ],
+      "key_count": 36,
+      "key_frames": [
+        1,
+        10,
+        15,
+        19,
+        26,
+        32,
+        33,
+        34,
+        40,
+        47,
+        53,
+        57,
+        58,
+        59,
+        63,
+        69,
+        73,
+        76,
+        77,
+        78,
+        81,
+        85,
+        88,
+        90,
+        91,
+        92,
+        94,
+        97,
+        100,
+        101,
+        102,
+        103,
+        104,
+        107,
+        111,
+        120
+      ],
+      "extrapolation": "CONSTANT",
+      "modifiers": 0,
+      "handle_types": [
+        "FREE"
+      ],
+      "keys": [
+        {
+          "frame": 1,
+          "value": 1.0
+        },
+        {
+          "frame": 10,
+          "value": 1.200000048
+        },
+        {
+          "frame": 15,
+          "value": 1.0
+        },
+        {
+          "frame": 19,
+          "value": 0.800000012
+        },
+        {
+          "frame": 26,
+          "value": 1.0
+        },
+        {
+          "frame": 32,
+          "value": 1.200000048
+        },
+        {
+          "frame": 33,
+          "value": 1.200000048
+        },
+        {
+          "frame": 34,
+          "value": 1.200000048
+        },
+        {
+          "frame": 40,
+          "value": 1.0
+        },
+        {
+          "frame": 47,
+          "value": 0.800000012
+        },
+        {
+          "frame": 53,
+          "value": 1.0
+        },
+        {
+          "frame": 57,
+          "value": 1.200000048
+        },
+        {
+          "frame": 58,
+          "value": 1.200000048
+        },
+        {
+          "frame": 59,
+          "value": 1.200000048
+        },
+        {
+          "frame": 63,
+          "value": 1.0
+        },
+        {
+          "frame": 69,
+          "value": 0.800000012
+        },
+        {
+          "frame": 73,
+          "value": 1.0
+        },
+        {
+          "frame": 76,
+          "value": 1.200000048
+        },
+        {
+          "frame": 77,
+          "value": 1.200000048
+        },
+        {
+          "frame": 78,
+          "value": 1.200000048
+        },
+        {
+          "frame": 81,
+          "value": 1.0
+        },
+        {
+          "frame": 85,
+          "value": 0.800000012
+        },
+        {
+          "frame": 88,
+          "value": 1.0
+        },
+        {
+          "frame": 90,
+          "value": 1.200000048
+        },
+        {
+          "frame": 91,
+          "value": 1.200000048
+        },
+        {
+          "frame": 92,
+          "value": 1.200000048
+        },
+        {
+          "frame": 94,
+          "value": 1.0
+        },
+        {
+          "frame": 97,
+          "value": 0.800000012
+        },
+        {
+          "frame": 100,
+          "value": 1.0
+        },
+        {
+          "frame": 101,
+          "value": 1.200000048
+        },
+        {
+          "frame": 102,
+          "value": 1.200000048
+        },
+        {
+          "frame": 103,
+          "value": 1.200000048
+        },
+        {
+          "frame": 104,
+          "value": 1.0
+        },
+        {
+          "frame": 107,
+          "value": 0.800000012
+        },
+        {
+          "frame": 111,
+          "value": 1.0
+        },
+        {
+          "frame": 120,
+          "value": 1.0
+        }
+      ]
+    }
+  ],
+  "interpolation_summary": {
+    "location X": [
+      "LINEAR"
+    ],
+    "location Y": [
+      "LINEAR"
+    ],
+    "location Z": [
+      "BEZIER"
+    ],
+    "scale X": [
+      "BEZIER"
+    ],
+    "scale Y": [
+      "BEZIER"
+    ],
+    "scale Z": [
+      "BEZIER"
+    ]
+  },
+  "apexes": [
+    {
+      "label": "A0",
+      "kind": "release",
+      "frame": 1,
+      "time_s": 0.0,
+      "x_m": -2.0,
+      "height_m": 3.0,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 3.0,
+      "height_error_m": 0.0,
+      "ratio_to_previous": null,
+      "target_ratio": null,
+      "origin_z_m": 3.15,
+      "scale_x": 1.0,
+      "scale_y": 1.0,
+      "scale_z": 1.0,
+      "volume_product": 1.0,
+      "stretch_percent": 0.0,
+      "bounding_height_m": 0.3,
+      "launches_bounce": null
+    },
+    {
+      "label": "A1",
+      "kind": "bounce_apex",
+      "frame": 33,
+      "time_s": 1.333333,
+      "x_m": -0.92437,
+      "height_m": 1.8,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 1.8,
+      "height_error_m": 0.0,
+      "ratio_to_previous": 0.6,
+      "target_ratio": 0.6,
+      "origin_z_m": 1.98,
+      "scale_x": 0.912870929,
+      "scale_y": 0.912870929,
+      "scale_z": 1.2,
+      "volume_product": 1.0,
+      "stretch_percent": 20.0,
+      "bounding_height_m": 0.36,
+      "launches_bounce": 1
+    },
+    {
+      "label": "A2",
+      "kind": "bounce_apex",
+      "frame": 58,
+      "time_s": 2.375,
+      "x_m": -0.084034,
+      "height_m": 1.08,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 1.08,
+      "height_error_m": 0.0,
+      "ratio_to_previous": 0.6,
+      "target_ratio": 0.6,
+      "origin_z_m": 1.26,
+      "scale_x": 0.912870929,
+      "scale_y": 0.912870929,
+      "scale_z": 1.2,
+      "volume_product": 1.0,
+      "stretch_percent": 20.0,
+      "bounding_height_m": 0.36,
+      "launches_bounce": 2
+    },
+    {
+      "label": "A3",
+      "kind": "bounce_apex",
+      "frame": 77,
+      "time_s": 3.166667,
+      "x_m": 0.554622,
+      "height_m": 0.648,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 0.648,
+      "height_error_m": 0.0,
+      "ratio_to_previous": 0.6,
+      "target_ratio": 0.6,
+      "origin_z_m": 0.828,
+      "scale_x": 0.912870929,
+      "scale_y": 0.912870929,
+      "scale_z": 1.2,
+      "volume_product": 1.0,
+      "stretch_percent": 20.0,
+      "bounding_height_m": 0.36,
+      "launches_bounce": 3
+    },
+    {
+      "label": "A4",
+      "kind": "bounce_apex",
+      "frame": 91,
+      "time_s": 3.75,
+      "x_m": 1.02521,
+      "height_m": 0.3888,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 0.3888,
+      "height_error_m": 0.0,
+      "ratio_to_previous": 0.6,
+      "target_ratio": 0.6,
+      "origin_z_m": 0.5688,
+      "scale_x": 0.912870929,
+      "scale_y": 0.912870929,
+      "scale_z": 1.2,
+      "volume_product": 1.0,
+      "stretch_percent": 20.0,
+      "bounding_height_m": 0.36,
+      "launches_bounce": 4
+    },
+    {
+      "label": "A5",
+      "kind": "bounce_apex",
+      "frame": 102,
+      "time_s": 4.208333,
+      "x_m": 1.394958,
+      "height_m": 0.23328,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 0.23328,
+      "height_error_m": 0.0,
+      "ratio_to_previous": 0.6,
+      "target_ratio": 0.6,
+      "origin_z_m": 0.41328,
+      "scale_x": 0.912870929,
+      "scale_y": 0.912870929,
+      "scale_z": 1.2,
+      "volume_product": 1.0,
+      "stretch_percent": 20.0,
+      "bounding_height_m": 0.36,
+      "launches_bounce": 5
+    }
+  ],
+  "contacts": [
+    {
+      "label": "C1",
+      "kind": "rebound_contact",
+      "frame": 19,
+      "time_s": 0.75,
+      "x_m": -1.394958,
+      "height_m": 0.0,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 0.0,
+      "height_error_m": 0.0,
+      "origin_z_m": 0.12,
+      "scale_x": 1.118033989,
+      "scale_y": 1.118033989,
+      "scale_z": 0.8,
+      "volume_product": 1.0,
+      "volume_target": 1.0,
+      "volume_error": 0.0,
+      "squash_percent": 20.0,
+      "bounding_height_m": 0.24,
+      "horizontal_diameter_m": 0.33541,
+      "z_slope_in_m_per_frame": -0.33666668,
+      "z_slope_out_m_per_frame": 0.26571433,
+      "z_handle_left": [
+        13.0,
+        2.140000105
+      ],
+      "z_handle_right": [
+        23.666666031,
+        1.360000014
+      ],
+      "z_handle_left_type": "FREE",
+      "z_handle_right_type": "FREE",
+      "sharp_rebound_v": true,
+      "settles_flat": false,
+      "rebound_bounce": 1
+    },
+    {
+      "label": "C2",
+      "kind": "rebound_contact",
+      "frame": 47,
+      "time_s": 1.916667,
+      "x_m": -0.453782,
+      "height_m": 0.0,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 0.0,
+      "height_error_m": 0.0,
+      "origin_z_m": 0.12,
+      "scale_x": 1.118033989,
+      "scale_y": 1.118033989,
+      "scale_z": 0.8,
+      "volume_product": 1.0,
+      "volume_target": 1.0,
+      "volume_error": 0.0,
+      "squash_percent": 20.0,
+      "bounding_height_m": 0.24,
+      "horizontal_diameter_m": 0.33541,
+      "z_slope_in_m_per_frame": -0.26571422,
+      "z_slope_out_m_per_frame": 0.20727265,
+      "z_handle_left": [
+        42.333332062,
+        1.360000014
+      ],
+      "z_handle_right": [
+        50.666667938,
+        0.879999995
+      ],
+      "z_handle_left_type": "FREE",
+      "z_handle_right_type": "FREE",
+      "sharp_rebound_v": true,
+      "settles_flat": false,
+      "rebound_bounce": 2
+    },
+    {
+      "label": "C3",
+      "kind": "rebound_contact",
+      "frame": 69,
+      "time_s": 2.833333,
+      "x_m": 0.285714,
+      "height_m": 0.0,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 0.0,
+      "height_error_m": 0.0,
+      "origin_z_m": 0.12,
+      "scale_x": 1.118033989,
+      "scale_y": 1.118033989,
+      "scale_z": 0.8,
+      "volume_product": 1.0,
+      "volume_target": 1.0,
+      "volume_error": 0.0,
+      "squash_percent": 20.0,
+      "bounding_height_m": 0.24,
+      "horizontal_diameter_m": 0.33541,
+      "z_slope_in_m_per_frame": -0.20727287,
+      "z_slope_out_m_per_frame": 0.17700017,
+      "z_handle_left": [
+        65.333335876,
+        0.879999995
+      ],
+      "z_handle_right": [
+        71.666664124,
+        0.592000008
+      ],
+      "z_handle_left_type": "FREE",
+      "z_handle_right_type": "FREE",
+      "sharp_rebound_v": true,
+      "settles_flat": false,
+      "rebound_bounce": 3
+    },
+    {
+      "label": "C4",
+      "kind": "rebound_contact",
+      "frame": 85,
+      "time_s": 3.5,
+      "x_m": 0.823529,
+      "height_m": 0.0,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 0.0,
+      "height_error_m": 0.0,
+      "origin_z_m": 0.12,
+      "scale_x": 1.118033989,
+      "scale_y": 1.118033989,
+      "scale_z": 0.8,
+      "volume_product": 1.0,
+      "volume_target": 1.0,
+      "volume_error": 0.0,
+      "squash_percent": 20.0,
+      "bounding_height_m": 0.24,
+      "horizontal_diameter_m": 0.33541,
+      "z_slope_in_m_per_frame": -0.17700017,
+      "z_slope_out_m_per_frame": 0.1496,
+      "z_handle_left": [
+        82.333335876,
+        0.592000008
+      ],
+      "z_handle_right": [
+        87.0,
+        0.419200003
+      ],
+      "z_handle_left_type": "FREE",
+      "z_handle_right_type": "FREE",
+      "sharp_rebound_v": true,
+      "settles_flat": false,
+      "rebound_bounce": 4
+    },
+    {
+      "label": "C5",
+      "kind": "rebound_contact",
+      "frame": 97,
+      "time_s": 4.0,
+      "x_m": 1.226891,
+      "height_m": 0.0,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 0.0,
+      "height_error_m": 0.0,
+      "origin_z_m": 0.12,
+      "scale_x": 1.118033989,
+      "scale_y": 1.118033989,
+      "scale_z": 0.8,
+      "volume_product": 1.0,
+      "volume_target": 1.0,
+      "volume_error": 0.0,
+      "squash_percent": 20.0,
+      "bounding_height_m": 0.24,
+      "horizontal_diameter_m": 0.33541,
+      "z_slope_in_m_per_frame": -0.1496,
+      "z_slope_out_m_per_frame": 0.11731217,
+      "z_handle_left": [
+        95.0,
+        0.419200003
+      ],
+      "z_handle_right": [
+        98.666664124,
+        0.315519989
+      ],
+      "z_handle_left_type": "FREE",
+      "z_handle_right_type": "FREE",
+      "sharp_rebound_v": true,
+      "settles_flat": false,
+      "rebound_bounce": 5
+    },
+    {
+      "label": "C6",
+      "kind": "final_landing",
+      "frame": 107,
+      "time_s": 4.416667,
+      "x_m": 1.563025,
+      "height_m": 0.0,
+      "height_definition": "bottom elevation above z=0",
+      "target_height_m": 0.0,
+      "height_error_m": 0.0,
+      "origin_z_m": 0.12,
+      "scale_x": 1.118033989,
+      "scale_y": 1.118033989,
+      "scale_z": 0.8,
+      "volume_product": 1.0,
+      "volume_target": 1.0,
+      "volume_error": 0.0,
+      "squash_percent": 20.0,
+      "bounding_height_m": 0.24,
+      "horizontal_diameter_m": 0.33541,
+      "z_slope_in_m_per_frame": -0.11731217,
+      "z_slope_out_m_per_frame": 0.0,
+      "z_handle_left": [
+        105.333335876,
+        0.315519989
+      ],
+      "z_handle_right": [
+        108.333335876,
+        0.119999997
+      ],
+      "z_handle_left_type": "FREE",
+      "z_handle_right_type": "FREE",
+      "sharp_rebound_v": false,
+      "settles_flat": true,
+      "rebound_bounce": null
+    }
+  ],
+  "segments": [
+    {
+      "name": "release_fall",
+      "from": 1,
+      "to": 19,
+      "frames": 18,
+      "z_leg": "release apex A0 to contact C1",
+      "time_from_s": 0.0,
+      "time_to_s": 0.75,
+      "duration_s": 0.75
+    },
+    {
+      "name": "bounce_1_rise",
+      "from": 19,
+      "to": 33,
+      "frames": 14,
+      "z_leg": "contact C1 to apex A1",
+      "time_from_s": 0.75,
+      "time_to_s": 1.333333,
+      "duration_s": 0.583333
+    },
+    {
+      "name": "bounce_1_fall",
+      "from": 33,
+      "to": 47,
+      "frames": 14,
+      "z_leg": "apex A1 to contact C2",
+      "time_from_s": 1.333333,
+      "time_to_s": 1.916667,
+      "duration_s": 0.583333
+    },
+    {
+      "name": "bounce_2_rise",
+      "from": 47,
+      "to": 58,
+      "frames": 11,
+      "z_leg": "contact C2 to apex A2",
+      "time_from_s": 1.916667,
+      "time_to_s": 2.375,
+      "duration_s": 0.458333
+    },
+    {
+      "name": "bounce_2_fall",
+      "from": 58,
+      "to": 69,
+      "frames": 11,
+      "z_leg": "apex A2 to contact C3",
+      "time_from_s": 2.375,
+      "time_to_s": 2.833333,
+      "duration_s": 0.458333
+    },
+    {
+      "name": "bounce_3_rise",
+      "from": 69,
+      "to": 77,
+      "frames": 8,
+      "z_leg": "contact C3 to apex A3",
+      "time_from_s": 2.833333,
+      "time_to_s": 3.166667,
+      "duration_s": 0.333333
+    },
+    {
+      "name": "bounce_3_fall",
+      "from": 77,
+      "to": 85,
+      "frames": 8,
+      "z_leg": "apex A3 to contact C4",
+      "time_from_s": 3.166667,
+      "time_to_s": 3.5,
+      "duration_s": 0.333333
+    },
+    {
+      "name": "bounce_4_rise",
+      "from": 85,
+      "to": 91,
+      "frames": 6,
+      "z_leg": "contact C4 to apex A4",
+      "time_from_s": 3.5,
+      "time_to_s": 3.75,
+      "duration_s": 0.25
+    },
+    {
+      "name": "bounce_4_fall",
+      "from": 91,
+      "to": 97,
+      "frames": 6,
+      "z_leg": "apex A4 to contact C5",
+      "time_from_s": 3.75,
+      "time_to_s": 4.0,
+      "duration_s": 0.25
+    },
+    {
+      "name": "bounce_5_rise",
+      "from": 97,
+      "to": 102,
+      "frames": 5,
+      "z_leg": "contact C5 to apex A5",
+      "time_from_s": 4.0,
+      "time_to_s": 4.208333,
+      "duration_s": 0.208333
+    },
+    {
+      "name": "bounce_5_fall",
+      "from": 102,
+      "to": 107,
+      "frames": 5,
+      "z_leg": "apex A5 to contact C6",
+      "time_from_s": 4.208333,
+      "time_to_s": 4.416667,
+      "duration_s": 0.208333
+    },
+    {
+      "name": "settle_recovery",
+      "from": 107,
+      "to": 111,
+      "frames": 4,
+      "z_leg": "contact C6, squash relaxes to neutral on the ground",
+      "time_from_s": 4.416667,
+      "time_to_s": 4.583333,
+      "duration_s": 0.166667
+    },
+    {
+      "name": "grounded_rest",
+      "from": 111,
+      "to": 120,
+      "frames": 9,
+      "z_leg": "rest on the ground at neutral scale while X keeps its linear track",
+      "time_from_s": 4.583333,
+      "time_to_s": 4.958333,
+      "duration_s": 0.375
+    }
+  ],
+  "scale": {
+    "neutral_scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "squash_scale_z_at_contacts": 0.8,
+    "squash_percent_at_contacts": 20.0,
+    "squash_scale_xy_at_contacts": 1.118033989,
+    "stretch_scale_z_at_apexes": 1.2,
+    "stretch_percent_at_apexes": 20.0,
+    "stretch_scale_xy_at_apexes": 0.912870929,
+    "volume_product_at_contacts": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "volume_product_integer_frames_min": {
+      "frame": 99,
+      "value": 0.98956563
+    },
+    "volume_product_integer_frames_max": {
+      "frame": 109,
+      "value": 1.009365295
+    },
+    "volume_product_eighth_frames_min": {
+      "frame": 105.25,
+      "value": 0.989293791
+    },
+    "volume_product_eighth_frames_max": {
+      "frame": 109.0,
+      "value": 1.009365295
+    },
+    "volume_product_target": 1.0,
+    "volume_product_tolerance": 0.02,
+    "scale_z_keys": [
+      {
+        "frame": 1,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 10,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 15,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 19,
+        "scale_z": 0.8,
+        "scale_x": 1.118033989,
+        "scale_y": 1.118033989
+      },
+      {
+        "frame": 26,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 32,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 33,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 34,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 40,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 47,
+        "scale_z": 0.8,
+        "scale_x": 1.118033989,
+        "scale_y": 1.118033989
+      },
+      {
+        "frame": 53,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 57,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 58,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 59,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 63,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 69,
+        "scale_z": 0.8,
+        "scale_x": 1.118033989,
+        "scale_y": 1.118033989
+      },
+      {
+        "frame": 73,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 76,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 77,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 78,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 81,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 85,
+        "scale_z": 0.8,
+        "scale_x": 1.118033989,
+        "scale_y": 1.118033989
+      },
+      {
+        "frame": 88,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 90,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 91,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 92,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 94,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 97,
+        "scale_z": 0.8,
+        "scale_x": 1.118033989,
+        "scale_y": 1.118033989
+      },
+      {
+        "frame": 100,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 101,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 102,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 103,
+        "scale_z": 1.2,
+        "scale_x": 0.912870929,
+        "scale_y": 0.912870929
+      },
+      {
+        "frame": 104,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 107,
+        "scale_z": 0.8,
+        "scale_x": 1.118033989,
+        "scale_y": 1.118033989
+      },
+      {
+        "frame": 111,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      },
+      {
+        "frame": 120,
+        "scale_z": 1.0,
+        "scale_x": 1.0,
+        "scale_y": 1.0
+      }
+    ],
+    "scale_x_and_y_note": "scale X and scale Y each use 1/sqrt(scale_z) at every key and Bezier interpolation; the product at the six contacts is exactly 1.0 and stays within target tolerance between keys"
+  },
+  "motion": {
+    "x": {
+      "data_path": "location",
+      "array_index": 0,
+      "interpolation": [
+        "LINEAR"
+      ],
+      "keys": [
+        [
+          1,
+          -2.0
+        ],
+        [
+          120,
+          2.0
+        ]
+      ],
+      "start_m": -2.0,
+      "end_m": 2.0,
+      "total_travel_m": 4.0,
+      "speed_m_per_frame": 0.033613445,
+      "speed_m_per_s": 0.806722689
+    },
+    "y": {
+      "constant_m": 0.0,
+      "interpolation": [
+        "LINEAR"
+      ]
+    },
+    "z_curve": {
+      "interpolation": [
+        "BEZIER"
+      ],
+      "handle_types": [
+        "FREE"
+      ],
+      "rebound_contacts_sharp_v": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "final_landing": "C6 keeps free handles; incoming tangent is downward and outgoing tangent is zero while the squash relaxes on the ground"
+    },
+    "bottom_height_integer_frames_min": {
+      "frame": 109,
+      "value_m": -0.0
+    },
+    "bottom_height_eighth_frames_min": {
+      "frame": 107.5,
+      "value_m": -0.0
+    }
+  },
+  "geometry": {
+    "ball_local_bounds_min_m": [
+      -0.15,
+      -0.15,
+      -0.15
+    ],
+    "ball_local_bounds_max_m": [
+      0.15,
+      0.15,
+      0.15
+    ],
+    "ball_triangles": 28672,
+    "ball_vertices": 14338,
+    "ball_materials": [
+      "Ball_Vermilion",
+      "Ball_Ivory",
+      "Ball_Brass"
+    ],
+    "stage_top_z_m": 0.0,
+    "export_objects": [
+      {
+        "name": "Ball",
+        "type": "MESH",
+        "materials": [
+          "Ball_Vermilion",
+          "Ball_Ivory",
+          "Ball_Brass"
+        ],
+        "triangles": 28672,
+        "vertices": 14338,
+        "animated": true
+      },
+      {
+        "name": "Stage_Track",
+        "type": "MESH",
+        "materials": [
+          "Stage_Lacquer"
+        ],
+        "triangles": 1080,
+        "vertices": 542,
+        "animated": false
+      },
+      {
+        "name": "Stage_Inlay",
+        "type": "MESH",
+        "materials": [
+          "Stage_Brass"
+        ],
+        "triangles": 5736,
+        "vertices": 2898,
+        "animated": false
+      },
+      {
+        "name": "Stage_Gauge",
+        "type": "MESH",
+        "materials": [
+          "Stage_Brass",
+          "Stage_Graphite"
+        ],
+        "triangles": 1068,
+        "vertices": 566,
+        "animated": false
+      }
+    ]
+  },
+  "cameras": [
+    {
+      "name": "Cam_Hero",
+      "frame": 1,
+      "resolution": [
+        1200,
+        1500
+      ],
+      "exposure": -0.35,
+      "lens_mm": 52.0,
+      "location_m": [
+        5.5167,
+        -7.0953,
+        3.3396
+      ],
+      "look_target_m": [
+        0.17,
+        0.0,
+        1.37
+      ],
+      "forward_blender": [
+        -0.58755,
+        0.7797,
+        -0.21644
+      ]
+    },
+    {
+      "name": "Cam_Strobo",
+      "frame": 1,
+      "resolution": [
+        1600,
+        1000
+      ],
+      "exposure": -0.35,
+      "lens_mm": 58.0,
+      "location_m": [
+        4.1992,
+        -9.3418,
+        3.3552
+      ],
+      "look_target_m": [
+        0.04,
+        0.0,
+        1.46
+      ],
+      "forward_blender": [
+        -0.39993,
+        0.89825,
+        -0.18224
+      ]
+    },
+    {
+      "name": "Cam_Apex",
+      "frame": 58,
+      "resolution": [
+        1200,
+        1500
+      ],
+      "exposure": -0.35,
+      "lens_mm": 39.0,
+      "location_m": [
+        3.2092,
+        -2.6635,
+        1.8518
+      ],
+      "look_target_m": [
+        -0.2,
+        0.0,
+        1.05
+      ],
+      "forward_blender": [
+        -0.77482,
+        0.60535,
+        -0.18224
+      ]
+    },
+    {
+      "name": "Cam_Contact",
+      "frame": 47,
+      "resolution": [
+        1600,
+        1000
+      ],
+      "exposure": -0.35,
+      "lens_mm": 62.0,
+      "location_m": [
+        0.2705,
+        -1.3623,
+        0.2536
+      ],
+      "look_target_m": [
+        -0.4538,
+        0.0,
+        0.105
+      ],
+      "forward_blender": [
+        -0.46731,
+        0.87888,
+        -0.09585
+      ]
+    }
+  ]
+}

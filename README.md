@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Twenty-three procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Twenty-four procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -29,6 +29,7 @@ Twenty-three procedurally built 3D scenes, each in its own top-level folder and 
 | [dam-break](dam-break) | `/models/dam-break` | `model.glb` · 1.2 MB | The Breach: 4 × 1.5 × 2 m glass wave tank with a baked 120-frame Mantaflow liquid surge past three copper cylinders |
 | [machined-flange](machined-flange) | `/models/machined-flange` | `model.glb` · 303 KB | The Indexing Flange: 200 × 16 mm satin-steel flange with live Exact Boolean cutters — 80 mm bore, 8 × 12 mm bolt holes on a 160 mm PCD with 20 × 5 mm counterbores, 1 mm chamfer, zero non-manifold edges |
 | [broadcast-countdown](broadcast-countdown) | `/models/broadcast-countdown` | `model.glb` · 2.0 MB | T-Minus Ten: 12 s 1080p30 VSE countdown (10→1, LAUNCH, six-frame fade, 880/1320 Hz tones) replayed on an animated LUMEN TC-12 on-air monitor |
+| [bouncing-ball](bouncing-ball) | `/models/bouncing-ball` | `model.glb` · 917 KB | Sixty Percent: vermilion ball dropping 3 m and bouncing five times along a teal runway — hand-keyed Bezier arcs, 60% apex decay, 20% squash, 120-frame loop |
 
 ## Shared project layout
 

@@ -1,0 +1,3740 @@
+{
+  "project": "bouncing-ball",
+  "audit_script": "scripts/check_scene.py",
+  "summary": {
+    "total": 124,
+    "passed": 124,
+    "failed": 0,
+    "all_passed": true
+  },
+  "checks": [
+    {
+      "section": "Scene, timing and export set",
+      "name": "frames 1\u2013120 at 24 fps",
+      "pass": true,
+      "detail": "frame_start=1, frame_end=120, fps=24, frame_count=120"
+    },
+    {
+      "section": "Scene, timing and export set",
+      "name": "120 frames",
+      "pass": true,
+      "detail": "120 sampled frames, last sample at 4.958333 s"
+    },
+    {
+      "section": "Scene, timing and export set",
+      "name": "units are metres with unit scale",
+      "pass": true,
+      "detail": "system=METRIC, scale_length=1.0"
+    },
+    {
+      "section": "Scene, timing and export set",
+      "name": "Ball present as an editable mesh at the origin",
+      "pass": true,
+      "detail": "Ball type=MESH"
+    },
+    {
+      "section": "Scene, timing and export set",
+      "name": "export collection holds Ball, track, inlays and gauge",
+      "pass": true,
+      "detail": "['Ball', 'Stage_Gauge', 'Stage_Inlay', 'Stage_Track']"
+    },
+    {
+      "section": "Scene, timing and export set",
+      "name": "render engine CYCLES, default frame 1200x1500 saved still camera Cam_Hero",
+      "pass": true,
+      "detail": "engine=CYCLES, res=1200x1500, camera=Cam_Hero"
+    },
+    {
+      "section": "Scene, timing and export set",
+      "name": "ground plane z = 0.0 is the flat top of Stage_Track",
+      "pass": true,
+      "detail": "Stage_Track top z=0.000000000 m, bottom z=-0.120000 m"
+    },
+    {
+      "section": "Ball mesh: 0.30 m diameter, origin on centre, no simulation modifiers",
+      "name": "ball bounds are a 0.300 m cube about the origin",
+      "pass": true,
+      "detail": "local bounds [-0.15000, -0.15000, -0.15000] \u2026 [0.15000, 0.15000, 0.15000] m"
+    },
+    {
+      "section": "Ball mesh: 0.30 m diameter, origin on centre, no simulation modifiers",
+      "name": "outer radius 0.150 m incl. belt and raised seams",
+      "pass": true,
+      "detail": "max vertex radius=0.150000 m; mean mesh materials=['Ball_Vermilion', 'Ball_Ivory', 'Ball_Brass']"
+    },
+    {
+      "section": "Ball mesh: 0.30 m diameter, origin on centre, no simulation modifiers",
+      "name": "ball mesh is closed and manifold (all components watertight)",
+      "pass": true,
+      "detail": "28800 edges, 0 non-2-face edges, 28672 triangles, 14338 vertices"
+    },
+    {
+      "section": "Ball mesh: 0.30 m diameter, origin on centre, no simulation modifiers",
+      "name": "three material slots on the ball (vermilion body, ivory belt, brass seams)",
+      "pass": true,
+      "detail": "['Ball_Vermilion', 'Ball_Ivory', 'Ball_Brass']"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "action is named BouncingBall_120f and drives Ball only",
+      "pass": true,
+      "detail": "action=BouncingBall_120f, actions_in_file=1"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "exactly six F-curves on Ball (location X/Y/Z, scale X/Y/Z) and no extras",
+      "pass": true,
+      "detail": "6 curves: ['location X', 'location Y', 'location Z', 'scale X', 'scale Y', 'scale Z']"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "location X interpolation is LINEAR",
+      "pass": true,
+      "detail": "['LINEAR'] (2 keys)"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "location Y interpolation is LINEAR",
+      "pass": true,
+      "detail": "['LINEAR'] (2 keys)"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "location Z interpolation is BEZIER",
+      "pass": true,
+      "detail": "['BEZIER'] (14 keys)"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "scale X interpolation is BEZIER",
+      "pass": true,
+      "detail": "['BEZIER'] (36 keys)"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "scale Y interpolation is BEZIER",
+      "pass": true,
+      "detail": "['BEZIER'] (36 keys)"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "scale Z interpolation is BEZIER",
+      "pass": true,
+      "detail": "['BEZIER'] (36 keys)"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "location X has no F-curve modifiers",
+      "pass": true,
+      "detail": "modifiers=0, extrapolation=CONSTANT"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "location Y has no F-curve modifiers",
+      "pass": true,
+      "detail": "modifiers=0, extrapolation=CONSTANT"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "location Z has no F-curve modifiers",
+      "pass": true,
+      "detail": "modifiers=0, extrapolation=CONSTANT"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "scale X has no F-curve modifiers",
+      "pass": true,
+      "detail": "modifiers=0, extrapolation=CONSTANT"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "scale Y has no F-curve modifiers",
+      "pass": true,
+      "detail": "modifiers=0, extrapolation=CONSTANT"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "scale Z has no F-curve modifiers",
+      "pass": true,
+      "detail": "modifiers=0, extrapolation=CONSTANT"
+    },
+    {
+      "section": "Hand-authored F-curves and interpolation types",
+      "name": "saved F-curve evaluation agrees with direct cubic/handle reconstruction",
+      "pass": true,
+      "detail": "max difference over quarter-frames = 4.885e-07"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "exactly five rebound ground contacts C1..C5",
+      "pass": true,
+      "detail": "[19, 47, 69, 85, 97]"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "one final landing C6 starts the grounded settle",
+      "pass": true,
+      "detail": "[107]; bottom after landing stays at 0 for 14 sampled frames"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "all detected contact frames match the authored schedule",
+      "pass": true,
+      "detail": "measured [19, 47, 69, 85, 97, 107], authored [19, 47, 69, 85, 97, 107]"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "exactly five rebound apexes A1..A5 after release A0",
+      "pass": true,
+      "detail": "frames [1, 33, 58, 77, 91, 102]"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "every detected apex is the strict integer maximum of its flight",
+      "pass": true,
+      "detail": "A1 f33; A2 f58; A3 f77; A4 f91; A5 f102"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "initial release height is 3.000 m above ground (bottom elevation)",
+      "pass": true,
+      "detail": "frame 1: bottom=3.000000 m, origin z=3.150000 m, scale_z=1.000000"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "bounce apex frames match the authored schedule",
+      "pass": true,
+      "detail": "measured [1, 33, 58, 77, 91, 102], authored [1, 33, 58, 77, 91, 102]"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "A1 at frame 33 reaches 1.80000 m",
+      "pass": true,
+      "detail": "measured bottom=1.80000001 m, error=+1.19e-08 m"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "A1/A0 height ratio = 0.60",
+      "pass": true,
+      "detail": "measured ratio=0.59999998 (target 0.600 \u00b1 0.001)"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "A2 at frame 58 reaches 1.08000 m",
+      "pass": true,
+      "detail": "measured bottom=1.07999998 m, error=-1.67e-08 m"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "A2/A1 height ratio = 0.60",
+      "pass": true,
+      "detail": "measured ratio=0.59999999 (target 0.600 \u00b1 0.001)"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "A3 at frame 77 reaches 0.64800 m",
+      "pass": true,
+      "detail": "measured bottom=0.64800000 m, error=+1.91e-09 m"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "A3/A2 height ratio = 0.60",
+      "pass": true,
+      "detail": "measured ratio=0.60000001 (target 0.600 \u00b1 0.001)"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "A4 at frame 91 reaches 0.38880 m",
+      "pass": true,
+      "detail": "measured bottom=0.38879997 m, error=-3.46e-08 m"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "A4/A3 height ratio = 0.60",
+      "pass": true,
+      "detail": "measured ratio=0.59999994 (target 0.600 \u00b1 0.001)"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "A5 at frame 102 reaches 0.23328 m",
+      "pass": true,
+      "detail": "measured bottom=0.23328000 m, error=+3.07e-09 m"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "A5/A4 height ratio = 0.60",
+      "pass": true,
+      "detail": "measured ratio=0.60000006 (target 0.600 \u00b1 0.001)"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "apexes A1..A5 carry 20% stretch (scale_z = 1.20) with matching width reduction",
+      "pass": true,
+      "detail": "A1 sZ=1.200 sX=0.9129; A2 sZ=1.200 sX=0.9129; A3 sZ=1.200 sX=0.9129; A4 sZ=1.200 sX=0.9129; A5 sZ=1.200 sX=0.9129"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C1 at frame 19 touches the ground",
+      "pass": true,
+      "detail": "bottom=-0.000e+00 m, origin z=0.120000 m, x=-1.3950 m"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C1 has 20% squash: scale_z=0.80, scale_x=scale_y=1/sqrt(0.8)",
+      "pass": true,
+      "detail": "s=(1.1180340, 1.1180340, 0.8000000); squash=20.000%"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C1 volume product = 1.000000 within 1.0 \u00b1 0.02",
+      "pass": true,
+      "detail": "product=1.000000044, error=+4.43e-08"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C2 at frame 47 touches the ground",
+      "pass": true,
+      "detail": "bottom=-0.000e+00 m, origin z=0.120000 m, x=-0.4538 m"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C2 has 20% squash: scale_z=0.80, scale_x=scale_y=1/sqrt(0.8)",
+      "pass": true,
+      "detail": "s=(1.1180340, 1.1180340, 0.8000000); squash=20.000%"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C2 volume product = 1.000000 within 1.0 \u00b1 0.02",
+      "pass": true,
+      "detail": "product=1.000000044, error=+4.43e-08"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C3 at frame 69 touches the ground",
+      "pass": true,
+      "detail": "bottom=-0.000e+00 m, origin z=0.120000 m, x=+0.2857 m"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C3 has 20% squash: scale_z=0.80, scale_x=scale_y=1/sqrt(0.8)",
+      "pass": true,
+      "detail": "s=(1.1180340, 1.1180340, 0.8000000); squash=20.000%"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C3 volume product = 1.000000 within 1.0 \u00b1 0.02",
+      "pass": true,
+      "detail": "product=1.000000044, error=+4.43e-08"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C4 at frame 85 touches the ground",
+      "pass": true,
+      "detail": "bottom=-0.000e+00 m, origin z=0.120000 m, x=+0.8235 m"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C4 has 20% squash: scale_z=0.80, scale_x=scale_y=1/sqrt(0.8)",
+      "pass": true,
+      "detail": "s=(1.1180340, 1.1180340, 0.8000000); squash=20.000%"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C4 volume product = 1.000000 within 1.0 \u00b1 0.02",
+      "pass": true,
+      "detail": "product=1.000000044, error=+4.43e-08"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C5 at frame 97 touches the ground",
+      "pass": true,
+      "detail": "bottom=-0.000e+00 m, origin z=0.120000 m, x=+1.2269 m"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C5 has 20% squash: scale_z=0.80, scale_x=scale_y=1/sqrt(0.8)",
+      "pass": true,
+      "detail": "s=(1.1180340, 1.1180340, 0.8000000); squash=20.000%"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C5 volume product = 1.000000 within 1.0 \u00b1 0.02",
+      "pass": true,
+      "detail": "product=1.000000044, error=+4.43e-08"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C6 at frame 107 touches the ground",
+      "pass": true,
+      "detail": "bottom=-0.000e+00 m, origin z=0.120000 m, x=+1.5630 m"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C6 has 20% squash: scale_z=0.80, scale_x=scale_y=1/sqrt(0.8)",
+      "pass": true,
+      "detail": "s=(1.1180340, 1.1180340, 0.8000000); squash=20.000%"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact C6 volume product = 1.000000 within 1.0 \u00b1 0.02",
+      "pass": true,
+      "detail": "product=1.000000044, error=+4.43e-08"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "all six contact-frame volume products are 1.000 to within 0.001",
+      "pass": true,
+      "detail": "C1=1.0000000; C2=1.0000000; C3=1.0000000; C4=1.0000000; C5=1.0000000; C6=1.0000000"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "all five rebound contacts are sharp free-handle V's (incoming slope < 0 < outgoing slope)",
+      "pass": true,
+      "detail": "C1: -0.3367 \u2192 +0.2657 m/frame; C2: -0.2657 \u2192 +0.2073 m/frame; C3: -0.2073 \u2192 +0.1770 m/frame; C4: -0.1770 \u2192 +0.1496 m/frame; C5: -0.1496 \u2192 +0.1173 m/frame; C6: -0.1173 \u2192 +0.0000 m/frame"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "final landing C6 keeps a sharp incoming tangent and then settles at zero slope",
+      "pass": true,
+      "detail": "C6 incoming -0.1173 m/frame \u2192 outgoing +0.0000 m/frame"
+    },
+    {
+      "section": "Ground contacts and rebound apexes detected from the sampled bottom trajectory",
+      "name": "contact Z handles are FREE (not AUTO, AUTO_CLAMPED or VECTOR)",
+      "pass": true,
+      "detail": "handle types at contacts: [['FREE', 'FREE'], ['FREE', 'FREE'], ['FREE', 'FREE'], ['FREE', 'FREE'], ['FREE', 'FREE'], ['FREE', 'FREE']]"
+    },
+    {
+      "section": "Z-location Bezier handles: exact parabolas, flat apex tangents, sharp contacts",
+      "name": "every Z-location key uses free/aligned Bezier handles, never auto",
+      "pass": true,
+      "detail": "14 keys, all BEZIER; types=['FREE']"
+    },
+    {
+      "section": "Z-location Bezier handles: exact parabolas, flat apex tangents, sharp contacts",
+      "name": "every Z Bezier handle sits at \u00b11/3 of its segment duration",
+      "pass": true,
+      "detail": "max handle-X error=2.54e-06 frame"
+    },
+    {
+      "section": "Z-location Bezier handles: exact parabolas, flat apex tangents, sharp contacts",
+      "name": "Z-location F-curve reproduces each parabolic leg and the zero-penetration settle exactly",
+      "pass": true,
+      "detail": "12 legs sampled 40\u00d7 each; max |z \u2212 analytic|=7.47e-07 m"
+    },
+    {
+      "section": "Z-location Bezier handles: exact parabolas, flat apex tangents, sharp contacts",
+      "name": "release and every rebound apex have horizontal right/left handles (zero vertical velocity at the top)",
+      "pass": true,
+      "detail": "A1 f33 handles=(1.98000, 1.98000, 1.98000); A2 f58 handles=(1.26000, 1.26000, 1.26000); A3 f77 handles=(0.82800, 0.82800, 0.82800); A4 f91 handles=(0.56880, 0.56880, 0.56880); A5 f102 handles=(0.41328, 0.41328, 0.41328)"
+    },
+    {
+      "section": "Z-location Bezier handles: exact parabolas, flat apex tangents, sharp contacts",
+      "name": "release apex A0 also has a flat outgoing tangent",
+      "pass": true,
+      "detail": "A0 right handle=(7.000, 3.150000)"
+    },
+    {
+      "section": "Linear X travel of 4.000 m and constant Y",
+      "name": "X runs from -2.000 m at frame 1 to +2.000 m at frame 120",
+      "pass": true,
+      "detail": "x(1)=-2.000000, x(120)=2.000000"
+    },
+    {
+      "section": "Linear X travel of 4.000 m and constant Y",
+      "name": "total horizontal travel is 4.000 m",
+      "pass": true,
+      "detail": "travel=4.000000 m"
+    },
+    {
+      "section": "Linear X travel of 4.000 m and constant Y",
+      "name": "X motion is exactly linear at constant speed (LINEAR keys, no easing)",
+      "pass": true,
+      "detail": "max deviation over 1/8-frame samples=1.18e-07 m; speed=0.806723 m/s (0.033613 m/frame)"
+    },
+    {
+      "section": "Linear X travel of 4.000 m and constant Y",
+      "name": "Y stays at 0 for the full 120 frames (constant-keyframer Y channel)",
+      "pass": true,
+      "detail": "max |y|=0.00e+00 m; interpolation=['LINEAR']"
+    },
+    {
+      "section": "Squash/stretch, volume preservation and ground clearance",
+      "name": "volume product at each of the six contacts = 1.000000 (1.0 \u00b1 0.02 requested)",
+      "pass": true,
+      "detail": "C1=1.0000000; C2=1.0000000; C3=1.0000000; C4=1.0000000; C5=1.0000000; C6=1.0000000"
+    },
+    {
+      "section": "Squash/stretch, volume preservation and ground clearance",
+      "name": "volume product stays within 1.0 \u00b1 0.02 on every sampled integer frame",
+      "pass": true,
+      "detail": "min=0.989566 at f99, max=1.009365 at f109 (deviation \u2264 1.04%)"
+    },
+    {
+      "section": "Squash/stretch, volume preservation and ground clearance",
+      "name": "volume product stays within 1.0 \u00b1 0.02 on eighth-frame sub-samples",
+      "pass": true,
+      "detail": "min=0.989294 at f98.750, max=1.009365 at f109.000"
+    },
+    {
+      "section": "Squash/stretch, volume preservation and ground clearance",
+      "name": "squash peaks at 20% on contacts and stretch peaks at 20% on apexes",
+      "pass": true,
+      "detail": "scale_z range sampled 1/8-frame: 0.800000 at f19.000 \u2026 1.200000 at f10.000"
+    },
+    {
+      "section": "Squash/stretch, volume preservation and ground clearance",
+      "name": "bottom never penetrates the z = 0 ground on any sampled frame",
+      "pass": true,
+      "detail": "lowest sampled bottom=-1.639e-08 m at f108.000; integer-frame minimum=-1.639e-08 m"
+    },
+    {
+      "section": "Squash/stretch, volume preservation and ground clearance",
+      "name": "bottom \u2265 0 on all 120 integer frames (rest frames sit exactly at 0)",
+      "pass": true,
+      "detail": "min integer bottom=-1.639e-08 m; final frame bottom=+5.960e-09 m"
+    },
+    {
+      "section": "Squash/stretch, volume preservation and ground clearance",
+      "name": "ball rests on the ground after C6 until frame 120",
+      "pass": true,
+      "detail": "bottom=0 for frames 107\u2013120; scale_z rises from 0.800 at C6 to 1.000 at frame 120"
+    },
+    {
+      "section": "No physics, no drivers, no hidden motion (hand-authored keys only)",
+      "name": "no rigid-body world, rigid bodies or rigid-body constraints",
+      "pass": true,
+      "detail": "rigidbody_world=None, rigid bodies=0, rigidbody constraints=0"
+    },
+    {
+      "section": "No physics, no drivers, no hidden motion (hand-authored keys only)",
+      "name": "no particles, cloth, soft-body, fluid, collision or cache modifiers",
+      "pass": true,
+      "detail": "particles=0, physics modifiers=0"
+    },
+    {
+      "section": "No physics, no drivers, no hidden motion (hand-authored keys only)",
+      "name": "no drivers anywhere; no F-curve modifiers; no NLA strips; single action",
+      "pass": true,
+      "detail": "drivers=0, NLA tracks on Ball=0, actions=1"
+    },
+    {
+      "section": "No physics, no drivers, no hidden motion (hand-authored keys only)",
+      "name": "Ball has no constraints, modifiers, parent, shape keys or non-zero deltas",
+      "pass": true,
+      "detail": "constraints=0, modifiers=0, parent=None, shape_keys=False"
+    },
+    {
+      "section": "No physics, no drivers, no hidden motion (hand-authored keys only)",
+      "name": "no other object carries an action or NLA animation",
+      "pass": true,
+      "detail": "animated non-ball objects=[]"
+    },
+    {
+      "section": "No physics, no drivers, no hidden motion (hand-authored keys only)",
+      "name": "live depsgraph transforms equal the six F-curves at integer and half frames",
+      "pass": true,
+      "detail": "15 samples: max loc \u0394=0.00e+00 m, max scale \u0394=0.00e+00, rotation stays identity (max \u0394=0.00e+00)"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "model.glb exists",
+      "pass": true,
+      "detail": "917320 bytes"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "binary glTF 2.0 header and BIN chunk are valid",
+      "pass": true,
+      "detail": "glTF v2, declared 917320 bytes, actual 917320 bytes, BIN 909624 bytes"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "GLB is single-digit MB",
+      "pass": true,
+      "detail": "917320 bytes = 0.875 MiB"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "scene has the four export root nodes (Ball, Stage_Track, Stage_Inlay, Stage_Gauge)",
+      "pass": true,
+      "detail": "roots=['Ball', 'Stage_Gauge', 'Stage_Inlay', 'Stage_Track']"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "GLB contains the ball and stage geometry only (4 meshes, 7 primitives)",
+      "pass": true,
+      "detail": "meshes=4, primitives=7, triangles=36556, vertices=28542"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "GLB carries six PBR materials and no images/textures (fully procedural colour)",
+      "pass": true,
+      "detail": "materials=['Ball_Vermilion', 'Ball_Ivory', 'Ball_Brass', 'Stage_Brass', 'Stage_Graphite', 'Stage_Lacquer'], images=0, textures=0"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "no lights, cameras or skins in the GLB",
+      "pass": true,
+      "detail": "cameras=0, skins=0, extensionsUsed=['KHR_materials_clearcoat']"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "exactly one animation clip named BouncingBall_120f",
+      "pass": true,
+      "detail": "['BouncingBall_120f']"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "one sampled clip on Ball: translation, rotation (constant identity) and scale, 120 LINEAR keys each",
+      "pass": true,
+      "detail": "channels={'translation': 1, 'rotation': 1, 'scale': 1}, keys=[120, 120, 120], interpolation=['LINEAR']"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "GLB rotation channel is constant identity (no un-authored rotation)",
+      "pass": true,
+      "detail": "120 identity quaternion keys"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "clip times: t=0 \u2026 119/24 s, duration 4.958333 s at 24 fps",
+      "pass": true,
+      "detail": "t0=0.000000 s, t1=4.958333 s, duration=4.958333 s, max step error=1.59e-07 s"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "GLB translation and scale channels are present for Ball",
+      "pass": true,
+      "detail": "translation keys=120, scale keys=120"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "every GLB key matches the Blender F-curve evaluation (position and scale)",
+      "pass": true,
+      "detail": "max position \u0394=0.00e+00 m, max scale \u0394=0.00e+00 (float32 glTF vs float64 curves)"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "GLB sampled apex frames and bottom heights match the saved scene within 0.5 mm",
+      "pass": true,
+      "detail": "A0 f1 3.000000 m; A1 f33 1.800000 m; A2 f58 1.080000 m; A3 f77 0.648000 m; A4 f91 0.388800 m; A5 f102 0.233280 m"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "GLB apex ratios are 0.60 \u00b1 0.001",
+      "pass": true,
+      "detail": "A1=0.6000000; A2=0.6000000; A3=0.6000000; A4=0.5999999; A5=0.6000001"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "GLB ground contacts land on frames 19, 47, 69, 85, 97, 107 with bottom = 0 \u00b1 0.1 mm",
+      "pass": true,
+      "detail": "f19 bottom=-4.47e-09; f47 bottom=-4.47e-09; f69 bottom=-4.47e-09; f85 bottom=-4.47e-09; f97 bottom=-4.47e-09; f107 bottom=-4.47e-09"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "GLB squash at contacts matches: scale up/vertical = 0.80, horizontal = 1.118034, volume product 1.000000",
+      "pass": true,
+      "detail": "f19 sY=0.80000 sX=1.11803 product=1.000000; f47 sY=0.80000 sX=1.11803 product=1.000000; f69 sY=0.80000 sX=1.11803 product=1.000000; f85 sY=0.80000 sX=1.11803 product=1.000000; f97 sY=0.80000 sX=1.11803 product=1.000000; f107 sY=0.80000 sX=1.11803 product=1.000000"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "GLB X travel is exactly 4.000 m from -2.000 m to +2.000 m",
+      "pass": true,
+      "detail": "x_first=-2.00000 m, x_last=2.00000 m, travel=4.00000 m"
+    },
+    {
+      "section": "model.glb readback: geometry, materials and sampled 120-frame clip",
+      "name": "GLB starts at 3.000 m, ends resting on the ground, and preserves non-penetration",
+      "pass": true,
+      "detail": "first bottom=3.000000 m, last bottom=+5.96e-09 m, min=-1.64e-08 m"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "assets/animation_report.json exists and parses",
+      "pass": true,
+      "detail": "/Users/zacong/Developer/sandbox/3d-blender/bouncing-ball/assets/animation_report.json"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "animation_report.json apex rows agree with the saved scene",
+      "pass": true,
+      "detail": "[('A0', 1, 3.0), ('A1', 33, 1.8), ('A2', 58, 1.08), ('A3', 77, 0.648), ('A4', 91, 0.3888), ('A5', 102, 0.23328)]"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "animation_report.json contact rows and volume products agree with the saved scene",
+      "pass": true,
+      "detail": "[('C1', 19, 1.0), ('C2', 47, 1.0), ('C3', 69, 1.0), ('C4', 85, 1.0), ('C5', 97, 1.0), ('C6', 107, 1.0)]"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "animation_report.json interpolation summary agrees with the saved F-curves",
+      "pass": true,
+      "detail": "{'location X': ['LINEAR'], 'location Y': ['LINEAR'], 'location Z': ['BEZIER'], 'scale X': ['BEZIER'], 'scale Y': ['BEZIER'], 'scale Z': ['BEZIER']}"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "animation_report.json travel/duration figures agree with the saved scene",
+      "pass": true,
+      "detail": "travel=4.0, duration=4.958333"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "assets/glb_report.json agrees with the readback GLB census",
+      "pass": true,
+      "detail": "bytes=917320, clip=BouncingBall_120f, triangles=36556"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "model.json: title, description 200\u2013320 chars, tags, shape=tall, hex accent",
+      "pass": true,
+      "detail": "title='Sixty Percent', description=250 chars, shape=tall, accent=#FF5A36, tags=['Hand-keyframed animation', 'Squash and stretch', 'Procedural', 'Ball']"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "model.json viewer overrides use only allowed keys; bloom=0; hero default",
+      "pass": true,
+      "detail": "viewer keys=['bloom', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection']; defaultView=hero, exposure=1.0, environmentIntensity=0.9, bloom=0"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "model.json heroDirection matches the saved Cam_Hero direction (glTF axes)",
+      "pass": true,
+      "detail": "dot=1.000000, measured=[0.58755, 0.21644, 0.7797], manifest=[0.58759, 0.2164, 0.77969]"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "renders/hero.png exists at 1200\u00d71500",
+      "pass": true,
+      "detail": "actual=(1200, 1500), 1687359 bytes"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "thumbnail.webp exists at 1200\u00d71500",
+      "pass": true,
+      "detail": "actual=(1200, 1500), 67278 bytes"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "renders/strobo.png exists at 1600\u00d71000",
+      "pass": true,
+      "detail": "actual=(1600, 1000), 1574153 bytes"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "renders/contact.png exists at 1600\u00d71000",
+      "pass": true,
+      "detail": "actual=(1600, 1000), 1456913 bytes"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "renders/apex.png exists at 1200\u00d71500",
+      "pass": true,
+      "detail": "actual=(1200, 1500), 1539329 bytes"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "README.md exists and is non-empty",
+      "pass": true,
+      "detail": "32165 bytes"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "Cam_Hero is a portrait 1200\u00d71500 stroboscopic exposure with the authored ghost frames",
+      "pass": true,
+      "detail": "Cam_Hero frame=1, ghost frames=[1, 8, 14, 19, 26, 31, 33, 38, 43, 47, 53, 58, 63, 69, 73, 77, 81, 85, 89, 91, 94, 97, 100, 102, 105, 107, 111, 120]"
+    },
+    {
+      "section": "Report JSON, manifest, renders and thumbnail consistency",
+      "name": "Cam_Strobo, Cam_Apex and Cam_Contact exist with expected resolutions and frames",
+      "pass": true,
+      "detail": "Strobo [1600, 1000] f1 ghosts=28; Apex [1200, 1500] f58; Contact [1600, 1000] f47"
+    }
+  ],
+  "measured": {
+    "scene": {
+      "fps": 24.0,
+      "frame_start": 1,
+      "frame_end": 120,
+      "frame_count": 120,
+      "duration_s": 4.958333333333333,
+      "export_objects": [
+        "Ball",
+        "Stage_Gauge",
+        "Stage_Inlay",
+        "Stage_Track"
+      ],
+      "apex_count": 6,
+      "rebound_contact_count": 5,
+      "final_landing_count": 1,
+      "total_ground_touches": 6
+    },
+    "fcurves": [
+      {
+        "data_path": "location",
+        "array_index": 0,
+        "label": "location X",
+        "interpolation": [
+          "LINEAR"
+        ],
+        "key_count": 2,
+        "extrapolation": "CONSTANT",
+        "modifiers": 0,
+        "keys": [
+          {
+            "frame": 1.0,
+            "value": -2.0,
+            "interpolation": "LINEAR",
+            "handle_left_type": "VECTOR",
+            "handle_right_type": "VECTOR",
+            "handle_left": [
+              -38.666668,
+              -3.333333492
+            ],
+            "handle_right": [
+              40.666668,
+              -0.666666627
+            ]
+          },
+          {
+            "frame": 120.0,
+            "value": 2.0,
+            "interpolation": "LINEAR",
+            "handle_left_type": "VECTOR",
+            "handle_right_type": "VECTOR",
+            "handle_left": [
+              80.333328,
+              0.666666627
+            ],
+            "handle_right": [
+              159.666672,
+              3.333333492
+            ]
+          }
+        ]
+      },
+      {
+        "data_path": "location",
+        "array_index": 1,
+        "label": "location Y",
+        "interpolation": [
+          "LINEAR"
+        ],
+        "key_count": 2,
+        "extrapolation": "CONSTANT",
+        "modifiers": 0,
+        "keys": [
+          {
+            "frame": 1.0,
+            "value": 0.0,
+            "interpolation": "LINEAR",
+            "handle_left_type": "VECTOR",
+            "handle_right_type": "VECTOR",
+            "handle_left": [
+              -38.666668,
+              0.0
+            ],
+            "handle_right": [
+              40.666668,
+              0.0
+            ]
+          },
+          {
+            "frame": 120.0,
+            "value": 0.0,
+            "interpolation": "LINEAR",
+            "handle_left_type": "VECTOR",
+            "handle_right_type": "VECTOR",
+            "handle_left": [
+              80.333328,
+              0.0
+            ],
+            "handle_right": [
+              159.666672,
+              0.0
+            ]
+          }
+        ]
+      },
+      {
+        "data_path": "location",
+        "array_index": 2,
+        "label": "location Z",
+        "interpolation": [
+          "BEZIER"
+        ],
+        "key_count": 14,
+        "extrapolation": "CONSTANT",
+        "modifiers": 0,
+        "keys": [
+          {
+            "frame": 1.0,
+            "value": 3.150000095,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              -5.0,
+              3.150000095
+            ],
+            "handle_right": [
+              7.0,
+              3.150000095
+            ]
+          },
+          {
+            "frame": 19.0,
+            "value": 0.119999997,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              13.0,
+              2.140000105
+            ],
+            "handle_right": [
+              23.666666,
+              1.360000014
+            ]
+          },
+          {
+            "frame": 33.0,
+            "value": 1.980000019,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              28.333334,
+              1.980000019
+            ],
+            "handle_right": [
+              37.666668,
+              1.980000019
+            ]
+          },
+          {
+            "frame": 47.0,
+            "value": 0.119999997,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              42.333332,
+              1.360000014
+            ],
+            "handle_right": [
+              50.666668,
+              0.879999995
+            ]
+          },
+          {
+            "frame": 58.0,
+            "value": 1.25999999,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              54.333332,
+              1.25999999
+            ],
+            "handle_right": [
+              61.666668,
+              1.25999999
+            ]
+          },
+          {
+            "frame": 69.0,
+            "value": 0.119999997,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              65.333336,
+              0.879999995
+            ],
+            "handle_right": [
+              71.666664,
+              0.592000008
+            ]
+          },
+          {
+            "frame": 77.0,
+            "value": 0.828000009,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              74.333336,
+              0.828000009
+            ],
+            "handle_right": [
+              79.666664,
+              0.828000009
+            ]
+          },
+          {
+            "frame": 85.0,
+            "value": 0.119999997,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              82.333336,
+              0.592000008
+            ],
+            "handle_right": [
+              87.0,
+              0.419200003
+            ]
+          },
+          {
+            "frame": 91.0,
+            "value": 0.568799973,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              89.0,
+              0.568799973
+            ],
+            "handle_right": [
+              93.0,
+              0.568799973
+            ]
+          },
+          {
+            "frame": 97.0,
+            "value": 0.119999997,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              95.0,
+              0.419200003
+            ],
+            "handle_right": [
+              98.666664,
+              0.315519989
+            ]
+          },
+          {
+            "frame": 102.0,
+            "value": 0.41328001,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              100.333336,
+              0.41328001
+            ],
+            "handle_right": [
+              103.666664,
+              0.41328001
+            ]
+          },
+          {
+            "frame": 107.0,
+            "value": 0.119999997,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              105.333336,
+              0.315519989
+            ],
+            "handle_right": [
+              108.333336,
+              0.119999997
+            ]
+          },
+          {
+            "frame": 111.0,
+            "value": 0.150000006,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              109.666664,
+              0.150000006
+            ],
+            "handle_right": [
+              114.0,
+              0.150000006
+            ]
+          },
+          {
+            "frame": 120.0,
+            "value": 0.150000006,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              117.0,
+              0.150000006
+            ],
+            "handle_right": [
+              123.0,
+              0.150000006
+            ]
+          }
+        ]
+      },
+      {
+        "data_path": "scale",
+        "array_index": 0,
+        "label": "scale X",
+        "interpolation": [
+          "BEZIER"
+        ],
+        "key_count": 36,
+        "extrapolation": "CONSTANT",
+        "modifiers": 0,
+        "keys": [
+          {
+            "frame": 1.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              0.999,
+              1.0
+            ],
+            "handle_right": [
+              4.0,
+              1.0
+            ]
+          },
+          {
+            "frame": 10.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              7.0,
+              0.912870944
+            ],
+            "handle_right": [
+              11.666667,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 15.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              13.333333,
+              0.959769309
+            ],
+            "handle_right": [
+              16.333334,
+              1.032184601
+            ]
+          },
+          {
+            "frame": 19.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              17.666666,
+              1.118034005
+            ],
+            "handle_right": [
+              21.333334,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 26.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              23.666666,
+              1.036404014
+            ],
+            "handle_right": [
+              28.0,
+              0.968796551
+            ]
+          },
+          {
+            "frame": 32.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              30.0,
+              0.912870944
+            ],
+            "handle_right": [
+              32.333332,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 33.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              32.666668,
+              0.912870944
+            ],
+            "handle_right": [
+              33.333332,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 34.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              33.666668,
+              0.912870944
+            ],
+            "handle_right": [
+              36.0,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 40.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              38.0,
+              0.968796551
+            ],
+            "handle_right": [
+              42.333332,
+              1.036404014
+            ]
+          },
+          {
+            "frame": 47.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              44.666668,
+              1.118034005
+            ],
+            "handle_right": [
+              49.0,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 53.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              51.0,
+              1.041876554
+            ],
+            "handle_right": [
+              54.333332,
+              0.972082257
+            ]
+          },
+          {
+            "frame": 57.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              55.666668,
+              0.912870944
+            ],
+            "handle_right": [
+              57.333332,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 58.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              57.666668,
+              0.912870944
+            ],
+            "handle_right": [
+              58.333332,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 59.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              58.666668,
+              0.912870944
+            ],
+            "handle_right": [
+              60.333332,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 63.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              61.666668,
+              0.972082257
+            ],
+            "handle_right": [
+              65.0,
+              1.041876554
+            ]
+          },
+          {
+            "frame": 69.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              67.0,
+              1.118034005
+            ],
+            "handle_right": [
+              70.333336,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 73.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              71.666664,
+              1.038990021
+            ],
+            "handle_right": [
+              74.0,
+              0.970757484
+            ]
+          },
+          {
+            "frame": 76.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              75.0,
+              0.912870944
+            ],
+            "handle_right": [
+              76.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 77.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              76.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              77.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 78.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              77.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              79.0,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 81.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              80.0,
+              0.970757484
+            ],
+            "handle_right": [
+              82.333336,
+              1.038990021
+            ]
+          },
+          {
+            "frame": 85.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              83.666664,
+              1.118034005
+            ],
+            "handle_right": [
+              86.0,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 88.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              87.0,
+              1.041876554
+            ],
+            "handle_right": [
+              88.666664,
+              0.972082257
+            ]
+          },
+          {
+            "frame": 90.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              89.333336,
+              0.912870944
+            ],
+            "handle_right": [
+              90.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 91.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              90.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              91.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 92.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              91.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              92.666664,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 94.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              93.333336,
+              0.972082257
+            ],
+            "handle_right": [
+              95.0,
+              1.041876554
+            ]
+          },
+          {
+            "frame": 97.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              96.0,
+              1.118034005
+            ],
+            "handle_right": [
+              98.0,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 100.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              99.0,
+              1.075182915
+            ],
+            "handle_right": [
+              100.333336,
+              0.974938989
+            ]
+          },
+          {
+            "frame": 101.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              100.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              101.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 102.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              101.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              102.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 103.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              102.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              103.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 104.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              103.666664,
+              0.974938989
+            ],
+            "handle_right": [
+              105.0,
+              1.075182915
+            ]
+          },
+          {
+            "frame": 107.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              106.0,
+              1.118034005
+            ],
+            "handle_right": [
+              108.333336,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 111.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              109.666664,
+              1.0
+            ],
+            "handle_right": [
+              114.0,
+              1.0
+            ]
+          },
+          {
+            "frame": 120.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              117.0,
+              1.0
+            ],
+            "handle_right": [
+              120.001007,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "data_path": "scale",
+        "array_index": 1,
+        "label": "scale Y",
+        "interpolation": [
+          "BEZIER"
+        ],
+        "key_count": 36,
+        "extrapolation": "CONSTANT",
+        "modifiers": 0,
+        "keys": [
+          {
+            "frame": 1.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              0.999,
+              1.0
+            ],
+            "handle_right": [
+              4.0,
+              1.0
+            ]
+          },
+          {
+            "frame": 10.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              7.0,
+              0.912870944
+            ],
+            "handle_right": [
+              11.666667,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 15.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              13.333333,
+              0.959769309
+            ],
+            "handle_right": [
+              16.333334,
+              1.032184601
+            ]
+          },
+          {
+            "frame": 19.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              17.666666,
+              1.118034005
+            ],
+            "handle_right": [
+              21.333334,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 26.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              23.666666,
+              1.036404014
+            ],
+            "handle_right": [
+              28.0,
+              0.968796551
+            ]
+          },
+          {
+            "frame": 32.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              30.0,
+              0.912870944
+            ],
+            "handle_right": [
+              32.333332,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 33.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              32.666668,
+              0.912870944
+            ],
+            "handle_right": [
+              33.333332,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 34.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              33.666668,
+              0.912870944
+            ],
+            "handle_right": [
+              36.0,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 40.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              38.0,
+              0.968796551
+            ],
+            "handle_right": [
+              42.333332,
+              1.036404014
+            ]
+          },
+          {
+            "frame": 47.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              44.666668,
+              1.118034005
+            ],
+            "handle_right": [
+              49.0,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 53.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              51.0,
+              1.041876554
+            ],
+            "handle_right": [
+              54.333332,
+              0.972082257
+            ]
+          },
+          {
+            "frame": 57.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              55.666668,
+              0.912870944
+            ],
+            "handle_right": [
+              57.333332,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 58.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              57.666668,
+              0.912870944
+            ],
+            "handle_right": [
+              58.333332,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 59.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              58.666668,
+              0.912870944
+            ],
+            "handle_right": [
+              60.333332,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 63.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              61.666668,
+              0.972082257
+            ],
+            "handle_right": [
+              65.0,
+              1.041876554
+            ]
+          },
+          {
+            "frame": 69.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              67.0,
+              1.118034005
+            ],
+            "handle_right": [
+              70.333336,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 73.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              71.666664,
+              1.038990021
+            ],
+            "handle_right": [
+              74.0,
+              0.970757484
+            ]
+          },
+          {
+            "frame": 76.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              75.0,
+              0.912870944
+            ],
+            "handle_right": [
+              76.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 77.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              76.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              77.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 78.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              77.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              79.0,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 81.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              80.0,
+              0.970757484
+            ],
+            "handle_right": [
+              82.333336,
+              1.038990021
+            ]
+          },
+          {
+            "frame": 85.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              83.666664,
+              1.118034005
+            ],
+            "handle_right": [
+              86.0,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 88.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              87.0,
+              1.041876554
+            ],
+            "handle_right": [
+              88.666664,
+              0.972082257
+            ]
+          },
+          {
+            "frame": 90.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              89.333336,
+              0.912870944
+            ],
+            "handle_right": [
+              90.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 91.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              90.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              91.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 92.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              91.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              92.666664,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 94.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              93.333336,
+              0.972082257
+            ],
+            "handle_right": [
+              95.0,
+              1.041876554
+            ]
+          },
+          {
+            "frame": 97.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              96.0,
+              1.118034005
+            ],
+            "handle_right": [
+              98.0,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 100.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              99.0,
+              1.075182915
+            ],
+            "handle_right": [
+              100.333336,
+              0.974938989
+            ]
+          },
+          {
+            "frame": 101.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              100.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              101.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 102.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              101.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              102.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 103.0,
+            "value": 0.912870944,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              102.666664,
+              0.912870944
+            ],
+            "handle_right": [
+              103.333336,
+              0.912870944
+            ]
+          },
+          {
+            "frame": 104.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              103.666664,
+              0.974938989
+            ],
+            "handle_right": [
+              105.0,
+              1.075182915
+            ]
+          },
+          {
+            "frame": 107.0,
+            "value": 1.118034005,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              106.0,
+              1.118034005
+            ],
+            "handle_right": [
+              108.333336,
+              1.118034005
+            ]
+          },
+          {
+            "frame": 111.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              109.666664,
+              1.0
+            ],
+            "handle_right": [
+              114.0,
+              1.0
+            ]
+          },
+          {
+            "frame": 120.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              117.0,
+              1.0
+            ],
+            "handle_right": [
+              120.001007,
+              1.0
+            ]
+          }
+        ]
+      },
+      {
+        "data_path": "scale",
+        "array_index": 2,
+        "label": "scale Z",
+        "interpolation": [
+          "BEZIER"
+        ],
+        "key_count": 36,
+        "extrapolation": "CONSTANT",
+        "modifiers": 0,
+        "keys": [
+          {
+            "frame": 1.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              0.999,
+              1.0
+            ],
+            "handle_right": [
+              4.0,
+              1.0
+            ]
+          },
+          {
+            "frame": 10.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              7.0,
+              1.200000048
+            ],
+            "handle_right": [
+              11.666667,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 15.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              13.333333,
+              1.075925946
+            ],
+            "handle_right": [
+              16.333334,
+              0.939259231
+            ]
+          },
+          {
+            "frame": 19.0,
+            "value": 0.800000012,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              17.666666,
+              0.800000012
+            ],
+            "handle_right": [
+              21.333334,
+              0.800000012
+            ]
+          },
+          {
+            "frame": 26.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              23.666666,
+              0.927350402
+            ],
+            "handle_right": [
+              28.0,
+              1.062271118
+            ]
+          },
+          {
+            "frame": 32.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              30.0,
+              1.200000048
+            ],
+            "handle_right": [
+              32.333332,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 33.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              32.666668,
+              1.200000048
+            ],
+            "handle_right": [
+              33.333332,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 34.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              33.666668,
+              1.200000048
+            ],
+            "handle_right": [
+              36.0,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 40.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              38.0,
+              1.062271118
+            ],
+            "handle_right": [
+              42.333332,
+              0.927350402
+            ]
+          },
+          {
+            "frame": 47.0,
+            "value": 0.800000012,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              44.666668,
+              0.800000012
+            ],
+            "handle_right": [
+              49.0,
+              0.800000012
+            ]
+          },
+          {
+            "frame": 53.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              51.0,
+              0.913333356
+            ],
+            "handle_right": [
+              54.333332,
+              1.057777762
+            ]
+          },
+          {
+            "frame": 57.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              55.666668,
+              1.200000048
+            ],
+            "handle_right": [
+              57.333332,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 58.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              57.666668,
+              1.200000048
+            ],
+            "handle_right": [
+              58.333332,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 59.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              58.666668,
+              1.200000048
+            ],
+            "handle_right": [
+              60.333332,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 63.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              61.666668,
+              1.057777762
+            ],
+            "handle_right": [
+              65.0,
+              0.913333356
+            ]
+          },
+          {
+            "frame": 69.0,
+            "value": 0.800000012,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              67.0,
+              0.800000012
+            ],
+            "handle_right": [
+              70.333336,
+              0.800000012
+            ]
+          },
+          {
+            "frame": 73.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              71.666664,
+              0.920634925
+            ],
+            "handle_right": [
+              74.0,
+              1.059523821
+            ]
+          },
+          {
+            "frame": 76.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              75.0,
+              1.200000048
+            ],
+            "handle_right": [
+              76.333336,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 77.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              76.666664,
+              1.200000048
+            ],
+            "handle_right": [
+              77.333336,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 78.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              77.666664,
+              1.200000048
+            ],
+            "handle_right": [
+              79.0,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 81.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              80.0,
+              1.059523821
+            ],
+            "handle_right": [
+              82.333336,
+              0.920634925
+            ]
+          },
+          {
+            "frame": 85.0,
+            "value": 0.800000012,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              83.666664,
+              0.800000012
+            ],
+            "handle_right": [
+              86.0,
+              0.800000012
+            ]
+          },
+          {
+            "frame": 88.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              87.0,
+              0.913333356
+            ],
+            "handle_right": [
+              88.666664,
+              1.057777762
+            ]
+          },
+          {
+            "frame": 90.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              89.333336,
+              1.200000048
+            ],
+            "handle_right": [
+              90.333336,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 91.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              90.666664,
+              1.200000048
+            ],
+            "handle_right": [
+              91.333336,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 92.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              91.666664,
+              1.200000048
+            ],
+            "handle_right": [
+              92.666664,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 94.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              93.333336,
+              1.057777762
+            ],
+            "handle_right": [
+              95.0,
+              0.913333356
+            ]
+          },
+          {
+            "frame": 97.0,
+            "value": 0.800000012,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              96.0,
+              0.800000012
+            ],
+            "handle_right": [
+              98.0,
+              0.800000012
+            ]
+          },
+          {
+            "frame": 100.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              99.0,
+              0.833333313
+            ],
+            "handle_right": [
+              100.333336,
+              1.055555582
+            ]
+          },
+          {
+            "frame": 101.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              100.666664,
+              1.200000048
+            ],
+            "handle_right": [
+              101.333336,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 102.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              101.666664,
+              1.200000048
+            ],
+            "handle_right": [
+              102.333336,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 103.0,
+            "value": 1.200000048,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              102.666664,
+              1.200000048
+            ],
+            "handle_right": [
+              103.333336,
+              1.200000048
+            ]
+          },
+          {
+            "frame": 104.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              103.666664,
+              1.055555582
+            ],
+            "handle_right": [
+              105.0,
+              0.833333313
+            ]
+          },
+          {
+            "frame": 107.0,
+            "value": 0.800000012,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              106.0,
+              0.800000012
+            ],
+            "handle_right": [
+              108.333336,
+              0.800000012
+            ]
+          },
+          {
+            "frame": 111.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              109.666664,
+              1.0
+            ],
+            "handle_right": [
+              114.0,
+              1.0
+            ]
+          },
+          {
+            "frame": 120.0,
+            "value": 1.0,
+            "interpolation": "BEZIER",
+            "handle_left_type": "FREE",
+            "handle_right_type": "FREE",
+            "handle_left": [
+              117.0,
+              1.0
+            ],
+            "handle_right": [
+              120.001007,
+              1.0
+            ]
+          }
+        ]
+      }
+    ],
+    "interpolation": {
+      "location X": [
+        "LINEAR"
+      ],
+      "location Y": [
+        "LINEAR"
+      ],
+      "location Z": [
+        "BEZIER"
+      ],
+      "scale X": [
+        "BEZIER"
+      ],
+      "scale Y": [
+        "BEZIER"
+      ],
+      "scale Z": [
+        "BEZIER"
+      ]
+    },
+    "apexes": [
+      {
+        "label": "A0",
+        "kind": "release",
+        "frame": 1,
+        "time_s": 0.0,
+        "x_m": -2.0,
+        "height_m": 3.0000001,
+        "target_height_m": 3.0,
+        "height_error_m": 9.5e-08,
+        "ratio_to_previous": null,
+        "target_ratio": null,
+        "origin_z_m": 3.1500001,
+        "scale_x": 1.0,
+        "scale_y": 1.0,
+        "scale_z": 1.0,
+        "volume_product": 1.0
+      },
+      {
+        "label": "A1",
+        "kind": "bounce_apex",
+        "frame": 33,
+        "time_s": 1.333333,
+        "x_m": -0.92437,
+        "height_m": 1.80000001,
+        "target_height_m": 1.8,
+        "height_error_m": 1.2e-08,
+        "ratio_to_previous": 0.59999998,
+        "target_ratio": 0.6,
+        "origin_z_m": 1.98000002,
+        "scale_x": 0.91287094,
+        "scale_y": 0.91287094,
+        "scale_z": 1.20000005,
+        "volume_product": 1.00000007
+      },
+      {
+        "label": "A2",
+        "kind": "bounce_apex",
+        "frame": 58,
+        "time_s": 2.375,
+        "x_m": -0.084034,
+        "height_m": 1.07999998,
+        "target_height_m": 1.08,
+        "height_error_m": -1.7e-08,
+        "ratio_to_previous": 0.59999999,
+        "target_ratio": 0.6,
+        "origin_z_m": 1.25999999,
+        "scale_x": 0.91287094,
+        "scale_y": 0.91287094,
+        "scale_z": 1.20000005,
+        "volume_product": 1.00000007
+      },
+      {
+        "label": "A3",
+        "kind": "bounce_apex",
+        "frame": 77,
+        "time_s": 3.166667,
+        "x_m": 0.554622,
+        "height_m": 0.648,
+        "target_height_m": 0.648,
+        "height_error_m": 2e-09,
+        "ratio_to_previous": 0.60000001,
+        "target_ratio": 0.6,
+        "origin_z_m": 0.82800001,
+        "scale_x": 0.91287094,
+        "scale_y": 0.91287094,
+        "scale_z": 1.20000005,
+        "volume_product": 1.00000007
+      },
+      {
+        "label": "A4",
+        "kind": "bounce_apex",
+        "frame": 91,
+        "time_s": 3.75,
+        "x_m": 1.02521,
+        "height_m": 0.38879997,
+        "target_height_m": 0.3888,
+        "height_error_m": -3.5e-08,
+        "ratio_to_previous": 0.59999994,
+        "target_ratio": 0.6,
+        "origin_z_m": 0.56879997,
+        "scale_x": 0.91287094,
+        "scale_y": 0.91287094,
+        "scale_z": 1.20000005,
+        "volume_product": 1.00000007
+      },
+      {
+        "label": "A5",
+        "kind": "bounce_apex",
+        "frame": 102,
+        "time_s": 4.208333,
+        "x_m": 1.394958,
+        "height_m": 0.23328,
+        "target_height_m": 0.23328,
+        "height_error_m": 3e-09,
+        "ratio_to_previous": 0.60000006,
+        "target_ratio": 0.6,
+        "origin_z_m": 0.41328001,
+        "scale_x": 0.91287094,
+        "scale_y": 0.91287094,
+        "scale_z": 1.20000005,
+        "volume_product": 1.00000007
+      }
+    ],
+    "contacts": [
+      {
+        "label": "C1",
+        "kind": "rebound_contact",
+        "frame": 19,
+        "time_s": 0.75,
+        "x_m": -1.394958,
+        "height_m": -0.0,
+        "target_height_m": 0.0,
+        "height_error_m": -4e-09,
+        "origin_z_m": 0.12,
+        "scale_x": 1.11803401,
+        "scale_y": 1.11803401,
+        "scale_z": 0.80000001,
+        "volume_product": 1.00000004,
+        "volume_error": 4.4e-08,
+        "squash_percent": 20.0,
+        "horizontal_diameter_m": 0.33541,
+        "z_handle_left": [
+          13.0,
+          2.1400001
+        ],
+        "z_handle_right": [
+          23.666666,
+          1.36000001
+        ],
+        "z_handle_types": [
+          "FREE",
+          "FREE"
+        ],
+        "z_slope_in_m_per_frame": -0.33666668,
+        "z_slope_out_m_per_frame": 0.26571433,
+        "sharp_rebound_v": true,
+        "settles_flat": false
+      },
+      {
+        "label": "C2",
+        "kind": "rebound_contact",
+        "frame": 47,
+        "time_s": 1.916667,
+        "x_m": -0.453781,
+        "height_m": -0.0,
+        "target_height_m": 0.0,
+        "height_error_m": -4e-09,
+        "origin_z_m": 0.12,
+        "scale_x": 1.11803401,
+        "scale_y": 1.11803401,
+        "scale_z": 0.80000001,
+        "volume_product": 1.00000004,
+        "volume_error": 4.4e-08,
+        "squash_percent": 20.0,
+        "horizontal_diameter_m": 0.33541,
+        "z_handle_left": [
+          42.333332,
+          1.36000001
+        ],
+        "z_handle_right": [
+          50.666668,
+          0.88
+        ],
+        "z_handle_types": [
+          "FREE",
+          "FREE"
+        ],
+        "z_slope_in_m_per_frame": -0.26571422,
+        "z_slope_out_m_per_frame": 0.20727265,
+        "sharp_rebound_v": true,
+        "settles_flat": false
+      },
+      {
+        "label": "C3",
+        "kind": "rebound_contact",
+        "frame": 69,
+        "time_s": 2.833333,
+        "x_m": 0.285714,
+        "height_m": -0.0,
+        "target_height_m": 0.0,
+        "height_error_m": -4e-09,
+        "origin_z_m": 0.12,
+        "scale_x": 1.11803401,
+        "scale_y": 1.11803401,
+        "scale_z": 0.80000001,
+        "volume_product": 1.00000004,
+        "volume_error": 4.4e-08,
+        "squash_percent": 20.0,
+        "horizontal_diameter_m": 0.33541,
+        "z_handle_left": [
+          65.333336,
+          0.88
+        ],
+        "z_handle_right": [
+          71.666664,
+          0.59200001
+        ],
+        "z_handle_types": [
+          "FREE",
+          "FREE"
+        ],
+        "z_slope_in_m_per_frame": -0.20727287,
+        "z_slope_out_m_per_frame": 0.17700017,
+        "sharp_rebound_v": true,
+        "settles_flat": false
+      },
+      {
+        "label": "C4",
+        "kind": "rebound_contact",
+        "frame": 85,
+        "time_s": 3.5,
+        "x_m": 0.823529,
+        "height_m": -0.0,
+        "target_height_m": 0.0,
+        "height_error_m": -4e-09,
+        "origin_z_m": 0.12,
+        "scale_x": 1.11803401,
+        "scale_y": 1.11803401,
+        "scale_z": 0.80000001,
+        "volume_product": 1.00000004,
+        "volume_error": 4.4e-08,
+        "squash_percent": 20.0,
+        "horizontal_diameter_m": 0.33541,
+        "z_handle_left": [
+          82.333336,
+          0.59200001
+        ],
+        "z_handle_right": [
+          87.0,
+          0.4192
+        ],
+        "z_handle_types": [
+          "FREE",
+          "FREE"
+        ],
+        "z_slope_in_m_per_frame": -0.17700017,
+        "z_slope_out_m_per_frame": 0.1496,
+        "sharp_rebound_v": true,
+        "settles_flat": false
+      },
+      {
+        "label": "C5",
+        "kind": "rebound_contact",
+        "frame": 97,
+        "time_s": 4.0,
+        "x_m": 1.226891,
+        "height_m": -0.0,
+        "target_height_m": 0.0,
+        "height_error_m": -4e-09,
+        "origin_z_m": 0.12,
+        "scale_x": 1.11803401,
+        "scale_y": 1.11803401,
+        "scale_z": 0.80000001,
+        "volume_product": 1.00000004,
+        "volume_error": 4.4e-08,
+        "squash_percent": 20.0,
+        "horizontal_diameter_m": 0.33541,
+        "z_handle_left": [
+          95.0,
+          0.4192
+        ],
+        "z_handle_right": [
+          98.666664,
+          0.31551999
+        ],
+        "z_handle_types": [
+          "FREE",
+          "FREE"
+        ],
+        "z_slope_in_m_per_frame": -0.1496,
+        "z_slope_out_m_per_frame": 0.11731217,
+        "sharp_rebound_v": true,
+        "settles_flat": false
+      },
+      {
+        "label": "C6",
+        "kind": "final_landing",
+        "frame": 107,
+        "time_s": 4.416667,
+        "x_m": 1.563025,
+        "height_m": -0.0,
+        "target_height_m": 0.0,
+        "height_error_m": -4e-09,
+        "origin_z_m": 0.12,
+        "scale_x": 1.11803401,
+        "scale_y": 1.11803401,
+        "scale_z": 0.80000001,
+        "volume_product": 1.00000004,
+        "volume_error": 4.4e-08,
+        "squash_percent": 20.0,
+        "horizontal_diameter_m": 0.33541,
+        "z_handle_left": [
+          105.333336,
+          0.31551999
+        ],
+        "z_handle_right": [
+          108.333336,
+          0.12
+        ],
+        "z_handle_types": [
+          "FREE",
+          "FREE"
+        ],
+        "z_slope_in_m_per_frame": -0.11731217,
+        "z_slope_out_m_per_frame": 0.0,
+        "sharp_rebound_v": false,
+        "settles_flat": true
+      }
+    ],
+    "segments": [
+      {
+        "name": "release_fall",
+        "from": 1,
+        "to": 19,
+        "frames": 18,
+        "z_leg": "release apex A0 to contact C1"
+      },
+      {
+        "name": "bounce_1_rise",
+        "from": 19,
+        "to": 33,
+        "frames": 14,
+        "z_leg": "contact C1 to apex A1"
+      },
+      {
+        "name": "bounce_1_fall",
+        "from": 33,
+        "to": 47,
+        "frames": 14,
+        "z_leg": "apex A1 to contact C2"
+      },
+      {
+        "name": "bounce_2_rise",
+        "from": 47,
+        "to": 58,
+        "frames": 11,
+        "z_leg": "contact C2 to apex A2"
+      },
+      {
+        "name": "bounce_2_fall",
+        "from": 58,
+        "to": 69,
+        "frames": 11,
+        "z_leg": "apex A2 to contact C3"
+      },
+      {
+        "name": "bounce_3_rise",
+        "from": 69,
+        "to": 77,
+        "frames": 8,
+        "z_leg": "contact C3 to apex A3"
+      },
+      {
+        "name": "bounce_3_fall",
+        "from": 77,
+        "to": 85,
+        "frames": 8,
+        "z_leg": "apex A3 to contact C4"
+      },
+      {
+        "name": "bounce_4_rise",
+        "from": 85,
+        "to": 91,
+        "frames": 6,
+        "z_leg": "contact C4 to apex A4"
+      },
+      {
+        "name": "bounce_4_fall",
+        "from": 91,
+        "to": 97,
+        "frames": 6,
+        "z_leg": "apex A4 to contact C5"
+      },
+      {
+        "name": "bounce_5_rise",
+        "from": 97,
+        "to": 102,
+        "frames": 5,
+        "z_leg": "contact C5 to apex A5"
+      },
+      {
+        "name": "bounce_5_fall",
+        "from": 102,
+        "to": 107,
+        "frames": 5,
+        "z_leg": "apex A5 to contact C6"
+      },
+      {
+        "name": "settle_recovery",
+        "from": 107,
+        "to": 111,
+        "frames": 4,
+        "z_leg": "contact C6, squash relaxes to neutral on the ground"
+      },
+      {
+        "name": "grounded_rest",
+        "from": 111,
+        "to": 120,
+        "frames": 9,
+        "z_leg": "rest on the ground at neutral scale while X keeps its linear track"
+      }
+    ],
+    "scale": {
+      "contact_products": {
+        "C1": 1.00000004,
+        "C2": 1.00000004,
+        "C3": 1.00000004,
+        "C4": 1.00000004,
+        "C5": 1.00000004,
+        "C6": 1.00000004
+      },
+      "contact_product_target": 1.0,
+      "contact_product_tolerance": 0.02,
+      "squash_scale_z_contacts": 0.8,
+      "squash_percent_contacts": 20.0,
+      "stretch_scale_z_apexes": 1.2,
+      "stretch_percent_apexes": 20.0,
+      "integer_frames_product_min": {
+        "frame": 99,
+        "value": 0.98956568
+      },
+      "integer_frames_product_max": {
+        "frame": 109,
+        "value": 1.00936517
+      },
+      "eighth_frames_product_min": {
+        "frame": 98.75,
+        "value": 0.98929378
+      },
+      "eighth_frames_product_max": {
+        "frame": 109.0,
+        "value": 1.00936517
+      },
+      "samples_per_frame_for_clearance": 8,
+      "lowest_bottom_eighth_frames": {
+        "frame": 108.0,
+        "value_m": -1.64e-08
+      },
+      "lowest_bottom_integer_frames": {
+        "frame": 108,
+        "value_m": -1.64e-08
+      },
+      "scale_z_min_sample": {
+        "frame": 19.0,
+        "value": 0.80000001
+      },
+      "scale_z_max_sample": {
+        "frame": 10.0,
+        "value": 1.20000005
+      },
+      "interpolation": {
+        "scale X": [
+          "BEZIER"
+        ],
+        "scale Y": [
+          "BEZIER"
+        ],
+        "scale Z": [
+          "BEZIER"
+        ]
+      }
+    },
+    "motion": {
+      "x": {
+        "interpolation": [
+          "LINEAR"
+        ],
+        "key_count": 2,
+        "start_m": -2.0,
+        "end_m": 2.0,
+        "total_travel_m": 4.0,
+        "max_linearity_error_m": 1.18208e-07,
+        "speed_m_per_s": 0.806723
+      },
+      "y": {
+        "interpolation": [
+          "LINEAR"
+        ],
+        "key_count": 2,
+        "max_abs_m": 0.0
+      },
+      "bottom_height_integer_min_m": -1.64e-08,
+      "bottom_height_eighth_min_m": -1.64e-08
+    },
+    "geometry": {
+      "local_min_m": [
+        -0.15,
+        -0.15,
+        -0.15
+      ],
+      "local_max_m": [
+        0.15,
+        0.15,
+        0.15
+      ],
+      "dimensions_m": [
+        0.3,
+        0.3,
+        0.3
+      ],
+      "max_vertex_radius_m": 0.15,
+      "vertices": 14338,
+      "triangles": 28672,
+      "materials": [
+        "Ball_Vermilion",
+        "Ball_Ivory",
+        "Ball_Brass"
+      ],
+      "object_origin_local": [
+        -2.0,
+        0.0,
+        3.15
+      ]
+    },
+    "physics": {
+      "rigidbody_world": false,
+      "rigid_bodies": 0,
+      "rigidbody_constraints": 0,
+      "particles": 0,
+      "physics_modifiers": 0,
+      "drivers": 0,
+      "actions": 1,
+      "nla_tracks_on_ball": 0,
+      "fcurve_modifiers": 0,
+      "depsgraph_vs_fcurves": {
+        "samples": 15,
+        "max_location_diff_m": 0.0,
+        "max_scale_diff": 0.0,
+        "max_rotation_off_identity": 0.0
+      }
+    },
+    "glb": {
+      "bytes": 917320,
+      "megabytes": 0.875,
+      "nodes": 4,
+      "node_names": [
+        "Ball",
+        "Stage_Gauge",
+        "Stage_Inlay",
+        "Stage_Track"
+      ],
+      "scene_roots": [
+        "Ball",
+        "Stage_Gauge",
+        "Stage_Inlay",
+        "Stage_Track"
+      ],
+      "meshes": 4,
+      "mesh_rows": [
+        {
+          "name": "Ball",
+          "primitives": 3,
+          "triangles": 28672,
+          "vertices": 15874,
+          "materials": [
+            "Ball_Vermilion",
+            "Ball_Ivory",
+            "Ball_Brass"
+          ]
+        },
+        {
+          "name": "Stage_Gauge",
+          "primitives": 2,
+          "triangles": 1068,
+          "vertices": 1996,
+          "materials": [
+            "Stage_Brass",
+            "Stage_Graphite"
+          ]
+        },
+        {
+          "name": "Stage_Inlay",
+          "primitives": 1,
+          "triangles": 5736,
+          "vertices": 8690,
+          "materials": [
+            "Stage_Brass"
+          ]
+        },
+        {
+          "name": "Stage_Track",
+          "primitives": 1,
+          "triangles": 1080,
+          "vertices": 1982,
+          "materials": [
+            "Stage_Lacquer"
+          ]
+        }
+      ],
+      "primitives": 7,
+      "triangles": 36556,
+      "vertices_exported": 28542,
+      "materials": [
+        "Ball_Vermilion",
+        "Ball_Ivory",
+        "Ball_Brass",
+        "Stage_Brass",
+        "Stage_Graphite",
+        "Stage_Lacquer"
+      ],
+      "images": 0,
+      "textures": 0,
+      "extensions_used": [
+        "KHR_materials_clearcoat"
+      ],
+      "cameras": 0,
+      "skins": 0,
+      "lights": 0,
+      "animation": {
+        "name": "BouncingBall_120f",
+        "channels": 3,
+        "channel_paths": {
+          "translation": 1,
+          "rotation": 1,
+          "scale": 1
+        },
+        "keys_per_channel": [
+          120
+        ],
+        "interpolation": [
+          "LINEAR"
+        ],
+        "targets": [
+          {
+            "node": "Ball",
+            "path": "translation",
+            "keys": 120,
+            "interpolation": "LINEAR"
+          },
+          {
+            "node": "Ball",
+            "path": "rotation",
+            "keys": 120,
+            "interpolation": "LINEAR"
+          },
+          {
+            "node": "Ball",
+            "path": "scale",
+            "keys": 120,
+            "interpolation": "LINEAR"
+          }
+        ],
+        "time_start_s": 0.0,
+        "time_end_s": 4.958333,
+        "duration_s": 4.958333
+      },
+      "ball": {
+        "channel_count": 3,
+        "x_start_m": -2.0,
+        "x_end_m": 2.0,
+        "x_travel_m": 4.0,
+        "first_height_m": 3.0000001,
+        "final_height_m": 1e-08,
+        "min_height_m": -1.64e-08,
+        "max_vertex_match_error_m": 0.0,
+        "max_key_scale_match_error": 0.0
+      },
+      "sampled_apexes": [
+        {
+          "label": "A0",
+          "frame": 1,
+          "height_m": 3.0000001,
+          "x_m": -2.0,
+          "ratio_to_previous": null
+        },
+        {
+          "label": "A1",
+          "frame": 33,
+          "height_m": 1.80000001,
+          "x_m": -0.92437,
+          "ratio_to_previous": 0.59999998
+        },
+        {
+          "label": "A2",
+          "frame": 58,
+          "height_m": 1.07999998,
+          "x_m": -0.084034,
+          "ratio_to_previous": 0.59999999
+        },
+        {
+          "label": "A3",
+          "frame": 77,
+          "height_m": 0.648,
+          "x_m": 0.554622,
+          "ratio_to_previous": 0.60000001
+        },
+        {
+          "label": "A4",
+          "frame": 91,
+          "height_m": 0.38879997,
+          "x_m": 1.02521,
+          "ratio_to_previous": 0.59999994
+        },
+        {
+          "label": "A5",
+          "frame": 102,
+          "height_m": 0.23328,
+          "x_m": 1.394958,
+          "ratio_to_previous": 0.60000006
+        }
+      ],
+      "sampled_contacts": [
+        {
+          "label": "C1",
+          "frame": 19,
+          "height_m": -0.0,
+          "origin_up_m": 0.12,
+          "x_m": -1.394958,
+          "scale": [
+            1.118034,
+            0.8,
+            1.118034
+          ],
+          "volume_product": 1.00000004
+        },
+        {
+          "label": "C2",
+          "frame": 47,
+          "height_m": -0.0,
+          "origin_up_m": 0.12,
+          "x_m": -0.453781,
+          "scale": [
+            1.118034,
+            0.8,
+            1.118034
+          ],
+          "volume_product": 1.00000004
+        },
+        {
+          "label": "C3",
+          "frame": 69,
+          "height_m": -0.0,
+          "origin_up_m": 0.12,
+          "x_m": 0.285714,
+          "scale": [
+            1.118034,
+            0.8,
+            1.118034
+          ],
+          "volume_product": 1.00000004
+        },
+        {
+          "label": "C4",
+          "frame": 85,
+          "height_m": -0.0,
+          "origin_up_m": 0.12,
+          "x_m": 0.823529,
+          "scale": [
+            1.118034,
+            0.8,
+            1.118034
+          ],
+          "volume_product": 1.00000004
+        },
+        {
+          "label": "C5",
+          "frame": 97,
+          "height_m": -0.0,
+          "origin_up_m": 0.12,
+          "x_m": 1.226891,
+          "scale": [
+            1.118034,
+            0.8,
+            1.118034
+          ],
+          "volume_product": 1.00000004
+        },
+        {
+          "label": "C6",
+          "frame": 107,
+          "height_m": -0.0,
+          "origin_up_m": 0.12,
+          "x_m": 1.563025,
+          "scale": [
+            1.118034,
+            0.8,
+            1.118034
+          ],
+          "volume_product": 1.00000004
+        }
+      ]
+    },
+    "files": {
+      "renders": {
+        "hero.png": {
+          "exists": true,
+          "width": 1200,
+          "height": 1500,
+          "bytes": 1687359
+        },
+        "thumbnail.webp": {
+          "exists": true,
+          "width": 1200,
+          "height": 1500,
+          "bytes": 67278
+        },
+        "strobo.png": {
+          "exists": true,
+          "width": 1600,
+          "height": 1000,
+          "bytes": 1574153
+        },
+        "contact.png": {
+          "exists": true,
+          "width": 1600,
+          "height": 1000,
+          "bytes": 1456913
+        },
+        "apex.png": {
+          "exists": true,
+          "width": 1200,
+          "height": 1500,
+          "bytes": 1539329
+        }
+      },
+      "cameras": [
+        {
+          "name": "Cam_Hero",
+          "frame": 1,
+          "resolution": [
+            1200,
+            1500
+          ],
+          "exposure": -0.35,
+          "lens_mm": 52.0,
+          "stroboscopic": true,
+          "ghost_frames": [
+            1,
+            8,
+            14,
+            19,
+            26,
+            31,
+            33,
+            38,
+            43,
+            47,
+            53,
+            58,
+            63,
+            69,
+            73,
+            77,
+            81,
+            85,
+            89,
+            91,
+            94,
+            97,
+            100,
+            102,
+            105,
+            107,
+            111,
+            120
+          ]
+        },
+        {
+          "name": "Cam_Strobo",
+          "frame": 1,
+          "resolution": [
+            1600,
+            1000
+          ],
+          "exposure": -0.35,
+          "lens_mm": 58.0,
+          "stroboscopic": true,
+          "ghost_frames": [
+            1,
+            8,
+            14,
+            19,
+            26,
+            31,
+            33,
+            38,
+            43,
+            47,
+            53,
+            58,
+            63,
+            69,
+            73,
+            77,
+            81,
+            85,
+            89,
+            91,
+            94,
+            97,
+            100,
+            102,
+            105,
+            107,
+            111,
+            120
+          ]
+        },
+        {
+          "name": "Cam_Apex",
+          "frame": 58,
+          "resolution": [
+            1200,
+            1500
+          ],
+          "exposure": -0.35,
+          "lens_mm": 39.0,
+          "stroboscopic": false,
+          "ghost_frames": []
+        },
+        {
+          "name": "Cam_Contact",
+          "frame": 47,
+          "resolution": [
+            1600,
+            1000
+          ],
+          "exposure": -0.35,
+          "lens_mm": 62.0,
+          "stroboscopic": false,
+          "ghost_frames": []
+        }
+      ]
+    },
+    "report_consistency": {
+      "animation_report": {
+        "exists": true,
+        "apex_match": true,
+        "contact_match": true,
+        "interpolation_match": true,
+        "motion_match": true
+      },
+      "glb_report": {
+        "exists": true,
+        "match": true
+      }
+    },
+    "manifest": {
+      "title": "Sixty Percent",
+      "description": "A vermilion ball drops three metres and bounces five times along a lacquered midnight-teal runway, every rebound reaching exactly 60% of the height before. Hand-keyed Bezier arcs, linear 4 m travel, and a volume-preserving 20% squash at each contact.",
+      "description_length": 250,
+      "tags": [
+        "Hand-keyframed animation",
+        "Squash and stretch",
+        "Procedural",
+        "Ball"
+      ],
+      "shape": "tall",
+      "accent": "#FF5A36",
+      "viewer": {
+        "defaultView": "hero",
+        "exposure": 1.0,
+        "bloom": 0,
+        "environmentIntensity": 0.9,
+        "heroDirection": [
+          0.5876,
+          0.2164,
+          0.7797
+        ]
+      },
+      "hero_camera_direction": {
+        "measured_toward_camera_gltf": [
+          0.58755,
+          0.21644,
+          0.7797
+        ],
+        "manifest_heroDirection": [
+          0.58759,
+          0.2164,
+          0.77969
+        ],
+        "dot": 1.0
+      }
+    }
+  }
+}

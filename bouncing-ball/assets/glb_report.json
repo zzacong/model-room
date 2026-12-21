@@ -1,0 +1,300 @@
+{
+  "file": "model.glb",
+  "bytes": 917320,
+  "megabytes": 0.875,
+  "magic": "glTF",
+  "version": 2,
+  "declared_bytes": 917320,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "extensions_used": [
+    "KHR_materials_clearcoat"
+  ],
+  "extensions_required": [],
+  "scenes": 1,
+  "scene_roots": [
+    "Ball",
+    "Stage_Gauge",
+    "Stage_Inlay",
+    "Stage_Track"
+  ],
+  "nodes": 4,
+  "node_names": [
+    "Ball",
+    "Stage_Gauge",
+    "Stage_Inlay",
+    "Stage_Track"
+  ],
+  "meshes": 4,
+  "mesh_rows": [
+    {
+      "name": "Ball",
+      "primitives": 3,
+      "triangles": 28672,
+      "vertices": 15874,
+      "materials": [
+        "Ball_Vermilion",
+        "Ball_Ivory",
+        "Ball_Brass"
+      ]
+    },
+    {
+      "name": "Stage_Gauge",
+      "primitives": 2,
+      "triangles": 1068,
+      "vertices": 1996,
+      "materials": [
+        "Stage_Brass",
+        "Stage_Graphite"
+      ]
+    },
+    {
+      "name": "Stage_Inlay",
+      "primitives": 1,
+      "triangles": 5736,
+      "vertices": 8690,
+      "materials": [
+        "Stage_Brass"
+      ]
+    },
+    {
+      "name": "Stage_Track",
+      "primitives": 1,
+      "triangles": 1080,
+      "vertices": 1982,
+      "materials": [
+        "Stage_Lacquer"
+      ]
+    }
+  ],
+  "primitives": 7,
+  "triangles": 36556,
+  "vertices_exported": 28542,
+  "materials": 6,
+  "material_names": [
+    "Ball_Vermilion",
+    "Ball_Ivory",
+    "Ball_Brass",
+    "Stage_Brass",
+    "Stage_Graphite",
+    "Stage_Lacquer"
+  ],
+  "images": 0,
+  "textures": 0,
+  "cameras": 0,
+  "skins": 0,
+  "lights": 0,
+  "animations": [
+    {
+      "name": "BouncingBall_120f",
+      "channels": 3,
+      "channel_paths": {
+        "translation": 1,
+        "rotation": 1,
+        "scale": 1
+      },
+      "samplers": 3,
+      "keys_per_channel": [
+        120
+      ],
+      "interpolation": [
+        "LINEAR"
+      ],
+      "time_start_s": 0.0,
+      "time_end_s": 4.958333,
+      "duration_s": 4.958333,
+      "targets": [
+        {
+          "node": "Ball",
+          "path": "translation",
+          "keys": 120,
+          "interpolation": "LINEAR"
+        },
+        {
+          "node": "Ball",
+          "path": "rotation",
+          "keys": 120,
+          "interpolation": "LINEAR"
+        },
+        {
+          "node": "Ball",
+          "path": "scale",
+          "keys": 120,
+          "interpolation": "LINEAR"
+        }
+      ]
+    }
+  ],
+  "mesh_local_bounds_gltf_m": {
+    "min": [
+      -2.75,
+      -0.15,
+      -0.57
+    ],
+    "max": [
+      2.75,
+      3.176,
+      0.57
+    ]
+  },
+  "ball_animation": {
+    "channel_count": 3,
+    "channel_paths": [
+      "translation",
+      "rotation",
+      "scale"
+    ],
+    "rotation_channel": "constant identity quaternion (0,0,0,1) on all keys; added by sampled TRS export",
+    "rotation_identity": true,
+    "keys": 120,
+    "frames": [
+      1,
+      120
+    ],
+    "time_s": [
+      0.0,
+      4.958333
+    ],
+    "duration_s": 4.958333,
+    "frame_step_s": 0.04166666,
+    "interpolation": "LINEAR",
+    "x_start_m": -2.0,
+    "x_end_m": 2.0,
+    "x_travel_m": 4.0,
+    "start_height_m": 3.0000001,
+    "final_height_m": 1e-08,
+    "gltf_axis_note": "translation=[x, up(Y), -y]; bottom height = translation[1] - 0.15 * scale[1]"
+  },
+  "sampled_apexes": [
+    {
+      "label": "A0",
+      "frame": 1,
+      "height_m": 3.0000001,
+      "x_m": -2.0,
+      "ratio_to_previous": null
+    },
+    {
+      "label": "A1",
+      "frame": 33,
+      "height_m": 1.80000001,
+      "x_m": -0.92437,
+      "ratio_to_previous": 0.59999998
+    },
+    {
+      "label": "A2",
+      "frame": 58,
+      "height_m": 1.07999998,
+      "x_m": -0.084034,
+      "ratio_to_previous": 0.59999999
+    },
+    {
+      "label": "A3",
+      "frame": 77,
+      "height_m": 0.648,
+      "x_m": 0.554622,
+      "ratio_to_previous": 0.60000001
+    },
+    {
+      "label": "A4",
+      "frame": 91,
+      "height_m": 0.38879997,
+      "x_m": 1.02521,
+      "ratio_to_previous": 0.59999994
+    },
+    {
+      "label": "A5",
+      "frame": 102,
+      "height_m": 0.23328,
+      "x_m": 1.394958,
+      "ratio_to_previous": 0.60000006
+    }
+  ],
+  "sampled_contacts": [
+    {
+      "label": "C1",
+      "frame": 19,
+      "height_m": -0.0,
+      "origin_up_m": 0.12,
+      "x_m": -1.394958,
+      "scale": [
+        1.118034,
+        0.8,
+        1.118034
+      ],
+      "volume_product": 1.0
+    },
+    {
+      "label": "C2",
+      "frame": 47,
+      "height_m": -0.0,
+      "origin_up_m": 0.12,
+      "x_m": -0.453781,
+      "scale": [
+        1.118034,
+        0.8,
+        1.118034
+      ],
+      "volume_product": 1.0
+    },
+    {
+      "label": "C3",
+      "frame": 69,
+      "height_m": -0.0,
+      "origin_up_m": 0.12,
+      "x_m": 0.285714,
+      "scale": [
+        1.118034,
+        0.8,
+        1.118034
+      ],
+      "volume_product": 1.0
+    },
+    {
+      "label": "C4",
+      "frame": 85,
+      "height_m": -0.0,
+      "origin_up_m": 0.12,
+      "x_m": 0.823529,
+      "scale": [
+        1.118034,
+        0.8,
+        1.118034
+      ],
+      "volume_product": 1.0
+    },
+    {
+      "label": "C5",
+      "frame": 97,
+      "height_m": -0.0,
+      "origin_up_m": 0.12,
+      "x_m": 1.226891,
+      "scale": [
+        1.118034,
+        0.8,
+        1.118034
+      ],
+      "volume_product": 1.0
+    },
+    {
+      "label": "C6",
+      "frame": 107,
+      "height_m": -0.0,
+      "origin_up_m": 0.12,
+      "x_m": 1.563025,
+      "scale": [
+        1.118034,
+        0.8,
+        1.118034
+      ],
+      "volume_product": 1.0
+    }
+  ],
+  "verification": {
+    "status": "pass",
+    "clip_name": "BouncingBall_120f",
+    "channels": 3,
+    "keys_per_channel": [
+      120
+    ],
+    "problems": []
+  }
+}
