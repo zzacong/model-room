@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Twenty-one procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Twenty-two procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -27,6 +27,7 @@ Twenty-one procedurally built 3D scenes, each in its own top-level folder and ea
 | [domino-cascade](domino-cascade) | `/models/domino-cascade` | `model.glb` · 1.9 MB | Serpentine: 40 rigid-body dominoes on a lacquered 5 × 3 m board, first tile tilted 25° and released, baked 240-frame cascade animation |
 | [fuzzy-tennis](fuzzy-tennis) | `/models/fuzzy-tennis` | `model.glb` · 5.9 MB | Fluoro Fuzz: 67 mm tennis ball with 32,000 hair-curve strands, 3 mm curved white seam and a density mask keeping fuzz off the seam |
 | [dam-break](dam-break) | `/models/dam-break` | `model.glb` · 1.2 MB | The Breach: 4 × 1.5 × 2 m glass wave tank with a baked 120-frame Mantaflow liquid surge past three copper cylinders |
+| [machined-flange](machined-flange) | `/models/machined-flange` | `model.glb` · 303 KB | The Indexing Flange: 200 × 16 mm satin-steel flange with live Exact Boolean cutters — 80 mm bore, 8 × 12 mm bolt holes on a 160 mm PCD with 20 × 5 mm counterbores, 1 mm chamfer, zero non-manifold edges |
 
 ## Shared project layout
 

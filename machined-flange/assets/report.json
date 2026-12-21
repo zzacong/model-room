@@ -1,0 +1,1584 @@
+{
+  "project": "machined-flange",
+  "title": "The Indexing Flange",
+  "audit": "scripts/check_scene.py - read-only measurement of the depsgraph-evaluated mesh and model.glb",
+  "length_unit": "mm unless a key ends in _m",
+  "status": "PASSED",
+  "failures": [],
+  "nominal": {
+    "outer_dia_mm": 200.0,
+    "thickness_mm": 16.0,
+    "bore_dia_mm": 80.0,
+    "pcd_mm": 160.0,
+    "bolt_hole_count": 8,
+    "bolt_hole_dia_mm": 12.0,
+    "counterbore_dia_mm": 20.0,
+    "counterbore_depth_mm": 5.0,
+    "bevel_width_mm": 1.0,
+    "bevel_angle_deg": 30.0,
+    "hole_angles_deg": [
+      0.0,
+      45.0,
+      90.0,
+      135.0,
+      180.0,
+      225.0,
+      270.0,
+      315.0
+    ]
+  },
+  "report": {
+    "overall_dimensions_mm": {
+      "x": 200.0,
+      "y": 200.0,
+      "z_thickness": 16.0
+    },
+    "overall_dimensions_m": {
+      "x": 0.2,
+      "y": 0.2,
+      "z_thickness": 0.016
+    },
+    "thickness_mm": 16.0,
+    "outer_diameter_mm": 200.0,
+    "through_bore_diameter_mm": 80.0,
+    "through_bore_radius_mm": 40.0,
+    "pitch_circle_diameter_mm": 160.0,
+    "pitch_circle_radius_mm": 80.0,
+    "bolt_hole_count": 8,
+    "bolt_hole_diameter_mm": 12.0,
+    "bolt_hole_radii_mm": [
+      6.0,
+      6.0,
+      5.9998,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0
+    ],
+    "counterbore_diameter_mm": 19.9997,
+    "counterbore_radii_mm": [
+      9.9998,
+      9.9998,
+      9.9999,
+      9.9998,
+      9.9998,
+      9.9998,
+      9.9998,
+      9.9999
+    ],
+    "counterbore_depth_mm": 5.0,
+    "counterbore_floor_z_mm": 11.0,
+    "counterbore_top_opening_diameter_mm": 22.0024,
+    "angular_spacing_deg": 45.0,
+    "angular_spacings_deg": [
+      45.0,
+      44.9999,
+      45.0001,
+      45.0,
+      45.0,
+      45.0,
+      45.0,
+      45.0
+    ],
+    "bevel_width_mm": 1.0016,
+    "bevel_angle_deg": 45.0,
+    "non_manifold_edges": 0,
+    "bolt_hole_centres_mm": [
+      {
+        "index": 1,
+        "angle_deg": 0.0,
+        "x": 80.0,
+        "y": 0.0
+      },
+      {
+        "index": 2,
+        "angle_deg": 45.0,
+        "x": 56.56854,
+        "y": 56.56854
+      },
+      {
+        "index": 3,
+        "angle_deg": 89.99988,
+        "x": 0.00017,
+        "y": 79.99996
+      },
+      {
+        "index": 4,
+        "angle_deg": 135.0,
+        "x": -56.56854,
+        "y": 56.56854
+      },
+      {
+        "index": 5,
+        "angle_deg": 180.0,
+        "x": -80.0,
+        "y": 0.0
+      },
+      {
+        "index": 6,
+        "angle_deg": 225.0,
+        "x": -56.56854,
+        "y": -56.56854
+      },
+      {
+        "index": 7,
+        "angle_deg": 270.0,
+        "x": 0.0,
+        "y": -80.0
+      },
+      {
+        "index": 8,
+        "angle_deg": 315.0,
+        "x": 56.56854,
+        "y": -56.56854
+      }
+    ],
+    "z_reference_mm": {
+      "bottom_face": 0.0,
+      "counterbore_floor": 11.0,
+      "mid_plane": 8.0,
+      "top_face": 16.0
+    }
+  },
+  "bolt_holes": [
+    {
+      "index": 1,
+      "angle_deg": 0.0,
+      "nominal_angle_deg": 0.0,
+      "centre_mm": [
+        80.0,
+        0.0
+      ],
+      "centre_on_top_face_mm": [
+        80.0,
+        0.0,
+        16.0
+      ],
+      "centre_at_mid_plane_mm": [
+        80.0,
+        0.0,
+        8.0
+      ],
+      "pcd_diameter_mm": 160.0,
+      "bolt_hole_diameter_mm": 12.0,
+      "bolt_hole_radius_mm": 6.0,
+      "bolt_hole_fit_residual_mm": 0.0,
+      "through": true,
+      "counterbore_diameter_mm": 19.9996,
+      "counterbore_radius_mm": 9.9998,
+      "counterbore_depth_mm": 5.0,
+      "counterbore_floor_z_mm": 11.0,
+      "counterbore_fit_residual_mm": 0.01342,
+      "counterbore_concentricity_mm": 4e-05,
+      "counterbore_top_opening_diameter_mm": 22.0023,
+      "centre_error_vs_nominal_mm": 0.0
+    },
+    {
+      "index": 2,
+      "angle_deg": 45.0,
+      "nominal_angle_deg": 45.0,
+      "centre_mm": [
+        56.56854,
+        56.56854
+      ],
+      "centre_on_top_face_mm": [
+        56.56854,
+        56.56854,
+        16.0
+      ],
+      "centre_at_mid_plane_mm": [
+        56.56854,
+        56.56854,
+        8.0
+      ],
+      "pcd_diameter_mm": 159.99999,
+      "bolt_hole_diameter_mm": 12.0,
+      "bolt_hole_radius_mm": 6.0,
+      "bolt_hole_fit_residual_mm": 0.0,
+      "through": true,
+      "counterbore_diameter_mm": 19.9997,
+      "counterbore_radius_mm": 9.9998,
+      "counterbore_depth_mm": 5.0,
+      "counterbore_floor_z_mm": 11.0,
+      "counterbore_fit_residual_mm": 0.01249,
+      "counterbore_concentricity_mm": 0.00015,
+      "counterbore_top_opening_diameter_mm": 22.0024,
+      "centre_error_vs_nominal_mm": 0.0
+    },
+    {
+      "index": 3,
+      "angle_deg": 89.99988,
+      "nominal_angle_deg": 90.0,
+      "centre_mm": [
+        0.00017,
+        79.99996
+      ],
+      "centre_on_top_face_mm": [
+        0.00017,
+        79.99996,
+        16.0
+      ],
+      "centre_at_mid_plane_mm": [
+        0.00017,
+        79.99996,
+        8.0
+      ],
+      "pcd_diameter_mm": 159.99992,
+      "bolt_hole_diameter_mm": 11.9996,
+      "bolt_hole_radius_mm": 5.9998,
+      "bolt_hole_fit_residual_mm": 0.01038,
+      "through": true,
+      "counterbore_diameter_mm": 19.9997,
+      "counterbore_radius_mm": 9.9999,
+      "counterbore_depth_mm": 5.0,
+      "counterbore_floor_z_mm": 11.0,
+      "counterbore_fit_residual_mm": 0.01231,
+      "counterbore_concentricity_mm": 0.00035,
+      "counterbore_top_opening_diameter_mm": 22.0024,
+      "centre_error_vs_nominal_mm": 0.00017
+    },
+    {
+      "index": 4,
+      "angle_deg": 135.0,
+      "nominal_angle_deg": 135.0,
+      "centre_mm": [
+        -56.56854,
+        56.56854
+      ],
+      "centre_on_top_face_mm": [
+        -56.56854,
+        56.56854,
+        16.0
+      ],
+      "centre_at_mid_plane_mm": [
+        -56.56854,
+        56.56854,
+        8.0
+      ],
+      "pcd_diameter_mm": 159.99999,
+      "bolt_hole_diameter_mm": 12.0,
+      "bolt_hole_radius_mm": 6.0,
+      "bolt_hole_fit_residual_mm": 0.0,
+      "through": true,
+      "counterbore_diameter_mm": 19.9997,
+      "counterbore_radius_mm": 9.9998,
+      "counterbore_depth_mm": 5.0,
+      "counterbore_floor_z_mm": 11.0,
+      "counterbore_fit_residual_mm": 0.01009,
+      "counterbore_concentricity_mm": 6e-05,
+      "counterbore_top_opening_diameter_mm": 22.0024,
+      "centre_error_vs_nominal_mm": 0.0
+    },
+    {
+      "index": 5,
+      "angle_deg": 180.0,
+      "nominal_angle_deg": 180.0,
+      "centre_mm": [
+        -80.0,
+        0.0
+      ],
+      "centre_on_top_face_mm": [
+        -80.0,
+        0.0,
+        16.0
+      ],
+      "centre_at_mid_plane_mm": [
+        -80.0,
+        0.0,
+        8.0
+      ],
+      "pcd_diameter_mm": 160.0,
+      "bolt_hole_diameter_mm": 12.0,
+      "bolt_hole_radius_mm": 6.0,
+      "bolt_hole_fit_residual_mm": 0.0,
+      "through": true,
+      "counterbore_diameter_mm": 19.9997,
+      "counterbore_radius_mm": 9.9998,
+      "counterbore_depth_mm": 5.0,
+      "counterbore_floor_z_mm": 11.0,
+      "counterbore_fit_residual_mm": 0.01006,
+      "counterbore_concentricity_mm": 0.00013,
+      "counterbore_top_opening_diameter_mm": 22.0024,
+      "centre_error_vs_nominal_mm": 0.0
+    },
+    {
+      "index": 6,
+      "angle_deg": 225.0,
+      "nominal_angle_deg": 225.0,
+      "centre_mm": [
+        -56.56854,
+        -56.56854
+      ],
+      "centre_on_top_face_mm": [
+        -56.56854,
+        -56.56854,
+        16.0
+      ],
+      "centre_at_mid_plane_mm": [
+        -56.56854,
+        -56.56854,
+        8.0
+      ],
+      "pcd_diameter_mm": 159.99999,
+      "bolt_hole_diameter_mm": 12.0,
+      "bolt_hole_radius_mm": 6.0,
+      "bolt_hole_fit_residual_mm": 0.0,
+      "through": true,
+      "counterbore_diameter_mm": 19.9996,
+      "counterbore_radius_mm": 9.9998,
+      "counterbore_depth_mm": 5.0,
+      "counterbore_floor_z_mm": 11.0,
+      "counterbore_fit_residual_mm": 0.01307,
+      "counterbore_concentricity_mm": 5e-05,
+      "counterbore_top_opening_diameter_mm": 22.0023,
+      "centre_error_vs_nominal_mm": 0.0
+    },
+    {
+      "index": 7,
+      "angle_deg": 270.0,
+      "nominal_angle_deg": 270.0,
+      "centre_mm": [
+        0.0,
+        -80.0
+      ],
+      "centre_on_top_face_mm": [
+        0.0,
+        -80.0,
+        16.0
+      ],
+      "centre_at_mid_plane_mm": [
+        0.0,
+        -80.0,
+        8.0
+      ],
+      "pcd_diameter_mm": 160.0,
+      "bolt_hole_diameter_mm": 12.0,
+      "bolt_hole_radius_mm": 6.0,
+      "bolt_hole_fit_residual_mm": 0.0,
+      "through": true,
+      "counterbore_diameter_mm": 19.9997,
+      "counterbore_radius_mm": 9.9998,
+      "counterbore_depth_mm": 5.0,
+      "counterbore_floor_z_mm": 11.0,
+      "counterbore_fit_residual_mm": 0.0112,
+      "counterbore_concentricity_mm": 0.00014,
+      "counterbore_top_opening_diameter_mm": 22.0024,
+      "centre_error_vs_nominal_mm": 0.0
+    },
+    {
+      "index": 8,
+      "angle_deg": 315.0,
+      "nominal_angle_deg": 315.0,
+      "centre_mm": [
+        56.56854,
+        -56.56854
+      ],
+      "centre_on_top_face_mm": [
+        56.56854,
+        -56.56854,
+        16.0
+      ],
+      "centre_at_mid_plane_mm": [
+        56.56854,
+        -56.56854,
+        8.0
+      ],
+      "pcd_diameter_mm": 159.99999,
+      "bolt_hole_diameter_mm": 12.0,
+      "bolt_hole_radius_mm": 6.0,
+      "bolt_hole_fit_residual_mm": 0.0,
+      "through": true,
+      "counterbore_diameter_mm": 19.9997,
+      "counterbore_radius_mm": 9.9999,
+      "counterbore_depth_mm": 5.0,
+      "counterbore_floor_z_mm": 11.0,
+      "counterbore_fit_residual_mm": 0.00808,
+      "counterbore_concentricity_mm": 0.00019,
+      "counterbore_top_opening_diameter_mm": 22.0024,
+      "centre_error_vs_nominal_mm": 0.0
+    }
+  ],
+  "evaluated_mesh": {
+    "object": "Flange_Machined",
+    "mesh_source": "depsgraph-evaluated (all five modifiers live)",
+    "bounds_min_mm": [
+      -100.0,
+      -100.0,
+      0.0
+    ],
+    "bounds_max_mm": [
+      100.0,
+      100.0,
+      16.0
+    ],
+    "size_mm": {
+      "x": 200.0,
+      "y": 200.0,
+      "z": 16.0
+    },
+    "vertices": 5028,
+    "edges": 8835,
+    "faces": 3791,
+    "triangles": 10088,
+    "base_blank": {
+      "mesh": "Flange_Blank_D200x16",
+      "vertices": 384,
+      "faces": 194,
+      "radius_mm": 100.0,
+      "z_range_mm": [
+        0.0,
+        16.0
+      ],
+      "features_baked_into_base": 0
+    }
+  },
+  "topology": {
+    "vertices": 5028,
+    "edges": 8835,
+    "faces": 3791,
+    "triangles": 10088,
+    "non_manifold_edges": 0,
+    "boundary_edges": 0,
+    "wire_edges": 0,
+    "edges_with_more_than_two_faces": 0,
+    "non_manifold_vertices": 0,
+    "loose_vertices": 0,
+    "inconsistent_orientation_edges": 0,
+    "zero_length_edges": 0,
+    "zero_area_faces": 0,
+    "min_face_area_mm2": 0.105,
+    "max_face_area_mm2": 10928.34,
+    "connected_components": 1,
+    "euler_characteristic": -16,
+    "genus": 9,
+    "volume_mm3": 398472.42,
+    "volume_unchamfered_nominal_mm3": 399711.12,
+    "volume_ideal_chamfered_mm3": 398496.37,
+    "volume_delta_pct": -0.006,
+    "closed_manifold": true
+  },
+  "shading": {
+    "top_face_corner_normal_z_min": 1.0,
+    "top_face_corners": 910,
+    "chamfer_corner_normal_abs_z_range": [
+      0.7048,
+      0.7157
+    ],
+    "chamfer_corners": 10056
+  },
+  "feature_measurements": {
+    "through_bore": {
+      "centre_mm": [
+        0.0,
+        0.0
+      ],
+      "radius_mm": 40.0,
+      "diameter_mm": 80.0,
+      "max_abs_residual_mm": 0.0,
+      "rms_residual_mm": 0.0,
+      "points": 384,
+      "centre_offset_from_origin_mm": 0.0,
+      "wall_z_mm": [
+        1.0,
+        15.0
+      ]
+    },
+    "pitch_circle": {
+      "pcd_mm_mean": 159.99999,
+      "pcd_mm_min": 159.99992,
+      "pcd_mm_max": 160.0,
+      "angular_spacings_deg": [
+        45.0,
+        44.99988,
+        45.00012,
+        45.0,
+        45.0,
+        45.0,
+        45.0,
+        45.0
+      ],
+      "max_spacing_deviation_deg": 0.00012,
+      "max_angle_error_vs_nominal_deg": 0.00012,
+      "concentricity_with_bore_mm": 7e-06
+    },
+    "ray_probes": {
+      "description": "BVH ray probes on the evaluated mesh, independent of the vertex circle fits",
+      "mid_plane_z_mm": 8.0,
+      "outer_diameter_mm": {
+        "mean": 200.0,
+        "min_radius": 100.0,
+        "max_radius": 100.0,
+        "rays": 24
+      },
+      "bore_diameter_mm": {
+        "mean": 80.0,
+        "min_radius": 40.0,
+        "max_radius": 40.0,
+        "rays": 24
+      },
+      "bolt_hole_diameters_mm": [
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0,
+        12.0
+      ],
+      "counterbore_diameters_mm_at_z13_5": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "counterbore_depths_mm_from_vertical_rays": [
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0,
+        5.0
+      ],
+      "probe_note": "rays are aimed at the tessellated wall vertices; floor depth = 16 mm top face - hit z of a vertical ray at r_h = 8 mm"
+    },
+    "bevel": {
+      "measured_width_mm": {
+        "mean": 1.0016,
+        "min": 1.0001,
+        "max": 1.0021,
+        "rim_measurements": 36
+      },
+      "axial_legs_mm": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "z_levels_mm": [
+        0.0,
+        1.0,
+        10.0,
+        11.0,
+        12.0,
+        15.0,
+        16.0
+      ],
+      "chamfer_angle_deg": {
+        "median": 45.0,
+        "min": 44.052,
+        "max": 45.38,
+        "face_count": 2514
+      },
+      "rims": {
+        "outer_top_radial_mm": 1.0001,
+        "outer_bottom_radial_mm": 1.0001,
+        "bore_top_radial_mm": 1.0001,
+        "bore_bottom_radial_mm": 1.0001,
+        "top_outer_plane_radius_mm": {
+          "median": 98.9999,
+          "min": 98.9844,
+          "max": 99.0052
+        },
+        "top_bore_plane_radius_mm": {
+          "median": 41.0001,
+          "min": 41.0001,
+          "max": 41.0496
+        },
+        "per_hole": [
+          {
+            "index": 1,
+            "counterbore_top_radial_mm": 1.0014,
+            "counterbore_floor_outer_radial_mm": 1.0014,
+            "counterbore_floor_inner_radial_mm": 1.0021,
+            "bolt_hole_exit_radial_mm": 1.0021,
+            "top_opening_diameter_mm": 22.0023,
+            "top_opening_radius_range_mm": [
+              10.9865,
+              11.0014
+            ]
+          },
+          {
+            "index": 2,
+            "counterbore_top_radial_mm": 1.0014,
+            "counterbore_floor_outer_radial_mm": 1.0014,
+            "counterbore_floor_inner_radial_mm": 1.0021,
+            "bolt_hole_exit_radial_mm": 1.0021,
+            "top_opening_diameter_mm": 22.0024,
+            "top_opening_radius_range_mm": [
+              10.9876,
+              11.0014
+            ]
+          },
+          {
+            "index": 3,
+            "counterbore_top_radial_mm": 1.0014,
+            "counterbore_floor_outer_radial_mm": 1.0014,
+            "counterbore_floor_inner_radial_mm": 1.0021,
+            "bolt_hole_exit_radial_mm": 1.0021,
+            "top_opening_diameter_mm": 22.0024,
+            "top_opening_radius_range_mm": [
+              10.9874,
+              11.0015
+            ]
+          },
+          {
+            "index": 4,
+            "counterbore_top_radial_mm": 1.0014,
+            "counterbore_floor_outer_radial_mm": 1.0014,
+            "counterbore_floor_inner_radial_mm": 1.0021,
+            "bolt_hole_exit_radial_mm": 1.0021,
+            "top_opening_diameter_mm": 22.0024,
+            "top_opening_radius_range_mm": [
+              10.9901,
+              11.0014
+            ]
+          },
+          {
+            "index": 5,
+            "counterbore_top_radial_mm": 1.0014,
+            "counterbore_floor_outer_radial_mm": 1.0014,
+            "counterbore_floor_inner_radial_mm": 1.0021,
+            "bolt_hole_exit_radial_mm": 1.0021,
+            "top_opening_diameter_mm": 22.0024,
+            "top_opening_radius_range_mm": [
+              10.9901,
+              11.0014
+            ]
+          },
+          {
+            "index": 6,
+            "counterbore_top_radial_mm": 1.0014,
+            "counterbore_floor_outer_radial_mm": 1.0014,
+            "counterbore_floor_inner_radial_mm": 1.0021,
+            "bolt_hole_exit_radial_mm": 1.0021,
+            "top_opening_diameter_mm": 22.0023,
+            "top_opening_radius_range_mm": [
+              10.9865,
+              11.0014
+            ]
+          },
+          {
+            "index": 7,
+            "counterbore_top_radial_mm": 1.0014,
+            "counterbore_floor_outer_radial_mm": 1.0014,
+            "counterbore_floor_inner_radial_mm": 1.0021,
+            "bolt_hole_exit_radial_mm": 1.0021,
+            "top_opening_diameter_mm": 22.0024,
+            "top_opening_radius_range_mm": [
+              10.9894,
+              11.0014
+            ]
+          },
+          {
+            "index": 8,
+            "counterbore_top_radial_mm": 1.0014,
+            "counterbore_floor_outer_radial_mm": 1.0014,
+            "counterbore_floor_inner_radial_mm": 1.0021,
+            "bolt_hole_exit_radial_mm": 1.0021,
+            "top_opening_diameter_mm": 22.0024,
+            "top_opening_radius_range_mm": [
+              10.9913,
+              11.0014
+            ]
+          }
+        ]
+      },
+      "planar_land_areas_mm2": {
+        "top": {
+          "measured": 22468.59,
+          "ideal": 22468.67,
+          "faces": 7
+        },
+        "bottom": {
+          "measured": 24276.08,
+          "ideal": 24278.23,
+          "faces": 6
+        },
+        "counterbore_floors": {
+          "measured": 802.67,
+          "ideal": 804.25,
+          "faces": 16
+        }
+      },
+      "modifier_width_mm": 1.0
+    }
+  },
+  "modifier_stack": [
+    {
+      "name": "Cut_ThroughBore_D80",
+      "type": "BOOLEAN",
+      "operation": "DIFFERENCE",
+      "solver": "EXACT",
+      "operand_type": "OBJECT",
+      "operand": "CUT_ThroughBore_D80",
+      "operand_collection": "Cutters",
+      "show_viewport": true,
+      "show_render": true,
+      "use_self": false,
+      "use_hole_tolerant": false
+    },
+    {
+      "name": "Cut_BoltHoles_8x_D12",
+      "type": "BOOLEAN",
+      "operation": "DIFFERENCE",
+      "solver": "EXACT",
+      "operand_type": "OBJECT",
+      "operand": "CUT_BoltHoles_8x_D12",
+      "operand_collection": "Cutters",
+      "show_viewport": true,
+      "show_render": true,
+      "use_self": false,
+      "use_hole_tolerant": false
+    },
+    {
+      "name": "Cut_Counterbores_8x_D20x5",
+      "type": "BOOLEAN",
+      "operation": "DIFFERENCE",
+      "solver": "EXACT",
+      "operand_type": "OBJECT",
+      "operand": "CUT_Counterbores_8x_D20x5",
+      "operand_collection": "Cutters",
+      "show_viewport": true,
+      "show_render": true,
+      "use_self": false,
+      "use_hole_tolerant": false
+    },
+    {
+      "name": "Bevel_1mm_MachinedEdges",
+      "type": "BEVEL",
+      "affect": "EDGES",
+      "offset_type": "OFFSET",
+      "width_mm": 1.0,
+      "segments": 1,
+      "profile": 0.5,
+      "limit_method": "ANGLE",
+      "angle_limit_deg": 30.0,
+      "use_clamp_overlap": false,
+      "loop_slide": true,
+      "miter_outer": "MITER_SHARP",
+      "harden_normals": false
+    },
+    {
+      "name": "SmoothByAngle_30deg",
+      "type": "NODES",
+      "node_group": "Smooth by Angle",
+      "angle_deg": 30.0,
+      "show_viewport": true,
+      "show_render": true
+    }
+  ],
+  "cutters": {
+    "collection": "Cutters",
+    "collection_hide_viewport": true,
+    "collection_hide_render": true,
+    "view_layer_visible": false,
+    "objects": {
+      "CUT_ThroughBore_D80": {
+        "collection": "Cutters",
+        "hide_render": true,
+        "display_type": "WIRE",
+        "non_manifold_edges": 0,
+        "shell_count": 1,
+        "shells": [
+          {
+            "centre_mm": [
+              0.0,
+              0.0
+            ],
+            "radius_mm": 40.0,
+            "radius_min_mm": 40.0,
+            "radius_max_mm": 40.0,
+            "z_range_mm": [
+              -4.0,
+              20.0
+            ],
+            "vertices": 384
+          }
+        ],
+        "identity_transform": true
+      },
+      "CUT_BoltHoles_8x_D12": {
+        "collection": "Cutters",
+        "hide_render": true,
+        "display_type": "WIRE",
+        "non_manifold_edges": 0,
+        "shell_count": 8,
+        "shells": [
+          {
+            "centre_mm": [
+              80.0,
+              0.0
+            ],
+            "radius_mm": 6.0,
+            "radius_min_mm": 6.0,
+            "radius_max_mm": 6.0,
+            "z_range_mm": [
+              -4.0,
+              20.0
+            ],
+            "vertices": 96
+          },
+          {
+            "centre_mm": [
+              56.56854,
+              56.56854
+            ],
+            "radius_mm": 6.0,
+            "radius_min_mm": 6.0,
+            "radius_max_mm": 6.0,
+            "z_range_mm": [
+              -4.0,
+              20.0
+            ],
+            "vertices": 96
+          },
+          {
+            "centre_mm": [
+              0.0,
+              80.0
+            ],
+            "radius_mm": 6.0,
+            "radius_min_mm": 6.0,
+            "radius_max_mm": 6.0,
+            "z_range_mm": [
+              -4.0,
+              20.0
+            ],
+            "vertices": 96
+          },
+          {
+            "centre_mm": [
+              -56.56854,
+              56.56854
+            ],
+            "radius_mm": 6.0,
+            "radius_min_mm": 6.0,
+            "radius_max_mm": 6.0,
+            "z_range_mm": [
+              -4.0,
+              20.0
+            ],
+            "vertices": 96
+          },
+          {
+            "centre_mm": [
+              -80.0,
+              0.0
+            ],
+            "radius_mm": 6.0,
+            "radius_min_mm": 6.0,
+            "radius_max_mm": 6.0,
+            "z_range_mm": [
+              -4.0,
+              20.0
+            ],
+            "vertices": 96
+          },
+          {
+            "centre_mm": [
+              -56.56854,
+              -56.56854
+            ],
+            "radius_mm": 6.0,
+            "radius_min_mm": 6.0,
+            "radius_max_mm": 6.0,
+            "z_range_mm": [
+              -4.0,
+              20.0
+            ],
+            "vertices": 96
+          },
+          {
+            "centre_mm": [
+              0.0,
+              -80.0
+            ],
+            "radius_mm": 6.0,
+            "radius_min_mm": 6.0,
+            "radius_max_mm": 6.0,
+            "z_range_mm": [
+              -4.0,
+              20.0
+            ],
+            "vertices": 96
+          },
+          {
+            "centre_mm": [
+              56.56854,
+              -56.56854
+            ],
+            "radius_mm": 6.0,
+            "radius_min_mm": 6.0,
+            "radius_max_mm": 6.0,
+            "z_range_mm": [
+              -4.0,
+              20.0
+            ],
+            "vertices": 96
+          }
+        ],
+        "identity_transform": true
+      },
+      "CUT_Counterbores_8x_D20x5": {
+        "collection": "Cutters",
+        "hide_render": true,
+        "display_type": "WIRE",
+        "non_manifold_edges": 0,
+        "shell_count": 8,
+        "shells": [
+          {
+            "centre_mm": [
+              80.0,
+              0.0
+            ],
+            "radius_mm": 10.0,
+            "radius_min_mm": 10.0,
+            "radius_max_mm": 10.0,
+            "z_range_mm": [
+              11.0,
+              20.0
+            ],
+            "vertices": 120
+          },
+          {
+            "centre_mm": [
+              56.56854,
+              56.56854
+            ],
+            "radius_mm": 10.0,
+            "radius_min_mm": 10.0,
+            "radius_max_mm": 10.0,
+            "z_range_mm": [
+              11.0,
+              20.0
+            ],
+            "vertices": 120
+          },
+          {
+            "centre_mm": [
+              0.0,
+              80.0
+            ],
+            "radius_mm": 10.0,
+            "radius_min_mm": 10.0,
+            "radius_max_mm": 10.0,
+            "z_range_mm": [
+              11.0,
+              20.0
+            ],
+            "vertices": 120
+          },
+          {
+            "centre_mm": [
+              -56.56854,
+              56.56854
+            ],
+            "radius_mm": 10.0,
+            "radius_min_mm": 10.0,
+            "radius_max_mm": 10.0,
+            "z_range_mm": [
+              11.0,
+              20.0
+            ],
+            "vertices": 120
+          },
+          {
+            "centre_mm": [
+              -80.0,
+              0.0
+            ],
+            "radius_mm": 10.0,
+            "radius_min_mm": 10.0,
+            "radius_max_mm": 10.0,
+            "z_range_mm": [
+              11.0,
+              20.0
+            ],
+            "vertices": 120
+          },
+          {
+            "centre_mm": [
+              -56.56854,
+              -56.56854
+            ],
+            "radius_mm": 10.0,
+            "radius_min_mm": 10.0,
+            "radius_max_mm": 10.0,
+            "z_range_mm": [
+              11.0,
+              20.0
+            ],
+            "vertices": 120
+          },
+          {
+            "centre_mm": [
+              0.0,
+              -80.0
+            ],
+            "radius_mm": 10.0,
+            "radius_min_mm": 10.0,
+            "radius_max_mm": 10.0,
+            "z_range_mm": [
+              11.0,
+              20.0
+            ],
+            "vertices": 120
+          },
+          {
+            "centre_mm": [
+              56.56854,
+              -56.56854
+            ],
+            "radius_mm": 10.0,
+            "radius_min_mm": 10.0,
+            "radius_max_mm": 10.0,
+            "z_range_mm": [
+              11.0,
+              20.0
+            ],
+            "vertices": 120
+          }
+        ],
+        "identity_transform": true
+      }
+    },
+    "all_checks_pass": true
+  },
+  "materials": {
+    "flange_procedural": {
+      "name": "Steel_Machined",
+      "node_count": 19,
+      "image_textures": 0,
+      "labels": [
+        "Ring pitch A (rad/m)",
+        "Ring pitch B (rad/m)",
+        "Satin roughness",
+        "Turning mark roughness",
+        "Steel tone"
+      ]
+    },
+    "web_twin": {
+      "name": "Steel_Machined_Satin",
+      "base_color_linear": [
+        0.62,
+        0.64,
+        0.68
+      ],
+      "metallic": 1.0,
+      "roughness": 0.29,
+      "backface_culling": true
+    },
+    "section": {
+      "name": "Section_CutFace",
+      "base_color_linear": [
+        0.52,
+        0.07,
+        0.01
+      ]
+    }
+  },
+  "studio": {
+    "collection": "Studio",
+    "objects": [
+      "Cam_Detail",
+      "Cam_Hero",
+      "Cam_Section",
+      "Cam_Top",
+      "Light_Backdrop_Wash",
+      "Light_Edge_Strip",
+      "Light_Fill_Cool",
+      "Light_Key_Softbox",
+      "Light_Rim_Cool",
+      "Light_Rim_Warm",
+      "Studio_Stage"
+    ],
+    "lights": {
+      "Light_Key_Softbox": {
+        "type": "AREA",
+        "energy_w": 15.0,
+        "color": [
+          1.0,
+          0.955,
+          0.9
+        ],
+        "size_m": [
+          0.92,
+          0.62
+        ],
+        "location_m": [
+          -0.34,
+          -0.24,
+          0.6
+        ]
+      },
+      "Light_Fill_Cool": {
+        "type": "AREA",
+        "energy_w": 2.5,
+        "color": [
+          0.74,
+          0.86,
+          1.0
+        ],
+        "size_m": [
+          0.62,
+          0.42
+        ],
+        "location_m": [
+          0.52,
+          -0.42,
+          0.34
+        ]
+      },
+      "Light_Rim_Warm": {
+        "type": "AREA",
+        "energy_w": 16.0,
+        "color": [
+          1.0,
+          0.7,
+          0.42
+        ],
+        "size_m": [
+          0.52,
+          0.11
+        ],
+        "location_m": [
+          -0.56,
+          0.44,
+          0.15
+        ]
+      },
+      "Light_Rim_Cool": {
+        "type": "AREA",
+        "energy_w": 15.0,
+        "color": [
+          0.52,
+          0.74,
+          1.0
+        ],
+        "size_m": [
+          0.48,
+          0.1
+        ],
+        "location_m": [
+          0.5,
+          0.5,
+          0.2
+        ]
+      },
+      "Light_Edge_Strip": {
+        "type": "AREA",
+        "energy_w": 3.0,
+        "color": [
+          0.92,
+          0.96,
+          1.0
+        ],
+        "size_m": [
+          0.66,
+          0.055
+        ],
+        "location_m": [
+          0.1,
+          -0.02,
+          0.5
+        ]
+      },
+      "Light_Backdrop_Wash": {
+        "type": "AREA",
+        "energy_w": 4.0,
+        "color": [
+          0.36,
+          0.52,
+          0.95
+        ],
+        "size_m": [
+          0.85,
+          0.6
+        ],
+        "location_m": [
+          -0.18,
+          0.86,
+          1.02
+        ]
+      }
+    },
+    "cameras": {
+      "Cam_Hero": {
+        "type": "PERSP",
+        "lens_mm": 84.0,
+        "ortho_scale_m": null,
+        "location_m": [
+          0.2867,
+          -0.4567,
+          0.3543
+        ],
+        "res": [
+          1600,
+          1000
+        ],
+        "exposure": -0.05
+      },
+      "Cam_Top": {
+        "type": "ORTHO",
+        "lens_mm": null,
+        "ortho_scale_m": 0.25,
+        "location_m": [
+          0.0,
+          0.0,
+          1.2
+        ],
+        "res": [
+          1400,
+          1400
+        ],
+        "exposure": -0.2
+      },
+      "Cam_Detail": {
+        "type": "PERSP",
+        "lens_mm": 95.0,
+        "ortho_scale_m": null,
+        "location_m": [
+          0.1223,
+          -0.1441,
+          0.1181
+        ],
+        "res": [
+          1600,
+          1000
+        ],
+        "exposure": 0.0
+      },
+      "Cam_Section": {
+        "type": "PERSP",
+        "lens_mm": 82.0,
+        "ortho_scale_m": null,
+        "location_m": [
+          0.1267,
+          -0.446,
+          0.1806
+        ],
+        "res": [
+          1600,
+          1000
+        ],
+        "exposure": 0.0
+      }
+    },
+    "world_color": [
+      0.02,
+      0.028,
+      0.048
+    ],
+    "world_strength": 0.18,
+    "render": {
+      "engine": "CYCLES",
+      "samples": 128,
+      "adaptive_threshold": 0.015,
+      "denoiser": "OPENIMAGEDENOISE",
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast",
+      "compositor_device": "GPU",
+      "active_camera": "Cam_Hero"
+    }
+  },
+  "files": {
+    "renders/hero.png": {
+      "exists": true,
+      "size_px": [
+        1600,
+        1000
+      ],
+      "bytes": 1471392
+    },
+    "renders/top.png": {
+      "exists": true,
+      "size_px": [
+        1400,
+        1400
+      ],
+      "bytes": 1744555
+    },
+    "renders/detail.png": {
+      "exists": true,
+      "size_px": [
+        1600,
+        1000
+      ],
+      "bytes": 2091375
+    },
+    "renders/section.png": {
+      "exists": true,
+      "size_px": [
+        1600,
+        1000
+      ],
+      "bytes": 1376780
+    },
+    "thumbnail.webp": {
+      "exists": true,
+      "bytes": 39720
+    }
+  },
+  "glb": {
+    "path": "model.glb",
+    "exists": true,
+    "magic": "glTF",
+    "version": 2,
+    "bytes": 303072,
+    "megabytes": 0.303,
+    "json_chunk_bytes": 1076,
+    "bin_chunk_bytes": 301968,
+    "scenes": 1,
+    "nodes": 1,
+    "node_names": [
+      "Flange_Machined"
+    ],
+    "meshes": 1,
+    "primitives": 1,
+    "triangles": 10088,
+    "vertices": 10060,
+    "attributes": [
+      "NORMAL",
+      "POSITION"
+    ],
+    "index_component_type": 5123,
+    "materials": [
+      {
+        "name": "Steel_Machined_Satin",
+        "baseColorFactor": [
+          0.62,
+          0.64,
+          0.68,
+          1.0
+        ],
+        "metallicFactor": 1.0,
+        "roughnessFactor": 0.29,
+        "doubleSided": false
+      }
+    ],
+    "textures": 0,
+    "images": 0,
+    "animations": 0,
+    "cameras": 0,
+    "skins": 0,
+    "extensionsUsed": [],
+    "bounds_min_m_gltf_y_up": [
+      -0.1,
+      0.0,
+      -0.1
+    ],
+    "bounds_max_m_gltf_y_up": [
+      0.1,
+      0.016,
+      0.1
+    ],
+    "size_m_gltf_y_up": [
+      0.2,
+      0.016,
+      0.2
+    ],
+    "axis_mapping": "glTF (x, y, z) = Blender (x, z, -y): flange axis Blender +Z -> glTF +Y; thickness 16 mm lies along glTF Y",
+    "bounds_min_m_blender_z_up": [
+      -0.1,
+      -0.1,
+      0.0
+    ],
+    "bounds_max_m_blender_z_up": [
+      0.1,
+      0.1,
+      0.016
+    ],
+    "welded_vertices": 5028,
+    "welded_non_manifold_edges": 0,
+    "orientation_mismatched_directed_edges": 0,
+    "watertight": true,
+    "normal_length_min": 1.0,
+    "normal_length_max": 1.0,
+    "cutter_or_studio_nodes_present": false
+  },
+  "checks": [
+    {
+      "label": "collections Flange / Cutters / Studio",
+      "pass": true,
+      "detail": "scene root children = ['Flange', 'Cutters', 'Studio']"
+    },
+    {
+      "label": "Flange collection holds only the live flange object",
+      "pass": true,
+      "detail": "Flange objects = ['Flange_Machined']"
+    },
+    {
+      "label": "flange transform is identity (metres, Z-up)",
+      "pass": true,
+      "detail": "location=(0.0, 0.0, 0.0), scale=(1.0, 1.0, 1.0)"
+    },
+    {
+      "label": "flange carries the procedural steel material",
+      "pass": true,
+      "detail": "material slots = ['Steel_Machined']"
+    },
+    {
+      "label": "modifier stack order and types",
+      "pass": true,
+      "detail": "[('Cut_ThroughBore_D80', 'BOOLEAN'), ('Cut_BoltHoles_8x_D12', 'BOOLEAN'), ('Cut_Counterbores_8x_D20x5', 'BOOLEAN'), ('Bevel_1mm_MachinedEdges', 'BEVEL'), ('SmoothByAngle_30deg', 'NODES')]"
+    },
+    {
+      "label": "Boolean modifier Cut_ThroughBore_D80 is live EXACT DIFFERENCE",
+      "pass": true,
+      "detail": "operation=DIFFERENCE, solver=EXACT, operand=CUT_ThroughBore_D80, viewport=True, render=True, self=False, hole_tolerant=False"
+    },
+    {
+      "label": "Boolean modifier Cut_BoltHoles_8x_D12 is live EXACT DIFFERENCE",
+      "pass": true,
+      "detail": "operation=DIFFERENCE, solver=EXACT, operand=CUT_BoltHoles_8x_D12, viewport=True, render=True, self=False, hole_tolerant=False"
+    },
+    {
+      "label": "Boolean modifier Cut_Counterbores_8x_D20x5 is live EXACT DIFFERENCE",
+      "pass": true,
+      "detail": "operation=DIFFERENCE, solver=EXACT, operand=CUT_Counterbores_8x_D20x5, viewport=True, render=True, self=False, hole_tolerant=False"
+    },
+    {
+      "label": "Bevel modifier is 1 mm, 1 segment, 45 deg, angle limited",
+      "pass": true,
+      "detail": "width=1.0 mm, segments=1, profile=0.5, limit=ANGLE 30.0 deg, clamp_overlap=False, affect=EDGES"
+    },
+    {
+      "label": "Smooth by Angle (normals only) follows the bevel",
+      "pass": true,
+      "detail": "node_group=Smooth by Angle, angle_deg=30.0"
+    },
+    {
+      "label": "base mesh is still the uncut D200 x 16 blank",
+      "pass": true,
+      "detail": "mesh=Flange_Blank_D200x16, vertices=384, faces=194, vertex radius range=100.0..100.0 mm (no bore, no holes)"
+    },
+    {
+      "label": "Cutters collection hidden from viewport and render; cutters excluded from export",
+      "pass": true,
+      "detail": "collection.hide_viewport=True, collection.hide_render=True, layer is_visible=False, object hide_render=[True, True, True], display=['WIRE', 'WIRE', 'WIRE']"
+    },
+    {
+      "label": "cutters are still referenced by the live Boolean modifiers",
+      "pass": true,
+      "detail": "operands = ['CUT_ThroughBore_D80', 'CUT_BoltHoles_8x_D12', 'CUT_Counterbores_8x_D20x5']"
+    },
+    {
+      "label": "overall dimensions 200 x 200 x 16 mm",
+      "pass": true,
+      "detail": "bounds min=[-100.0, -100.0, 0.0] max=[100.0, 100.0, 16.0] size=[200.0, 200.0, 16.0] mm"
+    },
+    {
+      "label": "non-manifold edges == 0 on the evaluated mesh",
+      "pass": true,
+      "detail": "non-manifold=0 (boundary=0, wire=0, >2 faces=0), non-manifold vertices=0, loose verts=0"
+    },
+    {
+      "label": "watertight, consistently oriented, single closed solid",
+      "pass": true,
+      "detail": "edges=8835 all with 2 faces; inconsistent=0; components=1; Euler V-E+F=5028-8835+3791=-16; genus=9 (1 bore + 8 bolt holes = 9 handles)"
+    },
+    {
+      "label": "no degenerate geometry (zero-length edges, zero-area faces)",
+      "pass": true,
+      "detail": "zero-length edges=0, zero-area faces=0, smallest face=0.105 mm^2"
+    },
+    {
+      "label": "enclosed volume agrees with the ideal 1 mm chamfered solid",
+      "pass": true,
+      "detail": "measured 398472.42 mm^3 vs ideal 398496.37 mm^3 (delta -0.006 %; unchamfered blank 399711.12 mm^3)"
+    },
+    {
+      "label": "hard edges: flat top normals stay flat, 45 deg chamfers shade separately",
+      "pass": true,
+      "detail": "top face corner-normal z min=1.0 over 910 corners; chamfer corner-normal |z| range=0.7048..0.7157 over 10056 corners"
+    },
+    {
+      "label": "through bore: concentric, D80.000 mm",
+      "pass": true,
+      "detail": "fitted centre=(0.0, 0.0) mm, diameter=80.0 mm, max residual=0.0 mm over 384 wall vertices at z=[1.0, 15.0] mm"
+    },
+    {
+      "label": "eight bolt holes: D12.000 mm, equally spaced on the 160 mm pitch circle",
+      "pass": true,
+      "detail": "diameters=[12.0, 12.0, 11.9996, 12.0, 12.0, 12.0, 12.0, 12.0] mm; PCD=160.0 mm (spread 8e-05 mm); spacings=[45.0, 44.9999, 45.0001, 45.0, 45.0, 45.0, 45.0, 45.0] deg; max angle error=0.00012 deg; max centre error=0.00017 mm"
+    },
+    {
+      "label": "eight counterbores: D20.000 mm x 5.000 mm deep, concentric with the bolt holes",
+      "pass": true,
+      "detail": "diameters=[19.9996, 19.9997, 19.9997, 19.9997, 19.9997, 19.9996, 19.9997, 19.9997] mm; floor z=[11.0, 11.0, 11.0, 11.0, 11.0, 11.0, 11.0, 11.0] mm; depths=[5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0] mm; max concentricity offset=0.00035 mm"
+    },
+    {
+      "label": "pitch circle and angular spacing",
+      "pass": true,
+      "detail": "PCD=160.0 mm, angular spacings=[45.0, 44.9999, 45.0001, 45.0, 45.0, 45.0, 45.0, 45.0] deg (max deviation 0.00012 deg)"
+    },
+    {
+      "label": "radial / vertical ray probes confirm diameters and 5 mm counterbore depth",
+      "pass": true,
+      "detail": "OD=200.0 mm, bore=80.0 mm, bolt holes=[12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0, 12.0] mm, counterbores=[20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0, 20.0] mm, depths=[5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0] mm"
+    },
+    {
+      "label": "1 mm bevel present at every exposed machined rim",
+      "pass": true,
+      "detail": "36 rim measurements: radial leg mean=1.0016 mm (min 1.0001, max 1.0021); axial legs=[1.0, 1.0, 1.0, 1.0] mm from z levels [0.0, 1.0, 10.0, 11.0, 12.0, 15.0, 16.0]; 2514 chamfer faces, median angle=45.0 deg (min 44.052, max 45.38)"
+    },
+    {
+      "label": "machined land areas match the 1 mm chamfered drawing",
+      "pass": true,
+      "detail": "top 22468.59 mm^2 (ideal 22468.67), bottom 24276.08 mm^2 (ideal 24278.23), counterbore floors 802.67 mm^2 (ideal 804.25)"
+    },
+    {
+      "label": "cutter CUT_ThroughBore_D80: 1 closed shell(s), R40 mm",
+      "pass": true,
+      "detail": "shells=1, non-manifold edges=0, z=[-4.0, 20.0] mm, vertices=[384]"
+    },
+    {
+      "label": "cutter CUT_BoltHoles_8x_D12: 8 closed shell(s), R6 mm",
+      "pass": true,
+      "detail": "shells=8, non-manifold edges=0, z=[-4.0, 20.0] mm, vertices=[96, 96, 96]..."
+    },
+    {
+      "label": "cutter CUT_Counterbores_8x_D20x5: 8 closed shell(s), R10 mm",
+      "pass": true,
+      "detail": "shells=8, non-manifold edges=0, z=[11.0, 20.0] mm, vertices=[120, 120, 120]..."
+    },
+    {
+      "label": "procedural lathe-turned steel material (no image textures)",
+      "pass": true,
+      "detail": "nodes=19, Principled metallic=1.0, anisotropic=0.55, image nodes=0, labels=['Ring pitch A (rad/m)', 'Ring pitch B (rad/m)', 'Satin roughness', 'Turning mark roughness', 'Steel tone']"
+    },
+    {
+      "label": "web material twin and section material kept in the .blend",
+      "pass": true,
+      "detail": "Steel_Machined_Satin: metallic=1.0, roughness=0.29, base=[0.62, 0.64, 0.68], backface_culling=True; Section_CutFace: [0.52, 0.07, 0.01]"
+    },
+    {
+      "label": "Studio collection: stage, six area lights and four cameras",
+      "pass": true,
+      "detail": "Studio objects = ['Cam_Detail', 'Cam_Hero', 'Cam_Section', 'Cam_Top', 'Light_Backdrop_Wash', 'Light_Edge_Strip', 'Light_Fill_Cool', 'Light_Key_Softbox', 'Light_Rim_Cool', 'Light_Rim_Warm', 'Studio_Stage']"
+    },
+    {
+      "label": "render setup: Cycles, hero 1600 x 1000, four named cameras",
+      "pass": true,
+      "detail": "engine=CYCLES, samples=128, denoise=True, view=AgX / AgX - Medium High Contrast, active camera=Cam_Hero"
+    },
+    {
+      "label": "renders and gallery card present with expected sizes",
+      "pass": true,
+      "detail": "hero=[1600, 1000], top=[1400, 1400], detail=[1600, 1000], section=[1600, 1000], thumbnail.webp=39720 bytes"
+    },
+    {
+      "label": "exported model.glb: evaluated flange only, glTF 2.0 binary, Y-up metres, watertight",
+      "pass": true,
+      "detail": "303072 bytes, 1 node (['Flange_Machined']), 1 mesh / 1 primitive, 10088 triangles, 10060 vertices, attributes ['NORMAL', 'POSITION'], materials ['Steel_Machined_Satin'], glTF bounds min=[-0.1, 0.0, -0.1] max=[0.1, 0.016, 0.1] m (size [0.2, 0.016, 0.2] X/Y/Z), welded non-manifold edges=0"
+    }
+  ]
+}

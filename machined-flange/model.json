@@ -1,0 +1,23 @@
+{
+  "title": "The Indexing Flange",
+  "description": "A precision-machined circular mounting flange in lathe-turned satin steel — 200 mm across, 16 mm thick, with an 80 mm concentric through-bore and eight 12 mm bolt holes equally spaced on a 160 mm pitch circle, each opened by a 20 mm counterbore 5 mm deep into the top face. Every feature is a live Boolean Difference cut with the Exact solver from cutters preserved in a hidden collection, finished with a 1 mm chamfer around every exposed machined edge and shot on a warm-to-cool graphite stage.",
+  "tags": [
+    "CAD",
+    "Hardware",
+    "Brushed steel",
+    "Procedural"
+  ],
+  "shape": "wide",
+  "accent": "#F0843E",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.05,
+    "bloom": 0,
+    "environmentIntensity": 0.95,
+    "heroDirection": [
+      0.445,
+      0.545,
+      0.71
+    ]
+  }
+}
