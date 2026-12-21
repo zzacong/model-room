@@ -29,6 +29,32 @@ from barrel_common import (  # noqa: E402
     stave_center_angle,
 )
 
+
+def use_cycles_gpu():
+    """Render and bake on the Metal GPU when available, falling back to CPU."""
+    scene = bpy.context.scene
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    try:
+        prefs.compute_device_type = "METAL"
+        prefs.refresh_devices()
+        if any(device.type == "METAL" for device in prefs.devices):
+            for device in prefs.devices:
+                device.use = device.type == "METAL"
+            scene.cycles.device = "GPU"
+            scene.cycles.denoising_use_gpu = True
+            scene.render.compositor_device = "GPU"
+            print("Cycles device: GPU (Metal)")
+            return
+    except Exception as exc:  # pragma: no cover - depends on host devices
+        print("GPU setup warning, falling back to CPU:", exc)
+    for device in prefs.devices:
+        device.use = device.type == "CPU"
+    scene.cycles.device = "CPU"
+    scene.cycles.denoising_use_gpu = False
+    scene.render.compositor_device = "CPU"
+    print("Cycles device: CPU")
+
+
 R = math.radians
 
 # ----------------------------------------------------------------------------- scene reset
@@ -1003,7 +1029,7 @@ orbit_camera("Cam_Rear", (0.0, 0.0, 0.495), 31.0, 17.0, 3.62, 72.0, (1200, 1500)
 
 # ----------------------------------------------------------------------------- render defaults
 scene.render.engine = "CYCLES"
-scene.cycles.device = "CPU"
+use_cycles_gpu()
 scene.cycles.samples = 128
 scene.cycles.use_adaptive_sampling = True
 scene.cycles.adaptive_threshold = 0.02

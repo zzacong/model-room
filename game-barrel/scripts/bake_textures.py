@@ -3,7 +3,7 @@
 
 Run:  Blender -b scene.blend --python scripts/bake_textures.py
 
-Bakes (Cycles, CPU):
+Bakes (Cycles, Metal GPU with CPU fallback):
   base colour   EMIT (base colour socket)     -> assets/textures/barrel_basecolor.png
   normal        tangent-space NORMAL          -> assets/textures/barrel_normal.png
   roughness     ROUGHNESS                     \
@@ -27,6 +27,32 @@ from barrel_common import (  # noqa: E402
     SRC_METAL, SRC_WOOD_LID, SRC_WOOD_STAVE, TEX_BASECOLOR, TEX_NORMAL,
     TEX_ORM, TEX_DIR,
 )
+
+
+def use_cycles_gpu():
+    """Render and bake on the Metal GPU when available, falling back to CPU."""
+    scene = bpy.context.scene
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    try:
+        prefs.compute_device_type = "METAL"
+        prefs.refresh_devices()
+        if any(device.type == "METAL" for device in prefs.devices):
+            for device in prefs.devices:
+                device.use = device.type == "METAL"
+            scene.cycles.device = "GPU"
+            scene.cycles.denoising_use_gpu = True
+            scene.render.compositor_device = "GPU"
+            print("Cycles device: GPU (Metal)")
+            return
+    except Exception as exc:  # pragma: no cover - depends on host devices
+        print("GPU setup warning, falling back to CPU:", exc)
+    for device in prefs.devices:
+        device.use = device.type == "CPU"
+    scene.cycles.device = "CPU"
+    scene.cycles.denoising_use_gpu = False
+    scene.render.compositor_device = "CPU"
+    print("Cycles device: CPU")
+
 
 BAKE_MARGIN = 16
 AO_SAMPLES = 96
@@ -104,7 +130,7 @@ for mat in source_mats:
 
 # ----------------------------------------------------------------------------- bake helpers
 scene.render.engine = "CYCLES"
-scene.cycles.device = "CPU"
+use_cycles_gpu()
 scene.cycles.use_adaptive_sampling = False
 scene.cycles.use_denoising = False
 scene.cycles.samples = 1

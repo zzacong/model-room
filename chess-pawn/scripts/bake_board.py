@@ -16,6 +16,32 @@ import zlib
 import bpy
 import numpy as np
 
+
+def use_cycles_gpu():
+    """Render and bake on the Metal GPU when available, falling back to CPU."""
+    scene = bpy.context.scene
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    try:
+        prefs.compute_device_type = "METAL"
+        prefs.refresh_devices()
+        if any(device.type == "METAL" for device in prefs.devices):
+            for device in prefs.devices:
+                device.use = device.type == "METAL"
+            scene.cycles.device = "GPU"
+            scene.cycles.denoising_use_gpu = True
+            scene.render.compositor_device = "GPU"
+            print("Cycles device: GPU (Metal)")
+            return
+    except Exception as exc:  # pragma: no cover - depends on host devices
+        print("GPU setup warning, falling back to CPU:", exc)
+    for device in prefs.devices:
+        device.use = device.type == "CPU"
+    scene.cycles.device = "CPU"
+    scene.cycles.denoising_use_gpu = False
+    scene.render.compositor_device = "CPU"
+    print("Cycles device: CPU")
+
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEX_DIR = os.path.join(ROOT, "assets", "textures")
 BASE_SIZE = 2048
@@ -99,7 +125,7 @@ def main():
     bpy.context.view_layer.objects.active = obj
 
     scene.render.engine = "CYCLES"
-    scene.cycles.device = "CPU"
+    use_cycles_gpu()
     scene.cycles.samples = 1
     scene.cycles.use_denoising = False
     scene.render.bake.margin = 12

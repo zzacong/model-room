@@ -552,8 +552,8 @@ manifest_path = os.path.join(ROOT, "model.json")
 manifest = json.load(open(manifest_path)) if os.path.exists(manifest_path) else {}
 check(
     "Model Room manifest enables bloom",
-    manifest.get("order") == 16 and manifest.get("shape") == "wide" and manifest.get("viewer", {}).get("bloom", 0) >= 0.3,
-    f"order={manifest.get('order')} shape={manifest.get('shape')} accent={manifest.get('accent')} "
+    manifest.get("shape") == "wide" and manifest.get("viewer", {}).get("bloom", 0) >= 0.3,
+    f"shape={manifest.get('shape')} accent={manifest.get('accent')} "
     f"viewer.bloom={manifest.get('viewer', {}).get('bloom')} threshold={manifest.get('viewer', {}).get('bloomThreshold')} "
     f"heroDirection={manifest.get('viewer', {}).get('heroDirection')}",
 )

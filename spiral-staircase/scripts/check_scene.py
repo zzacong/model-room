@@ -507,7 +507,7 @@ studio_ok = (
 check("studio ready for renders: sweep, 6 area lights, hero portrait + 3 extra cameras", studio_ok,
       f"sweep={sweep is not None}, cameras={cams}, lights={len(lights)} AREA (camera-invisible), "
       f"hero={bpy.data.objects['Cam_Hero'].get('res_x')}x{bpy.data.objects['Cam_Hero'].get('res_y')}")
-check("render defaults: Cycles CPU, AgX Medium High Contrast",
+check("render defaults: Cycles, AgX Medium High Contrast",
       scene.render.engine == "CYCLES" and scene.view_settings.view_transform == "AgX",
       f"engine={scene.render.engine}, view={scene.view_settings.view_transform} / {scene.view_settings.look}")
 

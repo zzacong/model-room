@@ -18,6 +18,32 @@ import bmesh
 import bpy
 from mathutils import Euler, Matrix, Vector
 
+
+def use_cycles_gpu():
+    """Render and bake on the Metal GPU when available, falling back to CPU."""
+    scene = bpy.context.scene
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    try:
+        prefs.compute_device_type = "METAL"
+        prefs.refresh_devices()
+        if any(device.type == "METAL" for device in prefs.devices):
+            for device in prefs.devices:
+                device.use = device.type == "METAL"
+            scene.cycles.device = "GPU"
+            scene.cycles.denoising_use_gpu = True
+            scene.render.compositor_device = "GPU"
+            print("Cycles device: GPU (Metal)")
+            return
+    except Exception as exc:  # pragma: no cover - depends on host devices
+        print("GPU setup warning, falling back to CPU:", exc)
+    for device in prefs.devices:
+        device.use = device.type == "CPU"
+    scene.cycles.device = "CPU"
+    scene.cycles.denoising_use_gpu = False
+    scene.render.compositor_device = "CPU"
+    print("Cycles device: CPU")
+
+
 ROOT = Path(__file__).resolve().parent.parent
 SCENE_FILE = str(ROOT / "scene.blend")
 TWO_PI = 2.0 * pi
@@ -1791,7 +1817,7 @@ def fit_ortho_camera(cam_obj, direction, collection, aspect=1.6, margin=1.11):
 
 def setup_render(scene):
     scene.render.engine = "CYCLES"
-    scene.cycles.device = "CPU"
+    use_cycles_gpu()
     scene.cycles.samples = 128
     scene.cycles.use_adaptive_sampling = True
     scene.cycles.adaptive_threshold = 0.02

@@ -1115,7 +1115,7 @@ scene.camera = CAMERAS["Cam_Hero"]
 
 # ----------------------------------------------------------------------------- render defaults
 scene.render.engine = "CYCLES"
-scene.cycles.device = "CPU"
+use_cycles_gpu()
 scene.cycles.samples = 128
 scene.cycles.use_adaptive_sampling = True
 scene.cycles.adaptive_threshold = 0.02
@@ -1159,6 +1159,33 @@ print("  bay extents x (m):", {k: [round(v, 3) for v in val] for k, val in BAY_E
 print("  stack extents (x0,x1,y0,y1,z0,z1):", [round(v, 4) for v in STACK_EXTENTS])
 print("BOOKS", len(BOOKS))
 from collections import Counter
+
+
+def use_cycles_gpu():
+    """Render and bake on the Metal GPU when available, falling back to CPU."""
+    scene = bpy.context.scene
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    try:
+        prefs.compute_device_type = "METAL"
+        prefs.refresh_devices()
+        if any(device.type == "METAL" for device in prefs.devices):
+            for device in prefs.devices:
+                device.use = device.type == "METAL"
+            scene.cycles.device = "GPU"
+            scene.cycles.denoising_use_gpu = True
+            scene.render.compositor_device = "GPU"
+            print("Cycles device: GPU (Metal)")
+            return
+    except Exception as exc:  # pragma: no cover - depends on host devices
+        print("GPU setup warning, falling back to CPU:", exc)
+    for device in prefs.devices:
+        device.use = device.type == "CPU"
+    scene.cycles.device = "CPU"
+    scene.cycles.denoising_use_gpu = False
+    scene.render.compositor_device = "CPU"
+    print("Cycles device: CPU")
+
+
 print("  poses:", dict(Counter(b["pose"] for b in BOOKS)))
 print("  per bay:", dict(Counter(b["bay"] for b in BOOKS)))
 print("SUCCULENT objects:", [(o.name, len(o.data.polygons)) for o in SUCCULENT_OBJECTS])

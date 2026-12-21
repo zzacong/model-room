@@ -10,6 +10,32 @@ import time
 
 import bpy
 
+
+def use_cycles_gpu():
+    """Render and bake on the Metal GPU when available, falling back to CPU."""
+    scene = bpy.context.scene
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    try:
+        prefs.compute_device_type = "METAL"
+        prefs.refresh_devices()
+        if any(device.type == "METAL" for device in prefs.devices):
+            for device in prefs.devices:
+                device.use = device.type == "METAL"
+            scene.cycles.device = "GPU"
+            scene.cycles.denoising_use_gpu = True
+            scene.render.compositor_device = "GPU"
+            print("Cycles device: GPU (Metal)")
+            return
+    except Exception as exc:  # pragma: no cover - depends on host devices
+        print("GPU setup warning, falling back to CPU:", exc)
+    for device in prefs.devices:
+        device.use = device.type == "CPU"
+    scene.cycles.device = "CPU"
+    scene.cycles.denoising_use_gpu = False
+    scene.render.compositor_device = "CPU"
+    print("Cycles device: CPU")
+
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 views = argv[0].split(",") if argv else ["Cam_Hero"]
@@ -23,7 +49,7 @@ OUTPUT_NAMES = {"Cam_Hero": "hero", "Cam_Top": "top", "Cam_Profile": "profile"}
 scene = bpy.context.scene
 scene.render.engine = "CYCLES"
 cy = scene.cycles
-cy.device = "CPU"
+use_cycles_gpu()
 cy.samples = samples
 cy.use_adaptive_sampling = True
 cy.adaptive_threshold = 0.02

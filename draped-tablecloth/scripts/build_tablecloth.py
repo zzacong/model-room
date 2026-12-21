@@ -26,6 +26,32 @@ import bmesh
 import numpy as np
 from mathutils import Matrix, Vector
 
+
+def use_cycles_gpu():
+    """Render and bake on the Metal GPU when available, falling back to CPU."""
+    scene = bpy.context.scene
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    try:
+        prefs.compute_device_type = "METAL"
+        prefs.refresh_devices()
+        if any(device.type == "METAL" for device in prefs.devices):
+            for device in prefs.devices:
+                device.use = device.type == "METAL"
+            scene.cycles.device = "GPU"
+            scene.cycles.denoising_use_gpu = True
+            scene.render.compositor_device = "GPU"
+            print("Cycles device: GPU (Metal)")
+            return
+    except Exception as exc:  # pragma: no cover - depends on host devices
+        print("GPU setup warning, falling back to CPU:", exc)
+    for device in prefs.devices:
+        device.use = device.type == "CPU"
+    scene.cycles.device = "CPU"
+    scene.cycles.denoising_use_gpu = False
+    scene.render.compositor_device = "CPU"
+    print("Cycles device: CPU")
+
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEX_DIR = os.path.join(ROOT, "assets", "textures")
 REPORT_PATH = os.path.join(ROOT, "assets", "simulation_report.json")
@@ -1027,7 +1053,7 @@ orbit_camera("Cam_Cloth", (0.0, -0.36, 0.52), 18.0, 14.0, 1.45, 58.0, (1600, 100
 
 # ----------------------------------------------------------------------------- render defaults
 scene.render.engine = "CYCLES"
-scene.cycles.device = "CPU"
+use_cycles_gpu()
 scene.cycles.samples = 128
 scene.cycles.use_adaptive_sampling = True
 scene.cycles.adaptive_threshold = 0.02
