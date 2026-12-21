@@ -62,8 +62,8 @@ function Home() {
           </h1>
           <div className="hero__foot">
             <p className="hero__lede">
-              A working collection of procedural 3D scenes, from a dragon’s hoard to a vintage
-              rangefinder. Every one starts as code and ends as something you can walk around.
+              A working collection of procedural 3D scenes, from a dragon’s hoard to a spiral
+              staircase. Every one starts as code and ends as something you can walk around.
             </p>
             <a className="jump-link" href="#collection">
               <span>Browse the rooms</span>

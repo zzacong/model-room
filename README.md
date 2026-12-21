@@ -1,6 +1,6 @@
 # 3D Blender projects
 
-Thirteen procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
+Eighteen procedurally built 3D scenes, each in its own top-level folder and each viewable in [Model Room](apps/viewer).
 
 ## Projects
 
@@ -19,6 +19,11 @@ Thirteen procedurally built 3D scenes, each in its own top-level folder and each
 | [mechanical-keyboard](mechanical-keyboard) | `/models/mechanical-keyboard` | `model.glb` · 1.9 MB | Compact 60% mechanical keyboard: 61 sculpted cream and graphite keycaps, orange Esc, recessed plate and USB-C |
 | [floating-island](floating-island) | `/models/floating-island` | `model.glb` · 707 KB | Stylized low-poly floating island: pastel cottage, three pines, winding path, fence, pond and waterfall, five satellite rocks |
 | [vintage-camera](vintage-camera) | `/models/vintage-camera` | `model.glb` · 3.1 MB | Vintage 35mm rangefinder camera: brushed silver body, pebbled leather wrap, knurled lens rings and blue-coated glass, studio render |
+| [robot-arm](robot-arm) | `/models/robot-arm` | `model.glb` · 1.2 MB | Four-axis industrial pick-and-place arm: 4-bone IK rig with joint limits and a 120-frame pick-and-place loop onto a 30 cm pedestal |
+| [draped-tablecloth](draped-tablecloth) | `/models/draped-tablecloth` | `model.glb` · 2.4 MB | Simulated red gingham tablecloth over an 80 cm oak table with a teal ceramic bowl of three apples |
+| [neon-sign](neon-sign) | `/models/neon-sign` | `model.glb` · 3.0 MB | Cursive pink OPEN neon sign on a dark brick wall: 24 mm round-bevel glass tubing, 23 black brackets, thin HV cable to a wall power box, pink spill on procedural bricks and bloom |
+| [game-barrel](game-barrel) | `/models/game-barrel` | `model.glb` · 4.0 MB | Game-ready 1,384-triangle oak barrel: 16 grooved staves, 3 riveted rusted-iron hoops, recessed 5-plank lid, baked 1024 px atlas |
+| [spiral-staircase](spiral-staircase) | `/models/spiral-staircase` | `model.glb` · 1.1 MB | Dark steel and oak spiral staircase: 24 identical wedge treads climbing 3 m in 1½ turns around a 20 cm column, with a continuous helical oak handrail on one baluster per step |
 
 ## Shared project layout
 
