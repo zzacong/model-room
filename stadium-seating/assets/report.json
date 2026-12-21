@@ -1,0 +1,2456 @@
+{
+  "project": "stadium-seating",
+  "title": "The Home End",
+  "generated_by": "scripts/check_scene.py (read-only audit of scene.blend)",
+  "blender_version": "5.3.1",
+  "summary": {
+    "checks_total": 128,
+    "passed": 128,
+    "failed": 0,
+    "all_passed": true
+  },
+  "report": {
+    "manifest": {
+      "title": "The Home End",
+      "description": "A 120-degree slice of a floodlit football ground: twelve curved concrete tiers wrapped around the centre circle, filled by 480 instances of a single 510-triangle stadium seat in cobalt, signal-orange and teal sections. One material colours every seat through object properties, not copies.",
+      "tags": [
+        "Stadium",
+        "Instancing",
+        "Procedural",
+        "Football",
+        "Architecture"
+      ],
+      "shape": "wide",
+      "accent": "#F26A1B",
+      "viewer": {
+        "defaultView": "hero",
+        "exposure": 1.0,
+        "bloom": 0,
+        "environmentIntensity": 0.9,
+        "heroDirection": [
+          -0.7287,
+          0.4986,
+          0.4694
+        ]
+      }
+    },
+    "renders": {
+      "hero": {
+        "file": "renders/hero.png",
+        "exists": true,
+        "pixels": [
+          1600,
+          1000
+        ],
+        "bytes": 1883270
+      },
+      "top": {
+        "file": "renders/top.png",
+        "exists": true,
+        "pixels": [
+          1600,
+          1000
+        ],
+        "bytes": 1759909
+      },
+      "seat": {
+        "file": "renders/seat.png",
+        "exists": true,
+        "pixels": [
+          1600,
+          1000
+        ],
+        "bytes": 1532523
+      },
+      "low": {
+        "file": "renders/low.png",
+        "exists": true,
+        "pixels": [
+          1600,
+          1000
+        ],
+        "bytes": 1498561
+      },
+      "rise": {
+        "file": "renders/rise.png",
+        "exists": true,
+        "pixels": [
+          1600,
+          1000
+        ],
+        "bytes": 1664892
+      },
+      "thumbnail": {
+        "file": "thumbnail.webp",
+        "exists": true,
+        "pixels": [
+          1600,
+          1000
+        ],
+        "bytes": 144130
+      }
+    },
+    "collections": {
+      "all": [
+        "Grandstand_Seats",
+        "Grandstand_Structure",
+        "Seat_Source",
+        "Studio"
+      ],
+      "scene_children": [
+        "Grandstand_Seats",
+        "Grandstand_Structure",
+        "Studio"
+      ],
+      "linked_to_scene": [
+        "Grandstand_Seats",
+        "Grandstand_Structure",
+        "Studio"
+      ]
+    },
+    "mesh_datablocks": {
+      "unique_mesh_datablocks": 4,
+      "names": [
+        "Apron_Pitch",
+        "Apron_Plinth",
+        "Concrete_Tiers",
+        "Seat_Source"
+      ],
+      "seat_mesh_datablocks": 1,
+      "details": [
+        {
+          "name": "Apron_Pitch",
+          "users": 1,
+          "vertices": 446,
+          "polygons": 442,
+          "triangles": 728,
+          "materials": [
+            "Turf_Striped",
+            "Track_Clay",
+            "Paint_White"
+          ]
+        },
+        {
+          "name": "Apron_Plinth",
+          "users": 1,
+          "vertices": 269,
+          "polygons": 354,
+          "triangles": 534,
+          "materials": [
+            "Plinth_Graphite"
+          ]
+        },
+        {
+          "name": "Concrete_Tiers",
+          "users": 1,
+          "vertices": 2009,
+          "polygons": 1970,
+          "triangles": 4014,
+          "materials": [
+            "Concrete_Formwork"
+          ]
+        },
+        {
+          "name": "Seat_Source",
+          "users": 1,
+          "vertices": 296,
+          "polygons": 245,
+          "triangles": 510,
+          "materials": [
+            "Seat_Plastic"
+          ]
+        }
+      ]
+    },
+    "materials": {
+      "count": 6,
+      "names": [
+        "Concrete_Formwork",
+        "Paint_White",
+        "Plinth_Graphite",
+        "Seat_Plastic",
+        "Track_Clay",
+        "Turf_Striped"
+      ],
+      "details": [
+        {
+          "name": "Concrete_Formwork",
+          "users": 1
+        },
+        {
+          "name": "Paint_White",
+          "users": 1
+        },
+        {
+          "name": "Plinth_Graphite",
+          "users": 1
+        },
+        {
+          "name": "Seat_Plastic",
+          "users": 1
+        },
+        {
+          "name": "Track_Clay",
+          "users": 1
+        },
+        {
+          "name": "Turf_Striped",
+          "users": 1
+        }
+      ]
+    },
+    "seat_source": {
+      "object": "Seat_Source",
+      "collection": "Seat_Source",
+      "mesh": "Seat_Source",
+      "material": "Seat_Plastic",
+      "triangles": 510,
+      "vertices": 296,
+      "edges": 528,
+      "polygons": 245,
+      "bounds_min": [
+        -0.236,
+        -0.25,
+        0.0
+      ],
+      "bounds_max": [
+        0.236,
+        0.29,
+        0.82
+      ],
+      "dimensions_xyz": [
+        0.472,
+        0.54,
+        0.82
+      ],
+      "forward_axis": "-Y",
+      "origin": "pedestal footprint centre on the tread (z = 0); sitter faces local -Y"
+    },
+    "seat_material": {
+      "name": "Seat_Plastic",
+      "users": 1,
+      "base_color_driver": "Object Info > Color (instancer object colour)",
+      "linked": true,
+      "image_nodes": [],
+      "nodes": [
+        "ShaderNodeBsdfPrincipled",
+        "ShaderNodeBump",
+        "ShaderNodeObjectInfo",
+        "ShaderNodeOutputMaterial",
+        "ShaderNodeTexCoord",
+        "ShaderNodeTexNoise"
+      ]
+    },
+    "first_seat": {
+      "name": "Seat_T01_S01",
+      "world_position_m": [
+        10.0,
+        -17.320509,
+        0.4
+      ],
+      "tier": 1,
+      "seat_in_tier": 1,
+      "theta_deg": -60.000001,
+      "radius_m": 20.000001,
+      "section": "A",
+      "yaw_deg": -149.999997
+    },
+    "last_seat": {
+      "name": "Seat_T12_S40",
+      "world_position_m": [
+        14.4,
+        24.941532,
+        4.8
+      ],
+      "tier": 12,
+      "seat_in_tier": 40,
+      "theta_deg": 60.000001,
+      "radius_m": 28.8,
+      "section": "C",
+      "yaw_deg": -30.000001
+    },
+    "sections": [
+      {
+        "key": "A",
+        "index": 0,
+        "name": "Cobalt",
+        "hex": "#2B4FC4",
+        "linear_rgb": [
+          0.024158,
+          0.078187,
+          0.552011
+        ],
+        "seat_range_per_tier": [
+          1,
+          14
+        ],
+        "seats_per_tier": 14,
+        "instances": 168,
+        "theta_from_deg": -60.000001,
+        "theta_to_deg": -19.999999,
+        "object_color": [
+          0.024158,
+          0.078187,
+          0.552011,
+          1.0
+        ]
+      },
+      {
+        "key": "B",
+        "index": 1,
+        "name": "Signal",
+        "hex": "#F26A1B",
+        "linear_rgb": [
+          0.887923,
+          0.144128,
+          0.01096
+        ],
+        "seat_range_per_tier": [
+          15,
+          26
+        ],
+        "seats_per_tier": 12,
+        "instances": 144,
+        "theta_from_deg": -16.923078,
+        "theta_to_deg": 16.923078,
+        "object_color": [
+          0.887923,
+          0.144128,
+          0.01096,
+          1.0
+        ]
+      },
+      {
+        "key": "C",
+        "index": 2,
+        "name": "Teal",
+        "hex": "#0FA59B",
+        "linear_rgb": [
+          0.004777,
+          0.376262,
+          0.327778
+        ],
+        "seat_range_per_tier": [
+          27,
+          40
+        ],
+        "seats_per_tier": 14,
+        "instances": 168,
+        "theta_from_deg": 19.999999,
+        "theta_to_deg": 60.000001,
+        "object_color": [
+          0.004777,
+          0.376262,
+          0.327778,
+          1.0
+        ]
+      }
+    ],
+    "tiers": [
+      {
+        "tier": 1,
+        "seats": 40,
+        "radius_m": 20.0,
+        "tread_z_m": 0.4,
+        "theta_from_deg": -60.000001,
+        "theta_to_deg": 60.000001,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      {
+        "tier": 2,
+        "seats": 40,
+        "radius_m": 20.8,
+        "tread_z_m": 0.8,
+        "theta_from_deg": -60.000001,
+        "theta_to_deg": 60.000001,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      {
+        "tier": 3,
+        "seats": 40,
+        "radius_m": 21.6,
+        "tread_z_m": 1.2,
+        "theta_from_deg": -59.999999,
+        "theta_to_deg": 59.999999,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      {
+        "tier": 4,
+        "seats": 40,
+        "radius_m": 22.4,
+        "tread_z_m": 1.6,
+        "theta_from_deg": -60.000001,
+        "theta_to_deg": 60.000001,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      {
+        "tier": 5,
+        "seats": 40,
+        "radius_m": 23.2,
+        "tread_z_m": 2.0,
+        "theta_from_deg": -59.999999,
+        "theta_to_deg": 59.999999,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      {
+        "tier": 6,
+        "seats": 40,
+        "radius_m": 24.0,
+        "tread_z_m": 2.4,
+        "theta_from_deg": -59.999999,
+        "theta_to_deg": 59.999999,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      {
+        "tier": 7,
+        "seats": 40,
+        "radius_m": 24.8,
+        "tread_z_m": 2.8,
+        "theta_from_deg": -60.000001,
+        "theta_to_deg": 60.000001,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      {
+        "tier": 8,
+        "seats": 40,
+        "radius_m": 25.6,
+        "tread_z_m": 3.2,
+        "theta_from_deg": -59.999999,
+        "theta_to_deg": 59.999999,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      {
+        "tier": 9,
+        "seats": 40,
+        "radius_m": 26.4,
+        "tread_z_m": 3.6,
+        "theta_from_deg": -60.000001,
+        "theta_to_deg": 60.000001,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      {
+        "tier": 10,
+        "seats": 40,
+        "radius_m": 27.2,
+        "tread_z_m": 4.0,
+        "theta_from_deg": -59.999999,
+        "theta_to_deg": 59.999999,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      {
+        "tier": 11,
+        "seats": 40,
+        "radius_m": 28.0,
+        "tread_z_m": 4.4,
+        "theta_from_deg": -59.999999,
+        "theta_to_deg": 59.999999,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      {
+        "tier": 12,
+        "seats": 40,
+        "radius_m": 28.8,
+        "tread_z_m": 4.8,
+        "theta_from_deg": -60.000001,
+        "theta_to_deg": 60.000001,
+        "sections": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      }
+    ],
+    "instances": {
+      "collection": "Grandstand_Seats",
+      "total": 480,
+      "empties_in_collection": 480,
+      "instancing_empties_in_file": 480,
+      "radius_error_max_m": 1.276164351082798e-06,
+      "z_error_max_m": 1.9073486257070726e-07,
+      "theta_error_max_deg": 2.3211985933357937e-06,
+      "angular_pitch_deg": 3.076923076923077,
+      "facing_min_dot": 0.9999999105930328
+    },
+    "concrete": {
+      "triangles": 4014,
+      "vertices": 2009,
+      "polygons": 1970,
+      "radius_min_m": 19.699999,
+      "radius_max_m": 29.300001,
+      "theta_min_deg": -60.000001,
+      "theta_max_deg": 60.000001,
+      "z_min_m": 0.0,
+      "z_max_m": 4.8,
+      "watertight": {
+        "edges": 3977,
+        "faces": 1970,
+        "vertices": 2009,
+        "boundary_edges": 0,
+        "multi_face_edges": 0,
+        "wire_edges": 0,
+        "non_manifold_edges": 0,
+        "components": 1
+      }
+    },
+    "seats_on_treads": {
+      "on_tread": 480,
+      "max_z_error_m": 2.9802322387695312e-08,
+      "min_front_margin_m": 0.050973,
+      "min_rear_margin_m": 0.208626
+    },
+    "apron_pitch": {
+      "apron_triangles": 728,
+      "triangles_by_material": {
+        "Turf_Striped": 148,
+        "Track_Clay": 436,
+        "Paint_White": 144
+      },
+      "paint_min_normal_z": 1.0,
+      "paint_vertex_z": [
+        0.006
+      ],
+      "paint_inside_pitch": true,
+      "centre_circle_radii_present": true
+    },
+    "plinth": {
+      "triangles": 534,
+      "vertices": 269,
+      "radius_max_m": 30.150001,
+      "theta_min_deg": -66.0,
+      "theta_max_deg": 66.0,
+      "z_min_m": -0.65,
+      "z_max_m": -0.05,
+      "watertight": {
+        "edges": 621,
+        "faces": 354,
+        "vertices": 269,
+        "boundary_edges": 0,
+        "multi_face_edges": 0,
+        "wire_edges": 0,
+        "non_manifold_edges": 0,
+        "components": 1
+      }
+    },
+    "rendered": {
+      "seat_instances_rendered": 480,
+      "seat_triangles_each": 510,
+      "seat_triangles_total": 244800,
+      "structure_instances": 3,
+      "structure_by_object": {
+        "Concrete_Tiers": {
+          "instances": 1,
+          "triangles": 4014
+        },
+        "Apron_Pitch": {
+          "instances": 1,
+          "triangles": 728
+        },
+        "Apron_Plinth": {
+          "instances": 1,
+          "triangles": 534
+        }
+      },
+      "structure_triangles_total": 5276,
+      "grandstand_total_triangles": 250076,
+      "studio_geometry_instances": 0,
+      "total_rendered_triangles_incl_studio": 250076,
+      "non_mesh_depsgraph_instances": {
+        "EMPTY": 480,
+        "LIGHT": 4,
+        "CAMERA": 5
+      },
+      "breakdown": {
+        "seats_480_x_510": 244800,
+        "concrete_tiers": 4014,
+        "apron_pitch": 728,
+        "apron_plinth": 534
+      }
+    },
+    "studio": {
+      "non_mesh_depsgraph_instances": {
+        "EMPTY": 480,
+        "LIGHT": 4,
+        "CAMERA": 5
+      },
+      "lights": [
+        "Area_Fill",
+        "Area_WarmKick",
+        "Sun_Key",
+        "Sun_Rim"
+      ],
+      "cameras": [
+        "Cam_Hero",
+        "Cam_Low",
+        "Cam_Rise",
+        "Cam_Seat",
+        "Cam_Top"
+      ],
+      "geometry_objects_in_studio": []
+    },
+    "glb": {
+      "bytes": 7617324,
+      "megabytes": 7.617,
+      "version": 2,
+      "nodes": 12,
+      "meshes": 12,
+      "primitives": 14,
+      "triangles_total": 250076,
+      "triangles_breakdown": {
+        "seats": 244800,
+        "concrete": 4014,
+        "apron": 728,
+        "plinth": 534
+      },
+      "vertices_total": 266662,
+      "materials": 8,
+      "material_names": [
+        "Turf_Striped_GLB",
+        "Track_Clay_GLB",
+        "Paint_White_GLB",
+        "Plinth_Graphite_GLB",
+        "Concrete_Formwork_GLB",
+        "Seat_Plastic_A",
+        "Seat_Plastic_B",
+        "Seat_Plastic_C"
+      ],
+      "images": 0,
+      "textures": 0,
+      "animations": 0,
+      "cameras": 0,
+      "skins": 0,
+      "extensions_used": [],
+      "extensions_required": [],
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "index_component_types": [
+        5123
+      ],
+      "all_nodes_identity": true,
+      "node_names": [
+        "Apron_Pitch",
+        "Apron_Plinth",
+        "Concrete_Tiers",
+        "Seats_A_1",
+        "Seats_A_2",
+        "Seats_A_3",
+        "Seats_B_1",
+        "Seats_B_2",
+        "Seats_B_3",
+        "Seats_C_1",
+        "Seats_C_2",
+        "Seats_C_3"
+      ],
+      "bounds_gltf_min": [
+        0.0,
+        -0.65,
+        -27.543396
+      ],
+      "bounds_gltf_max": [
+        30.15,
+        5.62,
+        27.543396
+      ],
+      "bounds_blender_min": [
+        0.0,
+        -27.543396,
+        -0.65
+      ],
+      "bounds_blender_max": [
+        30.15,
+        27.543396,
+        5.62
+      ],
+      "normals_sampled": 5464,
+      "normals_non_unit": 0,
+      "scene_roots": [
+        "Apron_Pitch",
+        "Apron_Plinth",
+        "Concrete_Tiers",
+        "Seats_A_1",
+        "Seats_A_2",
+        "Seats_A_3",
+        "Seats_B_1",
+        "Seats_B_2",
+        "Seats_B_3",
+        "Seats_C_1",
+        "Seats_C_2",
+        "Seats_C_3"
+      ],
+      "generator": "Khronos glTF Blender I/O v5.3.43",
+      "material_details": [
+        {
+          "name": "Turf_Striped_GLB",
+          "base_color_factor": [
+            0.027000000700354576,
+            0.0820000022649765,
+            0.03500000014901161,
+            1
+          ],
+          "metallic_factor": 0,
+          "roughness_factor": 0.8799999952316284,
+          "double_sided": true,
+          "extensions": {},
+          "has_base_color_texture": false
+        },
+        {
+          "name": "Track_Clay_GLB",
+          "base_color_factor": [
+            0.3449999988079071,
+            0.17800000309944153,
+            0.0989999994635582,
+            1
+          ],
+          "metallic_factor": 0,
+          "roughness_factor": 0.8600000143051147,
+          "double_sided": true,
+          "extensions": {},
+          "has_base_color_texture": false
+        },
+        {
+          "name": "Paint_White_GLB",
+          "base_color_factor": [
+            0.800000011920929,
+            0.800000011920929,
+            0.7599999904632568,
+            1
+          ],
+          "metallic_factor": 0,
+          "roughness_factor": 0.6200000047683716,
+          "double_sided": true,
+          "extensions": {},
+          "has_base_color_texture": false
+        },
+        {
+          "name": "Plinth_Graphite_GLB",
+          "base_color_factor": [
+            0.01600000075995922,
+            0.020999999716877937,
+            0.03200000151991844,
+            1
+          ],
+          "metallic_factor": 0,
+          "roughness_factor": 0.949999988079071,
+          "double_sided": true,
+          "extensions": {},
+          "has_base_color_texture": false
+        },
+        {
+          "name": "Concrete_Formwork_GLB",
+          "base_color_factor": [
+            0.2280000001192093,
+            0.2160000056028366,
+            0.1979999989271164,
+            1
+          ],
+          "metallic_factor": 0,
+          "roughness_factor": 0.8399999737739563,
+          "double_sided": true,
+          "extensions": {},
+          "has_base_color_texture": false
+        },
+        {
+          "name": "Seat_Plastic_A",
+          "base_color_factor": [
+            0.024157632142305374,
+            0.07818742096424103,
+            0.5520114302635193,
+            1
+          ],
+          "metallic_factor": 0,
+          "roughness_factor": 0.36000001430511475,
+          "double_sided": true,
+          "extensions": {},
+          "has_base_color_texture": false
+        },
+        {
+          "name": "Seat_Plastic_B",
+          "base_color_factor": [
+            0.8879231214523315,
+            0.1441284716129303,
+            0.010960093699395657,
+            1
+          ],
+          "metallic_factor": 0,
+          "roughness_factor": 0.36000001430511475,
+          "double_sided": true,
+          "extensions": {},
+          "has_base_color_texture": false
+        },
+        {
+          "name": "Seat_Plastic_C",
+          "base_color_factor": [
+            0.004776953253895044,
+            0.3762621283531189,
+            0.3277781009674072,
+            1
+          ],
+          "metallic_factor": 0,
+          "roughness_factor": 0.36000001430511475,
+          "double_sided": true,
+          "extensions": {},
+          "has_base_color_texture": false
+        }
+      ],
+      "primitive_details": [
+        {
+          "node": "Apron_Pitch",
+          "material": "Turf_Striped_GLB",
+          "triangles": 148,
+          "vertices": 156
+        },
+        {
+          "node": "Apron_Pitch",
+          "material": "Track_Clay_GLB",
+          "triangles": 436,
+          "vertices": 588
+        },
+        {
+          "node": "Apron_Pitch",
+          "material": "Paint_White_GLB",
+          "triangles": 144,
+          "vertices": 152
+        },
+        {
+          "node": "Apron_Plinth",
+          "material": "Plinth_Graphite_GLB",
+          "triangles": 534,
+          "vertices": 546
+        },
+        {
+          "node": "Concrete_Tiers",
+          "material": "Concrete_Formwork_GLB",
+          "triangles": 4014,
+          "vertices": 4100
+        },
+        {
+          "node": "Seats_A_1",
+          "material": "Seat_Plastic_A",
+          "triangles": 28560,
+          "vertices": 30464
+        },
+        {
+          "node": "Seats_A_2",
+          "material": "Seat_Plastic_A",
+          "triangles": 28560,
+          "vertices": 30464
+        },
+        {
+          "node": "Seats_A_3",
+          "material": "Seat_Plastic_A",
+          "triangles": 28560,
+          "vertices": 30464
+        },
+        {
+          "node": "Seats_B_1",
+          "material": "Seat_Plastic_B",
+          "triangles": 24480,
+          "vertices": 26112
+        },
+        {
+          "node": "Seats_B_2",
+          "material": "Seat_Plastic_B",
+          "triangles": 24480,
+          "vertices": 26112
+        },
+        {
+          "node": "Seats_B_3",
+          "material": "Seat_Plastic_B",
+          "triangles": 24480,
+          "vertices": 26112
+        },
+        {
+          "node": "Seats_C_1",
+          "material": "Seat_Plastic_C",
+          "triangles": 28560,
+          "vertices": 30464
+        },
+        {
+          "node": "Seats_C_2",
+          "material": "Seat_Plastic_C",
+          "triangles": 28560,
+          "vertices": 30464
+        },
+        {
+          "node": "Seats_C_3",
+          "material": "Seat_Plastic_C",
+          "triangles": 28560,
+          "vertices": 30464
+        }
+      ],
+      "seat_chunks": [
+        {
+          "node": "Seats_A_1",
+          "instances": 56,
+          "triangles": 28560,
+          "ok": true
+        },
+        {
+          "node": "Seats_A_2",
+          "instances": 56,
+          "triangles": 28560,
+          "ok": true
+        },
+        {
+          "node": "Seats_A_3",
+          "instances": 56,
+          "triangles": 28560,
+          "ok": true
+        },
+        {
+          "node": "Seats_B_1",
+          "instances": 48,
+          "triangles": 24480,
+          "ok": true
+        },
+        {
+          "node": "Seats_B_2",
+          "instances": 48,
+          "triangles": 24480,
+          "ok": true
+        },
+        {
+          "node": "Seats_B_3",
+          "instances": 48,
+          "triangles": 24480,
+          "ok": true
+        },
+        {
+          "node": "Seats_C_1",
+          "instances": 56,
+          "triangles": 28560,
+          "ok": true
+        },
+        {
+          "node": "Seats_C_2",
+          "instances": 56,
+          "triangles": 28560,
+          "ok": true
+        },
+        {
+          "node": "Seats_C_3",
+          "instances": 56,
+          "triangles": 28560,
+          "ok": true
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "group": "Files & manifest",
+      "check": "scene.blend is the open file",
+      "pass": true,
+      "measured": "scene.blend",
+      "target": "scene.blend"
+    },
+    {
+      "group": "Files & manifest",
+      "check": "model.glb exists",
+      "pass": true,
+      "measured": 7617324,
+      "target": "file"
+    },
+    {
+      "group": "Files & manifest",
+      "check": "README.md exists",
+      "pass": true,
+      "measured": 29183,
+      "target": "file"
+    },
+    {
+      "group": "Files & manifest",
+      "check": "scripts/ contains common, build, render, export, audit",
+      "pass": true,
+      "measured": {
+        "stadium_common.py": true,
+        "build_stadium_seating.py": true,
+        "render_views.py": true,
+        "export_glb.py": true,
+        "check_scene.py": true
+      },
+      "target": "5 scripts"
+    },
+    {
+      "group": "Files & manifest",
+      "check": "model.json title present",
+      "pass": true,
+      "measured": "The Home End",
+      "target": "non-empty title"
+    },
+    {
+      "group": "Files & manifest",
+      "check": "model.json description 200-320 characters",
+      "pass": true,
+      "measured": 289,
+      "target": "200..320"
+    },
+    {
+      "group": "Files & manifest",
+      "check": "model.json tags non-empty list",
+      "pass": true,
+      "measured": [
+        "Stadium",
+        "Instancing",
+        "Procedural",
+        "Football",
+        "Architecture"
+      ],
+      "target": "list of tags"
+    },
+    {
+      "group": "Files & manifest",
+      "check": "model.json shape is wide (16:10 card)",
+      "pass": true,
+      "measured": "wide",
+      "target": "wide"
+    },
+    {
+      "group": "Files & manifest",
+      "check": "model.json accent is #RRGGBB",
+      "pass": true,
+      "measured": "#F26A1B",
+      "target": "#RRGGBB"
+    },
+    {
+      "group": "Files & manifest",
+      "check": "model.json viewer uses only allowed keys",
+      "pass": true,
+      "measured": [
+        "bloom",
+        "defaultView",
+        "environmentIntensity",
+        "exposure",
+        "heroDirection"
+      ],
+      "target": [
+        "bloom",
+        "bloomThreshold",
+        "defaultView",
+        "environmentIntensity",
+        "exposure",
+        "heroDirection",
+        "hideNodes"
+      ]
+    },
+    {
+      "group": "Files & manifest",
+      "check": "model.json heroDirection matches Cam_Hero (glTF Y-up)",
+      "pass": true,
+      "measured": {
+        "dot": 1.0,
+        "length": 0.999971,
+        "cam_dir_gltf": [
+          -0.728714,
+          0.498594,
+          0.469446
+        ],
+        "heroDirection": [
+          -0.7287,
+          0.4986,
+          0.4694
+        ]
+      },
+      "target": "dot >= 0.999, unit length"
+    },
+    {
+      "group": "Files & manifest",
+      "check": "renders/hero.png is 1600 x 1000",
+      "pass": true,
+      "measured": [
+        1600,
+        1000
+      ],
+      "target": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "group": "Files & manifest",
+      "check": "renders/top.png is 1600 x 1000",
+      "pass": true,
+      "measured": [
+        1600,
+        1000
+      ],
+      "target": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "group": "Files & manifest",
+      "check": "renders/seat.png is 1600 x 1000",
+      "pass": true,
+      "measured": [
+        1600,
+        1000
+      ],
+      "target": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "group": "Files & manifest",
+      "check": "renders/low.png is 1600 x 1000",
+      "pass": true,
+      "measured": [
+        1600,
+        1000
+      ],
+      "target": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "group": "Files & manifest",
+      "check": "renders/rise.png is 1600 x 1000",
+      "pass": true,
+      "measured": [
+        1600,
+        1000
+      ],
+      "target": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "group": "Files & manifest",
+      "check": "thumbnail.webp is 1600 x 1000",
+      "pass": true,
+      "measured": [
+        1600,
+        1000
+      ],
+      "target": [
+        1600,
+        1000
+      ]
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "collections Seat_Source, Grandstand_Seats, Grandstand_Structure, Studio exist",
+      "pass": true,
+      "measured": [
+        "Grandstand_Seats",
+        "Grandstand_Structure",
+        "Seat_Source",
+        "Studio"
+      ],
+      "target": [
+        "Seat_Source",
+        "Grandstand_Seats",
+        "Grandstand_Structure",
+        "Studio"
+      ]
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "scene top-level collections are Grandstand_Seats, Grandstand_Structure, Studio",
+      "pass": true,
+      "measured": [
+        "Grandstand_Seats",
+        "Grandstand_Structure",
+        "Studio"
+      ],
+      "target": [
+        "Grandstand_Seats",
+        "Grandstand_Structure",
+        "Studio"
+      ]
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "Seat_Source collection is NOT linked into the scene (no 481st seat at origin)",
+      "pass": true,
+      "measured": {
+        "linked_to_scene": [
+          "Grandstand_Seats",
+          "Grandstand_Structure",
+          "Studio"
+        ],
+        "source_linked": false
+      },
+      "target": "Seat_Source unlinked from scene"
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "unique mesh datablocks in file == 4 (seat, concrete, apron, plinth)",
+      "pass": true,
+      "measured": [
+        "Apron_Pitch",
+        "Apron_Plinth",
+        "Concrete_Tiers",
+        "Seat_Source"
+      ],
+      "target": [
+        "Apron_Pitch",
+        "Apron_Plinth",
+        "Concrete_Tiers",
+        "Seat_Source"
+      ]
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "every mesh datablock has a user (no orphans, no duplicate seat copies)",
+      "pass": true,
+      "measured": {
+        "Apron_Pitch": 1,
+        "Apron_Plinth": 1,
+        "Concrete_Tiers": 1,
+        "Seat_Source": 1
+      },
+      "target": "users >= 1"
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "exactly one mesh datablock matches the Seat_Source signature",
+      "pass": true,
+      "measured": {
+        "matching": [
+          "Seat_Source"
+        ],
+        "signature_verts_polys_tris": [
+          296,
+          245,
+          510
+        ]
+      },
+      "target": [
+        "Seat_Source"
+      ]
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "Seat_Source mesh datablock has exactly 1 user (the Seat_Source object)",
+      "pass": true,
+      "measured": 1,
+      "target": 1
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "sum of triangles in all 4 mesh datablocks",
+      "pass": true,
+      "measured": 5786,
+      "target": "informational"
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "materials in file == 6 (Seat_Plastic + 5 procedural structure shaders)",
+      "pass": true,
+      "measured": [
+        "Concrete_Formwork",
+        "Paint_White",
+        "Plinth_Graphite",
+        "Seat_Plastic",
+        "Track_Clay",
+        "Turf_Striped"
+      ],
+      "target": [
+        "Concrete_Formwork",
+        "Paint_White",
+        "Plinth_Graphite",
+        "Seat_Plastic",
+        "Track_Clay",
+        "Turf_Striped"
+      ]
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "every material has a user",
+      "pass": true,
+      "measured": {
+        "Concrete_Formwork": 1,
+        "Paint_White": 1,
+        "Plinth_Graphite": 1,
+        "Seat_Plastic": 1,
+        "Track_Clay": 1,
+        "Turf_Striped": 1
+      },
+      "target": "users >= 1"
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "no image or baked texture datablocks in the file",
+      "pass": true,
+      "measured": [],
+      "target": 0
+    },
+    {
+      "group": "Collections & mesh datablocks",
+      "check": "no actions/animation in the static scene",
+      "pass": true,
+      "measured": [],
+      "target": 0
+    },
+    {
+      "group": "Seat_Source",
+      "check": "object Seat_Source exists in collection Seat_Source",
+      "pass": true,
+      "measured": {
+        "object": "Seat_Source",
+        "type": "MESH",
+        "collections": [
+          "Seat_Source"
+        ]
+      },
+      "target": "mesh in Seat_Source"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "Seat_Source collection holds exactly one object",
+      "pass": true,
+      "measured": [
+        "Seat_Source"
+      ],
+      "target": 1
+    },
+    {
+      "group": "Seat_Source",
+      "check": "mesh datablock is named Seat_Source and has no modifiers",
+      "pass": true,
+      "measured": {
+        "mesh": "Seat_Source",
+        "modifiers": 0
+      },
+      "target": "Seat_Source, 0 modifiers"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "Seat_Source object transform is identity at the origin",
+      "pass": true,
+      "measured": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation_euler": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "target": "origin, no rotation, unit scale"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "local forward axis is documented as -Y",
+      "pass": true,
+      "measured": "-Y",
+      "target": "-Y"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "no stray vertices/loose geometry: mesh bounds match seat footprint",
+      "pass": true,
+      "measured": {
+        "z_min": 0.0,
+        "z_max": 0.82
+      },
+      "target": "z 0 .. 0.82"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "width (local X) <= 0.5 m",
+      "pass": true,
+      "measured": 0.472,
+      "target": "<= 0.5"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "depth (local Y) <= 0.55 m",
+      "pass": true,
+      "measured": 0.54,
+      "target": "<= 0.55"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "height (local Z) <= 0.85 m",
+      "pass": true,
+      "measured": 0.82,
+      "target": "<= 0.85"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "seat base sits on its origin plane z = 0",
+      "pass": true,
+      "measured": 0.0,
+      "target": 0.0
+    },
+    {
+      "group": "Seat_Source",
+      "check": "triangle count <= 600",
+      "pass": true,
+      "measured": 510,
+      "target": "<= 600"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "vertex count",
+      "pass": true,
+      "measured": 296,
+      "target": 296
+    },
+    {
+      "group": "Seat_Source",
+      "check": "mesh.validate() on a throw-away copy reports no repairs",
+      "pass": true,
+      "measured": false,
+      "target": false
+    },
+    {
+      "group": "Seat_Source",
+      "check": "all polygons have positive area",
+      "pass": true,
+      "measured": {
+        "min_area_m2": 0.000448,
+        "max_area_m2": 0.1053
+      },
+      "target": "> 0"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "exposed faces of open pedestal shells point outward",
+      "pass": true,
+      "measured": {
+        "column_faces": 8,
+        "foot_side_faces": 16,
+        "foot_top_faces": 1,
+        "bolt_top_faces": 4
+      },
+      "target": "8 / 16 / 1 / 4"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "seat mesh has exactly 1 material slot",
+      "pass": true,
+      "measured": [
+        "Seat_Plastic"
+      ],
+      "target": [
+        "Seat_Plastic"
+      ]
+    },
+    {
+      "group": "Seat_Source",
+      "check": "single seat material is Seat_Plastic",
+      "pass": true,
+      "measured": "Seat_Plastic",
+      "target": "Seat_Plastic"
+    },
+    {
+      "group": "Seat_Source",
+      "check": "Seat_Plastic Base Color is driven by Object Info > Color (per-instance object colour)",
+      "pass": true,
+      "measured": true,
+      "target": true
+    },
+    {
+      "group": "Seat_Source",
+      "check": "Seat_Plastic is image-free (procedural only)",
+      "pass": true,
+      "measured": [],
+      "target": []
+    },
+    {
+      "group": "Seat_Source",
+      "check": "Seat_Plastic has exactly 1 user in the saved file",
+      "pass": true,
+      "measured": 1,
+      "target": 1
+    },
+    {
+      "group": "Instances & layout",
+      "check": "Grandstand_Seats holds 480 objects, all empties",
+      "pass": true,
+      "measured": {
+        "objects": 480,
+        "empties": 480
+      },
+      "target": "480 empties"
+    },
+    {
+      "group": "Instances & layout",
+      "check": "empty names are exactly Seat_T01_S01 ... Seat_T12_S40 (tier then seat order)",
+      "pass": true,
+      "measured": {
+        "unique": 480,
+        "missing": 0,
+        "unexpected": 0
+      },
+      "target": "480 expected names"
+    },
+    {
+      "group": "Instances & layout",
+      "check": "every empty is a COLLECTION instance empty (instance_type = COLLECTION, no parent)",
+      "pass": true,
+      "measured": {
+        "bad": 0,
+        "parented": 0
+      },
+      "target": 0
+    },
+    {
+      "group": "Instances & layout",
+      "check": "every instance's instance_collection is Seat_Source",
+      "pass": true,
+      "measured": 0,
+      "target": 0
+    },
+    {
+      "group": "Instances & layout",
+      "check": "every instance has unit scale and pure Z rotation (XYZ mode)",
+      "pass": true,
+      "measured": {
+        "scale_bad": 0,
+        "rotation_bad": 0
+      },
+      "target": 0
+    },
+    {
+      "group": "Instances & layout",
+      "check": "no instance is hidden from render or viewport",
+      "pass": true,
+      "measured": 0,
+      "target": 0
+    },
+    {
+      "group": "Instances & layout",
+      "check": "all 480 instances visible in view layer",
+      "pass": true,
+      "measured": 480,
+      "target": 480
+    },
+    {
+      "group": "Instances & layout",
+      "check": "exactly 480 objects in the whole file instance Seat_Source",
+      "pass": true,
+      "measured": 480,
+      "target": 480
+    },
+    {
+      "group": "Instances & layout",
+      "check": "12 tiers x 40 seats each",
+      "pass": true,
+      "measured": {
+        "1": 40,
+        "2": 40,
+        "3": 40,
+        "4": 40,
+        "5": 40,
+        "6": 40,
+        "7": 40,
+        "8": 40,
+        "9": 40,
+        "10": 40,
+        "11": 40,
+        "12": 40
+      },
+      "target": "40 per tier"
+    },
+    {
+      "group": "Instances & layout",
+      "check": "inner radius: tier 1 seat centres at R = 20.000 m",
+      "pass": true,
+      "measured": {
+        "tier1_mean_radius": 20.000000018,
+        "nominal": 20.0
+      },
+      "target": "20.0 within 1e-6 m"
+    },
+    {
+      "group": "Instances & layout",
+      "check": "every seat centre sits at R_t = 20.0 + 0.8 (t - 1) m",
+      "pass": true,
+      "measured": 1.276e-06,
+      "target": "<= 5e-6 m error"
+    },
+    {
+      "group": "Instances & layout",
+      "check": "each tier steps back exactly 0.8 m (11 measured tier-to-tier steps)",
+      "pass": true,
+      "measured": {
+        "min": 0.799999794,
+        "max": 0.800000226
+      },
+      "target": 0.8
+    },
+    {
+      "group": "Instances & layout",
+      "check": "tier 12 outer seat radius 28.800 m",
+      "pass": true,
+      "measured": 28.8,
+      "target": 28.8
+    },
+    {
+      "group": "Instances & layout",
+      "check": "every seat origin sits at z_t = 0.4 + 0.4 (t - 1) m",
+      "pass": true,
+      "measured": 1.91e-07,
+      "target": "<= 1e-6 m error"
+    },
+    {
+      "group": "Instances & layout",
+      "check": "each tier rises exactly 0.4 m (11 measured tier-to-tier steps)",
+      "pass": true,
+      "measured": {
+        "min": 0.399999857,
+        "max": 0.400000095
+      },
+      "target": 0.4
+    },
+    {
+      "group": "Instances & layout",
+      "check": "tier 1 tread height 0.400 m, tier 12 tread height 4.800 m",
+      "pass": true,
+      "measured": [
+        0.4,
+        4.8
+      ],
+      "target": [
+        0.4,
+        4.8
+      ]
+    },
+    {
+      "group": "Instances & layout",
+      "check": "seats within a tier share one z (zero vertical spread)",
+      "pass": true,
+      "measured": 0.0,
+      "target": 0.0
+    },
+    {
+      "group": "Instances & layout",
+      "check": "40 seat centres per tier span exactly 120 degrees inclusively",
+      "pass": true,
+      "measured": {
+        "min": 119.999998,
+        "max": 120.000003
+      },
+      "target": "120.0 within 1e-5 deg"
+    },
+    {
+      "group": "Instances & layout",
+      "check": "arc runs from -60.000 deg to +60.000 deg, symmetric about +X",
+      "pass": true,
+      "measured": {
+        "start": -60.000001,
+        "end": 60.000001
+      },
+      "target": [
+        -60,
+        60
+      ]
+    },
+    {
+      "group": "Instances & layout",
+      "check": "seat centres match theta_i = -60 + (i-1) x 120/39 deg",
+      "pass": true,
+      "measured": 2.321e-06,
+      "target": "<= 1e-5 deg error"
+    },
+    {
+      "group": "Instances & layout",
+      "check": "angular pitch between adjacent seats is 120/39 = 3.076923 deg on every tier",
+      "pass": true,
+      "measured": 3.32e-06,
+      "target": "<= 1e-5 deg error"
+    },
+    {
+      "group": "Instances & layout",
+      "check": "every seat's local -Y forward axis points at the arc centre (min dot >= 0.999999)",
+      "pass": true,
+      "measured": {
+        "min_dot": 0.999999911,
+        "max_dot": 1.000000089
+      },
+      "target": ">= 0.999999"
+    },
+    {
+      "group": "Instances & layout",
+      "check": "instance Z rotation = theta - 90 deg so local -Y faces the centre",
+      "pass": true,
+      "measured": 6.68e-06,
+      "target": "<= 1e-5 deg"
+    },
+    {
+      "group": "Instances & layout",
+      "check": "first seat Seat_T01_S01 at (10.000000, -17.320508, 0.400000) m",
+      "pass": true,
+      "measured": [
+        10.0,
+        -17.320509,
+        0.4
+      ],
+      "target": [
+        10.0,
+        -17.320509,
+        0.4
+      ]
+    },
+    {
+      "group": "Instances & layout",
+      "check": "last seat Seat_T12_S40 at (14.400000, 24.941533, 4.800000) m",
+      "pass": true,
+      "measured": [
+        14.4,
+        24.941532,
+        4.8
+      ],
+      "target": [
+        14.4,
+        24.941532,
+        4.8
+      ]
+    },
+    {
+      "group": "Instances & layout",
+      "check": "every instance carries section, section_index, section_name, section_color, section_color_linear",
+      "pass": true,
+      "measured": {
+        "bad": 0
+      },
+      "target": 0
+    },
+    {
+      "group": "Instances & layout",
+      "check": "every instance's object colour equals its linear section colour (alpha 1)",
+      "pass": true,
+      "measured": {
+        "bad": 0
+      },
+      "target": 0
+    },
+    {
+      "group": "Instances & layout",
+      "check": "three sections A | B | C by seat ranges 1-14 | 15-26 | 27-40 (14 | 12 | 14 per tier)",
+      "pass": true,
+      "measured": {
+        "per_tier": {
+          "A": 14,
+          "B": 12,
+          "C": 14
+        }
+      },
+      "target": {
+        "A": 14,
+        "B": 12,
+        "C": 14
+      }
+    },
+    {
+      "group": "Instances & layout",
+      "check": "instance counts sum to 480: A 168, B 144, C 168",
+      "pass": true,
+      "measured": {
+        "A": 168,
+        "B": 144,
+        "C": 168
+      },
+      "target": {
+        "A": 168,
+        "B": 144,
+        "C": 168
+      }
+    },
+    {
+      "group": "Instances & layout",
+      "check": "object colours form exactly 3 distinct section colours",
+      "pass": true,
+      "measured": 3,
+      "target": 3
+    },
+    {
+      "group": "Instances & layout",
+      "check": "sections are contiguous angular blocks (A left, B centre, C right)",
+      "pass": true,
+      "measured": true,
+      "target": true
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "Concrete_Tiers is a mesh in Grandstand_Structure with 1 material slot",
+      "pass": true,
+      "measured": {
+        "object": "Concrete_Tiers",
+        "materials": [
+          "Concrete_Formwork"
+        ]
+      },
+      "target": "Concrete_Tiers / Concrete_Formwork"
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "Concrete_Tiers evaluated triangles = 4014",
+      "pass": true,
+      "measured": 4014,
+      "target": 4014
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "Concrete_Tiers is a closed manifold (0 non-manifold edges, 1 shell)",
+      "pass": true,
+      "measured": {
+        "edges": 3977,
+        "faces": 1970,
+        "vertices": 2009,
+        "boundary_edges": 0,
+        "multi_face_edges": 0,
+        "wire_edges": 0,
+        "non_manifold_edges": 0,
+        "components": 1
+      },
+      "target": "0 non-manifold edges, 1 component"
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "concrete spans r 19.70 m .. 29.30 m",
+      "pass": true,
+      "measured": [
+        19.699999,
+        29.300001
+      ],
+      "target": [
+        19.7,
+        29.3
+      ]
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "concrete spans -60 .. +60 deg (120 degree arc)",
+      "pass": true,
+      "measured": [
+        -60.000001,
+        60.000001
+      ],
+      "target": [
+        -60,
+        60
+      ]
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "concrete base z = 0.000 m, top tread z = 4.800 m",
+      "pass": true,
+      "measured": [
+        0.0,
+        4.8
+      ],
+      "target": [
+        0.0,
+        4.8
+      ]
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "12 treads measured by ray casts at the exact tier heights (180 rays)",
+      "pass": true,
+      "measured": {
+        "hits_ok": 180,
+        "rays": 180
+      },
+      "target": "180/180"
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "11 risers measured by radial rays at their face (55 rays)",
+      "pass": true,
+      "measured": {
+        "hits_ok": 55,
+        "rays": 55,
+        "max_radius_error_m": 9.02e-07
+      },
+      "target": "55/55"
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "measured tread depth (riser-to-riser) = 0.800 m on all 10 intervals",
+      "pass": true,
+      "measured": {
+        "min": 0.8,
+        "max": 0.800001
+      },
+      "target": 0.8
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "front wall face measured at r = 19.700 m (5 radial rays)",
+      "pass": true,
+      "measured": 5,
+      "target": 5
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "rear wall face measured at r = 29.300 m (10 radial rays)",
+      "pass": true,
+      "measured": 10,
+      "target": 10
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "all 480 seat origins sit exactly on a concrete tread top (ray cast down; edge seats probed 0.006 deg inside the cap)",
+      "pass": true,
+      "measured": {
+        "on_tread": 480,
+        "max_error_m": 3e-08
+      },
+      "target": 480
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "every seat footprint (source bbox corners) lies inside its own 0.8 m tread",
+      "pass": true,
+      "measured": {
+        "corners_outside": 0,
+        "min_margin_to_tread_front_m": 0.051,
+        "min_margin_to_tread_back_m": 0.2086
+      },
+      "target": "0 outside"
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "Apron_Pitch is a mesh with 3 material slots [Turf_Striped, Track_Clay, Paint_White]",
+      "pass": true,
+      "measured": [
+        "Turf_Striped",
+        "Track_Clay",
+        "Paint_White"
+      ],
+      "target": [
+        "Turf_Striped",
+        "Track_Clay",
+        "Paint_White"
+      ]
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "Apron_Pitch triangles = 728 (turf 148, track 436, paint 144)",
+      "pass": true,
+      "measured": {
+        "Turf_Striped": 148,
+        "Track_Clay": 436,
+        "Paint_White": 144
+      },
+      "target": {
+        "turf": 148,
+        "track": 436,
+        "paint": 144
+      }
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "painted markings are upward-facing and lie 6 mm proud of the turf",
+      "pass": true,
+      "measured": {
+        "min_normal_z": 1.0,
+        "z": [
+          0.006
+        ]
+      },
+      "target": {
+        "normal_z": 1.0,
+        "z": 0.006
+      }
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "markings are clipped inside the 127 deg pitch wedge (within 1 mm of the 18.2 m arc)",
+      "pass": true,
+      "measured": {
+        "inside": true,
+        "centre_circle_ring": true
+      },
+      "target": true
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "turf top and clay track top are level at z = 0.000 m (flush with concrete base)",
+      "pass": true,
+      "measured": {
+        "turf_top_faces": 72,
+        "track_top_faces": 72
+      },
+      "target": 0.0
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "clay track band runs from r = 18.20 m to 19.70 m, meeting the concrete front wall",
+      "pass": true,
+      "measured": [
+        18.199999,
+        19.700001
+      ],
+      "target": [
+        18.2,
+        19.7
+      ]
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "pitch/track wedge spans 127.0 deg (-63.5 .. +63.5)",
+      "pass": true,
+      "measured": 63.500001,
+      "target": 63.5
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "Apron_Plinth is a mesh with material Plinth_Graphite",
+      "pass": true,
+      "measured": [
+        "Plinth_Graphite"
+      ],
+      "target": [
+        "Plinth_Graphite"
+      ]
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "Apron_Plinth triangles = 534 and is a closed manifold",
+      "pass": true,
+      "measured": {
+        "triangles": 534,
+        "non_manifold_edges": 0,
+        "components": 1
+      },
+      "target": 534
+    },
+    {
+      "group": "Concrete tiers & apron",
+      "check": "plinth spans r 0 .. 30.15 m, -66 .. +66 deg, z -0.65 .. -0.05 m",
+      "pass": true,
+      "measured": {
+        "rmax": 30.150001,
+        "theta": [
+          -66.0,
+          66.0
+        ],
+        "z": [
+          -0.65,
+          -0.05
+        ]
+      },
+      "target": [
+        30.15,
+        66.0,
+        [
+          -0.65,
+          -0.05
+        ]
+      ]
+    },
+    {
+      "group": "Rendered geometry (evaluated depsgraph)",
+      "check": "depsgraph renders exactly 480 seat instances (not 481)",
+      "pass": true,
+      "measured": 480,
+      "target": 480
+    },
+    {
+      "group": "Rendered geometry (evaluated depsgraph)",
+      "check": "every seat instance renders the Seat_Source mesh with the single Seat_Plastic material",
+      "pass": true,
+      "measured": {
+        "sample_materials": [
+          "Seat_Plastic"
+        ],
+        "sample_tris": 510
+      },
+      "target": [
+        "Seat_Plastic"
+      ]
+    },
+    {
+      "group": "Rendered geometry (evaluated depsgraph)",
+      "check": "seat instances come from all 480 grandstand empties, one instance each (no duplicates)",
+      "pass": true,
+      "measured": {
+        "rendered_parents": 480,
+        "missing": 0
+      },
+      "target": 480
+    },
+    {
+      "group": "Rendered geometry (evaluated depsgraph)",
+      "check": "all 480 rendered seat instance matrices equal their empty's world matrix",
+      "pass": true,
+      "measured": 480,
+      "target": 480
+    },
+    {
+      "group": "Rendered geometry (evaluated depsgraph)",
+      "check": "rendered structure is exactly Concrete_Tiers, Apron_Pitch, Apron_Plinth (1 instance each)",
+      "pass": true,
+      "measured": {
+        "Concrete_Tiers": {
+          "instances": 1,
+          "triangles": 4014
+        },
+        "Apron_Pitch": {
+          "instances": 1,
+          "triangles": 728
+        },
+        "Apron_Plinth": {
+          "instances": 1,
+          "triangles": 534
+        }
+      },
+      "target": {
+        "Concrete_Tiers": 1,
+        "Apron_Pitch": 1,
+        "Apron_Plinth": 1
+      }
+    },
+    {
+      "group": "Rendered geometry (evaluated depsgraph)",
+      "check": "seat triangle total = 480 x 510 = 244,800",
+      "pass": true,
+      "measured": 244800,
+      "target": 244800
+    },
+    {
+      "group": "Rendered geometry (evaluated depsgraph)",
+      "check": "concrete triangle total = 4014",
+      "pass": true,
+      "measured": {
+        "instances": 1,
+        "triangles": 4014
+      },
+      "target": 4014
+    },
+    {
+      "group": "Rendered geometry (evaluated depsgraph)",
+      "check": "apron triangle total (pitch/track/markings + plinth) = 1262",
+      "pass": true,
+      "measured": {
+        "Apron_Pitch": {
+          "instances": 1,
+          "triangles": 728
+        },
+        "Apron_Plinth": {
+          "instances": 1,
+          "triangles": 534
+        }
+      },
+      "target": 1262
+    },
+    {
+      "group": "Rendered geometry (evaluated depsgraph)",
+      "check": "total rendered triangle count = 250,076 (studio adds 0 geometry triangles)",
+      "pass": true,
+      "measured": {
+        "total": 250076,
+        "breakdown": {
+          "seats_480_x_510": 244800,
+          "concrete_tiers": 4014,
+          "apron_pitch": 728,
+          "apron_plinth": 534
+        }
+      },
+      "target": 250076
+    },
+    {
+      "group": "GLB read-back",
+      "check": "model.glb is glTF 2.0 binary, length matches header",
+      "pass": true,
+      "measured": {
+        "magic": "glTF",
+        "version": 2,
+        "bytes": 7617324,
+        "declared_length": 7617324
+      },
+      "target": "glTF 2.0, consistent length"
+    },
+    {
+      "group": "GLB read-back",
+      "check": "model.glb is single-digit MB (< 10,000,000 bytes)",
+      "pass": true,
+      "measured": {
+        "bytes": 7617324,
+        "MB": 7.617
+      },
+      "target": "< 10 MB"
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB nodes = 12 (3 structure + 9 realised seat chunks), all identity transforms",
+      "pass": true,
+      "measured": {
+        "nodes": 12,
+        "identity": true
+      },
+      "target": 12
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB meshes = 12, primitives = 14",
+      "pass": true,
+      "measured": {
+        "meshes": 12,
+        "primitives": 14
+      },
+      "target": [
+        12,
+        14
+      ]
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB triangles total = 250,076 = scene rendered triangle count",
+      "pass": true,
+      "measured": {
+        "glb": 250076,
+        "scene": 250076
+      },
+      "target": 250076
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB seat triangles = 480 x 510 = 244,800",
+      "pass": true,
+      "measured": 244800,
+      "target": 244800
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB concrete / apron / plinth triangles = 4014 / 728 / 534",
+      "pass": true,
+      "measured": {
+        "seats": 244800,
+        "concrete": 4014,
+        "apron": 728,
+        "plinth": 534
+      },
+      "target": {
+        "concrete": 4014,
+        "apron": 728,
+        "plinth": 534
+      }
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB attributes are POSITION + NORMAL only, uint16 indices, no UVs/tangents/colours",
+      "pass": true,
+      "measured": {
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "index_types": [
+          5123
+        ]
+      },
+      "target": {
+        "attributes": [
+          "NORMAL",
+          "POSITION"
+        ],
+        "index_types": [
+          5123
+        ]
+      }
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB has 8 materials (3 seat section twins + 5 structure twins)",
+      "pass": true,
+      "measured": [
+        "Turf_Striped_GLB",
+        "Track_Clay_GLB",
+        "Paint_White_GLB",
+        "Plinth_Graphite_GLB",
+        "Concrete_Formwork_GLB",
+        "Seat_Plastic_A",
+        "Seat_Plastic_B",
+        "Seat_Plastic_C"
+      ],
+      "target": 8
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB seat section materials carry the exact section colours (baseColorFactor)",
+      "pass": true,
+      "measured": {
+        "Seat_Plastic_A": [
+          0.024158,
+          0.078187,
+          0.552011,
+          1
+        ],
+        "Seat_Plastic_B": [
+          0.887923,
+          0.144128,
+          0.01096,
+          1
+        ],
+        "Seat_Plastic_C": [
+          0.004777,
+          0.376262,
+          0.327778,
+          1
+        ]
+      },
+      "target": {
+        "A": [
+          0.024158,
+          0.078187,
+          0.552011,
+          1.0
+        ],
+        "B": [
+          0.887923,
+          0.144128,
+          0.01096,
+          1.0
+        ],
+        "C": [
+          0.004777,
+          0.376262,
+          0.327778,
+          1.0
+        ]
+      }
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB twins use constant PBR factors (no texture lookups, no extensions)",
+      "pass": true,
+      "measured": {
+        "extensions_used": [],
+        "any_texture": false
+      },
+      "target": "constant factors only"
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB contains no images, textures, animations, cameras, skins or lights",
+      "pass": true,
+      "measured": {
+        "images": 0,
+        "textures": 0,
+        "animations": 0,
+        "cameras": 0,
+        "skins": 0
+      },
+      "target": "none"
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB normals are unit length (sampled)",
+      "pass": true,
+      "measured": {
+        "sampled": 5464,
+        "non_unit": 0
+      },
+      "target": "0 non-unit"
+    },
+    {
+      "group": "GLB read-back",
+      "check": "GLB Y-up bounds map back to scene bounds (0..30.15, +-27.543, -0.65..5.62 m)",
+      "pass": true,
+      "measured": {
+        "blender_min": [
+          0.0,
+          -27.543396,
+          -0.65
+        ],
+        "blender_max": [
+          30.15,
+          27.543396,
+          5.62
+        ]
+      },
+      "target": {
+        "blender_min": [
+          0.0,
+          -27.543396,
+          -0.65
+        ],
+        "blender_max": [
+          30.15,
+          27.543396,
+          5.62
+        ]
+      }
+    },
+    {
+      "group": "GLB read-back",
+      "check": "9 realised seat chunks (4 tiers each) hold 480 seats total with section materials",
+      "pass": true,
+      "measured": {
+        "chunks": 9,
+        "instances": 480,
+        "all_ok": true
+      },
+      "target": {
+        "chunks": 9,
+        "instances": 480
+      }
+    },
+    {
+      "group": "GLB read-back",
+      "check": "assets/glb_report.json agrees with fresh GLB read-back",
+      "pass": true,
+      "measured": {
+        "bytes": 7617324,
+        "triangles_total": 250076,
+        "expected_total": 250076
+      },
+      "target": 7617324
+    }
+  ]
+}

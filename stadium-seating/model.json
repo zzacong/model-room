@@ -1,0 +1,24 @@
+{
+  "title": "The Home End",
+  "description": "A 120-degree slice of a floodlit football ground: twelve curved concrete tiers wrapped around the centre circle, filled by 480 instances of a single 510-triangle stadium seat in cobalt, signal-orange and teal sections. One material colours every seat through object properties, not copies.",
+  "tags": [
+    "Stadium",
+    "Instancing",
+    "Procedural",
+    "Football",
+    "Architecture"
+  ],
+  "shape": "wide",
+  "accent": "#F26A1B",
+  "viewer": {
+    "defaultView": "hero",
+    "exposure": 1.0,
+    "bloom": 0,
+    "environmentIntensity": 0.9,
+    "heroDirection": [
+      -0.7287,
+      0.4986,
+      0.4694
+    ]
+  }
+}

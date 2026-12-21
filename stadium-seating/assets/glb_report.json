@@ -1,0 +1,796 @@
+{
+  "path": "model.glb",
+  "bytes": 7617324,
+  "megabytes": 7.617,
+  "magic": "glTF",
+  "version": 2,
+  "declared_length": 7617324,
+  "json_chunk_bytes": 10712,
+  "bin_chunk_bytes": 7606584,
+  "generator": "Khronos glTF Blender I/O v5.3.43",
+  "scene": "Stadium_Home_End",
+  "scene_roots": [
+    "Apron_Pitch",
+    "Apron_Plinth",
+    "Concrete_Tiers",
+    "Seats_A_1",
+    "Seats_A_2",
+    "Seats_A_3",
+    "Seats_B_1",
+    "Seats_B_2",
+    "Seats_B_3",
+    "Seats_C_1",
+    "Seats_C_2",
+    "Seats_C_3"
+  ],
+  "nodes": 12,
+  "node_names": [
+    "Apron_Pitch",
+    "Apron_Plinth",
+    "Concrete_Tiers",
+    "Seats_A_1",
+    "Seats_A_2",
+    "Seats_A_3",
+    "Seats_B_1",
+    "Seats_B_2",
+    "Seats_B_3",
+    "Seats_C_1",
+    "Seats_C_2",
+    "Seats_C_3"
+  ],
+  "node_details": [
+    {
+      "name": "Apron_Pitch",
+      "mesh": 0,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Apron_Pitch"
+    },
+    {
+      "name": "Apron_Plinth",
+      "mesh": 1,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Apron_Plinth"
+    },
+    {
+      "name": "Concrete_Tiers",
+      "mesh": 2,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Concrete_Tiers"
+    },
+    {
+      "name": "Seats_A_1",
+      "mesh": 3,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Seats_A_1"
+    },
+    {
+      "name": "Seats_A_2",
+      "mesh": 4,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Seats_A_2"
+    },
+    {
+      "name": "Seats_A_3",
+      "mesh": 5,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Seats_A_3"
+    },
+    {
+      "name": "Seats_B_1",
+      "mesh": 6,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Seats_B_1"
+    },
+    {
+      "name": "Seats_B_2",
+      "mesh": 7,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Seats_B_2"
+    },
+    {
+      "name": "Seats_B_3",
+      "mesh": 8,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Seats_B_3"
+    },
+    {
+      "name": "Seats_C_1",
+      "mesh": 9,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Seats_C_1"
+    },
+    {
+      "name": "Seats_C_2",
+      "mesh": 10,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Seats_C_2"
+    },
+    {
+      "name": "Seats_C_3",
+      "mesh": 11,
+      "has_transform": false,
+      "children": [],
+      "mesh_name": "Seats_C_3"
+    }
+  ],
+  "meshes": 12,
+  "mesh_names": [
+    "Apron_Pitch",
+    "Apron_Plinth",
+    "Concrete_Tiers",
+    "Seats_A_1",
+    "Seats_A_2",
+    "Seats_A_3",
+    "Seats_B_1",
+    "Seats_B_2",
+    "Seats_B_3",
+    "Seats_C_1",
+    "Seats_C_2",
+    "Seats_C_3"
+  ],
+  "primitives": 14,
+  "primitive_details": [
+    {
+      "node": "Apron_Pitch",
+      "material": "Turf_Striped_GLB",
+      "triangles": 148,
+      "vertices": 156,
+      "indices": 444,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        0,
+        -0.05000000074505806,
+        -16.287805557250977
+      ],
+      "position_max": [
+        18.200000762939453,
+        0,
+        16.287805557250977
+      ]
+    },
+    {
+      "node": "Apron_Pitch",
+      "material": "Track_Clay_GLB",
+      "triangles": 436,
+      "vertices": 588,
+      "indices": 1308,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        8.120800018310547,
+        -0.05000000074505806,
+        -17.630207061767578
+      ],
+      "position_max": [
+        19.700000762939453,
+        0,
+        17.630207061767578
+      ]
+    },
+    {
+      "node": "Apron_Pitch",
+      "material": "Paint_White_GLB",
+      "triangles": 144,
+      "vertices": 152,
+      "indices": 432,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        0,
+        0.006000000052154064,
+        -8.242345809936523
+      ],
+      "position_max": [
+        18.200000762939453,
+        0.006000000052154064,
+        8.242345809936523
+      ]
+    },
+    {
+      "node": "Apron_Plinth",
+      "material": "Plinth_Graphite_GLB",
+      "triangles": 534,
+      "vertices": 546,
+      "indices": 1602,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        0,
+        -0.6499999761581421,
+        -27.54339599609375
+      ],
+      "position_max": [
+        30.149999618530273,
+        -0.05000000074505806,
+        27.54339599609375
+      ]
+    },
+    {
+      "node": "Concrete_Tiers",
+      "material": "Concrete_Formwork_GLB",
+      "triangles": 4014,
+      "vertices": 4100,
+      "indices": 12042,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        9.850000381469727,
+        0,
+        -25.374544143676758
+      ],
+      "position_max": [
+        29.299999237060547,
+        4.800000190734863,
+        25.374544143676758
+      ]
+    },
+    {
+      "node": "Seats_A_1",
+      "material": "Seat_Plastic_A",
+      "triangles": 28560,
+      "vertices": 30464,
+      "indices": 85680,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        9.701431274414062,
+        0.4000000059604645,
+        6.560549736022949
+      ],
+      "position_max": [
+        21.333921432495117,
+        2.4200000762939453,
+        19.68136978149414
+      ]
+    },
+    {
+      "node": "Seats_A_2",
+      "material": "Seat_Plastic_A",
+      "triangles": 28560,
+      "vertices": 30464,
+      "indices": 85680,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        11.301431655883789,
+        2,
+        7.6550140380859375
+      ],
+      "position_max": [
+        24.340938568115234,
+        4.019999980926514,
+        22.452648162841797
+      ]
+    },
+    {
+      "node": "Seats_A_3",
+      "material": "Seat_Plastic_A",
+      "triangles": 28560,
+      "vertices": 30464,
+      "indices": 85680,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        12.9014310836792,
+        3.5999999046325684,
+        8.749479293823242
+      ],
+      "position_max": [
+        27.34795379638672,
+        5.62000036239624,
+        25.22393035888672
+      ]
+    },
+    {
+      "node": "Seats_B_1",
+      "material": "Seat_Plastic_B",
+      "triangles": 24480,
+      "vertices": 26112,
+      "indices": 73440,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        18.85531997680664,
+        0.4000000059604645,
+        -6.792524337768555
+      ],
+      "position_max": [
+        22.681821823120117,
+        2.4200000762939453,
+        6.792524337768555
+      ]
+    },
+    {
+      "node": "Seats_B_2",
+      "material": "Seat_Plastic_B",
+      "triangles": 24480,
+      "vertices": 26112,
+      "indices": 73440,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        21.916748046875,
+        2,
+        -7.724004745483398
+      ],
+      "position_max": [
+        25.88066864013672,
+        4.019999980926514,
+        7.724004745483398
+      ]
+    },
+    {
+      "node": "Seats_B_3",
+      "material": "Seat_Plastic_B",
+      "triangles": 24480,
+      "vertices": 26112,
+      "indices": 73440,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        24.978178024291992,
+        3.5999999046325684,
+        -8.655484199523926
+      ],
+      "position_max": [
+        29.079513549804688,
+        5.62000036239624,
+        8.655484199523926
+      ]
+    },
+    {
+      "node": "Seats_C_1",
+      "material": "Seat_Plastic_C",
+      "triangles": 28560,
+      "vertices": 30464,
+      "indices": 85680,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        9.701431274414062,
+        0.4000000059604645,
+        -19.68136978149414
+      ],
+      "position_max": [
+        21.333921432495117,
+        2.4200000762939453,
+        -6.560549736022949
+      ]
+    },
+    {
+      "node": "Seats_C_2",
+      "material": "Seat_Plastic_C",
+      "triangles": 28560,
+      "vertices": 30464,
+      "indices": 85680,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        11.301431655883789,
+        2,
+        -22.452648162841797
+      ],
+      "position_max": [
+        24.340938568115234,
+        4.019999980926514,
+        -7.6550140380859375
+      ]
+    },
+    {
+      "node": "Seats_C_3",
+      "material": "Seat_Plastic_C",
+      "triangles": 28560,
+      "vertices": 30464,
+      "indices": 85680,
+      "index_component_type": 5123,
+      "attributes": [
+        "NORMAL",
+        "POSITION"
+      ],
+      "mode": 4,
+      "position_min": [
+        12.9014310836792,
+        3.5999999046325684,
+        -25.22393035888672
+      ],
+      "position_max": [
+        27.34795379638672,
+        5.62000036239624,
+        -8.749479293823242
+      ]
+    }
+  ],
+  "triangles_total": 250076,
+  "triangles_breakdown": {
+    "seats": 244800,
+    "concrete": 4014,
+    "apron": 728,
+    "plinth": 534
+  },
+  "vertices_total": 266662,
+  "attributes": [
+    "NORMAL",
+    "POSITION"
+  ],
+  "index_component_types": [
+    5123
+  ],
+  "materials": 8,
+  "material_names": [
+    "Turf_Striped_GLB",
+    "Track_Clay_GLB",
+    "Paint_White_GLB",
+    "Plinth_Graphite_GLB",
+    "Concrete_Formwork_GLB",
+    "Seat_Plastic_A",
+    "Seat_Plastic_B",
+    "Seat_Plastic_C"
+  ],
+  "material_details": [
+    {
+      "name": "Turf_Striped_GLB",
+      "base_color_factor": [
+        0.027000000700354576,
+        0.0820000022649765,
+        0.03500000014901161,
+        1
+      ],
+      "metallic_factor": 0,
+      "roughness_factor": 0.8799999952316284,
+      "double_sided": true,
+      "extensions": {},
+      "has_base_color_texture": false
+    },
+    {
+      "name": "Track_Clay_GLB",
+      "base_color_factor": [
+        0.3449999988079071,
+        0.17800000309944153,
+        0.0989999994635582,
+        1
+      ],
+      "metallic_factor": 0,
+      "roughness_factor": 0.8600000143051147,
+      "double_sided": true,
+      "extensions": {},
+      "has_base_color_texture": false
+    },
+    {
+      "name": "Paint_White_GLB",
+      "base_color_factor": [
+        0.800000011920929,
+        0.800000011920929,
+        0.7599999904632568,
+        1
+      ],
+      "metallic_factor": 0,
+      "roughness_factor": 0.6200000047683716,
+      "double_sided": true,
+      "extensions": {},
+      "has_base_color_texture": false
+    },
+    {
+      "name": "Plinth_Graphite_GLB",
+      "base_color_factor": [
+        0.01600000075995922,
+        0.020999999716877937,
+        0.03200000151991844,
+        1
+      ],
+      "metallic_factor": 0,
+      "roughness_factor": 0.949999988079071,
+      "double_sided": true,
+      "extensions": {},
+      "has_base_color_texture": false
+    },
+    {
+      "name": "Concrete_Formwork_GLB",
+      "base_color_factor": [
+        0.2280000001192093,
+        0.2160000056028366,
+        0.1979999989271164,
+        1
+      ],
+      "metallic_factor": 0,
+      "roughness_factor": 0.8399999737739563,
+      "double_sided": true,
+      "extensions": {},
+      "has_base_color_texture": false
+    },
+    {
+      "name": "Seat_Plastic_A",
+      "base_color_factor": [
+        0.024157632142305374,
+        0.07818742096424103,
+        0.5520114302635193,
+        1
+      ],
+      "metallic_factor": 0,
+      "roughness_factor": 0.36000001430511475,
+      "double_sided": true,
+      "extensions": {},
+      "has_base_color_texture": false
+    },
+    {
+      "name": "Seat_Plastic_B",
+      "base_color_factor": [
+        0.8879231214523315,
+        0.1441284716129303,
+        0.010960093699395657,
+        1
+      ],
+      "metallic_factor": 0,
+      "roughness_factor": 0.36000001430511475,
+      "double_sided": true,
+      "extensions": {},
+      "has_base_color_texture": false
+    },
+    {
+      "name": "Seat_Plastic_C",
+      "base_color_factor": [
+        0.004776953253895044,
+        0.3762621283531189,
+        0.3277781009674072,
+        1
+      ],
+      "metallic_factor": 0,
+      "roughness_factor": 0.36000001430511475,
+      "double_sided": true,
+      "extensions": {},
+      "has_base_color_texture": false
+    }
+  ],
+  "images": 0,
+  "textures": 0,
+  "samplers": 0,
+  "animations": 0,
+  "cameras": 0,
+  "skins": 0,
+  "extensions_used": [],
+  "extensions_required": [],
+  "buffer_bytes": 7606584,
+  "bounds_gltf_min": [
+    0.0,
+    -0.65,
+    -27.543396
+  ],
+  "bounds_gltf_max": [
+    30.15,
+    5.62,
+    27.543396
+  ],
+  "bounds_blender_min": [
+    0.0,
+    -27.543396,
+    -0.65
+  ],
+  "bounds_blender_max": [
+    30.15,
+    27.543396,
+    5.62
+  ],
+  "normals_sampled": 5464,
+  "normals_non_unit": 0,
+  "all_nodes_identity": true,
+  "seat_source": {
+    "triangles": 510,
+    "vertices": 296,
+    "sharp_edge_pairs": 202
+  },
+  "seat_chunks": [
+    {
+      "node": "Seats_A_1",
+      "section": "A",
+      "tiers": [
+        1,
+        4
+      ],
+      "instances": 56,
+      "triangles": 28560,
+      "vertices": 16576,
+      "base_color_linear": [
+        0.024157632448504756,
+        0.07818742180518633,
+        0.5520114015120001
+      ]
+    },
+    {
+      "node": "Seats_A_2",
+      "section": "A",
+      "tiers": [
+        5,
+        8
+      ],
+      "instances": 56,
+      "triangles": 28560,
+      "vertices": 16576,
+      "base_color_linear": [
+        0.024157632448504756,
+        0.07818742180518633,
+        0.5520114015120001
+      ]
+    },
+    {
+      "node": "Seats_A_3",
+      "section": "A",
+      "tiers": [
+        9,
+        12
+      ],
+      "instances": 56,
+      "triangles": 28560,
+      "vertices": 16576,
+      "base_color_linear": [
+        0.024157632448504756,
+        0.07818742180518633,
+        0.5520114015120001
+      ]
+    },
+    {
+      "node": "Seats_B_1",
+      "section": "B",
+      "tiers": [
+        1,
+        4
+      ],
+      "instances": 48,
+      "triangles": 24480,
+      "vertices": 14208,
+      "base_color_linear": [
+        0.8879231178819663,
+        0.14412847085805777,
+        0.010960094006488246
+      ]
+    },
+    {
+      "node": "Seats_B_2",
+      "section": "B",
+      "tiers": [
+        5,
+        8
+      ],
+      "instances": 48,
+      "triangles": 24480,
+      "vertices": 14208,
+      "base_color_linear": [
+        0.8879231178819663,
+        0.14412847085805777,
+        0.010960094006488246
+      ]
+    },
+    {
+      "node": "Seats_B_3",
+      "section": "B",
+      "tiers": [
+        9,
+        12
+      ],
+      "instances": 48,
+      "triangles": 24480,
+      "vertices": 14208,
+      "base_color_linear": [
+        0.8879231178819663,
+        0.14412847085805777,
+        0.010960094006488246
+      ]
+    },
+    {
+      "node": "Seats_C_1",
+      "section": "C",
+      "tiers": [
+        1,
+        4
+      ],
+      "instances": 56,
+      "triangles": 28560,
+      "vertices": 16576,
+      "base_color_linear": [
+        0.004776953480693729,
+        0.3762621229909065,
+        0.3277780980565422
+      ]
+    },
+    {
+      "node": "Seats_C_2",
+      "section": "C",
+      "tiers": [
+        5,
+        8
+      ],
+      "instances": 56,
+      "triangles": 28560,
+      "vertices": 16576,
+      "base_color_linear": [
+        0.004776953480693729,
+        0.3762621229909065,
+        0.3277780980565422
+      ]
+    },
+    {
+      "node": "Seats_C_3",
+      "section": "C",
+      "tiers": [
+        9,
+        12
+      ],
+      "instances": 56,
+      "triangles": 28560,
+      "vertices": 16576,
+      "base_color_linear": [
+        0.004776953480693729,
+        0.3762621229909065,
+        0.3277780980565422
+      ]
+    }
+  ],
+  "expected_triangles": {
+    "seats": 244800,
+    "structure": 5276,
+    "concrete": 4014,
+    "total": 250076
+  }
+}
