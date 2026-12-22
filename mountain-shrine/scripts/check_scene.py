@@ -1486,7 +1486,7 @@ section("Manifest, renders and thumbnail")
 # ---------------------------------------------------------------------------
 manifest = json.load(open(os.path.join(ROOT, "model.json")))
 desc = manifest.get("description", "")
-allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes"}
+allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes", "rig"}
 R["manifest"] = manifest
 check("manifest_core_fields", "model.json has title, a 200-320 character description, 1-6 tags, shape 'tall' and a 6-digit hex accent",
       isinstance(manifest.get("title"), str) and len(manifest["title"]) >= 3 and 200 <= len(desc) <= 320
@@ -1495,17 +1495,23 @@ check("manifest_core_fields", "model.json has title, a 200-320 character descrip
       and len(manifest["accent"]) == 7 and manifest["accent"].startswith("#"),
       f"title '{manifest.get('title')}', description {len(desc)} chars, tags {manifest.get('tags')}, shape {manifest.get('shape')}, accent {manifest.get('accent')}")
 viewer = manifest.get("viewer", {})
+rig = viewer.get("rig", {})
 hd = viewer.get("heroDirection", [0, 0, 0])
 three_dir = (cam_z.x, cam_z.z, -cam_z.y)   # Blender Z-up -> glTF/Three Y-up: (x, y, z) = (bx, bz, -by)
 hd_norm = math.sqrt(sum(v * v for v in hd)) if len(hd) == 3 else 0.0
 R["manifest"]["three_heroDirection_from_camera"] = rlist(three_dir, 5)
-check("manifest_viewer_settings", "viewer uses only allowed keys; defaultView hero; heroDirection (0.5774, 0.5774, 0.5774) reproduces the 45 deg / 35.264 deg isometric camera in Three.js Y-up",
+check("manifest_viewer_settings", "viewer uses only allowed keys; defaultView hero; heroDirection (0.5774, 0.5774, 0.5774) reproduces the 45 deg / 35.264 deg isometric camera in Three.js Y-up; the Cycles studio is a separate 6-light rig layer with its own backdrop, not baked into the GLB",
       set(viewer.keys()) <= allowed_viewer and viewer.get("defaultView") == "hero"
       and 0.85 <= viewer.get("exposure", 0) <= 1.35 and 0.15 <= viewer.get("bloom", 0) <= 0.55
       and 0.76 <= viewer.get("bloomThreshold", 0) <= 0.93 and 0.5 <= viewer.get("environmentIntensity", 0) <= 1.0
       and len(hd) == 3 and abs(hd_norm - 1.0) <= 0.01
-      and all(abs(a - b) <= 0.005 for a, b in zip(hd, three_dir)),
-      f"exposure {viewer.get('exposure')}, bloom {viewer.get('bloom')}, bloomThreshold {viewer.get('bloomThreshold')}, environmentIntensity {viewer.get('environmentIntensity')}, heroDirection {hd} vs camera->Three {rlist(three_dir, 4)}")
+      and all(abs(a - b) <= 0.005 for a, b in zip(hd, three_dir))
+      and isinstance(rig, dict) and rig.get("toneMapping") == "linear"
+      and len(rig.get("lights", [])) == 6
+      and {l.get("type") for l in rig.get("lights", [])} == {"directional", "spot", "point"}
+      and len(rig.get("backdrop", {}).get("stops", [])) >= 2
+      and isinstance(rig.get("ambient"), dict),
+      f"exposure {viewer.get('exposure')}, bloom {viewer.get('bloom')}, bloomThreshold {viewer.get('bloomThreshold')}, environmentIntensity {viewer.get('environmentIntensity')}, heroDirection {hd} vs camera->Three {rlist(three_dir, 4)}; rig {rig.get('toneMapping')} with {len(rig.get('lights', []))} lights, {len(rig.get('backdrop', {}).get('stops', []))} backdrop stops")
 
 
 def mask_bounds(mask):

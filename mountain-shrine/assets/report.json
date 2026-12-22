@@ -2606,7 +2606,157 @@
           0.5774,
           0.5774,
           0.5774
-        ]
+        ],
+        "rig": {
+          "toneMapping": "linear",
+          "exposure": 1,
+          "bloom": 0.28,
+          "bloomThreshold": 2,
+          "saturation": 0.06,
+          "environmentIntensity": 0.15,
+          "ambient": {
+            "color": "#3C4074",
+            "intensity": 1.934
+          },
+          "backdrop": {
+            "stops": [
+              {
+                "at": 0,
+                "color": "#25144a"
+              },
+              {
+                "at": 0.1,
+                "color": "#2b1752"
+              },
+              {
+                "at": 0.2,
+                "color": "#31195b"
+              },
+              {
+                "at": 0.35,
+                "color": "#432264"
+              },
+              {
+                "at": 0.5,
+                "color": "#592e6c"
+              },
+              {
+                "at": 0.65,
+                "color": "#693372"
+              },
+              {
+                "at": 0.8,
+                "color": "#52296c"
+              },
+              {
+                "at": 0.9,
+                "color": "#482667"
+              },
+              {
+                "at": 1,
+                "color": "#3b2160"
+              }
+            ],
+            "glow": {
+              "color": "#c88a80",
+              "opacity": 0.38,
+              "center": [
+                0.5,
+                0.5
+              ],
+              "radius": 0.46
+            }
+          },
+          "lights": [
+            {
+              "type": "directional",
+              "color": "#FFCE86",
+              "intensity": 7.14,
+              "direction": [
+                -0.8956,
+                -0.2588,
+                0.3618
+              ],
+              "castShadow": true
+            },
+            {
+              "type": "spot",
+              "color": "#9A9CFF",
+              "intensity": 41.54,
+              "position": [
+                -2.4,
+                2.7,
+                1.8
+              ],
+              "direction": [
+                0.6179,
+                -0.6051,
+                -0.5021
+              ],
+              "angle": 55,
+              "penumbra": 0.9,
+              "decay": 2
+            },
+            {
+              "type": "spot",
+              "color": "#B58CFF",
+              "intensity": 58.78,
+              "position": [
+                -2.1,
+                2,
+                -2.7
+              ],
+              "direction": [
+                0.5567,
+                -0.4315,
+                0.7098
+              ],
+              "angle": 55,
+              "penumbra": 0.9,
+              "decay": 2
+            },
+            {
+              "type": "spot",
+              "color": "#FFB070",
+              "intensity": 13.33,
+              "position": [
+                2.9,
+                1,
+                2.9
+              ],
+              "direction": [
+                -0.6936,
+                -0.1947,
+                -0.6936
+              ],
+              "angle": 60,
+              "penumbra": 1,
+              "decay": 2
+            },
+            {
+              "type": "point",
+              "color": "#FF9E48",
+              "intensity": 3.331,
+              "position": [
+                0.8337,
+                0.4516,
+                0.1266
+              ],
+              "decay": 2
+            },
+            {
+              "type": "point",
+              "color": "#FF9E48",
+              "intensity": 3.331,
+              "position": [
+                0.367,
+                0.3479,
+                0.4518
+              ],
+              "decay": 2
+            }
+          ]
+        }
       },
       "three_heroDirection_from_camera": [
         0.57735,
@@ -2696,7 +2846,7 @@
       }
     },
     "docs": {
-      "readme_bytes": 28253,
+      "readme_bytes": 31145,
       "has_report_section": true,
       "gitignore_entries": [
         "#",
@@ -2929,7 +3079,7 @@
       "id": "shrine_ema_rack",
       "label": "Roofed ema rack carries 11 pentagonal votive plaques with at least four painted motif colours",
       "passed": true,
-      "measured": "materials ['Ema_Wood', 'Flower_Coral', 'Flower_Violet', 'Flower_Yellow', 'Gold_Warm', 'Roof_Jade', 'Roof_Teal', 'Sakura_Pink', 'Stone_Base_A', 'Stone_Base_B', 'Vermilion', 'Wood_Dark', 'Wood_Mid']; motifs ['Flower_Violet', 'Roof_Jade', 'Sakura_Pink', 'Flower_Coral', 'Flower_Yellow', 'Gold_Warm']; 560 triangles"
+      "measured": "materials ['Ema_Wood', 'Flower_Coral', 'Flower_Violet', 'Flower_Yellow', 'Gold_Warm', 'Roof_Jade', 'Roof_Teal', 'Sakura_Pink', 'Stone_Base_A', 'Stone_Base_B', 'Vermilion', 'Wood_Dark', 'Wood_Mid']; motifs ['Flower_Coral', 'Roof_Jade', 'Gold_Warm', 'Sakura_Pink', 'Flower_Yellow', 'Flower_Violet']; 560 triangles"
     },
     {
       "id": "shrine_richness",
@@ -3269,9 +3419,9 @@
     },
     {
       "id": "manifest_viewer_settings",
-      "label": "viewer uses only allowed keys; defaultView hero; heroDirection (0.5774, 0.5774, 0.5774) reproduces the 45 deg / 35.264 deg isometric camera in Three.js Y-up",
+      "label": "viewer uses only allowed keys; defaultView hero; heroDirection (0.5774, 0.5774, 0.5774) reproduces the 45 deg / 35.264 deg isometric camera in Three.js Y-up; the Cycles studio is a separate 6-light rig layer with its own backdrop, not baked into the GLB",
       "passed": true,
-      "measured": "exposure 1.08, bloom 0.32, bloomThreshold 0.85, environmentIntensity 0.8, heroDirection [0.5774, 0.5774, 0.5774] vs camera->Three [0.5774, 0.5774, 0.5774]"
+      "measured": "exposure 1.08, bloom 0.32, bloomThreshold 0.85, environmentIntensity 0.8, heroDirection [0.5774, 0.5774, 0.5774] vs camera->Three [0.5774, 0.5774, 0.5774]; rig linear with 6 lights, 9 backdrop stops"
     },
     {
       "id": "render_hero_png",
@@ -3325,7 +3475,7 @@
       "id": "docs_readme_and_gitignore",
       "label": "README.md documents the project with a Report section and .gitignore excludes caches, Blender backups and scratch folders",
       "passed": true,
-      "measured": "README 28,253 chars, Report section True; .gitignore 30 patterns"
+      "measured": "README 31,145 chars, Report section True; .gitignore 30 patterns"
     }
   ]
 }

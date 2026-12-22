@@ -1,3 +1,5 @@
+import type { ViewerRig } from "./rig";
+
 export type ModelShape = "wide" | "tall";
 
 export type CameraView = "hero" | "front" | "side" | "top";
@@ -10,6 +12,7 @@ export interface ViewerSettings {
   environmentIntensity?: number;
   heroDirection?: readonly [number, number, number];
   hideNodes?: readonly string[];
+  rig?: ViewerRig;
 }
 
 export interface ModelEntry {

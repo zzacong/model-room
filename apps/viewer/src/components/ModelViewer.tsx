@@ -1,17 +1,19 @@
 import {
   Component,
+  type ComponentProps,
   Suspense,
   type ComponentRef,
   type ReactNode,
   useCallback,
   useEffect,
+  useLayoutEffect,
   useMemo,
   useRef,
   useState,
 } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { OrbitControls, useAnimations, useGLTF, useProgress } from "@react-three/drei";
-import { Bloom, EffectComposer, ToneMapping } from "@react-three/postprocessing";
+import { Bloom, EffectComposer, HueSaturation, ToneMapping } from "@react-three/postprocessing";
 import { Link } from "@tanstack/react-router";
 import {
   ArrowLeft,
@@ -20,11 +22,22 @@ import {
   Minimize2,
   Orbit as OrbitIcon,
   RotateCcw,
+  Sun,
 } from "lucide-react";
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import type { CameraView, ModelEntry } from "#/lib/catalog";
 import { formatBytes } from "#/lib/format";
+import {
+  RIG_TONE_MAPPING_MODES,
+  type RigBackdrop,
+  type RigDirectionalLight,
+  type RigLight,
+  type RigPointLight,
+  type RigSpotLight,
+  type RigToneMapping,
+  type ViewerRig,
+} from "#/lib/rig";
 import { ViewerPlacard } from "./ViewerPlacard";
 
 const FOV = 32;
@@ -83,6 +96,73 @@ void main() {
 `;
 
 const STAGE_HDR_GAIN = 2.0;
+
+const RIG_BACKDROP_FRAGMENT = /* glsl */ `
+precision highp float;
+uniform vec2 uResolution;
+uniform vec3 uStops[12];
+uniform float uPositions[12];
+uniform int uStopCount;
+uniform vec3 uGlowColor;
+uniform float uGlowOpacity;
+uniform vec2 uGlowCenter;
+uniform float uGlowRadius;
+uniform float uVignette;
+
+vec3 sampleRamp(float t) {
+  vec3 color = uStops[0];
+  for (int i = 1; i < 12; i++) {
+    if (i >= uStopCount) break;
+    if (t <= uPositions[i]) {
+      float span = max(uPositions[i] - uPositions[i - 1], 1e-5);
+      float f = clamp((t - uPositions[i - 1]) / span, 0.0, 1.0);
+      return mix(uStops[i - 1], uStops[i], f);
+    }
+    color = uStops[i];
+  }
+  return color;
+}
+
+void main() {
+  vec2 uv = gl_FragCoord.xy / uResolution;
+  vec3 color = sampleRamp(uv.y);
+
+  if (uGlowOpacity > 0.0) {
+    float aspect = uResolution.x / max(uResolution.y, 1.0);
+    vec2 offset = (uv - uGlowCenter) * vec2(aspect, 1.0);
+    float glow = 1.0 - smoothstep(0.0, uGlowRadius, length(offset));
+    color = mix(color, uGlowColor, clamp(glow * uGlowOpacity, 0.0, 1.0));
+  }
+
+  if (uVignette > 0.0) {
+    float vignette = smoothstep(0.35, 0.9, length((uv - 0.5) * vec2(1.0, 0.8)));
+    color *= 1.0 - vignette * uVignette;
+  }
+
+  gl_FragColor = vec4(color, 1.0);
+}
+`;
+
+const DEFAULT_RIG_BACKDROP: RigBackdrop = {
+  stops: [
+    { at: 0, color: "#101114" },
+    { at: 0.35, color: "#181a1f" },
+    { at: 0.56, color: "#1b1d23" },
+    { at: 0.8, color: "#24272e" },
+    { at: 1, color: "#2b2e36" },
+  ],
+  vignette: 0.3,
+};
+
+interface ViewerLook {
+  exposure: number;
+  bloom: number;
+  bloomThreshold: number;
+  saturation: number;
+  environmentIntensity: number;
+  toneMapping: RigToneMapping;
+  usesComposer: boolean;
+}
 
 function clamp(value: number, min: number, max: number) {
   return Math.min(max, Math.max(min, value));
@@ -148,6 +228,28 @@ export default function ModelViewer({
     toggle: toggleFullscreen,
   } = useFullscreen(pageRef);
   const { active, progress } = useProgress();
+  const rig = model.viewer.rig;
+  const hasRig = rig !== undefined;
+  const [rigOn, setRigOn] = useState(rig?.defaultOn ?? true);
+  const rigActive = hasRig && rigOn;
+  const viewerBloom = model.viewer.bloom ?? 0;
+  const viewerToneMapping: RigToneMapping = viewerBloom > 0 ? "agx" : "aces";
+  const look: ViewerLook = {
+    exposure:
+      rigActive && rig?.exposure !== undefined ? rig.exposure : (model.viewer.exposure ?? 1),
+    bloom: rigActive && rig?.bloom !== undefined ? rig.bloom : viewerBloom,
+    bloomThreshold:
+      rigActive && rig?.bloomThreshold !== undefined
+        ? rig.bloomThreshold
+        : (model.viewer.bloomThreshold ?? 0.85),
+    saturation: rigActive ? (rig?.saturation ?? 0) : 0,
+    environmentIntensity:
+      rigActive && rig?.environmentIntensity !== undefined
+        ? rig.environmentIntensity
+        : (model.viewer.environmentIntensity ?? 0.85),
+    toneMapping: rigActive ? (rig?.toneMapping ?? "neutral") : viewerToneMapping,
+    usesComposer: hasRig || viewerBloom > 0,
+  };
 
   const markReady = useCallback(() => {
     setSceneReady(true);
@@ -187,6 +289,9 @@ export default function ModelViewer({
       } else if (event.key.toLowerCase() === "r") {
         event.preventDefault();
         resetView();
+      } else if (event.key.toLowerCase() === "l" && hasRig) {
+        event.preventDefault();
+        setRigOn((value) => !value);
       } else if (event.key.toLowerCase() === "f" && fullscreenSupported) {
         event.preventDefault();
         toggleFullscreen();
@@ -194,11 +299,10 @@ export default function ModelViewer({
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [fullscreenSupported, resetView, selectView, toggleFullscreen]);
+  }, [fullscreenSupported, hasRig, resetView, selectView, toggleFullscreen]);
 
   const percent = clamp(Math.round(progress), 0, 100);
   const spinning = spin && !reducedMotion;
-  const hasBloom = (model.viewer.bloom ?? 0) > 0;
   const loaded = sceneReady || failed;
 
   return (
@@ -214,16 +318,21 @@ export default function ModelViewer({
           <Canvas
             dpr={[1, 1.75]}
             camera={{ fov: FOV, near: 0.01, far: 1000, position: [0, 0, 5] }}
+            shadows={hasRig}
             gl={{
               antialias: true,
               alpha: false,
               powerPreference: "high-performance",
-              toneMapping: hasBloom ? THREE.NoToneMapping : THREE.ACESFilmicToneMapping,
-              toneMappingExposure: model.viewer.exposure ?? 1,
+              toneMapping: look.usesComposer ? THREE.NoToneMapping : THREE.ACESFilmicToneMapping,
+              toneMappingExposure: look.exposure,
             }}
             onCreated={({ gl }) => gl.setClearColor(0x101114, 1)}
           >
-            <StageBackdrop hdr={hasBloom} />
+            {rigActive ? (
+              <RigBackdrop spec={rig?.backdrop ?? DEFAULT_RIG_BACKDROP} />
+            ) : (
+              <StageBackdrop hdr={look.usesComposer} />
+            )}
             <Suspense fallback={null}>
               <SceneContents
                 model={model}
@@ -232,6 +341,8 @@ export default function ModelViewer({
                 reducedMotion={reducedMotion}
                 resetKey={resetKey}
                 onReady={markReady}
+                rig={rigActive ? rig : undefined}
+                look={look}
               />
             </Suspense>
           </Canvas>
@@ -244,6 +355,21 @@ export default function ModelViewer({
           <span>All scenes</span>
         </Link>
         <div className="viewer-top__actions">
+          {hasRig ? (
+            <button
+              className="viewer-pill viewer-pill--studio"
+              type="button"
+              aria-pressed={rigOn}
+              aria-label={rigOn ? "Turn studio lighting off" : "Turn studio lighting on"}
+              title={
+                rigOn ? "Studio lighting on — turn off (L)" : "Studio lighting off — turn on (L)"
+              }
+              onClick={() => setRigOn((value) => !value)}
+            >
+              <Sun size={16} aria-hidden="true" />
+              <span>Studio</span>
+            </button>
+          ) : null}
           <a
             className="viewer-pill"
             href={model.assetUrl}
@@ -384,6 +510,180 @@ function StageBackdrop({ hdr }: { hdr: boolean }) {
   );
 }
 
+function RigBackdrop({ spec }: { spec: RigBackdrop }) {
+  const size = useThree((state) => state.size);
+  const material = useMemo(() => {
+    const colors = Array.from({ length: 12 }, (_, index) => {
+      const stop = spec.stops[Math.min(index, spec.stops.length - 1)];
+      return new THREE.Color(stop.color);
+    });
+    const positions = Array.from({ length: 12 }, (_, index) => {
+      const stop = spec.stops[Math.min(index, spec.stops.length - 1)];
+      return stop.at;
+    });
+    const glow = spec.glow;
+    const glowCenter = glow?.center ?? [0.5, 0.5];
+    return new THREE.ShaderMaterial({
+      vertexShader: STAGE_BACKDROP_VERTEX,
+      fragmentShader: RIG_BACKDROP_FRAGMENT,
+      uniforms: {
+        uResolution: { value: new THREE.Vector2(size.width, size.height) },
+        uStops: { value: colors },
+        uPositions: { value: positions },
+        uStopCount: { value: spec.stops.length },
+        uGlowColor: { value: new THREE.Color(glow?.color ?? "#000000") },
+        uGlowOpacity: { value: glow?.opacity ?? 0 },
+        uGlowCenter: { value: new THREE.Vector2(glowCenter[0], glowCenter[1]) },
+        uGlowRadius: { value: glow?.radius ?? 0.4 },
+        uVignette: { value: spec.vignette ?? 0 },
+      },
+      depthTest: false,
+      depthWrite: false,
+      toneMapped: false,
+    });
+  }, [size.height, size.width, spec]);
+
+  useEffect(() => () => material.dispose(), [material]);
+
+  return (
+    <mesh frustumCulled={false} renderOrder={-1000} material={material}>
+      <planeGeometry args={[2, 2]} />
+    </mesh>
+  );
+}
+
+function DirectionalRigLight({
+  light,
+  center,
+  radius,
+}: {
+  light: RigDirectionalLight;
+  center: THREE.Vector3;
+  radius: number;
+}) {
+  const lightRef = useRef<THREE.DirectionalLight>(null);
+  const target = useMemo(() => new THREE.Object3D(), []);
+
+  useLayoutEffect(() => {
+    const node = lightRef.current;
+    if (!node) return;
+    const direction = new THREE.Vector3(...light.direction).normalize();
+    const distance = radius * 4 + 1;
+    node.position.copy(center).addScaledVector(direction, -distance);
+    target.position.copy(center);
+    target.updateMatrixWorld();
+    node.target = target;
+    if (!light.castShadow) return;
+    const camera = node.shadow.camera;
+    const extent = radius * 1.25;
+    camera.left = -extent;
+    camera.right = extent;
+    camera.top = extent;
+    camera.bottom = -extent;
+    camera.near = 0.05;
+    camera.far = distance * 2 + radius * 2;
+    camera.updateProjectionMatrix();
+    node.shadow.mapSize.set(2048, 2048);
+    node.shadow.bias = -0.0005;
+    node.shadow.normalBias = 0.02;
+  }, [center, light.castShadow, light.direction, radius, target]);
+
+  return (
+    <>
+      <directionalLight
+        ref={lightRef}
+        color={light.color}
+        intensity={light.intensity}
+        castShadow={Boolean(light.castShadow)}
+      />
+      <primitive object={target} />
+    </>
+  );
+}
+
+function PointRigLight({ light }: { light: RigPointLight }) {
+  return (
+    <pointLight
+      color={light.color}
+      intensity={light.intensity}
+      position={[light.position[0], light.position[1], light.position[2]]}
+      distance={light.distance ?? 0}
+      decay={light.decay ?? 2}
+    />
+  );
+}
+
+function SpotRigLight({
+  light,
+  center,
+  radius,
+}: {
+  light: RigSpotLight;
+  center: THREE.Vector3;
+  radius: number;
+}) {
+  const lightRef = useRef<THREE.SpotLight>(null);
+  const target = useMemo(() => new THREE.Object3D(), []);
+
+  useLayoutEffect(() => {
+    const node = lightRef.current;
+    if (!node) return;
+    const position = new THREE.Vector3(...light.position);
+    const direction = new THREE.Vector3(...light.direction).normalize();
+    target.position.copy(position).addScaledVector(direction, 10);
+    target.updateMatrixWorld();
+    node.target = target;
+    if (!light.castShadow) return;
+    const distance = position.distanceTo(center);
+    const camera = node.shadow.camera;
+    camera.near = Math.max(0.05, distance - radius * 2.5);
+    camera.far = distance + radius * 3.5;
+    camera.updateProjectionMatrix();
+    node.shadow.mapSize.set(2048, 2048);
+    node.shadow.bias = -0.0005;
+    node.shadow.normalBias = 0.02;
+  }, [center, light.castShadow, light.direction, light.position, radius, target]);
+
+  return (
+    <>
+      <spotLight
+        ref={lightRef}
+        color={light.color}
+        intensity={light.intensity}
+        position={[light.position[0], light.position[1], light.position[2]]}
+        angle={THREE.MathUtils.degToRad(light.angle)}
+        penumbra={light.penumbra ?? 0.5}
+        distance={light.distance ?? 0}
+        decay={light.decay ?? 2}
+        castShadow={Boolean(light.castShadow)}
+      />
+      <primitive object={target} />
+    </>
+  );
+}
+
+function LightRig({
+  lights,
+  center,
+  radius,
+}: {
+  lights: readonly RigLight[];
+  center: THREE.Vector3;
+  radius: number;
+}) {
+  return (
+    <>
+      {lights.map((light, index) => {
+        if (light.type === "directional") {
+          return <DirectionalRigLight key={index} light={light} center={center} radius={radius} />;
+        }
+        if (light.type === "point") return <PointRigLight key={index} light={light} />;
+        return <SpotRigLight key={index} light={light} center={center} radius={radius} />;
+      })}
+    </>
+  );
+}
+
 function StudioEnvironment({ intensity }: { intensity: number }) {
   const gl = useThree((state) => state.gl);
   const scene = useThree((state) => state.scene);
@@ -471,6 +771,8 @@ function SceneContents({
   reducedMotion,
   resetKey,
   onReady,
+  rig,
+  look,
 }: {
   model: ModelEntry;
   view: CameraView;
@@ -478,9 +780,12 @@ function SceneContents({
   reducedMotion: boolean;
   resetKey: number;
   onReady: () => void;
+  rig: ViewerRig | undefined;
+  look: ViewerLook;
 }) {
   const gltf = useGLTF(model.assetUrl);
   const { actions, mixer } = useAnimations(gltf.animations, gltf.scene);
+  const gl = useThree((state) => state.gl);
   const camera = useThree((state) => state.camera);
   const controlsRef = useRef<ComponentRef<typeof OrbitControls>>(null);
   const goalRef = useRef<{ position: THREE.Vector3; target: THREE.Vector3; snap: boolean } | null>(
@@ -517,6 +822,10 @@ function SceneContents({
     return () => cancelAnimationFrame(frame);
   }, [onReady]);
 
+  useEffect(() => {
+    gl.toneMappingExposure = look.exposure;
+  }, [gl, look.exposure]);
+
   const { scene: displayScene, bounds } = useMemo(() => {
     const root = gltf.scene;
     const hidePrefixes = hideNodesKey ? hideNodesKey.split("|") : [];
@@ -546,6 +855,15 @@ function SceneContents({
     });
     return { scene: root, bounds: computeVisibleBounds(root) };
   }, [gltf.scene, hideNodesKey]);
+
+  useEffect(() => {
+    const castsShadows = rig !== undefined;
+    displayScene.traverse((object) => {
+      if (!(object instanceof THREE.Mesh)) return;
+      object.castShadow = castsShadows;
+      object.receiveShadow = castsShadows;
+    });
+  }, [displayScene, rig]);
 
   const lastAspect = useRef<number | null>(null);
   const hasFramed = useRef(false);
@@ -631,13 +949,19 @@ function SceneContents({
     controls.update();
   });
 
-  const bloom = model.viewer.bloom ?? 0;
-  const bloomThreshold = model.viewer.bloomThreshold ?? 0.85;
-  const environmentIntensity = model.viewer.environmentIntensity ?? 0.85;
+  const composerMode = RIG_TONE_MAPPING_MODES[look.toneMapping] as ComponentProps<
+    typeof ToneMapping
+  >["mode"];
 
   return (
     <>
-      <StudioEnvironment intensity={environmentIntensity} />
+      <StudioEnvironment intensity={look.environmentIntensity} />
+      {rig?.ambient ? (
+        <ambientLight color={rig.ambient.color} intensity={rig.ambient.intensity} />
+      ) : null}
+      {rig?.lights ? (
+        <LightRig lights={rig.lights} center={bounds.center} radius={bounds.radius} />
+      ) : null}
       <primitive object={displayScene} />
       <OrbitControls
         ref={controlsRef}
@@ -656,16 +980,19 @@ function SceneContents({
           goalRef.current = null;
         }}
       />
-      {bloom > 0 ? (
+      {look.usesComposer ? (
         <EffectComposer multisampling={4}>
-          <Bloom
-            intensity={bloom}
-            luminanceThreshold={bloomThreshold}
-            luminanceSmoothing={0.22}
-            mipmapBlur
-            radius={0.72}
-          />
-          <ToneMapping />
+          {look.bloom > 0 ? (
+            <Bloom
+              intensity={look.bloom}
+              luminanceThreshold={look.bloomThreshold}
+              luminanceSmoothing={0.22}
+              mipmapBlur
+              radius={0.72}
+            />
+          ) : null}
+          <ToneMapping mode={composerMode} />
+          {look.saturation !== 0 ? <HueSaturation saturation={look.saturation} /> : null}
         </EffectComposer>
       ) : null}
     </>

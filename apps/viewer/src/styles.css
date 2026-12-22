@@ -787,6 +787,16 @@ img {
   background: rgba(39, 42, 51, 0.84);
 }
 
+.viewer-pill[aria-pressed="true"] {
+  border-color: transparent;
+  background: var(--bone);
+  color: #141518;
+}
+
+.viewer-pill[aria-pressed="true"]:hover {
+  background: #fff;
+}
+
 .viewer-pill--icon {
   width: 42px;
   padding: 0;
@@ -1301,6 +1311,15 @@ img {
 }
 
 @media (max-width: 600px) {
+  .viewer-pill--studio {
+    width: 40px;
+    padding: 0;
+  }
+
+  .viewer-pill--studio span {
+    display: none;
+  }
+
   .viewer-dock__button--icon span {
     display: none;
   }

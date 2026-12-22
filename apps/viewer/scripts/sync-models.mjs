@@ -30,9 +30,23 @@ const VIEWER_KEYS = new Set([
   "environmentIntensity",
   "heroDirection",
   "hideNodes",
+  "rig",
 ]);
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const HEX = /^#[0-9a-f]{6}$/i;
+const RIG_KEYS = new Set([
+  "defaultOn",
+  "toneMapping",
+  "exposure",
+  "bloom",
+  "bloomThreshold",
+  "saturation",
+  "environmentIntensity",
+  "ambient",
+  "backdrop",
+  "lights",
+]);
+const RIG_TONE_MAPPINGS = new Set(["linear", "neutral", "aces", "agx"]);
 
 function fail(where, message) {
   throw new Error(`${where}: ${message}`);
@@ -50,6 +64,209 @@ function assertFinite(where, value, min, max) {
     fail(where, `must be a number between ${min} and ${max}`);
   }
   return value;
+}
+
+function assertHex(where, value) {
+  if (typeof value !== "string" || !HEX.test(value)) {
+    fail(where, "must be a six-digit hex colour");
+  }
+  return value.toLowerCase();
+}
+
+function assertObject(where, value) {
+  if (value === null || typeof value !== "object" || Array.isArray(value)) {
+    fail(where, "must be an object");
+  }
+  return value;
+}
+
+function assertAllowedKeys(where, value, allowed) {
+  for (const key of Object.keys(value)) {
+    if (!allowed.has(key)) fail(`${where}.${key}`, "is not a supported setting");
+  }
+}
+
+function assertVec3(where, value, { min = -Infinity, max = Infinity, nonzero = false } = {}) {
+  if (
+    !Array.isArray(value) ||
+    value.length !== 3 ||
+    value.some(
+      (item) => typeof item !== "number" || !Number.isFinite(item) || item < min || item > max,
+    ) ||
+    (nonzero && value.every((item) => item === 0))
+  ) {
+    const bounds = Number.isFinite(min) && Number.isFinite(max) ? ` between ${min} and ${max}` : "";
+    const nonZero = nonzero ? " and non-zero" : "";
+    fail(where, `must be a [x, y, z] array${bounds}${nonZero}`);
+  }
+  return [...value];
+}
+
+const LIGHT_KEYS = {
+  directional: new Set(["type", "color", "intensity", "direction", "castShadow"]),
+  point: new Set(["type", "color", "intensity", "position", "distance", "decay"]),
+  spot: new Set([
+    "type",
+    "color",
+    "intensity",
+    "position",
+    "direction",
+    "angle",
+    "penumbra",
+    "distance",
+    "decay",
+    "castShadow",
+  ]),
+};
+
+function cleanRigLight(where, raw) {
+  const light = assertObject(where, raw);
+  if (typeof raw.type !== "string" || !Object.hasOwn(LIGHT_KEYS, raw.type)) {
+    fail(`${where}.type`, 'must be "directional", "point" or "spot"');
+  }
+  assertAllowedKeys(where, light, LIGHT_KEYS[raw.type]);
+  const clean = {
+    type: raw.type,
+    color: assertHex(`${where}.color`, raw.color),
+    intensity: assertFinite(`${where}.intensity`, raw.intensity, 0, 10000),
+  };
+  if (raw.type === "directional") {
+    clean.direction = assertVec3(`${where}.direction`, raw.direction, { nonzero: true });
+    if (raw.castShadow !== undefined) {
+      if (typeof raw.castShadow !== "boolean") {
+        fail(`${where}.castShadow`, "must be a boolean");
+      }
+      clean.castShadow = raw.castShadow;
+    }
+    return clean;
+  }
+  clean.position = assertVec3(`${where}.position`, raw.position, { min: -1000, max: 1000 });
+  if (raw.distance !== undefined) {
+    clean.distance = assertFinite(`${where}.distance`, raw.distance, 0, 100);
+  }
+  if (raw.decay !== undefined) {
+    clean.decay = assertFinite(`${where}.decay`, raw.decay, 0, 4);
+  }
+  if (raw.type === "spot") {
+    clean.direction = assertVec3(`${where}.direction`, raw.direction, { nonzero: true });
+    clean.angle = assertFinite(`${where}.angle`, raw.angle, 1, 179);
+    if (raw.penumbra !== undefined) {
+      clean.penumbra = assertFinite(`${where}.penumbra`, raw.penumbra, 0, 1);
+    }
+    if (raw.castShadow !== undefined) {
+      if (typeof raw.castShadow !== "boolean") {
+        fail(`${where}.castShadow`, "must be a boolean");
+      }
+      clean.castShadow = raw.castShadow;
+    }
+  }
+  return clean;
+}
+
+function cleanRigBackdrop(where, raw) {
+  const backdrop = assertObject(where, raw);
+  assertAllowedKeys(where, backdrop, new Set(["stops", "glow", "vignette"]));
+  if (!Array.isArray(backdrop.stops) || backdrop.stops.length < 2 || backdrop.stops.length > 12) {
+    fail(`${where}.stops`, "must contain between 2 and 12 colour stops");
+  }
+  let previous = -Infinity;
+  const stops = backdrop.stops.map((item, index) => {
+    const stopWhere = `${where}.stops[${index}]`;
+    const stop = assertObject(stopWhere, item);
+    assertAllowedKeys(stopWhere, stop, new Set(["at", "color"]));
+    const at = assertFinite(`${stopWhere}.at`, stop.at, 0, 1);
+    if (at <= previous) fail(`${stopWhere}.at`, "must increase from stop to stop");
+    previous = at;
+    return { at, color: assertHex(`${stopWhere}.color`, stop.color) };
+  });
+
+  const clean = { stops };
+  if (backdrop.glow !== undefined) {
+    const glowWhere = `${where}.glow`;
+    const glow = assertObject(glowWhere, backdrop.glow);
+    assertAllowedKeys(glowWhere, glow, new Set(["color", "opacity", "center", "radius"]));
+    const cleanGlow = { color: assertHex(`${glowWhere}.color`, glow.color) };
+    if (glow.opacity !== undefined) {
+      cleanGlow.opacity = assertFinite(`${glowWhere}.opacity`, glow.opacity, 0, 1);
+    }
+    if (glow.center !== undefined) {
+      if (
+        !Array.isArray(glow.center) ||
+        glow.center.length !== 2 ||
+        glow.center.some(
+          (item) => typeof item !== "number" || !Number.isFinite(item) || item < -1 || item > 2,
+        )
+      ) {
+        fail(`${glowWhere}.center`, "must be a [x, y] pair between -1 and 2");
+      }
+      cleanGlow.center = [...glow.center];
+    }
+    if (glow.radius !== undefined) {
+      cleanGlow.radius = assertFinite(`${glowWhere}.radius`, glow.radius, 0.02, 2);
+    }
+    clean.glow = cleanGlow;
+  }
+  if (backdrop.vignette !== undefined) {
+    clean.vignette = assertFinite(`${where}.vignette`, backdrop.vignette, 0, 1);
+  }
+  return clean;
+}
+
+function cleanRig(where, raw) {
+  const rig = assertObject(where, raw);
+  assertAllowedKeys(where, rig, RIG_KEYS);
+  const clean = {};
+  if (rig.defaultOn !== undefined) {
+    if (typeof rig.defaultOn !== "boolean") fail(`${where}.defaultOn`, "must be a boolean");
+    clean.defaultOn = rig.defaultOn;
+  }
+  if (rig.toneMapping !== undefined) {
+    if (!RIG_TONE_MAPPINGS.has(rig.toneMapping)) {
+      fail(`${where}.toneMapping`, 'must be "linear", "neutral", "aces" or "agx"');
+    }
+    clean.toneMapping = rig.toneMapping;
+  }
+  if (rig.exposure !== undefined) {
+    clean.exposure = assertFinite(`${where}.exposure`, rig.exposure, 0.25, 3);
+  }
+  if (rig.bloom !== undefined) {
+    clean.bloom = assertFinite(`${where}.bloom`, rig.bloom, 0, 2);
+  }
+  if (rig.bloomThreshold !== undefined) {
+    clean.bloomThreshold = assertFinite(`${where}.bloomThreshold`, rig.bloomThreshold, 0, 2);
+  }
+  if (rig.saturation !== undefined) {
+    clean.saturation = assertFinite(`${where}.saturation`, rig.saturation, -1, 1);
+  }
+  if (rig.environmentIntensity !== undefined) {
+    clean.environmentIntensity = assertFinite(
+      `${where}.environmentIntensity`,
+      rig.environmentIntensity,
+      0,
+      3,
+    );
+  }
+  if (rig.ambient !== undefined) {
+    const ambientWhere = `${where}.ambient`;
+    const ambient = assertObject(ambientWhere, rig.ambient);
+    assertAllowedKeys(ambientWhere, ambient, new Set(["color", "intensity"]));
+    clean.ambient = {
+      color: assertHex(`${ambientWhere}.color`, ambient.color),
+      intensity: assertFinite(`${ambientWhere}.intensity`, ambient.intensity, 0, 5),
+    };
+  }
+  if (rig.backdrop !== undefined) {
+    clean.backdrop = cleanRigBackdrop(`${where}.backdrop`, rig.backdrop);
+  }
+  if (rig.lights !== undefined) {
+    if (!Array.isArray(rig.lights) || rig.lights.length > 16) {
+      fail(`${where}.lights`, "must be an array of at most 16 lights");
+    }
+    clean.lights = rig.lights.map((light, index) =>
+      cleanRigLight(`${where}.lights[${index}]`, light),
+    );
+  }
+  return clean;
 }
 
 function validateManifest(slug, raw) {
@@ -123,6 +340,9 @@ function validateManifest(slug, raw) {
     cleanViewer.hideNodes = viewer.hideNodes.map((prefix, index) =>
       assertString(`${where} viewer.hideNodes[${index}]`, prefix),
     );
+  }
+  if (viewer.rig !== undefined) {
+    cleanViewer.rig = cleanRig(`${where} viewer.rig`, viewer.rig);
   }
 
   return {
