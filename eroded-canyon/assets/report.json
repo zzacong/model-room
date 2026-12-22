@@ -623,7 +623,7 @@
     {
       "label": "files.model_json",
       "pass": true,
-      "detail": "title 'Badlands Descent', description 282 chars (200-320), shape tall, accent #C97A4B, viewer keys ['bloom', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection']"
+      "detail": "title 'Badlands Descent', description 282 chars (200-320), shape tall, accent #C97A4B, viewer keys ['bloom', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection', 'rig']"
     },
     {
       "label": "files.hero_direction_matches_camera",
@@ -643,7 +643,7 @@
     {
       "label": "files.readme",
       "pass": true,
-      "detail": "README.md 18,786 chars with a Report section covering the measured river figures"
+      "detail": "README.md 20,528 chars with a Report section covering the measured river figures"
     },
     {
       "label": "glb.container",

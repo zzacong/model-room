@@ -1,6 +1,6 @@
 {
   "title": "Bath Time",
-  "description": "A classic yellow rubber duck bobbing in a shallow ceramic pool — a subdivided, boolean-free body with a softly raised tail, glossy black eyes and a flat orange bill, floating thirty percent below the clear refractive water.",
+  "description": "A classic yellow rubber duck bobbing in a shallow ceramic pool \u2014 a subdivided, boolean-free body with a softly raised tail, glossy black eyes and a flat orange bill, floating thirty percent below the clear refractive water.",
   "tags": [
     "Toy",
     "Procedural",
@@ -17,6 +17,144 @@
       0.62,
       0.36,
       1
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 0.96,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.12,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#5c7b7f"
+          },
+          {
+            "at": 0.17,
+            "color": "#617d80"
+          },
+          {
+            "at": 0.33,
+            "color": "#7c9597"
+          },
+          {
+            "at": 0.5,
+            "color": "#869d9f"
+          },
+          {
+            "at": 0.67,
+            "color": "#8aa1a2"
+          },
+          {
+            "at": 0.83,
+            "color": "#8ba2a4"
+          },
+          {
+            "at": 1.0,
+            "color": "#7b9698"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fffaf3",
+          "intensity": 3.501,
+          "position": [
+            -0.32,
+            0.55,
+            0.52
+          ],
+          "direction": [
+            0.3973097004347556,
+            -0.6642162170369109,
+            -0.6332154601441914
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#f1f8ff",
+          "intensity": 1.432,
+          "position": [
+            0.52,
+            0.3,
+            0.28
+          ],
+          "direction": [
+            -0.7929781299647592,
+            -0.4345880142278491,
+            -0.42698822382717805
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fff9f1",
+          "intensity": 3.82,
+          "position": [
+            -0.3,
+            0.42,
+            -0.46
+          ],
+          "direction": [
+            0.44989819366237865,
+            -0.5848976516406429,
+            0.6748972902928192
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#f8fcff",
+          "intensity": 1.592,
+          "position": [
+            0.02,
+            0.72,
+            0.04
+          ],
+          "direction": [
+            -0.02769944518566934,
+            -0.9980800086576379,
+            -0.05539889037133868
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#eaf9ff",
+          "intensity": 2.228,
+          "position": [
+            0.0,
+            0.72,
+            -0.42
+          ],
+          "direction": [
+            0.0,
+            -0.5377875100301177,
+            -0.8430804196846267
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#9eb1b8",
+        "intensity": 0.565
+      }
+    }
   }
 }

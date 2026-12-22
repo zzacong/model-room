@@ -1,6 +1,6 @@
 {
   "title": "Keycap Sixty",
-  "description": "A compact 60% mechanical keyboard in anodised dark-grey aluminium — sixty-one individually modelled keycaps in warm cream and graphite with scooped, bevelled tops and centred legends, a contrasting orange Escape key, a recessed mounting plate over charcoal switches, four rubber feet underneath and a recessed USB-C port on the rear.",
+  "description": "A compact 60% mechanical keyboard in anodised dark-grey aluminium \u2014 sixty-one individually modelled keycaps in warm cream and graphite with scooped, bevelled tops and centred legends, a contrasting orange Escape key, a recessed mounting plate over charcoal switches, four rubber feet underneath and a recessed USB-C port on the rear.",
   "tags": [
     "Hardware",
     "Procedural",
@@ -17,6 +17,162 @@
       -0.38,
       0.66,
       1
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#bbb6b0"
+          },
+          {
+            "at": 0.17,
+            "color": "#bab6af"
+          },
+          {
+            "at": 0.33,
+            "color": "#bab5af"
+          },
+          {
+            "at": 0.5,
+            "color": "#bbb8b2"
+          },
+          {
+            "at": 0.67,
+            "color": "#c0bdb7"
+          },
+          {
+            "at": 0.83,
+            "color": "#c3c0bb"
+          },
+          {
+            "at": 1.0,
+            "color": "#c6c3be"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fffaf3",
+          "intensity": 3.024,
+          "position": [
+            -0.42,
+            0.5,
+            0.46
+          ],
+          "direction": [
+            0.5327067387828687,
+            -0.619007830498584,
+            -0.5771073004535263
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#f3f9ff",
+          "intensity": 1.146,
+          "position": [
+            0.52,
+            0.34,
+            0.3
+          ],
+          "direction": [
+            -0.7601172890643619,
+            -0.4795109065996073,
+            -0.43850997402279
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fff8ef",
+          "intensity": 2.865,
+          "position": [
+            -0.4,
+            0.3,
+            -0.46
+          ],
+          "direction": [
+            0.602401825280296,
+            -0.42170127775680744,
+            0.6777020534403329
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#eff7ff",
+          "intensity": 1.751,
+          "position": [
+            0.44,
+            0.3,
+            -0.4
+          ],
+          "direction": [
+            -0.6755944027235602,
+            -0.429996437494273,
+            0.5988950381751631
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fafcff",
+          "intensity": 0.955,
+          "position": [
+            0.02,
+            0.76,
+            -0.02
+          ],
+          "direction": [
+            -0.02630021211206603,
+            -0.9993080594519993,
+            0.02630021211206603
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#effaff",
+          "intensity": 2.069,
+          "position": [
+            0.0,
+            0.78,
+            -0.46
+          ],
+          "direction": [
+            0.0,
+            -0.5978217013216441,
+            -0.8016290996644864
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#b5afa8",
+        "intensity": 0.691
+      }
+    }
   }
 }

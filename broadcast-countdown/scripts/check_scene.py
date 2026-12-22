@@ -831,7 +831,7 @@ def audit_assets():
     manifest = json.load(open(os.path.join(ROOT, "model.json"))) if os.path.exists(os.path.join(ROOT, "model.json")) else None
     ok = manifest is not None
     if ok:
-        allowed = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes"}
+        allowed = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes", "rig"}
         ok = (isinstance(manifest.get("title"), str) and len(manifest["title"]) > 2 and isinstance(manifest.get("description"), str) and len(manifest["description"]) > 120
               and isinstance(manifest.get("tags"), list) and len(manifest["tags"]) >= 2 and manifest.get("shape") in ("wide", "tall")
               and re.fullmatch(r"#[0-9A-Fa-f]{6}", manifest.get("accent", "")) is not None

@@ -19,6 +19,111 @@
       -0.7287,
       0.4986,
       0.4694
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#07101e"
+          },
+          {
+            "at": 0.17,
+            "color": "#07101e"
+          },
+          {
+            "at": 0.33,
+            "color": "#07111f"
+          },
+          {
+            "at": 0.5,
+            "color": "#07101e"
+          },
+          {
+            "at": 0.67,
+            "color": "#07101e"
+          },
+          {
+            "at": 0.83,
+            "color": "#07101e"
+          },
+          {
+            "at": 1.0,
+            "color": "#07101e"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "directional",
+          "color": "#fff3e5",
+          "intensity": 3.8,
+          "direction": [
+            0.7217355319148757,
+            -0.6816335576460847,
+            -0.12030592280637323
+          ],
+          "castShadow": true
+        },
+        {
+          "type": "directional",
+          "color": "#daeaff",
+          "intensity": 1.5,
+          "direction": [
+            -0.6194120662645773,
+            -0.7592147896481549,
+            0.19980389221773098
+          ]
+        },
+        {
+          "type": "spot",
+          "color": "#daeaff",
+          "intensity": 5729.578,
+          "position": [
+            -18.0,
+            26.0,
+            42.0
+          ],
+          "direction": [
+            0.5769843408574807,
+            -0.398789177008602,
+            -0.7127806553955153
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ffddbc",
+          "intensity": 2387.324,
+          "position": [
+            22.0,
+            16.0,
+            -34.0
+          ],
+          "direction": [
+            -0.10859828416066529,
+            -0.36919416677824696,
+            0.9229854169456175
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        }
+      ],
+      "ambient": {
+        "color": "#222b3f",
+        "intensity": 1.728
+      }
+    }
   }
 }

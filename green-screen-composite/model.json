@@ -19,6 +19,47 @@
       -0.0718,
       0.2883,
       0.9549
-    ]
+    ],
+    "rig": {
+      "toneMapping": "linear",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#a1766e"
+          },
+          {
+            "at": 0.17,
+            "color": "#4e4e61"
+          },
+          {
+            "at": 0.33,
+            "color": "#1a3755"
+          },
+          {
+            "at": 0.5,
+            "color": "#72494f"
+          },
+          {
+            "at": 0.67,
+            "color": "#8dbed9"
+          },
+          {
+            "at": 0.83,
+            "color": "#67a3d1"
+          },
+          {
+            "at": 1.0,
+            "color": "#538ac0"
+          }
+        ]
+      },
+      "lights": []
+    }
   }
 }

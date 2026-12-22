@@ -1,6 +1,6 @@
 {
   "title": "Windrose Mill",
-  "description": "A rustic stone windmill on a cobbled plinth — a tapered tower of hand-laid limestone courses under a cedar-shingle cone, an arched oak door with wrought-iron hinges, two amber-lit windows, and four cream lattice sails whose hub turns one full revolution every four seconds in a seamless 240-frame loop.",
+  "description": "A rustic stone windmill on a cobbled plinth \u2014 a tapered tower of hand-laid limestone courses under a cedar-shingle cone, an arched oak door with wrought-iron hinges, two amber-lit windows, and four cream lattice sails whose hub turns one full revolution every four seconds in a seamless 240-frame loop.",
   "tags": [
     "Procedural",
     "Architecture",
@@ -18,6 +18,162 @@
       0.48,
       0.09,
       1
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.22,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#af9f91"
+          },
+          {
+            "at": 0.17,
+            "color": "#9f8d7d"
+          },
+          {
+            "at": 0.33,
+            "color": "#8c7a69"
+          },
+          {
+            "at": 0.5,
+            "color": "#897665"
+          },
+          {
+            "at": 0.67,
+            "color": "#8c7a69"
+          },
+          {
+            "at": 0.83,
+            "color": "#8e7d6c"
+          },
+          {
+            "at": 1.0,
+            "color": "#8d7c6c"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fff1df",
+          "intensity": 1368.733,
+          "position": [
+            9.6,
+            10.8,
+            8.0
+          ],
+          "direction": [
+            -0.6731107496645089,
+            -0.49780795005644407,
+            -0.5469087342022284
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#dfebff",
+          "intensity": 197.352,
+          "position": [
+            -8.5,
+            5.6,
+            7.0
+          ],
+          "direction": [
+            0.7542181580207342,
+            -0.21300512816019143,
+            -0.6211149535225112
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ffe5c4",
+          "intensity": 270.563,
+          "position": [
+            -4.6,
+            9.6,
+            -4.6
+          ],
+          "direction": [
+            0.5358990943312959,
+            -0.6523988974467949,
+            0.5358990943312959
+          ],
+          "angle": 34.0,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#faf3ec",
+          "intensity": 183.028,
+          "position": [
+            5.2,
+            8.4,
+            -4.6
+          ],
+          "direction": [
+            -0.6036141971728783,
+            -0.5920139243312523,
+            0.5340125601231229
+          ],
+          "angle": 34.0,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fff9f1",
+          "intensity": 152.789,
+          "position": [
+            0.0,
+            12.6,
+            0.4
+          ],
+          "direction": [
+            0.0,
+            -0.9991342858812902,
+            -0.0416014275774814
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ffedda",
+          "intensity": 101.859,
+          "position": [
+            1.4,
+            1.7,
+            7.8
+          ],
+          "direction": [
+            -0.2265919459324202,
+            -0.07279741246196025,
+            -0.9712654769821703
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#bfb6ad",
+        "intensity": 0.628
+      }
+    }
   }
 }

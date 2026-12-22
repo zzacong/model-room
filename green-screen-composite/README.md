@@ -237,3 +237,11 @@ green-screen-composite/
 - **GLB size / textures.** The Suzanne in the GLB is the level-2 subdivided real monkey (15,744 triangles) and the only texture is the 1280 × 720 program JPEG; the stage uses plain PBR colours and emissive factors, so the GLB stays at 0.55 MB. `Ex_Cyclorama_Green` is exported double-sided (emissive) so it is visible from any orbit angle; the program screen is single-sided and faces the hero side.
 - **Re-render tolerance.** The rim-glow and reproduction figures come from the audit's in-memory frame-24 re-render on the Metal GPU. Between runs the GPU Cycles/OIDN plates can differ by 1 LSB on a handful of pixels, so the derived glow deltas vary by about ±0.01/255 in the mean and ±2 pixels in the "altered" count; the saved composite, matte and the headline figures (mean alpha, green-excess count, MP4/GLB measurements) are unchanged run to run. All pass/fail thresholds have margin well beyond this noise.
 - **README numbers.** Every figure quoted in this README was filled from the audit's `assets/report.json` and `assets/glb_report.json` after the final renders; `check_scene.py` re-checks that the README still contains the measured mean alpha, green-excess proportion, frame range and the names of all 26 compositor nodes.
+
+## Model Room studio layer
+
+`model.json` carries a separate `viewer.rig` layer that recreates the Cycles studio in Model Room without baking lights or the backdrop into `model.glb`. The **Studio** pill in the viewer (`L`) switches the layer on and off; off falls back to the neutral stage configured by the top-level `viewer` values. The rig is generated from the Blender `Studio` lights (Blender sun W/m² maps directly to directional intensity, point watts to `W / (4π)`, area lights to soft spots at `W / π`, with the hero view exposure folded in as `2 ** EV`) and world colour (or a sampled backdrop tone where the Cycles world is a multi-node shader), with Three.js Y-up coordinates `(bx, bz, -by)`:
+
+- Grade: `toneMapping: "linear"`, exposure `1`, saturation `0.05`, bloom `0.0` at threshold `2.0`, environment `0.18`.
+- Lights: 0 directional, 0 soft spot and 0 point lights; 0 cast shadows.
+- Backdrop: 7 gradient stops sampled from the hero frame's edges.

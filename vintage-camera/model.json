@@ -1,6 +1,6 @@
 {
   "title": "Aurelia 35",
-  "description": "A vintage 35mm rangefinder camera in brushed silver and black pebbled leather — rounded metal top and bottom plates, a protruding lens barrel with deep knurled focus and aperture rings, a convex blue-coated front element, knurled advance and shutter-speed dials, a chrome shutter button, a cold shoe, a rectangular viewfinder window with rangefinder companions, and a chrome strap loop on each side.",
+  "description": "A vintage 35mm rangefinder camera in brushed silver and black pebbled leather \u2014 rounded metal top and bottom plates, a protruding lens barrel with deep knurled focus and aperture rings, a convex blue-coated front element, knurled advance and shutter-speed dials, a chrome shutter button, a cold shoe, a rectangular viewfinder window with rangefinder companions, and a chrome strap loop on each side.",
   "tags": [
     "Hardware",
     "Procedural",
@@ -17,6 +17,198 @@
       0.45,
       0.3,
       1
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#bebebc"
+          },
+          {
+            "at": 0.17,
+            "color": "#c0bfbd"
+          },
+          {
+            "at": 0.33,
+            "color": "#c0bfbe"
+          },
+          {
+            "at": 0.5,
+            "color": "#c2c1bf"
+          },
+          {
+            "at": 0.67,
+            "color": "#c0bfbd"
+          },
+          {
+            "at": 0.83,
+            "color": "#bab8b5"
+          },
+          {
+            "at": 1.0,
+            "color": "#8d8d8a"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fffbf6",
+          "intensity": 5.093,
+          "position": [
+            -0.58,
+            0.56,
+            0.58
+          ],
+          "direction": [
+            0.5958796868077092,
+            -0.5383816468824814,
+            -0.5958796868077092
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#f3f9ff",
+          "intensity": 2.706,
+          "position": [
+            0.6,
+            0.38,
+            0.48
+          ],
+          "direction": [
+            -0.7207019819331756,
+            -0.40240110660456474,
+            -0.5645015523814036
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fcfdff",
+          "intensity": 3.501,
+          "position": [
+            0.04,
+            0.82,
+            0.06
+          ],
+          "direction": [
+            -0.05179790507609294,
+            -0.9965596949581897,
+            -0.0646973833672435
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#e7f2ff",
+          "intensity": 2.387,
+          "position": [
+            0.3,
+            0.29,
+            0.62
+          ],
+          "direction": [
+            -0.4429138833532639,
+            -0.35491112486356596,
+            -0.8233258075519129
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#e5f1ff",
+          "intensity": 0.191,
+          "position": [
+            -0.3,
+            0.055,
+            0.6
+          ],
+          "direction": [
+            0.45718129252425704,
+            -0.026998895227810456,
+            -0.888963624352722
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fff9f1",
+          "intensity": 4.138,
+          "position": [
+            -0.52,
+            0.38,
+            -0.46
+          ],
+          "direction": [
+            0.6790961121858866,
+            -0.4309975325461892,
+            0.5941965982342126
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#eff7ff",
+          "intensity": 3.183,
+          "position": [
+            0.52,
+            0.36,
+            -0.44
+          ],
+          "direction": [
+            -0.6975459907233025,
+            -0.4158274164053752,
+            0.5835384739599241
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#f8faff",
+          "intensity": 2.228,
+          "position": [
+            0.0,
+            0.82,
+            -0.5
+          ],
+          "direction": [
+            0.0,
+            -0.5766792716361149,
+            -0.8169706345183039
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#b5b6bc",
+        "intensity": 1.319
+      }
+    }
   }
 }

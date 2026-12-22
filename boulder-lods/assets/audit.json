@@ -3,7 +3,7 @@
   "blender": "5.3.1",
   "scene_blend": "scene.blend",
   "read_only": true,
-  "seconds": 5.17,
+  "seconds": 5.06,
   "summary": {
     "checks_total": 168,
     "checks_passed": 168,
@@ -780,7 +780,163 @@
           -0.4472,
           0.1736,
           0.8775
-        ]
+        ],
+        "rig": {
+          "toneMapping": "neutral",
+          "exposure": 1,
+          "bloom": 0.0,
+          "bloomThreshold": 2.0,
+          "saturation": 0.05,
+          "environmentIntensity": 0.18,
+          "backdrop": {
+            "stops": [
+              {
+                "at": 0.0,
+                "color": "#4d4f56"
+              },
+              {
+                "at": 0.17,
+                "color": "#3e424b"
+              },
+              {
+                "at": 0.33,
+                "color": "#191a1e"
+              },
+              {
+                "at": 0.5,
+                "color": "#020203"
+              },
+              {
+                "at": 0.67,
+                "color": "#13161b"
+              },
+              {
+                "at": 0.83,
+                "color": "#242a32"
+              },
+              {
+                "at": 1.0,
+                "color": "#424b57"
+              }
+            ]
+          },
+          "lights": [
+            {
+              "type": "spot",
+              "color": "#fff1e1",
+              "intensity": 397.887,
+              "position": [
+                -3.8,
+                4.3,
+                3.3
+              ],
+              "direction": [
+                0.580502522288939,
+                -0.6559028499040742,
+                -0.4825020964761637
+              ],
+              "angle": 70,
+              "penumbra": 0.85,
+              "decay": 2,
+              "castShadow": true
+            },
+            {
+              "type": "spot",
+              "color": "#c8e1ff",
+              "intensity": 76.394,
+              "position": [
+                4.2,
+                1.3,
+                3.6
+              ],
+              "direction": [
+                -0.7252101457609093,
+                -0.24170338145395998,
+                -0.6447090195422756
+              ],
+              "angle": 70,
+              "penumbra": 0.85,
+              "decay": 2
+            },
+            {
+              "type": "spot",
+              "color": "#ffdfbf",
+              "intensity": 461.549,
+              "position": [
+                2.7,
+                2.6,
+                -3.0
+              ],
+              "direction": [
+                -0.5429141512417807,
+                -0.5565145057396406,
+                0.6289163929194249
+              ],
+              "angle": 70,
+              "penumbra": 0.85,
+              "decay": 2,
+              "castShadow": true
+            },
+            {
+              "type": "spot",
+              "color": "#c2dfff",
+              "intensity": 334.225,
+              "position": [
+                -3.0,
+                2.2,
+                -2.4
+              ],
+              "direction": [
+                0.6530900371874735,
+                -0.5076922552137196,
+                0.5618914284116389
+              ],
+              "angle": 70,
+              "penumbra": 0.85,
+              "decay": 2
+            },
+            {
+              "type": "spot",
+              "color": "#fff8ef",
+              "intensity": 73.211,
+              "position": [
+                0.1,
+                4.2,
+                0.2
+              ],
+              "direction": [
+                -0.02429888786535302,
+                -0.9978543292525013,
+                -0.06079721737503966
+              ],
+              "angle": 70,
+              "penumbra": 0.85,
+              "decay": 2
+            },
+            {
+              "type": "spot",
+              "color": "#a2bffa",
+              "intensity": 105.042,
+              "position": [
+                0.0,
+                1.0,
+                -1.3
+              ],
+              "direction": [
+                0.0,
+                0.35599532759198776,
+                -0.934487734928968
+              ],
+              "angle": 70,
+              "penumbra": 0.85,
+              "decay": 2
+            }
+          ],
+          "ambient": {
+            "color": "#1d2330",
+            "intensity": 1.319
+          }
+        }
       },
       "_description_length": 307,
       "_hero_direction_check": {
@@ -2091,7 +2247,7 @@
     {
       "label": "model_json.viewer_keys_allowed",
       "pass": true,
-      "detail": "viewer keys ['bloom', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection'] (allowed ['bloom', 'bloomThreshold', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection', 'hideNodes'])"
+      "detail": "viewer keys ['bloom', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection', 'rig'] (allowed ['bloom', 'bloomThreshold', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection', 'hideNodes', 'rig'])"
     },
     {
       "label": "model_json.viewer_default_view_valid",

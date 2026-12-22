@@ -1,6 +1,6 @@
 {
   "title": "The Rusted Cask",
-  "description": "A game-ready oak barrel bound in three rusted iron hoops — sixteen individually grooved staves with hand-hewn irregularities, hammered bands pinned by twenty-four faceted rivets, and a recessed five-plank lid, all baked to a single 1024 px atlas at 1,384 triangles.",
+  "description": "A game-ready oak barrel bound in three rusted iron hoops \u2014 sixteen individually grooved staves with hand-hewn irregularities, hammered bands pinned by twenty-four faceted rivets, and a recessed five-plank lid, all baked to a single 1024 px atlas at 1,384 triangles.",
   "tags": [
     "Game prop",
     "Low-poly",
@@ -17,6 +17,162 @@
       0.5,
       0.33,
       0.8
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#807c7c"
+          },
+          {
+            "at": 0.17,
+            "color": "#908680"
+          },
+          {
+            "at": 0.33,
+            "color": "#877d7a"
+          },
+          {
+            "at": 0.5,
+            "color": "#867972"
+          },
+          {
+            "at": 0.67,
+            "color": "#7b726f"
+          },
+          {
+            "at": 0.83,
+            "color": "#676468"
+          },
+          {
+            "at": 1.0,
+            "color": "#55545a"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fff6ea",
+          "intensity": 136.873,
+          "position": [
+            -1.85,
+            2.35,
+            1.95
+          ],
+          "direction": [
+            0.5718947357331863,
+            -0.5563948784087163,
+            -0.6027944513026136
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ddedff",
+          "intensity": 27.056,
+          "position": [
+            2.25,
+            1.2,
+            1.7
+          ],
+          "direction": [
+            -0.7743728277342039,
+            -0.24089154726390719,
+            -0.5850794699215943
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fffaf3",
+          "intensity": 35.014,
+          "position": [
+            0.15,
+            3.0,
+            0.5
+          ],
+          "direction": [
+            -0.061598772964663685,
+            -0.9767805427253813,
+            -0.20519591253813294
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ffdaad",
+          "intensity": 133.69,
+          "position": [
+            -1.7,
+            2.1,
+            -1.7
+          ],
+          "direction": [
+            0.6054900851810321,
+            -0.5164915425202362,
+            0.6054900851810321
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#bcddff",
+          "intensity": 101.859,
+          "position": [
+            1.8,
+            1.55,
+            -1.45
+          ],
+          "direction": [
+            -0.7146892297144618,
+            -0.3970940158382717,
+            0.5757913228901456
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#aac5f9",
+          "intensity": 95.493,
+          "position": [
+            0.25,
+            2.2,
+            -0.3
+          ],
+          "direction": [
+            -0.11950246775143887,
+            -0.6214128323074821,
+            -0.7743159897902855
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#383f4f",
+        "intensity": 1.571
+      }
+    }
   }
 }

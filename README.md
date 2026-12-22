@@ -71,4 +71,4 @@ pnpm install
 pnpm dev
 ```
 
-See [apps/viewer/README.md](apps/viewer/README.md) for routes, metadata options and how the catalog is generated.
+See [apps/viewer/README.md](apps/viewer/README.md) for routes, metadata options and how the catalog is generated. Every project carries a separate `viewer.rig` studio layer (Cycles lights, shadows, backdrop and grade) that the viewer's **Studio** pill (`L`) toggles without baking the studio into `model.glb`.

@@ -1,6 +1,6 @@
 {
   "title": "Helix 540",
-  "description": "A compact spiral staircase in dark steel and golden oak — twenty-four identical wedge treads cantilevered on tapered steel brackets climb exactly 3 m in one and a half turns around a 20 cm steel column, wrapped by a continuous oak helical handrail carried on one slim baluster per step.",
+  "description": "A compact spiral staircase in dark steel and golden oak \u2014 twenty-four identical wedge treads cantilevered on tapered steel brackets climb exactly 3 m in one and a half turns around a 20 cm steel column, wrapped by a continuous oak helical handrail carried on one slim baluster per step.",
   "tags": [
     "Architecture",
     "Procedural",
@@ -17,6 +17,162 @@
       0.46,
       0.3,
       1
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#d5cec6"
+          },
+          {
+            "at": 0.17,
+            "color": "#d4cdc4"
+          },
+          {
+            "at": 0.33,
+            "color": "#dbd5ce"
+          },
+          {
+            "at": 0.5,
+            "color": "#d1cac2"
+          },
+          {
+            "at": 0.67,
+            "color": "#cec7be"
+          },
+          {
+            "at": 0.83,
+            "color": "#cdc5bb"
+          },
+          {
+            "at": 1.0,
+            "color": "#d2cbc1"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fff7ec",
+          "intensity": 267.38,
+          "position": [
+            -4.4,
+            5.0,
+            5.2
+          ],
+          "direction": [
+            0.589518620239685,
+            -0.4087129094011184,
+            -0.6967220063121096
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ecf5ff",
+          "intensity": 85.944,
+          "position": [
+            5.0,
+            2.6,
+            4.4
+          ],
+          "direction": [
+            -0.7439638070411598,
+            -0.13389348624033776,
+            -0.6546681511691496
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fffbf6",
+          "intensity": 114.592,
+          "position": [
+            0.5,
+            7.0,
+            1.9
+          ],
+          "direction": [
+            -0.09310122009948416,
+            -0.9307121970632642,
+            -0.3537046353296192
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ffefda",
+          "intensity": 171.887,
+          "position": [
+            4.0,
+            4.8,
+            -2.6
+          ],
+          "direction": [
+            -0.7160742611732649,
+            -0.48378261074657947,
+            0.5031819134511757
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#eaf3ff",
+          "intensity": 79.577,
+          "position": [
+            -4.2,
+            3.4,
+            -2.4
+          ],
+          "direction": [
+            0.8340051875283997,
+            -0.27800172917613325,
+            0.47660296447965866
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fff6ea",
+          "intensity": 82.761,
+          "position": [
+            1.2,
+            6.2,
+            -1.4
+          ],
+          "direction": [
+            -0.1995053498076836,
+            -0.9476254109160951,
+            -0.24940668793000648
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#a29b95",
+        "intensity": 0.628
+      }
+    }
   }
 }

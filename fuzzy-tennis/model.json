@@ -1,6 +1,6 @@
 {
   "title": "Fluoro Fuzz",
-  "description": "A 67 mm fluorescent yellow-green tennis ball grown from 32,000 procedural hair curves on a felt core. Each 0.6–1.2 mm strand leans and curls away from a continuous 3 mm white seam, kept clean by a density mask.",
+  "description": "A 67 mm fluorescent yellow-green tennis ball grown from 32,000 procedural hair curves on a felt core. Each 0.6\u20131.2 mm strand leans and curls away from a continuous 3 mm white seam, kept clean by a density mask.",
   "tags": [
     "Hair curves",
     "Procedural",
@@ -18,6 +18,126 @@
       0.27,
       0.23,
       0.94
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#6395d2"
+          },
+          {
+            "at": 0.17,
+            "color": "#6c9bd7"
+          },
+          {
+            "at": 0.33,
+            "color": "#75aaec"
+          },
+          {
+            "at": 0.5,
+            "color": "#6ea4e8"
+          },
+          {
+            "at": 0.67,
+            "color": "#4780c0"
+          },
+          {
+            "at": 0.83,
+            "color": "#114a7b"
+          },
+          {
+            "at": 1.0,
+            "color": "#063b67"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fffaf3",
+          "intensity": 2.706,
+          "position": [
+            -0.34,
+            0.4535,
+            0.4
+          ],
+          "direction": [
+            0.5056980834078958,
+            -0.6246976324004598,
+            -0.5949977449628199
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#daebff",
+          "intensity": 0.446,
+          "position": [
+            0.5,
+            0.1535,
+            0.34
+          ],
+          "direction": [
+            -0.8110781579593053,
+            -0.19469475694079244,
+            -0.5515851460120241
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fff8e7",
+          "intensity": 1.592,
+          "position": [
+            0.3,
+            0.2735,
+            -0.3
+          ],
+          "direction": [
+            -0.6154574548966637,
+            -0.4923659639173309,
+            0.6154574548966637
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#eff8ff",
+          "intensity": 0.7,
+          "position": [
+            -0.33,
+            0.2535,
+            -0.24
+          ],
+          "direction": [
+            0.7118786226059398,
+            -0.47458574840395995,
+            0.5176844541692585
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#182332",
+        "intensity": 0.691
+      }
+    }
   }
 }

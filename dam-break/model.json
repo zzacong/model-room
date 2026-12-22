@@ -1,6 +1,6 @@
 {
   "title": "The Breach",
-  "description": "A 4 × 1.5 × 2 m open-top glass wave tank holding a baked Mantaflow dam break: a still 1 × 1.4 × 1.5 m block of water collapses from the left and surges through three copper collision cylinders. Shown at frame 22.",
+  "description": "A 4 \u00d7 1.5 \u00d7 2 m open-top glass wave tank holding a baked Mantaflow dam break: a still 1 \u00d7 1.4 \u00d7 1.5 m block of water collapses from the left and surges through three copper collision cylinders. Shown at frame 22.",
   "tags": [
     "Fluid simulation",
     "Mantaflow",
@@ -18,6 +18,162 @@
       -0.5348,
       0.2924,
       0.7928
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 0.88,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.12,
+      "environmentIntensity": 0.1,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#8a9db1"
+          },
+          {
+            "at": 0.17,
+            "color": "#869db5"
+          },
+          {
+            "at": 0.33,
+            "color": "#7f9ab4"
+          },
+          {
+            "at": 0.5,
+            "color": "#53779c"
+          },
+          {
+            "at": 0.67,
+            "color": "#4e6c8b"
+          },
+          {
+            "at": 0.83,
+            "color": "#42576b"
+          },
+          {
+            "at": 1.0,
+            "color": "#293c4d"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fffaf3",
+          "intensity": 511.734,
+          "position": [
+            -3.6,
+            4.4,
+            4.8
+          ],
+          "direction": [
+            0.48,
+            -0.6,
+            -0.64
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#daecff",
+          "intensity": 238.809,
+          "position": [
+            4.4,
+            2.4,
+            4.2
+          ],
+          "direction": [
+            -0.6556170856038791,
+            -0.3746097624576161,
+            -0.6556170856038791
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ddf1ff",
+          "intensity": 375.272,
+          "position": [
+            2.6,
+            3.4,
+            -4.2
+          ],
+          "direction": [
+            -0.3906054665617571,
+            -0.5858081984431063,
+            0.7101099380581252
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ffddb5",
+          "intensity": 221.751,
+          "position": [
+            -4.0,
+            2.6,
+            -3.6
+          ],
+          "direction": [
+            0.6436922403368138,
+            -0.4648943957318389,
+            0.6078926718980101
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#f1f9ff",
+          "intensity": 324.098,
+          "position": [
+            0.0,
+            5.4,
+            0.3
+          ],
+          "direction": [
+            0.0,
+            -0.999315244670337,
+            -0.037000564447916016
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#95c5f6",
+          "intensity": 1774.012,
+          "position": [
+            6.0,
+            4.8,
+            -2.8
+          ],
+          "direction": [
+            0.0,
+            -0.6027963078839212,
+            -0.7978951129074001
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        }
+      ],
+      "ambient": {
+        "color": "#5d6f84",
+        "intensity": 0.7
+      }
+    }
   }
 }

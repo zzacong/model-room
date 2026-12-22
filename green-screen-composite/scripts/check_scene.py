@@ -688,7 +688,7 @@ def audit_manifest_docs(M):
         check(sec, "model.json exists", False, "missing")
         return
     mj = json.load(open(mp))
-    allowed = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes"}
+    allowed = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes", "rig"}
     desc = mj.get("description", "")
     hero = mj.get("viewer", {}).get("heroDirection")
     stage = json.load(open(os.path.join(ASSETS, "stage_report.json"))) if os.path.exists(os.path.join(ASSETS, "stage_report.json")) else {}

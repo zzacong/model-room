@@ -10,7 +10,7 @@
     "total": 76,
     "failed": 0,
     "exit_code": 0,
-    "seconds": 25.03
+    "seconds": 25.75
   },
   "headline": {
     "output_frame_range": "1\u201348 (48 frames @ 24 fps = 2.0 s, 1920\u00d71080)",
@@ -1054,31 +1054,72 @@
           -0.0718,
           0.2883,
           0.9549
-        ]
+        ],
+        "rig": {
+          "toneMapping": "linear",
+          "exposure": 1,
+          "bloom": 0.0,
+          "bloomThreshold": 2.0,
+          "saturation": 0.05,
+          "environmentIntensity": 0.18,
+          "backdrop": {
+            "stops": [
+              {
+                "at": 0.0,
+                "color": "#a1766e"
+              },
+              {
+                "at": 0.17,
+                "color": "#4e4e61"
+              },
+              {
+                "at": 0.33,
+                "color": "#1a3755"
+              },
+              {
+                "at": 0.5,
+                "color": "#72494f"
+              },
+              {
+                "at": 0.67,
+                "color": "#8dbed9"
+              },
+              {
+                "at": 0.83,
+                "color": "#67a3d1"
+              },
+              {
+                "at": 1.0,
+                "color": "#538ac0"
+              }
+            ]
+          },
+          "lights": []
+        }
       }
     },
     "docs": {
-      "readme_bytes": 42263,
+      "readme_bytes": 43496,
       "missing_quoted_strings": [],
       "missing_node_names": []
     },
     "reproduction": {
-      "render_seconds": 3.76,
+      "render_seconds": 5.07,
       "device": "GPU",
-      "mae_vs_saved_composite_0_255": 0.0103,
+      "mae_vs_saved_composite_0_255": 0.0121,
       "max_diff": 1,
       "rendered_green_excess_px": 0,
       "matte_mean_alpha_rerender": 0.22018945927136285,
       "matte_mae_vs_saved_0_255": 0.0,
       "glow_halo_zone_px": 121785,
-      "glow_halo_zone_mean_0_255": 7.785,
+      "glow_halo_zone_mean_0_255": 7.788,
       "glow_halo_zone_max_0_255": 62.0,
       "glow_inner_band_px": 32043,
       "glow_inner_band_mean_0_255": 31.096,
       "glow_inner_band_max_0_255": 89.0,
-      "glow_altered_px_gt4_0_255": 89296,
-      "glow_altered_fraction": 0.04306327160493827,
-      "glow_altered_in_halo_zone_fraction": 0.6046407453861316,
+      "glow_altered_px_gt4_0_255": 89281,
+      "glow_altered_fraction": 0.04305603780864198,
+      "glow_altered_in_halo_zone_fraction": 0.6045743215241765,
       "glow_altered_far_px": 0,
       "glow_green_excess_px": 0
     }
@@ -1574,7 +1615,7 @@
       "section": "manifest",
       "label": "model.json viewer uses only allowed keys and heroDirection matches the exhibit hero camera (glTF Y-up, unit length)",
       "ok": true,
-      "detail": "viewer={'defaultView': 'hero', 'exposure': 1.0, 'bloom': 0.0, 'environmentIntensity': 0.9, 'heroDirection': [-0.0718, 0.2883, 0.9549]} exhibit hero dir=[-0.0718, 0.2883, 0.9549]"
+      "detail": "viewer={'defaultView': 'hero', 'exposure': 1.0, 'bloom': 0.0, 'environmentIntensity': 0.9, 'heroDirection': [-0.0718, 0.2883, 0.9549], 'rig': {'toneMapping': 'linear', 'exposure': 1, 'bloom': 0.0, 'bloomThreshold': 2.0, 'saturation': 0.05, 'environmentIntensity': 0.18, 'backdrop': {'stops': [{'at': 0.0, 'color': '#a1766e'}, {'at': 0.17, 'color': '#4e4e61'}, {'at': 0.33, 'color': '#1a3755'}, {'at': 0.5, 'color': '#72494f'}, {'at': 0.67, 'color': '#8dbed9'}, {'at': 0.83, 'color': '#67a3d1'}, {'at': 1.0, 'color': '#538ac0'}]}, 'lights': []}} exhibit hero dir=[-0.0718, 0.2883, 0.9549]"
     },
     {
       "section": "docs",
@@ -1592,7 +1633,7 @@
       "section": "reproduce",
       "label": "re-rendering Scene_Comp frame 24 in memory from scene.blend reproduces the saved composite_frame_24.png (mean abs diff < 1/255, green-excess px = 0)",
       "ok": true,
-      "detail": "MAE=0.0103/255 max diff=1 rendered green-excess px=0 (3.8 s, compositor device GPU)"
+      "detail": "MAE=0.0121/255 max diff=1 rendered green-excess px=0 (5.1 s, compositor device GPU)"
     },
     {
       "section": "reproduce",
@@ -1604,7 +1645,7 @@
       "section": "reproduce",
       "label": "Add_RimGlow measurably contributes but stays subtle: halo-zone mean delta 0.3-8/255, halo-zone max delta < 80/255, altered pixels (>4/255) < 5% of the frame, nothing changed >45 px from Suzanne",
       "ok": true,
-      "detail": "halo zone 121,785 px: mean |delta|=7.785/255 max=62.0/255; altered >4/255: 89,296 px = 4.31% of frame (60.5% of them in halo zone, 0 farther than 45 px); green-excess px with glow = 0"
+      "detail": "halo zone 121,785 px: mean |delta|=7.788/255 max=62.0/255; altered >4/255: 89,281 px = 4.31% of frame (60.5% of them in halo zone, 0 farther than 45 px); green-excess px with glow = 0"
     },
     {
       "section": "reproduce",

@@ -1,6 +1,6 @@
 {
   "title": "Malaysian Mahjong",
-  "description": "A low-poly studio still life rebuilt tile-for-tile from one photograph: 80 ivory-and-magenta mahjong tiles — two face-up rows, tipped side columns, scattered discards and a two-high purple wall — on a herringbone felt mat with a blue woven rail, four lavender chips and two dice.",
+  "description": "A low-poly studio still life rebuilt tile-for-tile from one photograph: 80 ivory-and-magenta mahjong tiles \u2014 two face-up rows, tipped side columns, scattered discards and a two-high purple wall \u2014 on a herringbone felt mat with a blue woven rail, four lavender chips and two dice.",
   "tags": [
     "Tabletop",
     "Low-poly",
@@ -17,6 +17,108 @@
       0.4,
       0.6,
       1
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#121419"
+          },
+          {
+            "at": 0.17,
+            "color": "#15181d"
+          },
+          {
+            "at": 0.33,
+            "color": "#191b21"
+          },
+          {
+            "at": 0.5,
+            "color": "#1c1e24"
+          },
+          {
+            "at": 0.67,
+            "color": "#1b1d23"
+          },
+          {
+            "at": 0.83,
+            "color": "#0e1014"
+          },
+          {
+            "at": 1.0,
+            "color": "#020203"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fff9f1",
+          "intensity": 18.59,
+          "position": [
+            -0.6,
+            1.12,
+            0.86
+          ],
+          "direction": [
+            0.3939048155158047,
+            -0.7353089892073399,
+            -0.5515067422111356
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#e5f0ff",
+          "intensity": 1.712,
+          "position": [
+            0.86,
+            0.7,
+            0.5
+          ],
+          "direction": [
+            -0.7163724882428735,
+            -0.5830776073344772,
+            -0.38318528405174357
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fffaf3",
+          "intensity": 10.762,
+          "position": [
+            0.26,
+            0.82,
+            -0.9
+          ],
+          "direction": [
+            -0.22389658112530914,
+            -0.7061892165729938,
+            0.6716897433759274
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        }
+      ],
+      "ambient": {
+        "color": "#6f798e",
+        "intensity": 0.676
+      }
+    }
   }
 }

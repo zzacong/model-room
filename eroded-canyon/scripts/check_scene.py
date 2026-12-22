@@ -46,7 +46,7 @@ import canyon_common as C  # noqa: E402
 CHECKS = []
 FAILURES = []
 COS_35 = math.cos(math.radians(35.0))
-VIEWER_KEYS = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes"}
+VIEWER_KEYS = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes", "rig"}
 
 
 def check(label, condition, detail):

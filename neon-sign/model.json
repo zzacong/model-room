@@ -1,6 +1,6 @@
 {
   "title": "Open All Hours",
-  "description": "A cursive OPEN sign in hot-pink glass tubing mounted on a dark running-bond brick wall — the script text converted to curves with a round bevel so every contour becomes a neon tube, held off the brickwork by black screw-fixed clamps, with a thin HV cable snaking down to a wall-mounted power box. A strong pink emissive shader paints coloured light across the bricks and a soft bloom halo lifts the glow.",
+  "description": "A cursive OPEN sign in hot-pink glass tubing mounted on a dark running-bond brick wall \u2014 the script text converted to curves with a round bevel so every contour becomes a neon tube, held off the brickwork by black screw-fixed clamps, with a thin HV cable snaking down to a wall-mounted power box. A strong pink emissive shader paints coloured light across the bricks and a soft bloom halo lifts the glow.",
   "tags": [
     "Neon sign",
     "Procedural",
@@ -18,6 +18,180 @@
       0.17,
       0.085,
       1
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1.02,
+      "bloom": 0.47,
+      "bloomThreshold": 2.0,
+      "saturation": 0.08,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#0e0d14"
+          },
+          {
+            "at": 0.17,
+            "color": "#13111a"
+          },
+          {
+            "at": 0.33,
+            "color": "#140f1a"
+          },
+          {
+            "at": 0.5,
+            "color": "#201724"
+          },
+          {
+            "at": 0.67,
+            "color": "#17101b"
+          },
+          {
+            "at": 0.83,
+            "color": "#16101a"
+          },
+          {
+            "at": 1.0,
+            "color": "#0b060f"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#adc5ff",
+          "intensity": 6.216,
+          "position": [
+            -1.15,
+            1.1,
+            2.4
+          ],
+          "direction": [
+            0.39940001597600094,
+            -0.3820000152800009,
+            -0.833400033336002
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#b8bff9",
+          "intensity": 2.543,
+          "position": [
+            1.3,
+            0.35,
+            1.9
+          ],
+          "direction": [
+            -0.47361066583229317,
+            -0.2030045717144331,
+            -0.8570193002919663
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ff59ad",
+          "intensity": 1.132,
+          "position": [
+            -0.52,
+            0.15,
+            0.2
+          ],
+          "direction": [
+            0.0,
+            -0.14830622157649542,
+            -0.9889414869655855
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ff59ad",
+          "intensity": 1.132,
+          "position": [
+            -0.05,
+            0.15,
+            0.2
+          ],
+          "direction": [
+            0.0,
+            -0.14830622157649542,
+            -0.9889414869655855
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ff59ad",
+          "intensity": 1.132,
+          "position": [
+            0.43,
+            0.15,
+            0.2
+          ],
+          "direction": [
+            0.0,
+            -0.14830622157649542,
+            -0.9889414869655855
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#c4ceff",
+          "intensity": 3.179,
+          "position": [
+            0.42,
+            -0.8,
+            1.05
+          ],
+          "direction": [
+            0.3804044393457109,
+            0.3285038336621084,
+            -0.8645100888916064
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#cbd7ff",
+          "intensity": 2.825,
+          "position": [
+            1.55,
+            0.15,
+            0.85
+          ],
+          "direction": [
+            -0.5826060824392512,
+            -0.46440484841192625,
+            -0.66700696358905
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#12141f",
+        "intensity": 3.486
+      }
+    }
   }
 }

@@ -88,3 +88,12 @@ vintage-camera/
     ├── render_views.py
     └── export_glb.py
 ```
+
+## Model Room studio layer
+
+`model.json` carries a separate `viewer.rig` layer that recreates the Cycles studio in Model Room without baking lights or the backdrop into `model.glb`. The **Studio** pill in the viewer (`L`) switches the layer on and off; off falls back to the neutral stage configured by the top-level `viewer` values. The rig is generated from the Blender `Studio` lights (Blender sun W/m² maps directly to directional intensity, point watts to `W / (4π)`, area lights to soft spots at `W / π`, with the hero view exposure folded in as `2 ** EV`) and world colour (or a sampled backdrop tone where the Cycles world is a multi-node shader), with Three.js Y-up coordinates `(bx, bz, -by)`:
+
+- Grade: `toneMapping: "neutral"`, exposure `1`, saturation `0.05`, bloom `0.0` at threshold `2.0`, environment `0.18`.
+- Fill: ambient `#b5b6bc` at intensity `1.319`.
+- Lights: 0 directional, 8 soft spot and 0 point lights; 2 cast shadows.
+- Backdrop: 7 gradient stops sampled from the hero frame's edges.

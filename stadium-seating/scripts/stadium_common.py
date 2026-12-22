@@ -216,5 +216,5 @@ HERO_LENS_MM = 45.0
 
 ALLOWED_VIEWER_KEYS = {
     "defaultView", "exposure", "bloom", "bloomThreshold",
-    "environmentIntensity", "heroDirection", "hideNodes",
+    "environmentIntensity", "heroDirection", "hideNodes", "rig",
 }

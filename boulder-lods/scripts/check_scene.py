@@ -721,7 +721,7 @@ if os.path.exists(C.MODEL_JSON_PATH):
         "shape_tall": manifest.get("shape") == "tall",
         "accent_hex": isinstance(manifest.get("accent"), str) and bool(re.fullmatch(r"#[0-9a-fA-F]{6}", manifest["accent"])),
     }
-    allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes"}
+    allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes", "rig"}
     viewer = manifest.get("viewer", {})
     manifest_checks["viewer_keys_allowed"] = isinstance(viewer, dict) and set(viewer.keys()) <= allowed_viewer
     manifest_checks["viewer_default_view"] = viewer.get("defaultView") in {"hero", "front", "side", "top"}

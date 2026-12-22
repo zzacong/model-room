@@ -529,7 +529,7 @@ if rep:
           "24 fps, 1–240, 40 × (0.04 × 0.12 × 0.24 m, 0.15 kg, µ 0.5, e 0.1), 0.14 m spacing, 5 × 3 m surface, 25° trigger")
 mj_path = os.path.join(ROOT, "model.json")
 mj = json.load(open(mj_path)) if os.path.exists(mj_path) else None
-allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes"}
+allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes", "rig"}
 if mj:
     v = mj.get("viewer", {})
     check("model.json manifest valid", mj.get("title") == "Serpentine" and len(mj.get("description", "")) >= 120

@@ -1,6 +1,6 @@
 {
   "title": "The Indexing Flange",
-  "description": "A 200 mm satin-steel mounting flange, 16 mm thick, with an 80 mm through-bore and eight 12 mm bolt holes on a 160 mm pitch circle, each opened by a 20 × 5 mm counterbore. Every cut is a live Exact Boolean finished with a 1 mm chamfer.",
+  "description": "A 200 mm satin-steel mounting flange, 16 mm thick, with an 80 mm through-bore and eight 12 mm bolt holes on a 160 mm pitch circle, each opened by a 20 \u00d7 5 mm counterbore. Every cut is a live Exact Boolean finished with a 1 mm chamfer.",
   "tags": [
     "CAD",
     "Hardware",
@@ -18,6 +18,162 @@
       0.445,
       0.545,
       0.71
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#807e80"
+          },
+          {
+            "at": 0.17,
+            "color": "#828080"
+          },
+          {
+            "at": 0.33,
+            "color": "#898584"
+          },
+          {
+            "at": 0.5,
+            "color": "#908b88"
+          },
+          {
+            "at": 0.67,
+            "color": "#95908e"
+          },
+          {
+            "at": 0.83,
+            "color": "#999492"
+          },
+          {
+            "at": 1.0,
+            "color": "#9d9795"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fffaf3",
+          "intensity": 4.612,
+          "position": [
+            -0.34,
+            0.6,
+            0.24
+          ],
+          "direction": [
+            0.4655958236241931,
+            -0.8216926294501706,
+            -0.32869705160067064
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#dfefff",
+          "intensity": 0.769,
+          "position": [
+            0.52,
+            0.34,
+            0.42
+          ],
+          "direction": [
+            -0.6934086260569626,
+            -0.45340564040125014,
+            -0.5600069665299958
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ffdaad",
+          "intensity": 4.919,
+          "position": [
+            -0.56,
+            0.15,
+            -0.44
+          ],
+          "direction": [
+            0.7711268858075687,
+            -0.1955068164639861,
+            0.6059211258083333
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#bfdfff",
+          "intensity": 4.612,
+          "position": [
+            0.5,
+            0.2,
+            -0.5
+          ],
+          "direction": [
+            -0.6824056230455009,
+            -0.2620021589066841,
+            0.6824056230455009
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#f6faff",
+          "intensity": 0.922,
+          "position": [
+            0.1,
+            0.5,
+            0.02
+          ],
+          "direction": [
+            -0.20220209785764795,
+            -0.9785101520954923,
+            -0.040400419156523135
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#a2bff9",
+          "intensity": 1.23,
+          "position": [
+            -0.18,
+            1.02,
+            -0.86
+          ],
+          "direction": [
+            0.11090248757069462,
+            -0.9428211477155175,
+            0.3143070499861977
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#272f3e",
+        "intensity": 0.546
+      }
+    }
   }
 }

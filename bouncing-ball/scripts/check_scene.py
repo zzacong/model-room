@@ -72,7 +72,7 @@ LABELS = {
     ("scale", 1): "scale Y",
     ("scale", 2): "scale Z",
 }
-VIEWER_KEYS = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes"}
+VIEWER_KEYS = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes", "rig"}
 
 CHECKS = []
 SECTION = {"name": "", "number": ""}

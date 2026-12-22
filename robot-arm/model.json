@@ -1,6 +1,6 @@
 {
   "title": "Kestrel K4",
-  "description": "A four-axis industrial pick-and-place robot arm in glossy safety-orange enamel on a dark epoxy floor cell — a rotating turret bolted to a hazard-striped plinth, a shouldered upper link, a fork-jointed forearm and a two-finger parallel gripper with teal status LEDs. Driven by an IK rig over 120 frames, it descends on a teal cube at the floor pad, closes its rubber pads, slews 70 degrees across the cell and sets the cube on a 30 cm steel pedestal with a teal locator ring before returning home.",
+  "description": "A four-axis industrial pick-and-place robot arm in glossy safety-orange enamel on a dark epoxy floor cell \u2014 a rotating turret bolted to a hazard-striped plinth, a shouldered upper link, a fork-jointed forearm and a two-finger parallel gripper with teal status LEDs. Driven by an IK rig over 120 frames, it descends on a teal cube at the floor pad, closes its rubber pads, slews 70 degrees across the cell and sets the cube on a 30 cm steel pedestal with a teal locator ring before returning home.",
   "tags": [
     "Rigged",
     "Animated",
@@ -19,6 +19,180 @@
       -0.14,
       0.25,
       1
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.24,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#c7beb3"
+          },
+          {
+            "at": 0.17,
+            "color": "#878a92"
+          },
+          {
+            "at": 0.33,
+            "color": "#898f9b"
+          },
+          {
+            "at": 0.5,
+            "color": "#6d7a8c"
+          },
+          {
+            "at": 0.67,
+            "color": "#303947"
+          },
+          {
+            "at": 0.83,
+            "color": "#262c36"
+          },
+          {
+            "at": 1.0,
+            "color": "#28303e"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fff6ea",
+          "intensity": 156.932,
+          "position": [
+            -2.3,
+            3.0,
+            2.9
+          ],
+          "direction": [
+            0.5302166331566773,
+            -0.5879184432908536,
+            -0.610919164834806
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ddebff",
+          "intensity": 30.704,
+          "position": [
+            3.2,
+            1.7,
+            2.6
+          ],
+          "direction": [
+            -0.7635797119565763,
+            -0.29829207448487,
+            -0.5726847839674323
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ffdaad",
+          "intensity": 76.76,
+          "position": [
+            -2.4,
+            2.6,
+            -2.6
+          ],
+          "direction": [
+            0.5858057145626184,
+            -0.48820476246068684,
+            0.6469063106018401
+          ],
+          "angle": 29.0,
+          "penumbra": 0.8,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#bfdaff",
+          "intensity": 143.286,
+          "position": [
+            2.3,
+            2.1,
+            -2.2
+          ],
+          "direction": [
+            -0.6186888234873547,
+            -0.4261923009056256,
+            0.6599880774230711
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#fffaf3",
+          "intensity": 44.35,
+          "position": [
+            0.0,
+            3.4,
+            0.4
+          ],
+          "direction": [
+            0.0,
+            -0.9994814647881016,
+            -0.03219940286761067
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#adc4f9",
+          "intensity": 37.527,
+          "position": [
+            0.0,
+            1.8,
+            -3.6
+          ],
+          "direction": [
+            0.0,
+            0.2168986931893103,
+            -0.9761941184481544
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fff8f1",
+          "intensity": 18.764,
+          "position": [
+            0.0,
+            0.75,
+            3.4
+          ],
+          "direction": [
+            0.0,
+            -0.09629543329736125,
+            -0.9953527965129115
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#292e38",
+        "intensity": 0.741
+      }
+    }
   }
 }

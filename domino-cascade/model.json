@@ -1,6 +1,6 @@
 {
   "title": "Serpentine",
-  "description": "Forty dominoes — a vermilion starter and thirty-nine ivory tiles with brass spinners — trace an S-curve across a teal lacquered board. The first tile leans 25 degrees and releases a baked 240-frame rigid-body cascade that topples all forty.",
+  "description": "Forty dominoes \u2014 a vermilion starter and thirty-nine ivory tiles with brass spinners \u2014 trace an S-curve across a teal lacquered board. The first tile leans 25 degrees and releases a baked 240-frame rigid-body cascade that topples all forty.",
   "tags": [
     "Rigid body simulation",
     "Animated",
@@ -18,6 +18,180 @@
       -0.2,
       0.55,
       0.81
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#2f3238"
+          },
+          {
+            "at": 0.17,
+            "color": "#2d3036"
+          },
+          {
+            "at": 0.33,
+            "color": "#2b2d33"
+          },
+          {
+            "at": 0.5,
+            "color": "#282b31"
+          },
+          {
+            "at": 0.67,
+            "color": "#1f232b"
+          },
+          {
+            "at": 0.83,
+            "color": "#161c26"
+          },
+          {
+            "at": 1.0,
+            "color": "#0c0f13"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fff3e7",
+          "intensity": 152.789,
+          "position": [
+            -3.4,
+            4.6,
+            4.6
+          ],
+          "direction": [
+            0.44139680871260956,
+            -0.6344954126147502,
+            -0.6344954126147502
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ddecff",
+          "intensity": 33.423,
+          "position": [
+            4.4,
+            2.6,
+            4.2
+          ],
+          "direction": [
+            -0.647770630745388,
+            -0.4009818198964195,
+            -0.647770630745388
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ffdaad",
+          "intensity": 75.599,
+          "position": [
+            -4.0,
+            4.4,
+            -4.4
+          ],
+          "direction": [
+            0.5429107470246072,
+            -0.5904116873150268,
+            0.5972118219250236
+          ],
+          "angle": 31.0,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#bfdaff",
+          "intensity": 63.662,
+          "position": [
+            4.2,
+            3.4,
+            -4.0
+          ],
+          "direction": [
+            -0.6084020442343029,
+            -0.5096017122646298,
+            0.6084020442343029
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fffaf3",
+          "intensity": 22.282,
+          "position": [
+            0.0,
+            5.6,
+            0.5
+          ],
+          "direction": [
+            0.0,
+            -0.9960402358580076,
+            -0.08890359133310932
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#a2bff9",
+          "intensity": 95.493,
+          "position": [
+            0.0,
+            2.6,
+            -6.0
+          ],
+          "direction": [
+            0.0,
+            0.6246828526910373,
+            -0.7808785651775748
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#fff8ef",
+          "intensity": 8.276,
+          "position": [
+            0.0,
+            1.0,
+            5.8
+          ],
+          "direction": [
+            0.0,
+            -0.18880288493012276,
+            -0.9820150053039225
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#272e3b",
+        "intensity": 0.377
+      }
+    }
   }
 }

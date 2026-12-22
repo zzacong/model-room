@@ -1,6 +1,6 @@
 {
   "title": "Crimson Gambit",
-  "description": "A glossy crimson chess pawn holding its ground on a 4×4 black-and-white marble board — a procedural studio product shot with a lacquer-red lathe silhouette, veined stone squares and a slate cyclorama.",
+  "description": "A glossy crimson chess pawn holding its ground on a 4\u00d74 black-and-white marble board \u2014 a procedural studio product shot with a lacquer-red lathe silhouette, veined stone squares and a slate cyclorama.",
   "tags": [
     "Studio product",
     "Procedural",
@@ -17,6 +17,108 @@
       0.52,
       0.4,
       0.76
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.05,
+      "environmentIntensity": 0.18,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#7b7d82"
+          },
+          {
+            "at": 0.17,
+            "color": "#7e8085"
+          },
+          {
+            "at": 0.33,
+            "color": "#7d7f84"
+          },
+          {
+            "at": 0.5,
+            "color": "#63666b"
+          },
+          {
+            "at": 0.67,
+            "color": "#383b40"
+          },
+          {
+            "at": 0.83,
+            "color": "#22252a"
+          },
+          {
+            "at": 1.0,
+            "color": "#202429"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#fff9f0",
+          "intensity": 5.411,
+          "position": [
+            -0.56,
+            0.62,
+            0.62
+          ],
+          "direction": [
+            0.5507776361281183,
+            -0.5663770027286968,
+            -0.6130751065906851
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#e7f2ff",
+          "intensity": 1.592,
+          "position": [
+            0.66,
+            0.32,
+            0.38
+          ],
+          "direction": [
+            -0.8218061224784188,
+            -0.3175023654014334,
+            -0.4731035246343879
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#fff9f1",
+          "intensity": 6.366,
+          "position": [
+            0.24,
+            0.5,
+            -0.58
+          ],
+          "direction": [
+            -0.33609731459318454,
+            -0.511395913962971,
+            0.7908936807847357
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        }
+      ],
+      "ambient": {
+        "color": "#959ead",
+        "intensity": 0.565
+      }
+    }
   }
 }
