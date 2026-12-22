@@ -207,3 +207,12 @@ wizard-tower-cutaway/
 - **Floor 3 bookcase/desk placement** is tuned for the hero camera at azimuth 280°: from straight-on (azimuth 270°) the right-hand wall furnishings are more foreshortened but still visible through the 90° opening.
 - **No textures anywhere:** all 79 materials are flat Principled colours (21 with emission); wood grain, book titles and constellation detail are geometry, not image maps. `model.glb` has 0 images/textures; the only glTF extension used is `KHR_materials_emissive_strength`.
 - **Renders are 128 spp Cycles GPU with OpenImageDenoise** and AgX "Medium High Contrast"; thin emissive lines (star-chart constellations, rune ticks, spine labels) are intentionally crisp geometric strokes and can shimmer slightly at very small thumbnail sizes — `thumbnail.webp` is 1200 × 1500 and downscales cleanly to the 4-column tall card.
+
+## Model Room studio layer
+
+`model.json` carries a separate `viewer.rig` layer that recreates the Cycles studio in Model Room without baking lights or the backdrop into `model.glb`. The **Studio** pill in the viewer (`L`) switches the layer on and off; off falls back to the neutral stage configured by the top-level `viewer` values. The rig is generated from the Blender `Studio` lights (Blender sun W/m² maps directly to directional intensity, point watts to `W / (4π)`, area lights to soft spots at `W / π`, with the hero view exposure folded in as `2 ** EV`) and world colour (or a sampled backdrop tone where the Cycles world is a multi-node shader), with Three.js Y-up coordinates `(bx, bz, -by)`:
+
+- Grade: `toneMapping: "neutral"`, exposure `0.88`, saturation `0.08`, bloom `0.36` at threshold `2.0`, environment `0.15`.
+- Fill: ambient `#01020c` at intensity `0.55`.
+- Lights: 0 directional, 4 soft spot and 3 point lights; 2 cast shadows.
+- Backdrop: 7 gradient stops sampled from the hero frame's edges plus a radial glow.

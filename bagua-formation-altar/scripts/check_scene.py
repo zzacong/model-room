@@ -1157,7 +1157,7 @@ top_keys = set(manifest.keys())
 viewer = manifest.get("viewer", {})
 viewer_keys = set(viewer.keys())
 schema_ok = (top_keys == {"title", "description", "tags", "shape", "accent", "viewer"}
-             and viewer_keys == {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection"}
+             and viewer_keys == {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "rig"}
              and manifest.get("title") == "Bagua Formation Altar" and manifest.get("shape") == "tall"
              and manifest.get("accent") == "#35E0FF" and viewer.get("defaultView") == "hero")
 check("manifest", "manifest_schema_exact_keys_title_shape",

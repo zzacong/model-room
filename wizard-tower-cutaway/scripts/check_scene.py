@@ -955,7 +955,7 @@ hd = manifest.get("viewer", {}).get("heroDirection", [0, 0, 1])
 hd_v = Vector(hd).normalized()
 cam_dir_gltf = Vector((cam_dir.x, cam_dir.z, -cam_dir.y))      # Blender (x, y, z) -> glTF (x, z, -y)
 dot_hero = cam_dir_gltf.dot(hd_v)
-allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes"}
+allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes", "rig"}
 v = manifest.get("viewer", {})
 desc_len = len(manifest.get("description", ""))
 check("model.json: title/description length in 200-320 chars, tags, shape 'tall', accent hex, viewer keys all allowed",

@@ -3,7 +3,7 @@
   "title": "Kunlun Cliff Sect Gate",
   "generated_by": "scripts/check_scene.py (read-only)",
   "blender_version": "5.3.1",
-  "audit_seconds": 1.11,
+  "audit_seconds": 1.14,
   "summary": {
     "passed": 101,
     "failed": 0,
@@ -676,14 +676,14 @@
       "group": "artifacts",
       "desc": "model.json: exact key set, description 200..320 chars, 4..6 tags, shape wide, viewer keys exact, heroDirection = camera axis in Three.js Y-up",
       "passed": true,
-      "measured": "title 'Kunlun Cliff Sect Gate', description 255 chars, tags 6 ['Low-poly diorama', 'Chinese paifang', 'Cliff gate', 'Dawn', 'Waterfall', 'Xieshan hall'], shape wide, accent #2FA98D; viewer {'defaultView': 'hero', 'exposure': 1.05, 'bloom': 0.34, 'bloomThreshold': 0.82, 'environmentIntensity': 0.9, 'heroDirection': [0.4722, 0.454, 0.7556]}; heroDirection [0.4722, 0.454, 0.7556] vs camera-derived [0.4722, 0.454, 0.7556] (error 4.29e-05)"
+      "measured": "title 'Kunlun Cliff Sect Gate', description 255 chars, tags 6 ['Low-poly diorama', 'Chinese paifang', 'Cliff gate', 'Dawn', 'Waterfall', 'Xieshan hall'], shape wide, accent #2FA98D; viewer {'defaultView': 'hero', 'exposure': 1.05, 'bloom': 0.34, 'bloomThreshold': 0.82, 'environmentIntensity': 0.9, 'heroDirection': [0.4722, 0.454, 0.7556], 'rig': {'toneMapping': 'linear', 'exposure': 0.93, 'bloom': 0.29, 'bloomThreshold': 2.0, 'saturation': 0.08, 'environmentIntensity': 0.15, 'backdrop': {'stops': [{'at': 0.0, 'color': '#6d2e5b'}, {'at': 0.17, 'color': '#de6d60'}, {'at': 0.33, 'color': '#efab6a'}, {'at': 0.5, 'color': '#b05688'}, {'at': 0.67, 'color': '#63398e'}, {'at': 0.83, 'color': '#32246b'}, {'at': 1.0, 'color': '#100f3d'}]}, 'lights': [{'type': 'directional', 'color': '#ffc48a', 'intensity': 5.038, 'direction': [-0.8470361141546069, -0.4067173407634931, -0.34221459063011395], 'castShadow': True}, {'type': 'spot', 'color': '#8fa8ff', 'intensity': 21.384, 'position': [-3.4, 2.4, 3.1], 'direction': [0.682570540891169, -0.33098571496480655, -0.6515718787645557], 'angle': 70, 'penumbra': 0.85, 'decay': 2, 'castShadow': True}, {'type': 'spot', 'color': '#a79bff', 'intensity': 41.579, 'position': [2.8, 2.9, -3.2], 'direction': [-0.6208060963457993, -0.4174040989283773, 0.6636065166479904], 'angle': 70, 'penumbra': 0.85, 'decay': 2, 'castShadow': True}, {'type': 'spot', 'color': '#ffd3a2', 'intensity': 6.534, 'position': [0.4, 1.2, 4.4], 'direction': [-0.11169745667786685, -0.14519669390891912, -0.9830776155775371], 'angle': 70, 'penumbra': 0.85, 'decay': 2}, {'type': 'point', 'color': '#ffb25c', 'intensity': 0.334, 'position': [-0.13, 1.036, -0.37], 'decay': 2}, {'type': 'point', 'color': '#cfeaff', 'intensity': 0.297, 'position': [0.8, -0.46, 0.52], 'decay': 2}, {'type': 'point', 'color': '#ffb25c', 'intensity': 0.193, 'position': [-0.865, 0.3124, 0.535], 'decay': 2}, {'type': 'spot', 'color': '#ffe6bc', 'intensity': 0.742, 'position': [0.29, 1.54, 1.585], 'direction': [-0.40818860965576914, -0.29159186324258274, -0.8650758603949188], 'angle': 7.5, 'penumbra': 0.6, 'decay': 2}], 'ambient': {'color': '#2a2458', 'intensity': 1.231}}}; heroDirection [0.4722, 0.454, 0.7556] vs camera-derived [0.4722, 0.454, 0.7556] (error 4.29e-05)"
     },
     {
       "id": "docs_readme_gitignore_clean",
       "group": "artifacts",
       "desc": "README has overview/Files/The build/Report/Verification/Rebuild/Layout, mentions \u6606\u4ed1 and the measured figures; .gitignore complete; no scratch or __pycache__ left",
       "passed": true,
-      "measured": "README 31478 chars, sections present: ['## Files', '## The build', '## Report', '## Verification', '## Rebuild', '## Layout']; .gitignore entries missing: []; stray dirs: []"
+      "measured": "README 33687 chars, sections present: ['## Files', '## The build', '## Report', '## Verification', '## Rebuild', '## Layout']; .gitignore entries missing: []; stray dirs: []"
     },
     {
       "id": "glb_binary_header",

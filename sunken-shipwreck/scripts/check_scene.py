@@ -890,7 +890,7 @@ FIGURES["glb_tilt_deg"] = round(glb_tilt, 4) if glb_tilt is not None else None
 # =========================================================================== MANIFEST & OUTPUT FILES
 manifest_path = os.path.join(ROOT, "model.json")
 manifest = json.load(open(manifest_path, encoding="utf-8")) if os.path.exists(manifest_path) else {}
-allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes"}
+allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes", "rig"}
 viewer = manifest.get("viewer", {})
 desc = manifest.get("description", "")
 import re as _re

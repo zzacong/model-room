@@ -51,7 +51,7 @@ SPEC_NEEDLE_MIN = 15
 SPEC_DOUGONG_MIN = 8
 SPEC_WATERFALL_MIN = 0.95
 SPEC_HERO_RES = (1600, 1000)
-SPEC_ALLOWED_VIEWER_KEYS = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection"}
+SPEC_ALLOWED_VIEWER_KEYS = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "rig"}
 SPEC_MANIFEST_KEYS = {"title", "description", "tags", "shape", "accent", "viewer"}
 SPEC_LIP = [(0.52, -0.75), (0.635, -0.585), (0.755, -0.405), (0.865, -0.205), (1.0, 0.10)]
 

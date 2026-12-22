@@ -1,6 +1,6 @@
 {
   "title": "Hollowpine Trail",
-  "description": "A procedural low-poly forest built with Geometry Nodes: a 20 × 20 m slab of rolling, noise-sculpted hills crossed by a 3 m winding dirt path, with 260-odd pines, autumn deciduous trees and bare snags scattered by exposed Density and Seed inputs and kept clear of the path and any slope steeper than 30 degrees.",
+  "description": "A procedural low-poly forest built with Geometry Nodes: a 20 \u00d7 20 m slab of rolling, noise-sculpted hills crossed by a 3 m winding dirt path, with 260-odd pines, autumn deciduous trees and bare snags scattered by exposed Density and Seed inputs and kept clear of the path and any slope steeper than 30 degrees.",
   "tags": [
     "Geometry Nodes",
     "Low-poly diorama",
@@ -17,6 +17,101 @@
       0.38,
       0.72,
       1
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.2,
+      "environmentIntensity": 0.15,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#b9b1a3"
+          },
+          {
+            "at": 0.17,
+            "color": "#bab2a3"
+          },
+          {
+            "at": 0.33,
+            "color": "#bab2a4"
+          },
+          {
+            "at": 0.5,
+            "color": "#b9b1a3"
+          },
+          {
+            "at": 0.67,
+            "color": "#b7afa0"
+          },
+          {
+            "at": 0.83,
+            "color": "#b7aea0"
+          },
+          {
+            "at": 1.0,
+            "color": "#b7aea0"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "directional",
+          "color": "#fff0da",
+          "intensity": 3.974,
+          "direction": [
+            0.5077061001254397,
+            -0.6528078435333603,
+            -0.5622067549547414
+          ],
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ddebff",
+          "intensity": 236.822,
+          "position": [
+            11.0,
+            11.0,
+            -9.0
+          ],
+          "direction": [
+            -0.6371806236318486,
+            -0.5676827370304464,
+            0.5212841479900857
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ffefda",
+          "intensity": 97.886,
+          "position": [
+            8.0,
+            3.5,
+            12.0
+          ],
+          "direction": [
+            -0.5465254331528114,
+            -0.17080794873284574,
+            -0.8198381520561295
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        }
+      ],
+      "ambient": {
+        "color": "#bccbdd",
+        "intensity": 0.45
+      }
+    }
   }
 }

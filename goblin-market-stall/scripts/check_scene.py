@@ -1338,7 +1338,7 @@ check("glb_no_studio", "GLB excludes lights, cameras and skins",
 # 11. MANIFEST, RENDERS, THUMBNAIL
 # ===========================================================================
 section("manifest_and_renders")
-ALLOWED_VIEWER = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes"}
+ALLOWED_VIEWER = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes", "rig"}
 desc = manifest.get("description", "")
 viewer = manifest.get("viewer", {})
 allowed_ok = set(viewer.keys()) <= ALLOWED_VIEWER

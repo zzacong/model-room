@@ -17,6 +17,199 @@
       0.68,
       0.34,
       1
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 1.04,
+      "bloom": 0.3,
+      "bloomThreshold": 2.0,
+      "saturation": 0.12,
+      "environmentIntensity": 0.15,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#1a181a"
+          },
+          {
+            "at": 0.17,
+            "color": "#1d191a"
+          },
+          {
+            "at": 0.33,
+            "color": "#0f1117"
+          },
+          {
+            "at": 0.5,
+            "color": "#080a0f"
+          },
+          {
+            "at": 0.67,
+            "color": "#020203"
+          },
+          {
+            "at": 0.83,
+            "color": "#010000"
+          },
+          {
+            "at": 1.0,
+            "color": "#000000"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "point",
+          "color": "#ffaf6c",
+          "intensity": 7.291,
+          "position": [
+            -3.21,
+            3.04,
+            -2.24
+          ],
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffaf6c",
+          "intensity": 7.291,
+          "position": [
+            3.69,
+            3.04,
+            -2.24
+          ],
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffaf6c",
+          "intensity": 7.291,
+          "position": [
+            -3.66,
+            2.99,
+            -1.59
+          ],
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ffd4af",
+          "intensity": 455.224,
+          "position": [
+            -6.5,
+            8.2,
+            6.5
+          ],
+          "direction": [
+            0.5684850518820886,
+            -0.5946843629802605,
+            -0.5684850518820886
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#a6c5f9",
+          "intensity": 110.249,
+          "position": [
+            6.5,
+            5.2,
+            7.5
+          ],
+          "direction": [
+            -0.6016939409725214,
+            -0.35339644131575376,
+            -0.7162927869679526
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#a2c8ff",
+          "intensity": 337.861,
+          "position": [
+            -3.0,
+            7.5,
+            -5.0
+          ],
+          "direction": [
+            0.41747860476974424,
+            -0.7044638971503828,
+            0.5739705847612772
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ffe5c4",
+          "intensity": 138.701,
+          "position": [
+            2.0,
+            9.0,
+            1.0
+          ],
+          "direction": [
+            -0.25000421760672686,
+            -0.9499160252185193,
+            -0.18750316320504515
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#81c8ff",
+          "intensity": 4.89,
+          "position": [
+            0.0,
+            1.75,
+            -2.9
+          ],
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ffc495",
+          "intensity": 67.572,
+          "position": [
+            5.5,
+            2.0,
+            3.5
+          ],
+          "direction": [
+            -0.8078176106158692,
+            -0.06340138216519696,
+            -0.5860127752177511
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffca81",
+          "intensity": 1.6,
+          "position": [
+            -0.97,
+            1.86,
+            1.57
+          ],
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#050b16",
+        "intensity": 1.404
+      }
+    }
   }
 }

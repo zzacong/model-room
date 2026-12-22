@@ -1132,7 +1132,7 @@ desc_len = len(manifest.get("description", ""))
 hero_dir = viewer.get("heroDirection", [0, 0, 0])
 dir_dot = sum(a * b for a, b in zip(hero_dir, hero_three))
 dir_err = max(abs(a - b) for a, b in zip(hero_dir, hero_three))
-allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection"}
+allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "rig"}
 manifest_ok = (set(manifest) == {"title", "description", "tags", "shape", "accent", "viewer"} and manifest["title"] == "Azure Dragon Pillar"
                and 200 <= desc_len <= 320 and 4 <= len(manifest["tags"]) <= 6 and manifest["shape"] == "wide"
                and set(viewer) <= allowed_viewer and viewer.get("defaultView") == "hero" and dir_err <= 2e-3

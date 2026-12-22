@@ -1,6 +1,6 @@
 {
   "title": "Kunlun Cliff Sect Gate",
-  "description": "A low-poly dawn diorama on a 2 x 1.5 m cliff: a vermilion three-bay paifang with a gold 昆仑 plaque and 11 dougong sets, 18 stone steps to a glowing hall with a teal hip-and-gable roof, a sideways pine over the drop and a waterfall above 24 drifting clouds.",
+  "description": "A low-poly dawn diorama on a 2 x 1.5 m cliff: a vermilion three-bay paifang with a gold \u6606\u4ed1 plaque and 11 dougong sets, 18 stone steps to a glowing hall with a teal hip-and-gable roof, a sideways pine over the drop and a waterfall above 24 drifting clouds.",
   "tags": [
     "Low-poly diorama",
     "Chinese paifang",
@@ -21,6 +21,170 @@
       0.4722,
       0.454,
       0.7556
-    ]
+    ],
+    "rig": {
+      "toneMapping": "linear",
+      "exposure": 0.93,
+      "bloom": 0.29,
+      "bloomThreshold": 2.0,
+      "saturation": 0.08,
+      "environmentIntensity": 0.15,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#6d2e5b"
+          },
+          {
+            "at": 0.17,
+            "color": "#de6d60"
+          },
+          {
+            "at": 0.33,
+            "color": "#efab6a"
+          },
+          {
+            "at": 0.5,
+            "color": "#b05688"
+          },
+          {
+            "at": 0.67,
+            "color": "#63398e"
+          },
+          {
+            "at": 0.83,
+            "color": "#32246b"
+          },
+          {
+            "at": 1.0,
+            "color": "#100f3d"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "directional",
+          "color": "#ffc48a",
+          "intensity": 5.038,
+          "direction": [
+            -0.8470361141546069,
+            -0.4067173407634931,
+            -0.34221459063011395
+          ],
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#8fa8ff",
+          "intensity": 21.384,
+          "position": [
+            -3.4,
+            2.4,
+            3.1
+          ],
+          "direction": [
+            0.682570540891169,
+            -0.33098571496480655,
+            -0.6515718787645557
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#a79bff",
+          "intensity": 41.579,
+          "position": [
+            2.8,
+            2.9,
+            -3.2
+          ],
+          "direction": [
+            -0.6208060963457993,
+            -0.4174040989283773,
+            0.6636065166479904
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ffd3a2",
+          "intensity": 6.534,
+          "position": [
+            0.4,
+            1.2,
+            4.4
+          ],
+          "direction": [
+            -0.11169745667786685,
+            -0.14519669390891912,
+            -0.9830776155775371
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffb25c",
+          "intensity": 0.334,
+          "position": [
+            -0.13,
+            1.036,
+            -0.37
+          ],
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#cfeaff",
+          "intensity": 0.297,
+          "position": [
+            0.8,
+            -0.46,
+            0.52
+          ],
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffb25c",
+          "intensity": 0.193,
+          "position": [
+            -0.865,
+            0.3124,
+            0.535
+          ],
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ffe6bc",
+          "intensity": 0.742,
+          "position": [
+            0.29,
+            1.54,
+            1.585
+          ],
+          "direction": [
+            -0.40818860965576914,
+            -0.29159186324258274,
+            -0.8650758603949188
+          ],
+          "angle": 7.5,
+          "penumbra": 0.6,
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#2a2458",
+        "intensity": 1.231
+      }
+    }
   }
 }

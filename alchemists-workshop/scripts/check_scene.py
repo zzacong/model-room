@@ -36,7 +36,7 @@ MIN_PROPS = 25
 TARGET_BOTTLES = 12
 MIN_BOTTLE_COLOURS = 4
 MIN_LEANING_BOOKS = 8
-ALLOWED_VIEWER_KEYS = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity",
+ALLOWED_VIEWER_KEYS = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "rig",
                        "heroDirection", "hideNodes"}
 
 CHECKS = []

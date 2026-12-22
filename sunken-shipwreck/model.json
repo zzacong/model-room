@@ -19,6 +19,80 @@
       0.33,
       0.38,
       0.865
-    ]
+    ],
+    "rig": {
+      "toneMapping": "neutral",
+      "exposure": 0.96,
+      "bloom": 0.17,
+      "bloomThreshold": 2.0,
+      "saturation": 0.22,
+      "environmentIntensity": 0.15,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#002030"
+          },
+          {
+            "at": 0.17,
+            "color": "#002232"
+          },
+          {
+            "at": 0.33,
+            "color": "#002333"
+          },
+          {
+            "at": 0.5,
+            "color": "#002333"
+          },
+          {
+            "at": 0.67,
+            "color": "#002535"
+          },
+          {
+            "at": 0.83,
+            "color": "#002a3a"
+          },
+          {
+            "at": 1.0,
+            "color": "#002f3f"
+          }
+        ],
+        "glow": {
+          "color": "#0d4a5c",
+          "opacity": 0.4,
+          "center": [
+            0.5,
+            0.55
+          ],
+          "radius": 0.55
+        }
+      },
+      "lights": [
+        {
+          "type": "spot",
+          "color": "#ffffff",
+          "intensity": 175.578,
+          "position": [
+            0.88,
+            3.4,
+            1.05
+          ],
+          "direction": [
+            -0.2469042739499734,
+            -0.9204159325376894,
+            -0.30310524679723344
+          ],
+          "angle": 32.0,
+          "penumbra": 0.42,
+          "decay": 2,
+          "castShadow": true
+        }
+      ],
+      "ambient": {
+        "color": "#002333",
+        "intensity": 0.5
+      }
+    }
   }
 }

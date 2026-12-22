@@ -918,7 +918,7 @@ try:
 except Exception as exc:
     print("manifest read error:", exc)
 expected_keys = {"title", "description", "tags", "shape", "accent", "viewer"}
-allowed_viewer_keys = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection"}
+allowed_viewer_keys = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "rig"}
 mv = manifest.get("viewer", {}) if manifest else {}
 desc = manifest.get("description", "") if manifest else ""
 tags = manifest.get("tags", []) if manifest else []

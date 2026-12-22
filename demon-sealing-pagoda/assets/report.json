@@ -3,7 +3,7 @@
   "title": "Demon-Sealing Pagoda",
   "generated_by": "scripts/check_scene.py (read-only audit of saved scene.blend + model.glb read-back + model.json + PNG/WebP artifacts)",
   "blender_version": "5.3.1",
-  "audit_seconds": 4.38,
+  "audit_seconds": 4.36,
   "summary": {
     "checks_total": 73,
     "passed": 73,
@@ -812,7 +812,166 @@
               0.8597,
               0.3746,
               0.3473
-            ]
+            ],
+            "rig": {
+              "toneMapping": "linear",
+              "exposure": 1.04,
+              "bloom": 0.42,
+              "bloomThreshold": 2.0,
+              "saturation": 0.06,
+              "environmentIntensity": 0.15,
+              "backdrop": {
+                "stops": [
+                  {
+                    "at": 0.0,
+                    "color": "#060612"
+                  },
+                  {
+                    "at": 0.17,
+                    "color": "#090a20"
+                  },
+                  {
+                    "at": 0.33,
+                    "color": "#0f0f2e"
+                  },
+                  {
+                    "at": 0.5,
+                    "color": "#16153e"
+                  },
+                  {
+                    "at": 0.67,
+                    "color": "#201c51"
+                  },
+                  {
+                    "at": 0.83,
+                    "color": "#1b1946"
+                  },
+                  {
+                    "at": 1.0,
+                    "color": "#0f0f2e"
+                  }
+                ],
+                "glow": {
+                  "color": "#44369a",
+                  "opacity": 0.5,
+                  "center": [
+                    0.5,
+                    0.5
+                  ],
+                  "radius": 0.62
+                }
+              },
+              "lights": [
+                {
+                  "type": "directional",
+                  "color": "#a8c2ff",
+                  "intensity": 4.685,
+                  "direction": [
+                    -0.39900263741615005,
+                    -0.6583043514061443,
+                    -0.6383042192048335
+                  ],
+                  "castShadow": true
+                },
+                {
+                  "type": "spot",
+                  "color": "#7f90ff",
+                  "intensity": 30.292,
+                  "position": [
+                    2.4,
+                    2.3,
+                    2.7
+                  ],
+                  "direction": [
+                    -0.6278246331827338,
+                    -0.3270128306001178,
+                    -0.7063277133115083
+                  ],
+                  "angle": 70,
+                  "penumbra": 0.85,
+                  "decay": 2,
+                  "castShadow": true
+                },
+                {
+                  "type": "spot",
+                  "color": "#7a8cff",
+                  "intensity": 25.632,
+                  "position": [
+                    -1.8,
+                    2.3,
+                    -2.2
+                  ],
+                  "direction": [
+                    0.5869999266250138,
+                    -0.37499995312500883,
+                    0.7174999103125169
+                  ],
+                  "angle": 70,
+                  "penumbra": 0.85,
+                  "decay": 2,
+                  "castShadow": true
+                },
+                {
+                  "type": "point",
+                  "color": "#ffb45a",
+                  "intensity": 2.214,
+                  "position": [
+                    0.98,
+                    0.76,
+                    0.88
+                  ],
+                  "decay": 2
+                },
+                {
+                  "type": "point",
+                  "color": "#ffb45a",
+                  "intensity": 1.631,
+                  "position": [
+                    0.82,
+                    1.38,
+                    0.76
+                  ],
+                  "decay": 2
+                },
+                {
+                  "type": "point",
+                  "color": "#ffb45a",
+                  "intensity": 1.049,
+                  "position": [
+                    0.58,
+                    1.96,
+                    0.55
+                  ],
+                  "decay": 2
+                },
+                {
+                  "type": "point",
+                  "color": "#a64bff",
+                  "intensity": 0.932,
+                  "position": [
+                    0.86,
+                    0.33,
+                    0.9
+                  ],
+                  "decay": 2
+                },
+                {
+                  "type": "point",
+                  "color": "#9a3cff",
+                  "intensity": 0.699,
+                  "position": [
+                    -0.48,
+                    0.3,
+                    0.95
+                  ],
+                  "decay": 2
+                }
+              ],
+              "ambient": {
+                "color": "#0a0b20",
+                "intensity": 1.472
+              }
+            }
           }
         },
         "description_chars": 255,
@@ -1434,7 +1593,7 @@
     "manifest_schema_description_200_320": {
       "label": "model.json has exactly the allowed keys, a 200\u2013320 character description, 4\u20136 tags and sensible viewer settings",
       "passed": true,
-      "measured": "title=Demon-Sealing Pagoda, description_chars=255, tags=5, shape=tall, accent=#B36BFF, viewer_keys=['bloom', 'bloomThreshold', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection']",
+      "measured": "title=Demon-Sealing Pagoda, description_chars=255, tags=5, shape=tall, accent=#B36BFF, viewer_keys=['bloom', 'bloomThreshold', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection', 'rig']",
       "group": "manifest"
     },
     "manifest_hero_direction_matches_camera": {
@@ -1464,7 +1623,7 @@
     "docs_readme_sections_complete": {
       "label": "README.md documents overview, files, measured build, report, verification, rebuild and layout",
       "passed": true,
-      "measured": "bytes=26370, sections_found={'# Demon-Sealing Pagoda': True, '## Files': True, '## The build': True, '## Report': True, '## Verification': True, '## Rebuild': True, '## Layout': True}",
+      "measured": "bytes=28473, sections_found={'# Demon-Sealing Pagoda': True, '## Files': True, '## The build': True, '## Report': True, '## Verification': True, '## Rebuild': True, '## Layout': True}",
       "group": "docs"
     },
     "gitignore_and_clean_workspace": {
@@ -1553,11 +1712,11 @@
     "glb": true,
     "glb_bytes": 1764184,
     "manifest": true,
-    "manifest_bytes": 686,
+    "manifest_bytes": 4014,
     "thumbnail": true,
     "thumbnail_bytes": 93730,
     "readme": true,
-    "readme_bytes": 26627,
+    "readme_bytes": 28740,
     "glb_report": true,
     "glb_report_bytes": 46857
   },

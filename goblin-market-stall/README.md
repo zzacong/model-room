@@ -168,3 +168,12 @@ goblin-market-stall/
 - **Static lanterns:** the lanterns are not swayed; only the campfire flames and light are animated.
 - **Camera framing:** at a 16:10 card ratio the 2 m × 1.5 m diorama with its 1.66 m lantern poles project to an aspect of about 1.1, so the hero fits all vertices vertically (93.9 % of frame height) and leaves about 20 % margin left and right (59.1 % width fill); raising the camera elevation or cropping the base would tighten the sides at the cost of the diorama's footprint or its catenary silhouette.
 - **Cat crest:** the audit's diorama bounds reach y = −0.7683 m, 18 mm in front of the base edge, because the cat and the fire ring stones sit at the front rim.
+
+## Model Room studio layer
+
+`model.json` carries a separate `viewer.rig` layer that recreates the Cycles studio in Model Room without baking lights or the backdrop into `model.glb`. The **Studio** pill in the viewer (`L`) switches the layer on and off; off falls back to the neutral stage configured by the top-level `viewer` values. The rig is generated from the Blender `Studio` lights (Blender sun W/m² maps directly to directional intensity, point watts to `W / (4π)`, area lights to soft spots at `W / π`, with the hero view exposure folded in as `2 ** EV`) and world colour (or a sampled backdrop tone where the Cycles world is a multi-node shader), with Three.js Y-up coordinates `(bx, bz, -by)`:
+
+- Grade: `toneMapping: "linear"`, exposure `1.06`, saturation `0.1`, bloom `0.36` at threshold `2.0`, environment `0.15`.
+- Fill: ambient `#130a1c` at intensity `0.9`.
+- Lights: 0 directional, 4 soft spot and 5 point lights; 2 cast shadows.
+- Backdrop: 7 gradient stops sampled from the hero frame's edges plus a radial glow.

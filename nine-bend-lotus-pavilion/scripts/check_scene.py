@@ -1941,7 +1941,7 @@ manifest_path = os.path.join(ROOT, "model.json")
 manifest = json.load(open(manifest_path)) if os.path.isfile(manifest_path) else {}
 R["manifest"] = manifest
 allowed_keys = {"title", "description", "tags", "shape", "accent", "viewer"}
-allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes"}
+allowed_viewer = {"defaultView", "exposure", "bloom", "bloomThreshold", "environmentIntensity", "heroDirection", "hideNodes", "rig"}
 desc = manifest.get("description", "")
 hv = manifest.get("viewer", {}).get("heroDirection", [0, 0, 0])
 hv_err = max(abs(hv[i] - hero3[i]) for i in range(3)) if len(hv) == 3 else 9

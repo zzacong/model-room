@@ -404,7 +404,7 @@
       "group": "manifest",
       "name": "manifest_schema_exact_keys_title_shape",
       "ok": true,
-      "measured": "top-level keys ['accent', 'description', 'shape', 'tags', 'title', 'viewer']; viewer keys ['bloom', 'bloomThreshold', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection']; title 'Bagua Formation Altar', shape 'tall', accent #35E0FF"
+      "measured": "top-level keys ['accent', 'description', 'shape', 'tags', 'title', 'viewer']; viewer keys ['bloom', 'bloomThreshold', 'defaultView', 'environmentIntensity', 'exposure', 'heroDirection', 'rig']; title 'Bagua Formation Altar', shape 'tall', accent #35E0FF"
     },
     {
       "group": "manifest",
@@ -440,7 +440,7 @@
       "group": "manifest",
       "name": "readme_sections_and_key_facts",
       "ok": true,
-      "measured": "README.md 32,237 chars; missing sections none; key facts present: {'King Wen': True, 'Later Heaven': True, 'Li at South': True, 'frame 121': True, 'Glare': True, '15,810 tris': True}"
+      "measured": "README.md 34,288 chars; missing sections none; key facts present: {'King Wen': True, 'Later Heaven': True, 'Li at South': True, 'frame 121': True, 'Glare': True, '15,810 tris': True}"
     },
     {
       "group": "manifest",
@@ -3331,7 +3331,158 @@
           0.3116,
           0.6428,
           0.6998
-        ]
+        ],
+        "rig": {
+          "toneMapping": "linear",
+          "exposure": 1.05,
+          "bloom": 0.47,
+          "bloomThreshold": 2.0,
+          "saturation": 0.06,
+          "environmentIntensity": 0.15,
+          "backdrop": {
+            "stops": [
+              {
+                "at": 0.0,
+                "color": "#02050c"
+              },
+              {
+                "at": 0.17,
+                "color": "#051525"
+              },
+              {
+                "at": 0.33,
+                "color": "#0d2136"
+              },
+              {
+                "at": 0.5,
+                "color": "#192c50"
+              },
+              {
+                "at": 0.67,
+                "color": "#173055"
+              },
+              {
+                "at": 0.83,
+                "color": "#111b3e"
+              },
+              {
+                "at": 1.0,
+                "color": "#040610"
+              }
+            ],
+            "glow": {
+              "color": "#5c65c7",
+              "opacity": 0.45,
+              "center": [
+                0.5,
+                0.55
+              ],
+              "radius": 0.62
+            }
+          },
+          "lights": [
+            {
+              "type": "directional",
+              "color": "#a9c6ff",
+              "intensity": 1.864,
+              "direction": [
+                0.23069642192624365,
+                -0.7537883088339943,
+                -0.6152904569190192
+              ],
+              "castShadow": true
+            },
+            {
+              "type": "spot",
+              "color": "#cfe0ff",
+              "intensity": 3.707,
+              "position": [
+                1.9,
+                3.3,
+                2.5
+              ],
+              "direction": [
+                -0.45522146647438927,
+                -0.6588310679115283,
+                -0.5989282431272226
+              ],
+              "angle": 70,
+              "penumbra": 0.85,
+              "decay": 2
+            },
+            {
+              "type": "spot",
+              "color": "#ffc98a",
+              "intensity": 4.82,
+              "position": [
+                1.2,
+                1.0,
+                2.5
+              ],
+              "direction": [
+                -0.421315542617056,
+                -0.22820841876385514,
+                -0.8777323801447663
+              ],
+              "angle": 70,
+              "penumbra": 0.85,
+              "decay": 2
+            },
+            {
+              "type": "spot",
+              "color": "#35d8ff",
+              "intensity": 17.054,
+              "position": [
+                -2.0,
+                2.1,
+                -1.7
+              ],
+              "direction": [
+                0.7027221958310885,
+                -0.38651220818089616,
+                0.5973188666143577
+              ],
+              "angle": 70,
+              "penumbra": 0.85,
+              "decay": 2,
+              "castShadow": true
+            },
+            {
+              "type": "spot",
+              "color": "#9b5cff",
+              "intensity": 14.088,
+              "position": [
+                1.9,
+                1.8,
+                -1.8
+              ],
+              "direction": [
+                -0.7012931238546307,
+                -0.2583974664252625,
+                0.6643934856538095
+              ],
+              "angle": 70,
+              "penumbra": 0.85,
+              "decay": 2,
+              "castShadow": true
+            },
+            {
+              "type": "point",
+              "color": "#ffd48a",
+              "intensity": 0.046,
+              "position": [
+                0.0,
+                0.7,
+                -0.0
+              ],
+              "decay": 2
+            }
+          ],
+          "ambient": {
+            "color": "#070a1c",
+            "intensity": 1.025
+          }
+        }
       }
     },
     "hero_stats": {

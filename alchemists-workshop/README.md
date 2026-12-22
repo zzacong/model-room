@@ -325,3 +325,11 @@ alchemists-workshop/
     ├── render_views.py
     └── export_glb.py
 ```
+
+## Model Room studio layer
+
+`model.json` carries a separate `viewer.rig` layer that recreates the Cycles studio in Model Room without baking lights or the backdrop into `model.glb`. The **Studio** pill in the viewer (`L`) switches the layer on and off; off falls back to the neutral stage configured by the top-level `viewer` values. The rig is generated from the Blender `Studio` lights (Blender sun W/m² maps directly to directional intensity, point watts to `W / (4π)`, area lights to soft spots at `W / π`, with the hero view exposure folded in as `2 ** EV`) and world colour (or a sampled backdrop tone where the Cycles world is a multi-node shader), with Three.js Y-up coordinates `(bx, bz, -by)`:
+
+- Grade: `toneMapping: "linear"`, exposure `0.86`, saturation `0.08`, bloom `0.38` at threshold `2.0`, environment `0.15`.
+- Lights: 0 directional, 3 soft spot and 5 point lights; 2 cast shadows.
+- Backdrop: 7 gradient stops sampled from the hero frame's edges.

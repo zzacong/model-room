@@ -20,6 +20,190 @@
       0.364,
       0.233,
       0.902
-    ]
+    ],
+    "rig": {
+      "toneMapping": "linear",
+      "exposure": 1.06,
+      "bloom": 0.36,
+      "bloomThreshold": 2.0,
+      "saturation": 0.1,
+      "environmentIntensity": 0.15,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#10081a"
+          },
+          {
+            "at": 0.17,
+            "color": "#10081a"
+          },
+          {
+            "at": 0.33,
+            "color": "#12091b"
+          },
+          {
+            "at": 0.5,
+            "color": "#130a1c"
+          },
+          {
+            "at": 0.67,
+            "color": "#231324"
+          },
+          {
+            "at": 0.83,
+            "color": "#311c2d"
+          },
+          {
+            "at": 1.0,
+            "color": "#3c2234"
+          }
+        ],
+        "glow": {
+          "color": "#33203a",
+          "opacity": 0.25,
+          "center": [
+            0.5,
+            0.55
+          ],
+          "radius": 0.55
+        }
+      },
+      "lights": [
+        {
+          "type": "point",
+          "color": "#ffc982",
+          "intensity": 7.722,
+          "position": [
+            0.55,
+            0.706,
+            0.55
+          ],
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#ffecda",
+          "intensity": 46.841,
+          "position": [
+            1.1,
+            3.0,
+            3.1
+          ],
+          "direction": [
+            -0.26949925887805715,
+            -0.5757984165565317,
+            -0.7718978772837563
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#b5cbff",
+          "intensity": 24.759,
+          "position": [
+            -2.9,
+            2.2,
+            2.3
+          ],
+          "direction": [
+            0.7175342774311689,
+            -0.3835183211078094,
+            -0.5814277754682671
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "spot",
+          "color": "#dabfff",
+          "intensity": 37.473,
+          "position": [
+            -1.2,
+            2.8,
+            -2.7
+          ],
+          "direction": [
+            0.35789802798729864,
+            -0.5814967959614813,
+            0.7305959744272712
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ffcbaa",
+          "intensity": 18.067,
+          "position": [
+            2.3,
+            2.0,
+            -2.3
+          ],
+          "direction": [
+            -0.6480335690083344,
+            -0.3726193021797923,
+            0.6642344082335429
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffc58b",
+          "intensity": 0.161,
+          "position": [
+            -0.62,
+            1.2,
+            -0.36
+          ],
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffc58b",
+          "intensity": 0.161,
+          "position": [
+            0.0,
+            1.2,
+            -0.36
+          ],
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffc58b",
+          "intensity": 0.161,
+          "position": [
+            0.62,
+            1.2,
+            -0.36
+          ],
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#95f9ed",
+          "intensity": 0.064,
+          "position": [
+            -0.625,
+            0.74,
+            -0.25
+          ],
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#130a1c",
+        "intensity": 0.9
+      }
+    }
   }
 }

@@ -1,6 +1,6 @@
 {
   "title": "Pastel Isle",
-  "description": "A stylized low-poly floating island in a soft pastel palette — an irregular grassy plateau over a jagged lavender-and-peach rock underside, with a storybook cottage, three pine trees, a winding stepping-stone path, a wooden fence, and a pond that spills over the rim as a waterfall into low-poly mist below, ringed by five smaller floating rocks.",
+  "description": "A stylized low-poly floating island in a soft pastel palette \u2014 an irregular grassy plateau over a jagged lavender-and-peach rock underside, with a storybook cottage, three pine trees, a winding stepping-stone path, a wooden fence, and a pond that spills over the rim as a waterfall into low-poly mist below, ringed by five smaller floating rocks.",
   "tags": [
     "Low-poly diorama",
     "Floating island",
@@ -17,6 +17,141 @@
       1.0,
       0.8,
       0.94
-    ]
+    ],
+    "rig": {
+      "toneMapping": "linear",
+      "exposure": 1,
+      "bloom": 0.0,
+      "bloomThreshold": 2.0,
+      "saturation": 0.25,
+      "environmentIntensity": 0.15,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#e9f6fe"
+          },
+          {
+            "at": 0.17,
+            "color": "#e9f6fe"
+          },
+          {
+            "at": 0.33,
+            "color": "#e9f6fe"
+          },
+          {
+            "at": 0.5,
+            "color": "#e9f6fe"
+          },
+          {
+            "at": 0.67,
+            "color": "#e9f6fe"
+          },
+          {
+            "at": 0.83,
+            "color": "#e9f6fe"
+          },
+          {
+            "at": 1.0,
+            "color": "#e9f6fe"
+          }
+        ]
+      },
+      "lights": [
+        {
+          "type": "directional",
+          "color": "#fff2de",
+          "intensity": 2.35,
+          "direction": [
+            -0.4519729886414766,
+            -0.7231567818263626,
+            -0.5222687875385912
+          ],
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#d4e8ff",
+          "intensity": 19.099,
+          "position": [
+            -3.8,
+            3.6,
+            6.0
+          ],
+          "direction": [
+            0.47178431579112795,
+            -0.47178431579112795,
+            -0.7448752370343603
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#c4deff",
+          "intensity": 31.035,
+          "position": [
+            -5.4,
+            4.6,
+            -4.2
+          ],
+          "direction": [
+            0.6550067957307587,
+            -0.5580057893400967,
+            0.5095052861447656
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ffe3cc",
+          "intensity": 13.13,
+          "position": [
+            -4.0,
+            -2.0,
+            3.2
+          ],
+          "direction": [
+            0.7755607188443605,
+            0.11629410985250017,
+            -0.6204685740625655
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffd489",
+          "intensity": 0.318,
+          "position": [
+            -0.9016,
+            1.095,
+            0.4712
+          ],
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffe0a0",
+          "intensity": 0.239,
+          "position": [
+            -0.0802,
+            1.105,
+            -0.9782
+          ],
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#dcebff",
+        "intensity": 0.55
+      }
+    }
   }
 }

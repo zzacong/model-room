@@ -20,6 +20,150 @@
       0.3798,
       0.5878,
       0.7143
-    ]
+    ],
+    "rig": {
+      "toneMapping": "linear",
+      "exposure": 0.98,
+      "bloom": 0.22,
+      "bloomThreshold": 2.0,
+      "saturation": 0.08,
+      "environmentIntensity": 0.15,
+      "backdrop": {
+        "stops": [
+          {
+            "at": 0.0,
+            "color": "#02070c"
+          },
+          {
+            "at": 0.17,
+            "color": "#06111c"
+          },
+          {
+            "at": 0.33,
+            "color": "#0c2535"
+          },
+          {
+            "at": 0.5,
+            "color": "#164657"
+          },
+          {
+            "at": 0.67,
+            "color": "#0f3141"
+          },
+          {
+            "at": 0.83,
+            "color": "#071520"
+          },
+          {
+            "at": 1.0,
+            "color": "#030b12"
+          }
+        ],
+        "glow": {
+          "color": "#53655b",
+          "opacity": 0.25,
+          "center": [
+            0.5,
+            0.55
+          ],
+          "radius": 0.55
+        }
+      },
+      "lights": [
+        {
+          "type": "directional",
+          "color": "#ffd49a",
+          "intensity": 5.251,
+          "direction": [
+            0.6232883165700077,
+            -0.5445897917600292,
+            -0.5611894806017782
+          ],
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#9fd6e8",
+          "intensity": 39.832,
+          "position": [
+            3.3,
+            3.6,
+            3.6
+          ],
+          "direction": [
+            -0.5625140799036322,
+            -0.554013867140644,
+            -0.6137153614877495
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ffc27e",
+          "intensity": 72.907,
+          "position": [
+            -3.2,
+            2.6,
+            -2.8
+          ],
+          "direction": [
+            0.6774305934564164,
+            -0.4516203956376109,
+            0.5806262216722695
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2,
+          "castShadow": true
+        },
+        {
+          "type": "spot",
+          "color": "#ffe7c8",
+          "intensity": 13.514,
+          "position": [
+            0.4,
+            1.5,
+            4.3
+          ],
+          "direction": [
+            -0.08949810355527828,
+            -0.25729454798629164,
+            -0.9621796116300421
+          ],
+          "angle": 70,
+          "penumbra": 0.85,
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffb45a",
+          "intensity": 0.578,
+          "position": [
+            0.99,
+            0.3525,
+            0.94
+          ],
+          "decay": 2
+        },
+        {
+          "type": "point",
+          "color": "#ffb45a",
+          "intensity": 0.578,
+          "position": [
+            0.22,
+            0.3525,
+            -0.57
+          ],
+          "decay": 2
+        }
+      ],
+      "ambient": {
+        "color": "#30454f",
+        "intensity": 1.334
+      }
+    }
   }
 }
