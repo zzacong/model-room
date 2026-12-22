@@ -28,6 +28,14 @@ The model route server-renders the page chrome, metadata and loading state. Thre
 
 For static hosting, deploy `dist/client`. `vite preview` and any SSR runtime return real 404s for unknown slugs; a plain static host needs its usual unknown-path fallback to `index.html`. Set `VITE_SITE_URL` at build time (for example `VITE_SITE_URL=https://models.example.com pnpm build`) to emit absolute canonical, `og:url` and `og:image` URLs.
 
+### Share cards
+
+`pnpm sync` also renders hashed 1200×630 JPEG share cards into `public/og/` using `sharp`. Titles are converted to SVG paths with `opentype.js` and the bundled font subsets in `scripts/fonts/`, so cards do not depend on system fonts. The gallery gets `home.<hash>.jpg`, each model gets `<slug>.<hash>.jpg`, and `shareMeta()` in `src/lib/site.ts` emits the `og:*` and `twitter:*` tags. The image and canonical URLs are only emitted when `VITE_SITE_URL` is set.
+
+### Vercel
+
+Production deploys mirror the static build. [`vercel.json`](vercel.json) sets the Vite preset, `pnpm build`, `dist/client`, immutable caching for hashed assets and `main` as the only Git branch that triggers deployments. In the Vercel project, set Root Directory to `apps/viewer` and set `VITE_SITE_URL=https://model-room.zzacong.com` for Production. The build needs the repository's top-level project folders so `pnpm sync` can regenerate the catalog and assets from them.
+
 ## Add or update a model
 
 A top-level project is published when its root contains:
@@ -78,7 +86,10 @@ Minimal `model.json`:
 ```text
 apps/viewer/
 ├── gallery.json                 # ordered index of published project slugs
+├── vercel.json                  # production-only static deploy config
 ├── scripts/sync-models.mjs      # workspace scanner → catalog + hashed public assets
+├── scripts/render-og.mjs        # 1200×630 share cards
+├── scripts/fonts/               # bundled OFL font subsets for share cards
 ├── public/favicon.svg
 ├── src/
 │   ├── components/

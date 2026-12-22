@@ -25,5 +25,6 @@ export interface ModelEntry {
   bytes: number;
   assetUrl: string;
   thumbnailUrl: string;
+  ogImageUrl: string;
   viewer: ViewerSettings;
 }

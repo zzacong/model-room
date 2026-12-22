@@ -1,7 +1,7 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { ViewerStage } from "#/components/ViewerStage";
 import { modelsBySlug } from "#/generated/catalog";
-import { absoluteUrl } from "#/lib/site";
+import { shareMeta } from "#/lib/site";
 
 export const Route = createFileRoute("/models/$slug")({
   loader: ({ params }) => {
@@ -11,22 +11,24 @@ export const Route = createFileRoute("/models/$slug")({
   },
   head: ({ loaderData }) => {
     if (!loaderData) return { meta: [{ title: "Scene not found — Model Room" }] };
-    const { title, description, thumbnailUrl } = loaderData;
+    const { title, description, slug, shape } = loaderData;
     const pageTitle = `${title} — Model Room`;
-    const shareImage = absoluteUrl(thumbnailUrl);
-    const shareUrl = absoluteUrl(`/models/${loaderData.slug}`);
+    const imageAlt = `${title} — ${shape === "tall" ? "portrait" : "wide"} 3D scene in Model Room`;
+    const share = shareMeta({
+      title: pageTitle,
+      description,
+      path: `/models/${slug}`,
+      imagePath: loaderData.ogImageUrl,
+      imageAlt,
+    });
     return {
       meta: [
         { title: pageTitle },
         { name: "description", content: description },
-        { property: "og:title", content: pageTitle },
-        { property: "og:description", content: description },
-        { property: "og:type", content: "website" },
-        ...(shareImage ? [{ property: "og:image", content: shareImage }] : []),
-        ...(shareUrl ? [{ property: "og:url", content: shareUrl }] : []),
+        ...share.meta,
         { name: "theme-color", content: "#121317" },
       ],
-      links: shareUrl ? [{ rel: "canonical", href: shareUrl }] : [],
+      links: share.links,
     };
   },
   component: ModelPage,

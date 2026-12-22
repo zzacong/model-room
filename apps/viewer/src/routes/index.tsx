@@ -3,10 +3,10 @@ import { ArrowDown, ArrowUpRight } from "lucide-react";
 import type { CSSProperties } from "react";
 import { RoomMark } from "#/components/RoomMark";
 import { SiteFooter } from "#/components/SiteFooter";
-import { models } from "#/generated/catalog";
+import { homeOgImageUrl, models } from "#/generated/catalog";
 import type { ModelEntry } from "#/lib/catalog";
 import { formatBytes } from "#/lib/format";
-import { absoluteUrl } from "#/lib/site";
+import { shareMeta } from "#/lib/site";
 
 const title = "Model Room — small worlds, built from scratch";
 const description =
@@ -15,19 +15,16 @@ const description =
 export const Route = createFileRoute("/")({
   component: Home,
   head: () => {
-    const shareImage = models[0] ? absoluteUrl(models[0].thumbnailUrl) : null;
-    const shareUrl = absoluteUrl("/");
+    const share = shareMeta({
+      title,
+      description,
+      path: "/",
+      imagePath: homeOgImageUrl,
+      imageAlt: "Model Room — small worlds, built from scratch",
+    });
     return {
-      meta: [
-        { title },
-        { name: "description", content: description },
-        { property: "og:title", content: title },
-        { property: "og:description", content: description },
-        { property: "og:type", content: "website" },
-        ...(shareImage ? [{ property: "og:image", content: shareImage }] : []),
-        ...(shareUrl ? [{ property: "og:url", content: shareUrl }] : []),
-      ],
-      links: shareUrl ? [{ rel: "canonical", href: shareUrl }] : [],
+      meta: [{ title }, { name: "description", content: description }, ...share.meta],
+      links: share.links,
     };
   },
 });

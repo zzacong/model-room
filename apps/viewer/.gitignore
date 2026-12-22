@@ -14,4 +14,6 @@ todos.json
 
 # Generated from the top-level project folders by scripts/sync-models.mjs.
 public/models/
+public/og/
 src/generated/
+.vercel
